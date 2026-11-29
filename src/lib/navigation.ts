@@ -19,6 +19,10 @@ import hiddenGems from "@/assets/menu/hidden-gems.jpg";
 import unchartedVillage from "@/assets/menu/uncharted-village.jpg";
 import darkHistory from "@/assets/menu/dark-history.jpg";
 import riverSunset from "@/assets/river-gambia-sunset.jpg";
+import travelEssentials from "@/assets/menu/travel-essentials.jpg";
+import airTravel from "@/assets/menu/air-travel.jpg";
+import localTaxi from "@/assets/menu/local-taxi.jpg";
+import digitalPass from "@/assets/menu/digital-pass.jpg";
 
 export type NavGroup = { title: string; items: string[]; image: string };
 export type NavTab = { label: string; slug: string; tagline: string; intro: string; groups: NavGroup[] };
@@ -101,11 +105,11 @@ export const visitTab: NavTab = {
   tagline: "Welcome to The Smiling Coast — your journey begins here.",
   groups: [
     { title: "Hospitality & Accommodation", image: restaurantSunset, items: ["Hotels & Resorts", "Guesthouses & Boutique Stays", "Eco-Lodges & Nature Retreats", "Riverside & Inland", "Community Homestays", "Food & Drinks"] },
-    { title: "Before You Travel", image: tourismMap, items: ["Visa & Entry Requirements", "Health & Vaccinations", "Safety & Travel Advice", "Currency, Payments & Tipping", "Local Customs & Etiquette", "Useful Contacts & Documents"] },
-    { title: "Getting to The Gambia", image: riverAerial, items: ["Flights & Airlines", "Banjul International Airport", "Airport Transfers", "Ferry & Overland from Senegal", "Arrival Information"] },
-    { title: "Getting Around", image: adventureHorse, items: ["Tourist Taxis", "Gelli-Gellis & Private Hire", "Guides & Tour Operators", "SIM & Travel Apps", "Accessibility"] },
+    { title: "Before You Travel", image: travelEssentials, items: ["Visa & Entry Requirements", "Health & Vaccinations", "Safety & Travel Advice", "Currency, Payments & Tipping", "Local Customs & Etiquette", "Useful Contacts & Documents"] },
+    { title: "Getting to The Gambia", image: airTravel, items: ["Flights & Airlines", "Banjul International Airport", "Airport Transfers", "Ferry & Overland from Senegal", "Arrival Information"] },
+    { title: "Getting Around", image: localTaxi, items: ["Tourist Taxis", "Gelli-Gellis & Private Hire", "Guides & Tour Operators", "SIM & Travel Apps", "Accessibility"] },
     { title: "Plan Your Trip", image: boatTour, items: ["Suggested Tours", "Custom Itineraries", "Regional Routes", "Multi-day Journeys", "Interactive Recommendations"] },
-    { title: "Digital Visitor Pass", image: smilingWelcome, items: ["All-Access National Pass", "Daily, Weekly, Monthly & Annual", "80+ Sites & Experiences", "Shared Community Benefit", "One QR Code Nationwide"] },
+    { title: "Digital Visitor Pass", image: digitalPass, items: ["All-Access National Pass", "Pass Options", "Sites & Experiences", "Shared Community Benefit", "One QR Code Nationwide"] },
     { title: "NaTAA Gambia Challenge", image: historicFort, items: ["Visit Sites & Experiences", "Taste Gambian Food", "Earn Explorer Levels", "Upload Photos & Track Progress", "Share Your Challenge Cards"] },
   ],
 };

@@ -1,8 +1,10 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Globe, Menu, Search, User, X, ChevronDown } from "lucide-react";
 import logo from "@/assets/nataa-logo.png.asset.json";
-import { leftTabs, rightTabs, allTabs, slugify, type NavTab } from "@/lib/navigation";
+import { leftTabs, rightTabs, allTabs, type NavTab } from "@/lib/navigation";
+import { Button } from "@/components/ui/button";
+import { MenuPanel } from "@/components/MenuPanel";
 
 const socials = [
   { name: "Instagram", href: "https://www.instagram.com", d: "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm9 9.4A4 4 0 1 1 12.6 8a4 4 0 0 1 3.4 3.4ZM17.5 6.5h0", stroke: true },
@@ -28,57 +30,53 @@ function LanguageSelect({ compact = false }: { compact?: boolean }) {
   );
 }
 
-function VisitButton({ className = "" }: { className?: string }) {
+function VisitButton({ className = "", expanded, onClick }: { className?: string; expanded: boolean; onClick: () => void }) {
   return (
-    <a href="#visit" className={`visit-cta inline-flex items-center justify-center whitespace-nowrap rounded-md font-extrabold text-primary-foreground ${className}`}>
+    <Button variant="visit" aria-expanded={expanded} aria-controls="menu-visit" onClick={onClick} className={className}>
       Visit The Gambia
-    </a>
+    </Button>
   );
 }
 
-function DesktopTab({ tab, side }: { tab: NavTab; side: "left" | "right" }) {
+function DesktopTab({ tab, side, expanded, onClick }: { tab: NavTab; side: "left" | "right"; expanded: boolean; onClick: () => void }) {
   return (
-    <div className="group/tab static">
-      <button
-        className={`nav-tab relative flex h-16 items-center gap-1 whitespace-nowrap px-1 text-[clamp(10px,0.78vw,14px)] font-extrabold ${side === "left" ? "text-brand-blue" : "text-brand-green"}`}
-        aria-haspopup="true"
+    <div className="static">
+      <Button variant="navigation"
+        className={`nav-tab ${side === "left" ? "menu-trigger-left" : "menu-trigger-right"}`}
+        aria-expanded={expanded} aria-controls={`menu-${tab.slug}`} onClick={onClick}
       >
         {tab.label}
-        <ChevronDown className="hidden size-3 opacity-60 transition-transform xl:block group-hover/tab:rotate-180" aria-hidden />
-      </button>
-      <div className="invisible absolute inset-x-0 top-full z-50 translate-y-1 opacity-0 transition-all duration-200 group-hover/tab:visible group-hover/tab:translate-y-0 group-hover/tab:opacity-100 group-focus-within/tab:visible group-focus-within/tab:translate-y-0 group-focus-within/tab:opacity-100">
-        <div className="mx-auto max-w-[1500px] px-6 pb-6">
-          <div className="rounded-b-xl border border-t-0 border-border bg-card p-8 shadow-elegant">
-            <div className="mb-6 flex items-baseline justify-between border-b border-border pb-4">
-              <h2 className="font-display text-2xl text-brand-navy">{tab.label}</h2>
-              <span className="font-display text-sm italic text-gold">Come. Experience. Belong.</span>
-            </div>
-            <div className="grid gap-8" style={{ gridTemplateColumns: `repeat(${Math.min(tab.groups.length, 6)}, minmax(0, 1fr))` }}>
-              {tab.groups.map((g, i) => (
-                <div key={i} className="min-w-0">
-                  <h3 className="mb-3 text-xs font-bold uppercase tracking-wider text-brand-navy">{g.title}</h3>
-                  <ul className="space-y-2">
-                    {g.items.map((it) => (
-                      <li key={it}>
-                        <a href={`#${slugify(it)}`} className="text-sm text-foreground/80 transition-colors hover:text-brand-red">{it}</a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
+        <ChevronDown aria-hidden />
+      </Button>
     </div>
   );
 }
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState<string | null>(null);
+  const headerRef = useRef<HTMLElement>(null);
+  const triggerRef = useRef<HTMLElement | null>(null);
+  const activeTab = allTabs.find(tab => tab.slug === active);
+  const close = () => { setActive(null); triggerRef.current?.focus(); };
+  const toggle = (slug: string) => {
+    if (document.activeElement instanceof HTMLElement) triggerRef.current = document.activeElement;
+    setActive(current => current === slug ? null : slug);
+  };
+  useEffect(() => {
+    const outside = (event: PointerEvent) => {
+      if (event.target instanceof Node && !headerRef.current?.contains(event.target)) { setActive(null); setOpen(false); }
+    };
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") { setActive(null); setOpen(false); triggerRef.current?.focus(); }
+    };
+    document.addEventListener("pointerdown", outside);
+    document.addEventListener("keydown", escape);
+    return () => { document.removeEventListener("pointerdown", outside); document.removeEventListener("keydown", escape); };
+  }, []);
 
   return (
-    <header className="relative z-40 border-b-4 border-brand-green bg-card">
+    <header ref={headerRef} className="relative z-40 border-b-4 border-brand-green bg-card">
       <div className="flag-band h-3 xl:h-7" aria-hidden />
 
       {/* Desktop */}
@@ -98,16 +96,16 @@ export function SiteHeader() {
         {/* Symmetric gutters keep the logo on the true viewport centre */}
         <div className="relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-[clamp(192px,12.5vw,240px)] pb-5">
           <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2 border-y-2 border-brand-blue">
-            {leftTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="left" />)}
+            {leftTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
           <Link to="/" aria-label="NaTAA Gambia home" className="-mt-10 px-4">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[clamp(110px,10vw,170px)] mix-blend-multiply" />
           </Link>
           <nav aria-label="Primary right" className="flex items-center justify-evenly gap-2 border-y-2 border-brand-green">
-            {rightTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="right" />)}
+            {rightTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="right" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
           <div className="absolute right-[clamp(10px,1.2vw,24px)] top-[calc(50%-2.5rem)] -translate-y-1/2">
-            <VisitButton className="px-[clamp(10px,1vw,18px)] py-3 text-[clamp(11px,0.9vw,14px)]" />
+            <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="px-4 py-3 text-xs" />
           </div>
         </div>
       </div>
@@ -119,33 +117,24 @@ export function SiteHeader() {
           <Link to="/" aria-label="NaTAA Gambia home">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[clamp(88px,22vw,120px)] mix-blend-multiply" />
           </Link>
-          <div className="justify-self-end pt-1"><VisitButton className="px-2.5 py-2 text-[11px] sm:px-4 sm:text-sm" /></div>
+          <div className="justify-self-end pt-1"><VisitButton expanded={active === "visit"} onClick={() => { setOpen(true); toggle("visit"); }} className="px-2.5 py-2 text-[11px] sm:px-4 sm:text-sm" /></div>
         </div>
         <div className="flex items-center justify-between border-t border-border px-3 py-1.5">
-          <button onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="mobile-menu" className="flex items-center gap-2 rounded-md px-2 py-2 text-sm font-bold text-brand-navy">
+          <Button variant="ghost" onClick={() => { setOpen(o => !o); setActive(null); }} aria-expanded={open} aria-controls="mobile-menu" className="flex items-center gap-2 rounded-md px-2 py-2 text-sm font-bold text-brand-navy">
             {open ? <X className="size-5" /> : <Menu className="size-5" />} Menu
-          </button>
-          <button aria-label="Search" className="rounded-md p-2 text-brand-navy"><Search className="size-5" /></button>
+          </Button>
+          <Button variant="ghost" size="icon" aria-label="Search" className="text-brand-navy"><Search /></Button>
         </div>
         {open && (
-          <nav id="mobile-menu" aria-label="Mobile" className="max-h-[75vh] overflow-y-auto border-t border-border px-4 pb-6">
+          <nav id="mobile-menu" aria-label="Mobile" className="mobile-photo-navigation">
             {allTabs.map((t, i) => (
-              <details key={t.slug} className="group border-b border-border">
-                <summary className={`flex cursor-pointer list-none items-center justify-between py-3.5 font-extrabold ${i < 3 ? "text-brand-blue" : "text-brand-green"}`}>
+              <div key={t.slug} className="border-b border-border">
+                <Button variant="navigation" aria-expanded={active === t.slug} aria-controls={`menu-${t.slug}`} onClick={() => toggle(t.slug)} className={`mobile-menu-trigger ${i < 3 ? "menu-trigger-left" : i === 6 ? "menu-trigger-visit" : "menu-trigger-right"}`}>
                   {t.label}
-                  <ChevronDown className="size-4 transition-transform group-open:rotate-180" />
-                </summary>
-                <div className="space-y-4 pb-4 pl-2">
-                  {t.groups.map((g, gi) => (
-                    <div key={gi}>
-                      {g.title.trim() && <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-gold">{g.title}</p>}
-                      <ul className="space-y-1.5">
-                        {g.items.map((it) => <li key={it}><a href={`#${slugify(it)}`} onClick={() => setOpen(false)} className="text-sm text-foreground/80">{it}</a></li>)}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              </details>
+                  <ChevronDown aria-hidden />
+                </Button>
+                {active === t.slug && <MenuPanel key={t.slug} tab={t} onClose={close} />}
+              </div>
             ))}
             <div className="mt-5 flex items-center justify-between">
               <a href="#sign-in" className="flex items-center gap-1.5 text-sm font-semibold text-brand-navy"><User className="size-4" />Sign in</a>
@@ -160,6 +149,7 @@ export function SiteHeader() {
           </nav>
         )}
       </div>
+      {activeTab && <div className="desktop-photo-dropdown"><MenuPanel key={activeTab.slug} tab={activeTab} onClose={close} /></div>}
     </header>
   );
 }

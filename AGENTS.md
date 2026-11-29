@@ -32,5 +32,6 @@ use the editor.
 ## NaTAA project rules
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
+- All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; category clicks select placeholders without navigating. Why: consistent accessible interactions while real pages are not yet supplied.
 - Desktop header: logo centred on the viewport via symmetric grid; Visit button sits absolutely in the right gutter so it never shifts the logo. Why: user's alignment requirement.
 - Every photo gets a visible credit line beneath it. Why: compulsory per user.

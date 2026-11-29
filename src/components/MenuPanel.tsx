@@ -1,0 +1,45 @@
+import { useState } from "react";
+import { ArrowUpRight, Check, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import type { NavTab } from "@/lib/navigation";
+
+export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
+  const [selected, setSelected] = useState<string | null>(null);
+  return (
+    <section id={`menu-${tab.slug}`} aria-label={`${tab.label} categories`} className={`photo-menu photo-menu--${tab.slug}`}>
+      <div className="photo-menu-heading">
+        <div>
+          <p className="menu-eyebrow">NaTAA Gambia</p>
+          <h2>{tab.label}</h2>
+          <p className="menu-tagline">{tab.tagline}</p>
+        </div>
+        <Button variant="ghost" size="icon" onClick={onClose} aria-label="Close dropdown" title="Close dropdown"><X /></Button>
+      </div>
+      <div className="photo-menu-grid">
+        {tab.groups.map((group, index) => (
+          <article className="photo-menu-column" key={group.title}>
+            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}</h3></div>
+            <figure>
+              <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>
+                <img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" />
+                <span className="menu-photo-arrow"><ArrowUpRight /></span>
+              </Button>
+              <figcaption>Photo: AI-generated placeholder</figcaption>
+            </figure>
+            <ul className="menu-category-list">
+              {group.items.map(item => (
+                <li key={item}><Button variant="category" aria-pressed={selected === item} onClick={() => setSelected(item)}>
+                  <span>{item}</span>{selected === item ? <Check /> : <ArrowUpRight />}
+                </Button></li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+      <div className="menu-bottom-line">
+        <p role="status">{selected ? <><strong>{selected}</strong><span> — Content coming soon</span></> : "Come. Experience. Belong."}</p>
+        <span className="menu-draft-label">Preview collection</span>
+      </div>
+    </section>
+  );
+}
