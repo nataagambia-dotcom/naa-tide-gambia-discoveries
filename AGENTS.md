@@ -47,3 +47,4 @@ use the editor.
 - Tourism map pins live in src/data/map-points.json (keyed by permanent site key, from the user's map file) and render with Leaflet + OpenStreetMap tiles, imported client-side only. Why: keyless, portable, SSR-safe.
 - Things to Do (tab 03) data lives in src/data/things-to-do.json (26 collections, 2 sections) with photos as real files in public/things-to-do; guide pages derive from collection guide names. Why: portability; user's Tab 03 design file.
 - Tourism map theme filter uses the 27 themes (src/data/themes.json, by slug), not manuscript theme tags. Why: user correction.
+- Trip planner page lives at /trip-planner; experiences are stored as 'ttd:<slug>' keys beside site keys in the same browser list. Why: one list for sites and experiences until Supabase is connected.

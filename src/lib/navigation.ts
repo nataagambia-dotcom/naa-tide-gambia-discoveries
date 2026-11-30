@@ -60,10 +60,10 @@ export const leftTabs: NavTab[] = [
     label: "Things to Do", slug: "things-to-do", intro,
     tagline: "Find your next experience, from the Atlantic coast to the River Gambia and beyond.",
     groups: [
-      { title: "Coast & Water", image: beachCoast, items: ["Beaches & Coastal Leisure", "Water Sports & Marine Activities", "Fishing & Angling", "Cruises & Boat Trips"] },
+      { title: "Coast & Water", image: beachCoast, items: ["Beaches & Coastal Leisure", "Water Sports & Marine Activities", "Fishing & Angling", "Cruises & Boat Trips", "Cruise Visitors & Shore Excursions"] },
       { title: "Nature & Adventure", image: adventureHorse, items: ["Adventure & Outdoor Activities", "Horse Riding & Equestrian Activities", "Birdwatching", "Wildlife Watching", "Sports & Active Recreation", "Backpacking"] },
       { title: "Markets, Food & Wellness", image: marketFood, items: ["Shopping, Markets & Handicrafts", "Dine", "Local Dining Experiences", "Wellness, Spa & Relaxation", "Spiritual Journey", "MICE and Business"] },
-      { title: "Top Things to Do", image: boatTour, items: ["Guided Tours, Routes & Excursions", "Road Trips & Scenic Routes", "Neighbourhood & Town Walks", "Music, Performing Arts & Live Shows", "Nightlife & After-Dark", "Family-Friendly Activities", "Hands-On Local Experiences", "Romantic Escapes & Getaways", "Cruise Visitors & Shore Excursions", "Sustainable Travel"] },
+      { title: "Top Things to Do", image: boatTour, items: ["Guided Tours, Routes & Excursions", "Road Trips & Scenic Routes", "Neighbourhood & Town Walks", "Music, Performing Arts & Live Shows", "Nightlife & After-Dark", "Family-Friendly Activities", "Hands-On Local Experiences", "Romantic Escapes & Getaways", "Sustainable Travel"] },
     ],
   },
 ];
@@ -94,8 +94,9 @@ export const rightTabs: NavTab[] = [
     tagline: "The people, memories and traditions that shaped a nation.",
     groups: [
       { title: "Voices & Legends", image: rootsElder, items: ["The Historian's Chair", "Hall of Gambian Legends & Icons"] },
-      { title: "History & The River", image: riverSunset, items: ["Echoes of the Past", "The River That Named a Nation"] },
-      { title: "Tales & Archives", image: musicPeople, items: ["Gambian Folktales", "Gambia History & Archive Gallery", "Gambia Tourism News"] },
+      { title: "History & the River Gambia", image: riverSunset, items: ["Echoes of the Past", "The River That Named a Nation"] },
+      { title: "Tales & Archives", image: musicPeople, items: ["Gambian Folktales", "Gambian Proverbs", "Gambia History & Archive Gallery"] },
+      { title: "Gambia Tourism News", image: tourismMap, items: ["Gambia Tourism News"] },
     ],
   },
 ];
@@ -108,7 +109,7 @@ export const visitTab: NavTab = {
     { title: "Before You Travel", image: travelEssentials, items: ["Visa & Entry Requirements", "Health & Vaccinations", "Safety & Travel Advice", "Currency, Payments & Tipping", "Local Customs & Etiquette", "Useful Contacts & Documents"] },
     { title: "Getting to The Gambia", image: airTravel, items: ["Flights & Airlines", "Banjul International Airport", "Airport Transfers", "Ferry & Overland from Senegal", "Arrival Information"] },
     { title: "Getting Around", image: localTaxi, items: ["Tourist Taxis", "Gelli-Gellis & Private Hire", "Guides & Tour Operators", "SIM & Travel Apps", "Accessibility"] },
-    { title: "Plan Your Trip", image: boatTour, items: ["Suggested Tours", "Custom Itineraries", "Regional Routes", "Multi-day Journeys", "Interactive Recommendations"] },
+    { title: "Plan Your Trip", image: boatTour, items: ["My Trip Planner", "Suggested Tours", "Custom Itineraries", "Regional Routes", "Multi-day Journeys", "Interactive Recommendations"] },
     { title: "Digital Visitor Pass", image: digitalPass, items: ["All-Access National Pass", "Pass Options", "Sites & Experiences", "Shared Community Benefit", "One QR Code Nationwide"] },
     { title: "NaTAA Gambia Challenge", image: historicFort, items: ["Visit Sites & Experiences", "Taste Gambian Food", "Earn Explorer Levels", "Upload Photos & Track Progress", "Share Your Challenge Cards"] },
   ],

@@ -419,6 +419,28 @@
   "slug": "cruises-and-boat-trips"
  },
  {
+  "title": "Cruise Visitors & Shore Excursions",
+  "section": "things-to-do",
+  "intro": "Make the most of your time ashore with short, well-planned Gambian experiences.",
+  "image": "/things-to-do/cruise-visitors-and-shore-excursions.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Banjul_Ferry_%285197915925%29.jpg",
+  "topics": [
+   "Half-Day Excursions",
+   "Banjul Highlights",
+   "Market Visits",
+   "Culture & Heritage",
+   "Nature Visits",
+   "Port Logistics"
+  ],
+  "guides": [
+   "Banjul in a Few Hours",
+   "Market & Craft Shore Visit",
+   "Heritage Highlights Ashore",
+   "Short Nature Excursion"
+  ],
+  "slug": "cruise-visitors-and-shore-excursions"
+ },
+ {
   "title": "Music, Performing Arts & Live Shows",
   "section": "top-things-to-do",
   "intro": "Find the rhythms, voices and performances that bring Gambian creativity to life.",
@@ -549,27 +571,5 @@
    "Couples Wellness Retreat"
   ],
   "slug": "romantic-escapes-and-getaways"
- },
- {
-  "title": "Cruise Visitors & Shore Excursions",
-  "section": "top-things-to-do",
-  "intro": "Make the most of your time ashore with short, well-planned Gambian experiences.",
-  "image": "/things-to-do/cruise-visitors-and-shore-excursions.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Banjul_Ferry_%285197915925%29.jpg",
-  "topics": [
-   "Half-Day Excursions",
-   "Banjul Highlights",
-   "Market Visits",
-   "Culture & Heritage",
-   "Nature Visits",
-   "Port Logistics"
-  ],
-  "guides": [
-   "Banjul in a Few Hours",
-   "Market & Craft Shore Visit",
-   "Heritage Highlights Ashore",
-   "Short Nature Excursion"
-  ],
-  "slug": "cruise-visitors-and-shore-excursions"
  }
 ]

@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
+import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
@@ -42,6 +43,11 @@ const MapRoute = MapRouteImport.update({
 const TourismSitesRoute = TourismSitesRouteImport.update({
   id: '/tourism-sites',
   path: '/tourism-sites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TripPlannerRoute = TripPlannerRouteImport.update({
+  id: '/trip-planner',
+  path: '/trip-planner',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ClassificationIndexRoute = ClassificationIndexRouteImport.update({
@@ -131,6 +137,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/trip-planner': typeof TripPlannerRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
@@ -152,6 +159,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/trip-planner': typeof TripPlannerRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
@@ -174,6 +182,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/trip-planner': typeof TripPlannerRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
@@ -197,6 +206,7 @@ export interface FileRouteTypes {
     | '/'
     | '/map'
     | '/tourism-sites'
+    | '/trip-planner'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
@@ -218,6 +228,7 @@ export interface FileRouteTypes {
     | '/'
     | '/map'
     | '/tourism-sites'
+    | '/trip-planner'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
@@ -239,6 +250,7 @@ export interface FileRouteTypes {
     | '/'
     | '/map'
     | '/tourism-sites'
+    | '/trip-planner'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
@@ -261,6 +273,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   MapRoute: typeof MapRoute
   TourismSitesRoute: typeof TourismSitesRoute
+  TripPlannerRoute: typeof TripPlannerRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
   HeritageEntryIdRoute: typeof HeritageEntryIdRoute
@@ -300,6 +313,13 @@ declare module '@tanstack/react-router' {
       path: '/tourism-sites'
       fullPath: '/tourism-sites'
       preLoaderRoute: typeof TourismSitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/trip-planner': {
+      id: '/trip-planner'
+      path: '/trip-planner'
+      fullPath: '/trip-planner'
+      preLoaderRoute: typeof TripPlannerRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/classification/': {
@@ -421,6 +441,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   MapRoute: MapRoute,
   TourismSitesRoute: TourismSitesRoute,
+  TripPlannerRoute: TripPlannerRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
   HeritageEntryIdRoute: HeritageEntryIdRoute,

@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
+import { TripPlannerButton } from "@/components/tourism/TripPlannerButton";
 import { findTtd, guideSlug, guidesForTopic, ttdCollections, ttdCredit, ttdLead } from "@/lib/things-to-do";
 
 export const Route = createFileRoute("/things-to-do/$collection")({
@@ -25,6 +26,7 @@ function TtdCollectionPage() {
     <p className="ttd-hero-credit">{ttdCredit(c)}</p>
     <main className="tourism-main">
       <Link to="/things-to-do" className="editorial-back"><ArrowLeft />All Things to Do & See</Link>
+      <div className="trip-actions"><TripPlannerButton siteKey={`ttd:${c.slug}`} /></div>
       <section className="ttd-lead"><h2>{leadTitle}</h2><p>{leadText}</p></section>
       <h2 className="ttd-h2">Explore this collection</h2>
       <div className="ttd-filters">

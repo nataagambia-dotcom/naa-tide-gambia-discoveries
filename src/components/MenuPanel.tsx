@@ -9,7 +9,7 @@ import { Link } from "@tanstack/react-router";
 import type { NavTab } from "@/lib/navigation";
 import { collectionByName, heritageCount } from "@/lib/culture";
 import { allThemes, themeByName } from "@/lib/themes";
-import { ttdByTitle } from "@/lib/things-to-do";
+import { ttdByTitle, ttdCredit } from "@/lib/things-to-do";
 
 export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -23,14 +23,19 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
         </div>
         <Button variant="ghost" size="icon" onClick={onClose} aria-label="Close dropdown" title="Close dropdown"><X /></Button>
       </div>
-      <div className="photo-menu-grid">
+      {tab.slug === "things-to-do" ? <div className="ttd-menu-grid">
+        {tab.groups.flatMap(g => g.items).map(item => { const c = ttdByTitle(item); return c ? <figure key={item} className="ttd-thumb">
+          <Link to="/things-to-do/$collection" params={{ collection: c.slug }} onClick={onClose} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={400} height={300} /><strong>{c.title}</strong></Link>
+          <figcaption title={ttdCredit(c)}>{ttdCredit(c)}</figcaption>
+        </figure> : null; })}
+      </div> : <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
             <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
               {(() => {
-                const dest = tab.slug === "explore" && index === 4 ? "/map" as const : tab.slug === "explore" && index === 5 ? "/top-picks" : tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : null;
-                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 4 ? "See all places on the map" : tab.slug === "explore" && index === 5 ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : tab.slug === "things-to-do" ? "See all Things to Do & See" : `Discover all ${heritageCount} records`}</span>}</>;
+                const dest = tab.slug === "explore" && index === 4 ? "/map" as const : tab.slug === "explore" && index === 5 ? "/top-picks" : tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : null;
+                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 4 ? "See all places on the map" : tab.slug === "explore" && index === 5 ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" ? "Open your Trip Planner" : `Discover all ${heritageCount} records`}</span>}</>;
                 return dest
                   ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
                   : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
@@ -47,6 +52,9 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
                 const ttd = tab.slug === "things-to-do" ? ttdByTitle(item) : undefined;
                 if (ttd) {
                   return <li key={item}><Button asChild variant="category"><Link to="/things-to-do/$collection" params={{ collection: ttd.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                }
+                if (item === "My Trip Planner") {
+                  return <li key={item}><Button asChild variant="category"><Link to="/trip-planner" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
                 if (tab.slug === "explore" && index === 4) {
                   return <li key={item}><Button asChild variant="category"><Link to="/map" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
@@ -73,7 +81,7 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
             </ul>
           </article>
         ))}
-      </div>
+      </div>}
       <div className="menu-bottom-line">
         <p role="status">{selected ? <><strong>{selected}</strong><span> — Content coming soon</span></> : "Come. Experience. Belong."}</p>
         <span className="menu-draft-label">Preview collection</span>
