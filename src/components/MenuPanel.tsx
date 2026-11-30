@@ -1,5 +1,7 @@
 import { useState } from "react";
-import { ArrowUpRight, Check, X } from "lucide-react";
+import { ArrowUpRight, Check, X, Languages, Sparkles, Users, Music, Palette, UtensilsCrossed, Landmark, Globe2, Flame, Sprout, Flag, type LucideIcon } from "lucide-react";
+
+const cultureIcons: Record<string, LucideIcon> = { peoples: Languages, intangible: Sparkles, practices: Users, music: Music, craft: Palette, food: UtensilsCrossed, monuments: Landmark, unesco: Globe2, sacred: Flame, roots: Sprout, symbols: Flag };
 import { Button } from "@/components/ui/button";
 import { Link } from "@tanstack/react-router";
 import type { NavTab } from "@/lib/navigation";
@@ -22,19 +24,20 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
           <article className="photo-menu-column" key={group.title}>
             <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
-              <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>
-                <img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" />
-                <span className="menu-photo-arrow"><ArrowUpRight /></span>
-              </Button>
+              {(() => {
+                const dest = tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : null;
+                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" ? "Discover all 198 places" : `Discover all ${heritageCount} records`}</span>}</>;
+                return dest
+                  ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
+                  : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
+              })()}
               <figcaption>Photo: AI-generated placeholder</figcaption>
             </figure>
-            {tab.slug === "explore" && index === 0 && <Button asChild variant="outline" className="mb-3 w-full whitespace-normal text-xs"><Link to="/tourism-sites" onClick={onClose}>Discover all 198 places<ArrowUpRight /></Link></Button>}
-            {tab.slug === "culture-heritage" && index === 0 && <Button asChild variant="outline" className="mb-3 w-full whitespace-normal text-xs"><Link to="/culture-heritage" onClick={onClose}>Discover all {heritageCount} heritage records<ArrowUpRight /></Link></Button>}
-            <ul className="menu-category-list">
+            <ul className={tab.slug === "culture-heritage" ? "menu-category-list menu-icon-list" : "menu-category-list"}>
               {group.items.map(item => {
                 const collection = tab.slug === "culture-heritage" ? collectionByName(item) : undefined;
                 if (collection) {
-                  return <li key={item}><Button asChild variant="category"><Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                  return <li key={item}><Button asChild variant="category"><Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} onClick={onClose} className="menu-icon-link">{(() => { const Icon = cultureIcons[collection.slug] ?? Landmark; return <Icon className="menu-big-icon" aria-hidden="true" />; })()}<span>{item}</span></Link></Button></li>;
                 }
                 return <li key={item}><Button variant="category" aria-pressed={selected === item} onClick={() => setSelected(item)}>
                   <span>{item}</span>{selected === item ? <Check /> : <ArrowUpRight />}
