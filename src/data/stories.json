@@ -1,0 +1,672 @@
+[
+ {
+  "slug": "historians-chair",
+  "title": "The Historian’s Chair",
+  "paras": [
+   "Beyond what we know lies a history waiting to be understood.",
+   "Who were the people who built the ancient stone circles? What kingdoms once flourished along the River Gambia? How did centuries of trade, migration, resistance and cultural exchange shape the nation we know today?",
+   "The Historian’s Chair brings together historians, archaeologists, researchers, scholars and custodians of historical knowledge to explore The Gambia’s past, uncover lesser-known histories and offer deeper insights into our shared heritage."
+  ],
+  "tabGroups": [
+   {
+    "label": "Filter",
+    "tabs": [
+     "All",
+     "The Custodians",
+     "The Gambia Through the Ages",
+     "Uncovering Our Past"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "title": "The Custodians",
+    "paras": [
+     "Meet the custodians of The Gambia’s national heritage, collective memory and historical knowledge.",
+     "Discover the remarkable minds and voices dedicated to researching, preserving, interpreting and passing on the stories of our nation. Engage with their knowledge, listen to their perspectives and experience Gambian history through those who have devoted themselves to understanding and safeguarding it.",
+     "Expert interviews, intellectual conversations, scholarly perspectives and historical insights from historians, archaeologists, anthropologists, academics, researchers, griots, oral historians and custodians of indigenous knowledge."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Expert Interviews",
+       "Intellectual Conversations",
+       "Scholarly Perspectives",
+       "Historical Insights",
+       "Historians",
+       "Archaeologists",
+       "Anthropologists",
+       "Academics",
+       "Researchers",
+       "Griots",
+       "Oral Historians",
+       "Custodians of Indigenous Knowledge"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Gambia Through the Ages",
+    "paras": [
+     "Journey through centuries of history and discover how The Gambia became the nation we know today.",
+     "From the rise and fall of ancient kingdoms to the struggles, encounters and defining moments that shaped our nation, travel through the remarkable chapters of Gambian history. Discover the people, events and transformations that have shaped our borders, communities, cultures and national identity.",
+     "Ancient civilisations, precolonial kingdoms, historical migrations, trade, resistance, slavery, colonialism, independence and post-independence history."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Ancient Civilisations",
+       "Precolonial Kingdoms",
+       "Historical Migrations",
+       "Trade",
+       "Resistance",
+       "Slavery",
+       "Colonialism",
+       "Independence",
+       "Post-Independence History"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Uncovering Our Past",
+    "paras": [
+     "How much do we really know about The Gambia’s past — and what remains to be discovered?",
+     "Beyond familiar historical accounts lie forgotten stories, unanswered questions, overlooked events and discoveries that challenge our understanding of the past. Look beyond conventional narratives, explore historical evidence and discover fresh perspectives that invite us to rethink what we know about our nation’s history.",
+     "Archaeological discoveries, historical mysteries, forgotten histories, lesser-known historical events, contested historical narratives, misconceptions, emerging research and fresh perspectives supported by historical evidence."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Archaeological Discoveries",
+       "Historical Mysteries",
+       "Forgotten Histories",
+       "Lesser-Known Historical Events",
+       "Contested Historical Narratives",
+       "Misconceptions",
+       "Emerging Research",
+       "Fresh Perspectives"
+      ]
+     }
+    ]
+   }
+  ],
+  "closing": [
+   "Not simply what happened, but why it happened, what it meant and how it continues to shape us today."
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Gambia_50_dalasi-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Wassu Stone Circles, The Gambia",
+   "credit": "Photo: Jolle / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_50_dalasi-2.jpg",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ },
+ {
+  "slug": "legends-icons",
+  "title": "Hall of Gambian Legends & Icons",
+  "paras": [
+   "Celebrating the remarkable Gambians whose lives, achievements and contributions deserve recognition."
+  ],
+  "tabGroups": [
+   {
+    "label": "Filter",
+    "tabs": [
+     "All",
+     "Nation Builders",
+     "Icons & Personalities",
+     "Pioneers & Changemakers",
+     "Unsung Heroes: Who Made a Difference",
+     "The Women We Celebrate"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "title": "Nation Builders",
+    "paras": [
+     "Meet the people who helped shape our nation."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Founding fathers and mothers",
+       "Independence figures",
+       "Historical kings, queens and rulers",
+       "National leaders and statespersons",
+       "Diplomats",
+       "Historical personalities"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Icons & Personalities",
+    "paras": [
+     "Celebrate the personalities who inspire us."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Sports icons and athletes",
+       "Musicians and entertainers",
+       "Journalists and media personalities",
+       "Radio and television personalities",
+       "Writers, poets and authors",
+       "Actors and filmmakers",
+       "Artists and cultural ambassadors",
+       "Fashion icons and creative personalities",
+       "Griots and traditional performers"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Pioneers & Changemakers",
+    "paras": [
+     "Discover individuals who broke barriers, achieved remarkable firsts or distinguished themselves in education, science, business, innovation and other fields."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Academics and intellectuals",
+       "Scientists and researchers",
+       "Educators",
+       "Entrepreneurs and business leaders",
+       "Innovators and inventors",
+       "Human rights advocates",
+       "Religious and spiritual figures",
+       "Philanthropists and humanitarian figures",
+       "Trailblazers and record-breakers"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Unsung Heroes: Who Made a Difference",
+    "paras": [
+     "Recognise the people whose contributions deserve to be celebrated."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Community champions",
+       "Extraordinary ordinary Gambians",
+       "Guardians of cultural heritage",
+       "Individuals whose sacrifices and contributions deserve recognition",
+       "Inspiring Gambians at home and in the diaspora"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Women We Celebrate",
+    "paras": [
+     "Celebrate Gambian women and their remarkable contributions to our nation."
+    ],
+    "tabGroups": []
+   }
+  ],
+  "closing": [],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Banjul%2C_The_Gambia_%28ASTER%29.jpg/1280px-Banjul%2C_The_Gambia_%28ASTER%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Independence Square / McCarthy Square, The Gambia",
+   "credit": "Photo: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Sci / Wikimedia Commons (Public domain)",
+   "source": "https://commons.wikimedia.org/wiki/File:Banjul,_The_Gambia_(ASTER).jpg",
+   "licenseUrl": ""
+  }
+ },
+ {
+  "slug": "echoes-of-the-past",
+  "title": "Echoes of the Past",
+  "paras": [
+   "Explore personal recollections of life in The Gambia, the wisdom of our elders and authentic voices from the past."
+  ],
+  "tabGroups": [
+   {
+    "label": "Filter",
+    "tabs": [
+     "All",
+     "Life in The Gambia Then",
+     "Wisdom of Our Elders",
+     "In Their Own Words"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "title": "Life in The Gambia Then",
+    "paras": [
+     "Discover The Gambia through the memories of those who have lived it.",
+     "Personal recollections of life in The Gambia across generations."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Personal Recollections",
+       "Life Across Generations"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Wisdom of Our Elders",
+    "paras": [
+     "Learn from the knowledge passed down through generations.",
+     "Traditional knowledge, family histories, values and disappearing customs."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Traditional Knowledge",
+       "Family Histories",
+       "Values",
+       "Disappearing Customs"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In Their Own Words",
+    "paras": [
+     "Hear the past through authentic voices and recordings.",
+     "Recorded voices, audio, videos, interviews and music of the past."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Recorded Voices",
+       "Audio",
+       "Videos",
+       "Interviews",
+       "Music of the Past"
+      ]
+     }
+    ]
+   }
+  ],
+  "closing": [],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/James_Island%2C_Gambia_%284129326118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Historic Village of Juffureh area, The Gambia",
+   "credit": "Photo: Leonora (Ellie) Enking from East Preston, United Kingdom / Wikimedia Commons (CC BY-SA 2.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:James_Island,_Gambia_(4129326118).jpg",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+ },
+ {
+  "slug": "river-gambia",
+  "title": "The River That Named a Nation",
+  "paras": [
+   "One river. Centuries of history. The heartbeat of a nation.",
+   "Few rivers are as closely connected to a country’s identity as the River Gambia. Long before modern borders were established, its waters connected kingdoms, communities, cultures and trading networks.",
+   "It witnessed the rise and fall of kingdoms, the movement of peoples, the horrors of slavery and the expansion of colonial influence. Yet it has also sustained livelihoods, inspired traditions and shaped the everyday lives of generations.",
+   "Discover the extraordinary story of the river that gave The Gambia its name."
+  ],
+  "tabGroups": [
+   {
+    "label": "Filter",
+    "tabs": [
+     "All",
+     "The River & Our National Identity",
+     "A River Through History",
+     "Life Along the River"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "title": "The River & Our National Identity",
+    "paras": [
+     "Discover how a river became the defining geographical and historical feature of an entire nation.",
+     "The origins of The Gambia’s name, the formation of its borders, historical maps, national identity and the river’s influence on the country’s development."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Origins of The Gambia’s Name",
+       "Formation of Borders",
+       "Historical Maps",
+       "National Identity",
+       "National Development"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A River Through History",
+    "paras": [
+     "Follow the waters that witnessed some of the most defining chapters of our nation’s past.",
+     "Ancient kingdoms, historical settlements, trade routes, European encounters, slavery, colonial expansion, river transportation and historical events."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Ancient Kingdoms",
+       "Historical Settlements",
+       "Trade Routes",
+       "European Encounters",
+       "Slavery",
+       "Colonial Expansion",
+       "River Transportation",
+       "Historical Events"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Life Along the River",
+    "paras": [
+     "Meet the communities whose lives, livelihoods and cultural traditions are inseparable from the river.",
+     "Riverside communities, fishing traditions, river crossings, personal memories, cultural practices, songs, stories and the changing relationship between Gambians and their river."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Riverside Communities",
+       "Fishing Traditions",
+       "River Crossings",
+       "Personal Memories",
+       "Cultural Practices",
+       "Songs",
+       "Stories",
+       "Changing River Relationships"
+      ]
+     }
+    ]
+   }
+  ],
+  "closing": [
+   "The River Gambia is more than a geographical feature. It is a living witness to our nation’s journey."
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gambia_LowerRiverDivision_Countryside_January2019.jpg/1280px-Gambia_LowerRiverDivision_Countryside_January2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "River Gambia, The Gambia",
+   "credit": "Photo: Wmtribe2015 / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_LowerRiverDivision_Countryside_January2019.jpg",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+ },
+ {
+  "slug": "folktales",
+  "title": "Gambian Folktales",
+  "paras": [
+   "Where imagination meets wisdom, and every story carries a lesson.",
+   "For generations, Gambians have used storytelling to entertain, educate, explain the unknown and pass down cultural values. Through tales of cunning animals, mysterious beings, legendary figures and extraordinary adventures, our ancestors shared their understanding of life and the world around them.",
+   "Step into the fascinating world of Gambian storytelling, where imagination, wisdom, beliefs and cultural identity come together."
+  ],
+  "tabGroups": [
+   {
+    "label": "Filter",
+    "tabs": [
+     "All",
+     "Tales We Grew Up With",
+     "Legends & Myths",
+     "Gambian Proverbs"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "title": "Tales We Grew Up With",
+    "paras": [
+     "Rediscover the stories that filled our childhoods with laughter, wonder and unforgettable lessons.",
+     "Journey into the world of Gambian folktales, where animals speak, clever characters outwit their rivals and seemingly simple adventures carry profound lessons about life and human nature.",
+     "Traditional Gambian folktales, animal and trickster tales, childhood bedtime stories, moral teachings and storytelling traditions across Gambian ethnic communities."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Traditional Gambian Folktales",
+       "Animal & Trickster Tales",
+       "Childhood Bedtime Stories",
+       "Moral Teachings",
+       "Storytelling Traditions"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Legends & Myths",
+    "paras": [
+     "Every community has its mysteries. Every generation has its legends.",
+     "Discover the fascinating stories surrounding sacred places, mysterious beings, legendary figures and extraordinary events that have captured the Gambian imagination for generations.",
+     "Gambian legends and myths, mythical beings, supernatural stories, traditional beliefs, legendary heroes, sacred places and stories explaining natural phenomena."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Gambian Legends & Myths",
+       "Mythical Beings",
+       "Supernatural Stories",
+       "Traditional Beliefs",
+       "Legendary Heroes",
+       "Sacred Places",
+       "Natural Phenomena"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Gambian Proverbs",
+    "paras": [
+     "Discover the wisdom of generations, expressed in just a few words.",
+     "Explore the fascinating world of Gambian proverbs, where a simple expression can convey a lifetime of experience. Discover their meanings, cultural significance and the everyday situations in which Gambians use them to advise, educate, entertain and communicate.",
+     "Authentic Gambian proverbs across different local languages, original expressions, translations, interpretations, cultural contexts and their relevance to everyday life."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Local Languages",
+       "Original Expressions",
+       "Translations",
+       "Interpretations",
+       "Cultural Contexts",
+       "Everyday Relevance"
+      ]
+     }
+    ]
+   }
+  ],
+  "closing": [
+   "Some stories make us laugh. Some make us wonder. Others remind us who we are. Together, they keep the Gambian imagination alive."
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/James_Island%2C_Gambia_%284129326118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Kachikally Ethnographic Museum (Bakau) area, The Gambia",
+   "credit": "Photo: Leonora (Ellie) Enking from East Preston, United Kingdom / Wikimedia Commons (CC BY-SA 2.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:James_Island,_Gambia_(4129326118).jpg",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+ },
+ {
+  "slug": "archive-gallery",
+  "title": "Gambia History & Archive Gallery",
+  "paras": [
+   "NaTAA Gambia · History on Display",
+   "Windows into the Past.",
+   "What did The Gambia look like a century ago? What made the newspaper headlines on Independence Day? How were our towns, communities and national celebrations captured before the digital age?",
+   "NaTAA Gambia brings together a fascinating collection of our nation's past through rare historical photographs, old films, archival videos, newspaper front pages, handwritten letters, historical maps and original records that have survived the passage of time.",
+   "From familiar streets captured decades ago to historic moments preserved on film, discover the changing faces of our towns, the lives of our people and the remarkable events that shaped our nation.",
+   "These authentic historical materials offer fascinating windows into the past, revealing a Gambia that previous generations knew and experienced.",
+   "See history as it was captured, recorded and preserved."
+  ],
+  "tabGroups": [
+   {
+    "label": "Filter",
+    "tabs": [
+     "All Archives",
+     "Historical Photographs",
+     "Films & Videos",
+     "Newspaper Archives",
+     "Letters & Correspondence",
+     "Historical Maps",
+     "Historical Documents & Records",
+     "Audio Recordings"
+    ]
+   },
+   {
+    "label": "Explore by Historical Period",
+    "tabs": [
+     "All Periods",
+     "Pre-Colonial Era",
+     "Colonial Era",
+     "Independence Era",
+     "First Republic",
+     "Second Republic",
+     "Contemporary Gambia"
+    ]
+   }
+  ],
+  "subs": [],
+  "closing": [],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gambia_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "National Museum of The Gambia, The Gambia",
+   "credit": "Photo: Hassoumceesay / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_museum.jpg",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  }
+ },
+ {
+  "slug": "tourism-news",
+  "title": "Gambia Tourism News",
+  "paras": [
+   "by NaTAA Gambia",
+   "The Voice of Destination Gambia.",
+   "What's new in Destination Gambia? Who is shaping the future of our tourism industry? What stories, opportunities and developments are unfolding beyond the familiar tourist routes?",
+   "Stay informed with the latest Gambia tourism news, destination updates, exclusive interviews, cultural events and developments across the country's tourism and hospitality sectors.",
+   "From emerging tourism destinations and community-led initiatives to national tourism policies, industry innovations and the people making a difference, we take you beyond the headlines to explore the stories that matter.",
+   "Whether you are planning your next visit, working in the tourism industry or simply interested in The Gambia's journey as a destination, this is your window into an evolving tourism landscape.",
+   "More than tourism headlines — the evolving story of Destination Gambia."
+  ],
+  "tabGroups": [
+   {
+    "label": "Filter",
+    "tabs": [
+     "All News",
+     "Destination Updates",
+     "Tourism & Hospitality",
+     "Culture & Heritage",
+     "Festivals & Events",
+     "Tourism Development",
+     "Interviews & Features",
+     "Beyond the Headlines"
+    ]
+   },
+   {
+    "label": "Editorial Filters",
+    "tabs": [
+     "Latest News",
+     "Most Read",
+     "Editor's Picks",
+     "Exclusive Stories"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "title": "Tourism & Destination Updates",
+    "paras": [
+     "Discover what's new, what's changing and what's next for Destination Gambia."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Tourism industry developments",
+       "New attractions and visitor experiences",
+       "Tourism investment and infrastructure",
+       "Tourism policies and institutional announcements",
+       "Hospitality and aviation developments",
+       "International recognition and destination achievements"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Beyond the Headlines",
+    "paras": [
+     "Go beyond the news and discover the stories that deserve a closer look.",
+     "Explore compelling stories, exclusive interviews and in-depth features that reveal the people, ideas, challenges and opportunities shaping Gambian tourism."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Exclusive interviews",
+       "In-depth features and special reports",
+       "Tourism personalities and industry leaders",
+       "Community success stories",
+       "Emerging talent and innovative initiatives",
+       "Expert opinions and industry perspectives"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Culture, Events & Conservation",
+    "paras": [
+     "Stay connected to the cultural heartbeat and natural heritage of The Gambia.",
+     "Discover the celebrations, initiatives and extraordinary efforts that keep our cultural identity alive, protect our natural heritage and enrich the visitor experience."
+    ],
+    "tabGroups": [
+     {
+      "label": "Filter",
+      "tabs": [
+       "All",
+       "Cultural festivals and national celebrations",
+       "Arts, music and creative industry news",
+       "Wildlife and environmental conservation",
+       "Heritage preservation initiatives",
+       "Community and regenerative tourism developments",
+       "Tourism-related events and exhibitions"
+      ]
+     }
+    ]
+   }
+  ],
+  "closing": [],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Senegambia Strip area, The Gambia",
+   "credit": "Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+  }
+ }
+]

@@ -1118,3 +1118,38 @@ body { font-family: var(--font-sans); }
 .site-preview-facts { display: grid; gap: 10px; background: #eaf1fb; border-radius: 12px; padding: 14px 16px; }
 .site-preview-facts strong { display: block; color: #1d4f7a; }
 button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; text-align: left; }
+
+/* Stories of The Gambia */
+.st-tone-0 { --st: #1d4f7a; } .st-tone-1 { --st: #8a5a1f; } .st-tone-2 { --st: #5b2430; } .st-tone-3 { --st: #13627a; } .st-tone-4 { --st: #3f7d2a; } .st-tone-5 { --st: #4a3b6b; } .st-tone-6 { --st: #b0341f; }
+.st-ctab-0 { --tab: #1d4f7a; } .st-ctab-1 { --tab: #8a5a1f; } .st-ctab-2 { --tab: #5b2430; } .st-ctab-3 { --tab: #13627a; } .st-ctab-4 { --tab: #3f7d2a; } .st-ctab-5 { --tab: #4a3b6b; } .st-ctab-6 { --tab: #b0341f; }
+.st-landing { text-align: center; max-width: 760px; margin: 0 auto 36px; }
+.st-landing h1 { font-family: var(--font-display); font-size: clamp(34px, 5vw, 56px); color: #1d4f7a; }
+.st-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+.st-card { display: grid; border-radius: 18px; overflow: hidden; background: var(--card); border-top: 6px solid var(--st); box-shadow: 0 8px 24px rgb(0 0 0 / .08); transition: transform .2s; }
+.st-card:hover { transform: translateY(-4px); }
+.st-card figure img { width: 100%; height: 210px; object-fit: cover; }
+.st-card > div { padding: 18px 20px 6px; }
+.st-card span { font-family: var(--font-display); color: var(--st); font-size: 22px; }
+.st-card h2 { font-family: var(--font-display); font-size: 24px; color: var(--st); }
+.st-card em { display: inline-flex; gap: 4px; align-items: center; font-style: normal; font-weight: 700; color: var(--st); margin-top: 8px; }
+.st-credit { padding: 0 20px 14px; font-size: 11px; color: #666; }
+.st-intro { background: #eaf1fb; border-left: 6px solid var(--st); border-radius: 16px; padding: 22px 26px; display: grid; gap: 12px; font-size: 18px; line-height: 1.7; margin-bottom: 28px; }
+.st-filter { margin-bottom: 28px; }
+.st-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.st-chips button { border: 1.5px solid var(--st); color: var(--st); background: var(--card); padding: 7px 15px; border-radius: 999px; font-weight: 600; font-size: 14px; cursor: pointer; }
+.st-chips button[aria-pressed="true"] { background: var(--st); color: #fff; }
+.st-chips-main button { font-size: 15px; padding: 9px 18px; }
+.st-group-label { font-weight: 700; margin-top: 14px; color: var(--st); }
+.st-subs { display: grid; gap: 24px; }
+.st-sub { border-radius: 18px; padding: 22px 26px; background: var(--card); border: 1px solid #e3e3e3; border-left: 6px solid var(--sc); scroll-margin-top: 120px; display: grid; gap: 10px; }
+.st-sub-0 { --sc: #1d4f7a; } .st-sub-1 { --sc: #b07a1a; } .st-sub-2 { --sc: #2f7a4a; } .st-sub-3 { --sc: #8a2f4a; }
+.st-sub header { display: flex; gap: 14px; align-items: baseline; }
+.st-sub header span { font-family: var(--font-display); font-size: 28px; color: var(--sc); }
+.st-sub h2 { font-family: var(--font-display); font-size: 26px; color: var(--sc); }
+.st-sub-lead { font-size: 18px; font-weight: 600; color: #1f2a37; }
+.st-sub .st-chips button { border-color: var(--sc); color: var(--sc); }
+.st-sub .st-chips button[aria-pressed="true"] { background: var(--sc); color: #fff; }
+.st-coming { display: flex; gap: 8px; align-items: center; background: #f4f7fb; border-radius: 10px; padding: 10px 14px; color: #1d4f7a; font-weight: 600; font-size: 14px; }
+.st-closing { margin-top: 28px; font-family: var(--font-display); font-size: 22px; text-align: center; color: var(--st); }
+.st-sign { text-align: center; margin: 18px 0 40px; display: grid; gap: 4px; color: #555; }
+.st-sign strong { color: var(--brand-red); }

@@ -26,6 +26,8 @@ import { Route as HeritageEntryIdRouteImport } from './routes/heritage.$entryId'
 import { Route as RegionsIndexRouteImport } from './routes/regions/index'
 import { Route as RegionsRegionRouteImport } from './routes/regions/$region'
 import { Route as SitesSiteIdRouteImport } from './routes/sites.$siteId'
+import { Route as StoriesIndexRouteImport } from './routes/stories/index'
+import { Route as StoriesSectionRouteImport } from './routes/stories/$section'
 import { Route as ThemesIndexRouteImport } from './routes/themes/index'
 import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
 import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index'
@@ -123,6 +125,16 @@ const SitesSiteIdRoute = SitesSiteIdRouteImport.update({
   path: '/sites/$siteId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const StoriesIndexRoute = StoriesIndexRouteImport.update({
+  id: '/stories/',
+  path: '/stories/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoriesSectionRoute = StoriesSectionRouteImport.update({
+  id: '/stories/$section',
+  path: '/stories/$section',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ThemesIndexRoute = ThemesIndexRouteImport.update({
   id: '/themes/',
   path: '/themes/',
@@ -190,6 +202,7 @@ export interface FileRoutesByFullPath {
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
@@ -198,6 +211,7 @@ export interface FileRoutesByFullPath {
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/experience/': typeof ExperienceIndexRoute
   '/regions/': typeof RegionsIndexRoute
+  '/stories/': typeof StoriesIndexRoute
   '/themes/': typeof ThemesIndexRoute
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
@@ -219,6 +233,7 @@ export interface FileRoutesByTo {
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
@@ -227,6 +242,7 @@ export interface FileRoutesByTo {
   '/culture-heritage': typeof CultureHeritageIndexRoute
   '/experience': typeof ExperienceIndexRoute
   '/regions': typeof RegionsIndexRoute
+  '/stories': typeof StoriesIndexRoute
   '/themes': typeof ThemesIndexRoute
   '/things-to-do': typeof ThingsToDoIndexRoute
   '/top-picks': typeof TopPicksIndexRoute
@@ -249,6 +265,7 @@ export interface FileRoutesById {
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
@@ -257,6 +274,7 @@ export interface FileRoutesById {
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/experience/': typeof ExperienceIndexRoute
   '/regions/': typeof RegionsIndexRoute
+  '/stories/': typeof StoriesIndexRoute
   '/themes/': typeof ThemesIndexRoute
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
@@ -280,6 +298,7 @@ export interface FileRouteTypes {
     | '/heritage/$entryId'
     | '/regions/$region'
     | '/sites/$siteId'
+    | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
@@ -288,6 +307,7 @@ export interface FileRouteTypes {
     | '/culture-heritage/'
     | '/experience/'
     | '/regions/'
+    | '/stories/'
     | '/themes/'
     | '/things-to-do/'
     | '/top-picks/'
@@ -309,6 +329,7 @@ export interface FileRouteTypes {
     | '/heritage/$entryId'
     | '/regions/$region'
     | '/sites/$siteId'
+    | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
@@ -317,6 +338,7 @@ export interface FileRouteTypes {
     | '/culture-heritage'
     | '/experience'
     | '/regions'
+    | '/stories'
     | '/themes'
     | '/things-to-do'
     | '/top-picks'
@@ -338,6 +360,7 @@ export interface FileRouteTypes {
     | '/heritage/$entryId'
     | '/regions/$region'
     | '/sites/$siteId'
+    | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
@@ -346,6 +369,7 @@ export interface FileRouteTypes {
     | '/culture-heritage/'
     | '/experience/'
     | '/regions/'
+    | '/stories/'
     | '/themes/'
     | '/things-to-do/'
     | '/top-picks/'
@@ -368,6 +392,7 @@ export interface RootRouteChildren {
   HeritageEntryIdRoute: typeof HeritageEntryIdRoute
   RegionsRegionRoute: typeof RegionsRegionRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
+  StoriesSectionRoute: typeof StoriesSectionRoute
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
@@ -376,6 +401,7 @@ export interface RootRouteChildren {
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
   ExperienceIndexRoute: typeof ExperienceIndexRoute
   RegionsIndexRoute: typeof RegionsIndexRoute
+  StoriesIndexRoute: typeof StoriesIndexRoute
   ThemesIndexRoute: typeof ThemesIndexRoute
   ThingsToDoIndexRoute: typeof ThingsToDoIndexRoute
   TopPicksIndexRoute: typeof TopPicksIndexRoute
@@ -506,6 +532,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitesSiteIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/stories/': {
+      id: '/stories/'
+      path: '/stories'
+      fullPath: '/stories/'
+      preLoaderRoute: typeof StoriesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stories/$section': {
+      id: '/stories/$section'
+      path: '/stories/$section'
+      fullPath: '/stories/$section'
+      preLoaderRoute: typeof StoriesSectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/themes/': {
       id: '/themes/'
       path: '/themes'
@@ -592,6 +632,7 @@ const rootRouteChildren: RootRouteChildren = {
   HeritageEntryIdRoute: HeritageEntryIdRoute,
   RegionsRegionRoute: RegionsRegionRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
+  StoriesSectionRoute: StoriesSectionRoute,
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   TopPicksIdRoute: TopPicksIdRoute,
@@ -600,6 +641,7 @@ const rootRouteChildren: RootRouteChildren = {
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
   ExperienceIndexRoute: ExperienceIndexRoute,
   RegionsIndexRoute: RegionsIndexRoute,
+  StoriesIndexRoute: StoriesIndexRoute,
   ThemesIndexRoute: ThemesIndexRoute,
   ThingsToDoIndexRoute: ThingsToDoIndexRoute,
   TopPicksIndexRoute: TopPicksIndexRoute,

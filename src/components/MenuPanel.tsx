@@ -10,6 +10,7 @@ import type { NavTab } from "@/lib/navigation";
 import { collectionByName, heritageCount } from "@/lib/culture";
 import { allThemes, themeByName } from "@/lib/themes";
 import { expCollections, regenerative } from "@/lib/experience";
+import { storyMenuTarget } from "@/lib/stories";
 import { beyondCollections, beyondCover, beyondMenuTarget } from "@/lib/beyond";
 import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
 
@@ -48,8 +49,8 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
             <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
               {(() => {
-                const dest = tab.slug === "explore" && index === 4 ? "/map" as const : tab.slug === "explore" && index === 5 ? "/top-picks" : tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : tab.slug === "experience" && index === 2 ? "/experience/smiling-coast" : tab.slug === "experience" ? "/experience" : tab.slug === "beyond" ? "/beyond" : null;
-                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 4 ? "See all places on the map" : tab.slug === "explore" && index === 5 ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" ? "Open your Trip Planner" : tab.slug === "experience" || tab.slug === "beyond" ? "Explore this journey" : `Discover all ${heritageCount} records`}</span>}</>;
+                const dest = tab.slug === "explore" && index === 4 ? "/map" as const : tab.slug === "explore" && index === 5 ? "/top-picks" : tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : tab.slug === "experience" && index === 2 ? "/experience/smiling-coast" : tab.slug === "experience" ? "/experience" : tab.slug === "beyond" ? "/beyond" : tab.slug === "stories" ? "/stories" : null;
+                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 4 ? "See all places on the map" : tab.slug === "explore" && index === 5 ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" ? "Open your Trip Planner" : tab.slug === "experience" || tab.slug === "beyond" || tab.slug === "stories" ? "Explore this journey" : `Discover all ${heritageCount} records`}</span>}</>;
                 return dest
                   ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
                   : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
@@ -71,6 +72,10 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
                   if (code) return <li key={item}><Button asChild variant="category"><Link to="/experience/traditional/$collection" params={{ collection: code.toLowerCase() }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                   if (regen) return <li key={item}><Button asChild variant="category"><Link to="/experience/regenerative/$category" params={{ category: regen.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                   if (index === 2) return <li key={item}><Button asChild variant="category"><Link to="/experience/smiling-coast" {...(item.startsWith("A Year") ? { hash: "calendar" } : {})} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                }
+                if (tab.slug === "stories") {
+                  const t = storyMenuTarget(item);
+                  if (t) return <li key={item}><Button asChild variant="category"><Link to="/stories/$section" params={{ section: t.slug }} {...(t.hash ? { hash: t.hash } : {})} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
                 if (tab.slug === "beyond") {
                   const t = beyondMenuTarget(index, item);
