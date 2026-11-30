@@ -1,4 +1,5 @@
 # Tourism Sites & Places — section 01
+- [x] Separate Gambia Beyond menu destinations, organize all five journeys into chapters and readable place cards, and label 03 Smiling Coast Experience.
 - [x] Import all 198 entries (195 + 3 additions) without replacing manuscript descriptions.
 - [x] Searchable directory and dedicated full-page dossiers with classification badges.
 - [x] Map search/directions links; embedded street map appears once a Google Maps Embed key is set.

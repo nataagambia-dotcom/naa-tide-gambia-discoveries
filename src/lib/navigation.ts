@@ -75,7 +75,7 @@ export const rightTabs: NavTab[] = [
     groups: [
       { title: "Traditional & Cultural", image: traditionalWedding, items: ["Traditional Wedding Ceremonies & Bridal Attire", "Traditional Food & Culinary", "Music, Dance & Performing Arts", "Crafts & Artisan Experiences", "Community Life & Rural", "Religious & Cultural", "Festivals & Celebrations", "Traditional Skills & Knowledge", "Traditional Sports & Recreation"] },
       { title: "Regenerative Tourism", image: regenerative, items: ["Nature & Wildlife Conservation", "Support Women's Enterprises", "Hands-On Traditional Cooking", "Reviving Heritage", "Environmental Restoration", "Regenerative Agritourism", "Regenerative Volunteerism", "Circular Skillcation"] },
-      { title: "The Smiling Coast", image: smilingWelcome, items: ["Warm Welcome", "River Heritage", "Taste of West Africa", "A Year on the Smiling Coast"] },
+      { title: "Smiling Coast Experience", image: smilingWelcome, items: ["Warm Welcome", "River Heritage", "Taste of West Africa", "A Year on the Smiling Coast"] },
     ],
   },
   {

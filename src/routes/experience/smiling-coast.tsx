@@ -9,6 +9,9 @@ export const Route = createFileRoute("/experience/smiling-coast")({
   head: () => ({ meta: [
     { title: "Smiling Coast Experience | NaTAA Gambia" },
     { name: "description", content: "Twelve months of festivals, living traditions, migratory wildlife, river expeditions and coastal retreats across The Gambia." },
+    { property: "og:title", content: "Smiling Coast Experience | NaTAA Gambia" },
+    { property: "og:description", content: "Twelve months of festivals, living traditions, wildlife and coastal retreats across The Gambia." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: SmilingCoast,
 });
@@ -23,7 +26,7 @@ function SmilingCoast() {
   return <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main">
     <Link to="/experience" className="editorial-back"><ArrowLeft />Experience The Gambia</Link>
     <div className="directory-intro">
-      <p className="section-number">National Signature · The Gambia</p>
+      <p className="section-number">03 · Smiling Coast Experience</p>
       <h1>Smiling Coast Experience</h1>
       <p className="directory-lede">Discover the living spirit of The Gambia—shaped by the gentle curve of the River Gambia, centuries of peaceful coexistence, and the everyday generosity of communities from the Atlantic shore to the Upper River.</p>
     </div>

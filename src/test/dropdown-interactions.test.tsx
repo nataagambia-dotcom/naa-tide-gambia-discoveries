@@ -3,7 +3,11 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { SiteHeader } from "@/components/SiteHeader";
 import { allTabs } from "@/lib/navigation";
 
-vi.mock("@tanstack/react-router", () => ({ Link: ({ children, to }: { children: React.ReactNode; to?: string }) => <a href={to ?? "/"}>{children}</a> }));
+vi.mock("@tanstack/react-router", () => ({ Link: ({ children, to, params, onClick, "aria-label": label }: { children: React.ReactNode; to?: string; params?: Record<string, string>; onClick?: React.MouseEventHandler<HTMLAnchorElement>; "aria-label"?: string }) => {
+  let href = to ?? "/";
+  for (const [key, value] of Object.entries(params ?? {})) href = href.replace(`$${key}`, value);
+  return <a href={href} onClick={onClick} aria-label={label}>{children}</a>;
+} }));
 afterEach(cleanup);
 
 describe("Photo dropdown interactions", () => {
@@ -18,9 +22,14 @@ describe("Photo dropdown interactions", () => {
       const firstGroup = tab.groups[0];
       const item = firstGroup?.items[0];
       if (!panel || !item) throw new Error("Missing dropdown categories");
-      const category = within(panel).queryByRole("button", { name: item }) ?? within(panel).getByRole("link", { name: item });
+      const name = tab.slug === "beyond" ? "Open Hidden Gems" : tab.slug === "things-to-do" ? `Open ${item}` : item;
+      const category = within(panel).queryByRole("button", { name }) ?? within(panel).getByRole("link", { name });
       if (category.tagName === "A") {
-        expect(category.getAttribute("href")).toBe("/culture-heritage/$collection");
+        const destinations: Record<string, string> = {
+          "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do/beaches-and-coastal-leisure",
+          experience: "/experience/traditional/a", beyond: "/beyond/hidden-gems",
+        };
+        expect(category.getAttribute("href")).toBe(destinations[tab.slug]);
       } else {
         fireEvent.click(category);
         expect(category.getAttribute("aria-pressed")).toBe("true");
@@ -29,6 +38,14 @@ describe("Photo dropdown interactions", () => {
       expect(trigger.getAttribute("aria-expanded")).toBe("false");
     });
   }
+  it("gives each Beyond photo its own isolated journey destination", () => {
+    render(<SiteHeader />);
+    fireEvent.click(screen.getAllByRole("button", { name: "Gambia Beyond" })[0] ?? (() => { throw new Error("Missing trigger"); })());
+    const panel = screen.getByRole("region", { name: "Gambia Beyond categories" });
+    for (const [name, slug] of [["Hidden Gems", "hidden-gems"], ["Gambia Uncharted", "gambia-uncharted"], ["Dark Tourism", "dark-tourism"], ["Green Season Tourism", "green-season"], ["Nearby Escapes", "nearby-escapes"]]) {
+      expect(within(panel).getByRole("link", { name: `Open ${name}` }).getAttribute("href")).toBe(`/beyond/${slug}`);
+    }
+  });
   it("switches sections and closes on Escape or an outside click", () => {
     render(<SiteHeader />);
     const explore = screen.getAllByRole("button", { name: "Explore The Gambia" })[0];

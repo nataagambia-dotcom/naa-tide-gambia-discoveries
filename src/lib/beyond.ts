@@ -21,6 +21,22 @@ export const beyondItemCount = beyondCollections.reduce((n, c) => n + c.items.le
 
 export const anchorId = (title: string) => title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "").slice(0, 60);
 
+/** Preserve the manuscript order while making its chapters explicit. */
+export function beyondChapters(c: BeyondCollection) {
+  const introduction: BeyondBlock[] = [];
+  const chapters: { id: string; title: string; paras: string[]; blocks: BeyondBlock[] }[] = [];
+  for (const block of c.blocks) {
+    if (block.type === "heading" || block.type === "section") {
+      chapters.push({ id: anchorId(block.title), title: block.title, paras: block.type === "section" ? block.paras : [], blocks: [] });
+    } else {
+      const chapter = chapters.at(-1);
+      if (chapter) chapter.blocks.push(block);
+      else introduction.push(block);
+    }
+  }
+  return { introduction, chapters };
+}
+
 /** Menu item (from navigation.ts) → collection page and the anchor on it. */
 export function beyondMenuTarget(groupIndex: number, item: string): { slug: string; hash?: string } | undefined {
   const c = beyondCollections[groupIndex];

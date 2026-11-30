@@ -10,6 +10,7 @@ export const Route = createFileRoute("/experience/")({
     { name: "description", content: "Three journeys into The Gambia: traditional and cultural experiences, regenerative tourism and the Smiling Coast." },
     { property: "og:title", content: "Experience The Gambia — NaTAA Gambia" },
     { property: "og:description", content: "Three distinct journeys into the country's living traditions, regenerative possibilities and the warmth of the Smiling Coast." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: ExperienceLanding,
 });
@@ -47,7 +48,7 @@ function ExperienceLanding() {
       <p className="exp-eyebrow">03 · Smiling Coast Experience</p>
       <div className="exp-coast">
         <ExpFigure photo={coastCover} alt="The Smiling Coast" />
-        <div><h2>A Year on the Smiling Coast</h2>
+        <div><h2>Smiling Coast Experience</h2>
           <p>Discover the living spirit of The Gambia—shaped by the gentle curve of the River Gambia, centuries of peaceful coexistence, and the everyday generosity of communities from the Atlantic shore to the Upper River.</p>
           <Link to="/experience/smiling-coast" className="exp-cta">Explore the 12-month calendar <ArrowRight /></Link></div>
       </div>

@@ -10,7 +10,7 @@ import type { NavTab } from "@/lib/navigation";
 import { collectionByName, heritageCount } from "@/lib/culture";
 import { allThemes, themeByName } from "@/lib/themes";
 import { expCollections, regenerative } from "@/lib/experience";
-import { beyondMenuTarget } from "@/lib/beyond";
+import { beyondCollections, beyondCover, beyondMenuTarget } from "@/lib/beyond";
 import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
 
 export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
@@ -31,7 +31,18 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
           <Link to="/things-to-do/$collection" params={{ collection: c.slug }} onClick={onClose} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={400} height={300} /><strong>{c.title}</strong></Link>
           <figcaption title={ttdCredit(c)}>{ttdCredit(c)}</figcaption>
         </figure>)}</div>
-      </div>)}</div> : <div className="photo-menu-grid">
+      </div>)}</div> : tab.slug === "beyond" ? <div className="by-menu-grid">{beyondCollections.map((c, index) => {
+        const photo = beyondCover(c);
+        return <article key={c.slug} className={`by-menu-card by-tone-${index}`}>
+          <Button asChild variant="photo"><Link to="/beyond/$collection" params={{ collection: c.slug }} onClick={onClose} aria-label={`Open ${c.title}`}>
+            {photo && <img src={photo.url} alt={photo.alt} width={600} height={450} loading="lazy" />}
+            <span className="menu-photo-arrow"><ArrowUpRight /></span>
+          </Link></Button>
+          {photo && <p className="by-credit"><a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.credit}</a></p>}
+          <Button asChild variant="category"><Link to="/beyond/$collection" params={{ collection: c.slug }} onClick={onClose}><span><small>{String(index + 1).padStart(2, "0")}</small><strong>{c.title}</strong></span><ArrowUpRight /></Link></Button>
+          <p className="by-menu-sub">{c.subtitle}</p>
+        </article>;
+      })}</div> : <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
             <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
