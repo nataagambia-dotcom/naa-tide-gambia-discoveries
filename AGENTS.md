@@ -48,3 +48,4 @@ use the editor.
 - Things to Do (tab 03) data lives in src/data/things-to-do.json (26 collections, 2 sections) with photos as real files in public/things-to-do; guide pages derive from collection guide names. Why: portability; user's Tab 03 design file.
 - Tourism map theme filter uses the 27 themes (src/data/themes.json, by slug), not manuscript theme tags. Why: user correction.
 - Trip planner page lives at /trip-planner; experiences are stored as 'ttd:<slug>' keys beside site keys in the same browser list. Why: one list for sites and experiences until Supabase is connected.
+- Experience The Gambia (tab 04) data lives in src/data/experience.json (132 traditional experiences A–I, 8 regenerative categories with 37 activities, 12-month Smiling Coast calendar), photos hotlinked from Wikimedia Commons with author/licence credit; NaTAA EXP IDs from the user's master file. Why: user's Tab 04 master; real photos required, none left blank.

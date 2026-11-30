@@ -17,6 +17,9 @@ import { Route as ClassificationIndexRouteImport } from './routes/classification
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
 import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
+import { Route as ExperienceIndexRouteImport } from './routes/experience/index'
+import { Route as ExperienceIdRouteImport } from './routes/experience/$id'
+import { Route as ExperienceSmilingCoastRouteImport } from './routes/experience/smiling-coast'
 import { Route as HeritageEntryIdRouteImport } from './routes/heritage.$entryId'
 import { Route as RegionsIndexRouteImport } from './routes/regions/index'
 import { Route as RegionsRegionRouteImport } from './routes/regions/$region'
@@ -27,6 +30,8 @@ import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index
 import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/$collection'
 import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
 import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
+import { Route as ExperienceRegenerativeCategoryRouteImport } from './routes/experience/regenerative/$category'
+import { Route as ExperienceTraditionalCollectionRouteImport } from './routes/experience/traditional/$collection'
 import { Route as ThingsToDoCollectionGuideRouteImport } from './routes/things-to-do/$collection_.$guide'
 import { Route as TopPicksAreaAreaRouteImport } from './routes/top-picks/area/$area'
 
@@ -71,6 +76,21 @@ const CultureHeritageCollectionRoute =
     path: '/culture-heritage/$collection',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ExperienceIndexRoute = ExperienceIndexRouteImport.update({
+  id: '/experience/',
+  path: '/experience/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExperienceIdRoute = ExperienceIdRouteImport.update({
+  id: '/experience/$id',
+  path: '/experience/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExperienceSmilingCoastRoute = ExperienceSmilingCoastRouteImport.update({
+  id: '/experience/smiling-coast',
+  path: '/experience/smiling-coast',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HeritageEntryIdRoute = HeritageEntryIdRouteImport.update({
   id: '/heritage/$entryId',
   path: '/heritage/$entryId',
@@ -121,6 +141,18 @@ const TopPicksIdRoute = TopPicksIdRouteImport.update({
   path: '/top-picks/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ExperienceRegenerativeCategoryRoute =
+  ExperienceRegenerativeCategoryRouteImport.update({
+    id: '/experience/regenerative/$category',
+    path: '/experience/regenerative/$category',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ExperienceTraditionalCollectionRoute =
+  ExperienceTraditionalCollectionRouteImport.update({
+    id: '/experience/traditional/$collection',
+    path: '/experience/traditional/$collection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ThingsToDoCollectionGuideRoute =
   ThingsToDoCollectionGuideRouteImport.update({
     id: '/things-to-do/$collection_/$guide',
@@ -140,6 +172,8 @@ export interface FileRoutesByFullPath {
   '/trip-planner': typeof TripPlannerRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/experience/$id': typeof ExperienceIdRoute
+  '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
@@ -148,10 +182,13 @@ export interface FileRoutesByFullPath {
   '/top-picks/$id': typeof TopPicksIdRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
+  '/experience/': typeof ExperienceIndexRoute
   '/regions/': typeof RegionsIndexRoute
   '/themes/': typeof ThemesIndexRoute
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
+  '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
+  '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
@@ -162,6 +199,8 @@ export interface FileRoutesByTo {
   '/trip-planner': typeof TripPlannerRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/experience/$id': typeof ExperienceIdRoute
+  '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
@@ -170,10 +209,13 @@ export interface FileRoutesByTo {
   '/top-picks/$id': typeof TopPicksIdRoute
   '/classification': typeof ClassificationIndexRoute
   '/culture-heritage': typeof CultureHeritageIndexRoute
+  '/experience': typeof ExperienceIndexRoute
   '/regions': typeof RegionsIndexRoute
   '/themes': typeof ThemesIndexRoute
   '/things-to-do': typeof ThingsToDoIndexRoute
   '/top-picks': typeof TopPicksIndexRoute
+  '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
+  '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
@@ -185,6 +227,8 @@ export interface FileRoutesById {
   '/trip-planner': typeof TripPlannerRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/experience/$id': typeof ExperienceIdRoute
+  '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
@@ -193,10 +237,13 @@ export interface FileRoutesById {
   '/top-picks/$id': typeof TopPicksIdRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
+  '/experience/': typeof ExperienceIndexRoute
   '/regions/': typeof RegionsIndexRoute
   '/themes/': typeof ThemesIndexRoute
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
+  '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
+  '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection_/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
@@ -209,6 +256,8 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
+    | '/experience/$id'
+    | '/experience/smiling-coast'
     | '/heritage/$entryId'
     | '/regions/$region'
     | '/sites/$siteId'
@@ -217,10 +266,13 @@ export interface FileRouteTypes {
     | '/top-picks/$id'
     | '/classification/'
     | '/culture-heritage/'
+    | '/experience/'
     | '/regions/'
     | '/themes/'
     | '/things-to-do/'
     | '/top-picks/'
+    | '/experience/regenerative/$category'
+    | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
   fileRoutesByTo: FileRoutesByTo
@@ -231,6 +283,8 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
+    | '/experience/$id'
+    | '/experience/smiling-coast'
     | '/heritage/$entryId'
     | '/regions/$region'
     | '/sites/$siteId'
@@ -239,10 +293,13 @@ export interface FileRouteTypes {
     | '/top-picks/$id'
     | '/classification'
     | '/culture-heritage'
+    | '/experience'
     | '/regions'
     | '/themes'
     | '/things-to-do'
     | '/top-picks'
+    | '/experience/regenerative/$category'
+    | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
   id:
@@ -253,6 +310,8 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
+    | '/experience/$id'
+    | '/experience/smiling-coast'
     | '/heritage/$entryId'
     | '/regions/$region'
     | '/sites/$siteId'
@@ -261,10 +320,13 @@ export interface FileRouteTypes {
     | '/top-picks/$id'
     | '/classification/'
     | '/culture-heritage/'
+    | '/experience/'
     | '/regions/'
     | '/themes/'
     | '/things-to-do/'
     | '/top-picks/'
+    | '/experience/regenerative/$category'
+    | '/experience/traditional/$collection'
     | '/things-to-do/$collection_/$guide'
     | '/top-picks/area/$area'
   fileRoutesById: FileRoutesById
@@ -276,6 +338,8 @@ export interface RootRouteChildren {
   TripPlannerRoute: typeof TripPlannerRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
+  ExperienceIdRoute: typeof ExperienceIdRoute
+  ExperienceSmilingCoastRoute: typeof ExperienceSmilingCoastRoute
   HeritageEntryIdRoute: typeof HeritageEntryIdRoute
   RegionsRegionRoute: typeof RegionsRegionRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
@@ -284,10 +348,13 @@ export interface RootRouteChildren {
   TopPicksIdRoute: typeof TopPicksIdRoute
   ClassificationIndexRoute: typeof ClassificationIndexRoute
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
+  ExperienceIndexRoute: typeof ExperienceIndexRoute
   RegionsIndexRoute: typeof RegionsIndexRoute
   ThemesIndexRoute: typeof ThemesIndexRoute
   ThingsToDoIndexRoute: typeof ThingsToDoIndexRoute
   TopPicksIndexRoute: typeof TopPicksIndexRoute
+  ExperienceRegenerativeCategoryRoute: typeof ExperienceRegenerativeCategoryRoute
+  ExperienceTraditionalCollectionRoute: typeof ExperienceTraditionalCollectionRoute
   ThingsToDoCollectionGuideRoute: typeof ThingsToDoCollectionGuideRoute
   TopPicksAreaAreaRoute: typeof TopPicksAreaAreaRoute
 }
@@ -348,6 +415,27 @@ declare module '@tanstack/react-router' {
       path: '/culture-heritage/$collection'
       fullPath: '/culture-heritage/$collection'
       preLoaderRoute: typeof CultureHeritageCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/experience/': {
+      id: '/experience/'
+      path: '/experience'
+      fullPath: '/experience/'
+      preLoaderRoute: typeof ExperienceIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/experience/$id': {
+      id: '/experience/$id'
+      path: '/experience/$id'
+      fullPath: '/experience/$id'
+      preLoaderRoute: typeof ExperienceIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/experience/smiling-coast': {
+      id: '/experience/smiling-coast'
+      path: '/experience/smiling-coast'
+      fullPath: '/experience/smiling-coast'
+      preLoaderRoute: typeof ExperienceSmilingCoastRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/heritage/$entryId': {
@@ -420,6 +508,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TopPicksIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/experience/regenerative/$category': {
+      id: '/experience/regenerative/$category'
+      path: '/experience/regenerative/$category'
+      fullPath: '/experience/regenerative/$category'
+      preLoaderRoute: typeof ExperienceRegenerativeCategoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/experience/traditional/$collection': {
+      id: '/experience/traditional/$collection'
+      path: '/experience/traditional/$collection'
+      fullPath: '/experience/traditional/$collection'
+      preLoaderRoute: typeof ExperienceTraditionalCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/things-to-do/$collection_/$guide': {
       id: '/things-to-do/$collection_/$guide'
       path: '/things-to-do/$collection/$guide'
@@ -444,6 +546,8 @@ const rootRouteChildren: RootRouteChildren = {
   TripPlannerRoute: TripPlannerRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
+  ExperienceIdRoute: ExperienceIdRoute,
+  ExperienceSmilingCoastRoute: ExperienceSmilingCoastRoute,
   HeritageEntryIdRoute: HeritageEntryIdRoute,
   RegionsRegionRoute: RegionsRegionRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
@@ -452,10 +556,13 @@ const rootRouteChildren: RootRouteChildren = {
   TopPicksIdRoute: TopPicksIdRoute,
   ClassificationIndexRoute: ClassificationIndexRoute,
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
+  ExperienceIndexRoute: ExperienceIndexRoute,
   RegionsIndexRoute: RegionsIndexRoute,
   ThemesIndexRoute: ThemesIndexRoute,
   ThingsToDoIndexRoute: ThingsToDoIndexRoute,
   TopPicksIndexRoute: TopPicksIndexRoute,
+  ExperienceRegenerativeCategoryRoute: ExperienceRegenerativeCategoryRoute,
+  ExperienceTraditionalCollectionRoute: ExperienceTraditionalCollectionRoute,
   ThingsToDoCollectionGuideRoute: ThingsToDoCollectionGuideRoute,
   TopPicksAreaAreaRoute: TopPicksAreaAreaRoute,
 }
