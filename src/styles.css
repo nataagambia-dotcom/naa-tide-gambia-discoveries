@@ -365,10 +365,13 @@ body { font-family: var(--font-sans); }
 .distance-list > div p { color: var(--brand-green); font-weight: 600; font-size: 13px; }
 .site-card-media .pass-dot { position: absolute; top: 14px; right: 12px; width: 12px; height: 12px; border-radius: 50%; background: var(--pass-no); border: 2px solid var(--card); }
 .site-card-media .pass-dot[data-included="true"] { background: var(--pass-yes); }
-.pass-indicator { gap: 10px; padding: 6px 14px 6px 8px; border-radius: 999px; background: linear-gradient(135deg, var(--brand-navy), oklch(0.26 0.09 262)); color: var(--gold-light); border: 1px solid var(--gold); box-shadow: 0 6px 18px -8px color-mix(in oklab, var(--gold) 70%, transparent); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.pass-indicator { gap: 10px; padding: 8px 18px 8px 10px; border-radius: 999px; background: linear-gradient(135deg, var(--brand-navy), oklch(0.26 0.09 262)); color: var(--gold-light); border: 1px solid var(--gold); box-shadow: 0 6px 18px -8px color-mix(in oklab, var(--gold) 70%, transparent); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
 .pass-indicator > svg { width: 26px; height: 26px; padding: 5px; border-radius: 50%; background: var(--tier-gold); color: var(--tier-gold-ink); }
-.pass-indicator > span { display: flex; flex-direction: column; line-height: 1.15; width: auto; height: auto; background: none; border-radius: 0; box-shadow: none; }
+.pass-indicator > span { display: flex; flex-direction: column; gap: 2px; line-height: 1.2; width: auto; height: auto; background: none; border-radius: 0; box-shadow: none; }
 .pass-indicator small { font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: color-mix(in oklab, var(--primary-foreground) 75%, transparent); }
+.pass-indicator strong { font-size: 13px; font-weight: 800; letter-spacing: .01em; color: var(--gold-light); }
+.pass-indicator em { font-style: normal; font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in oklab, var(--pass-yes) 70%, var(--primary-foreground)); }
+@media (max-width: 700px) { .pass-indicator { border-radius: 18px; } .pass-indicator strong { font-size: 12px; } }
 
 /* Culture & Heritage: eleven collections, topic pathways and heritage records. */
 .culture-heading { font-family: var(--font-display); font-size: 27px; color: var(--brand-navy); line-height: 1.3; }
