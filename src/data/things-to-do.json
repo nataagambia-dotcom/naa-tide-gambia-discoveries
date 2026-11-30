@@ -1,0 +1,575 @@
+[
+ {
+  "title": "Beaches & Coastal Leisure",
+  "section": "things-to-do",
+  "intro": "Spend time beside the Atlantic: relax, stroll and enjoy the changing coastal scenery.",
+  "image": "/things-to-do/beaches-and-coastal-leisure.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gambia_beach.jpg",
+  "topics": [
+   "Beach Days",
+   "Coastal Walks",
+   "Swimming & Safety",
+   "Seaside Picnics",
+   "Sunset Spots",
+   "Beach Facilities"
+  ],
+  "guides": [
+   "Relaxed Beach Day",
+   "Atlantic Shore Walk",
+   "Beach Picnic Experience",
+   "Coastal Sunset Stop"
+  ],
+  "slug": "beaches-and-coastal-leisure"
+ },
+ {
+  "title": "Water Sports & Marine Activities",
+  "section": "things-to-do",
+  "intro": "Find water-based recreation along the coast and waterways, with safety information for each activity.",
+  "image": "/things-to-do/water-sports-and-marine-activities.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boat_for_sportfishing_Gambia.jpg",
+  "topics": [
+   "Kayaking",
+   "Canoeing",
+   "Surfing",
+   "Paddleboarding",
+   "Sailing",
+   "Water Safety"
+  ],
+  "guides": [
+   "Mangrove Kayaking",
+   "Coastal Surf Activity",
+   "Paddle & Canoe Outing",
+   "Water Sports Planning"
+  ],
+  "slug": "water-sports-and-marine-activities"
+ },
+ {
+  "title": "Fishing & Angling",
+  "section": "things-to-do",
+  "intro": "Explore fishing as both a living coastal tradition and a recreational pursuit.",
+  "image": "/things-to-do/fishing-and-angling.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gambia_anglers.jpg",
+  "topics": [
+   "River Angling",
+   "Sea Angling",
+   "Creek Fishing",
+   "Fishing Guides",
+   "Equipment",
+   "Responsible Fishing"
+  ],
+  "guides": [
+   "Guided River Angling",
+   "Coastal Fishing Experience",
+   "Creek Fishing Outing",
+   "Fishing Community Visit"
+  ],
+  "slug": "fishing-and-angling"
+ },
+ {
+  "title": "Adventure & Outdoor Activities",
+  "section": "things-to-do",
+  "intro": "Get moving with active adventures across the coast, countryside and open spaces.",
+  "image": "/things-to-do/adventure-and-outdoor-activities.jpg",
+  "source": "",
+  "topics": [
+   "Hiking & Walks",
+   "Cycling",
+   "Off-Road Activities",
+   "Outdoor Challenges",
+   "Equipment & Guides",
+   "Safety"
+  ],
+  "guides": [
+   "Countryside Cycling",
+   "Forest Trail Walk",
+   "Guided Outdoor Adventure",
+   "Off-Road Excursion"
+  ],
+  "slug": "adventure-and-outdoor-activities"
+ },
+ {
+  "title": "Horse Riding & Equestrian Activities",
+  "section": "things-to-do",
+  "intro": "Enjoy horseback outings where suitable services are available, including coastal and rural settings.",
+  "image": "/things-to-do/horse-riding-and-equestrian-activities.jpg",
+  "source": "",
+  "topics": [
+   "Beach Rides",
+   "Countryside Rides",
+   "Beginner Sessions",
+   "Guided Rides",
+   "Equestrian Providers",
+   "Safety"
+  ],
+  "guides": [
+   "Guided Beach Horse Ride",
+   "Countryside Riding Session",
+   "Beginner Equestrian Experience",
+   "Riding Safety & Booking"
+  ],
+  "slug": "horse-riding-and-equestrian-activities"
+ },
+ {
+  "title": "Birdwatching",
+  "section": "things-to-do",
+  "intro": "Look for resident and migratory birds across wetlands, woodlands and coastal habitats.",
+  "image": "/things-to-do/birdwatching.jpg",
+  "source": "",
+  "topics": [
+   "Wetland Birding",
+   "Forest Birding",
+   "Coastal Birding",
+   "River Birding",
+   "Guided Birding",
+   "Birding Seasons"
+  ],
+  "guides": [
+   "Kotu Creek Birdwatching",
+   "Tanji Coastal Birding",
+   "Forest Birding Outing",
+   "Guided River Birding"
+  ],
+  "slug": "birdwatching"
+ },
+ {
+  "title": "Wildlife Watching",
+  "section": "things-to-do",
+  "intro": "Observe wildlife responsibly in the habitats and reserves where it can be encountered.",
+  "image": "/things-to-do/wildlife-watching.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bijilo_Forest_Park_%28Monkey_Park%29%2C_Senegambia%2C_The_Gambia_%2815603186973%29.jpg",
+  "topics": [
+   "Monkeys & Primates",
+   "River Wildlife",
+   "Forest Wildlife",
+   "Nature Reserves",
+   "Guided Viewing",
+   "Wildlife Etiquette"
+  ],
+  "guides": [
+   "Bijilo Monkey Watching",
+   "Abuko Wildlife Visit",
+   "River Wildlife Observation",
+   "Responsible Wildlife Guide"
+  ],
+  "slug": "wildlife-watching"
+ },
+ {
+  "title": "Sports & Active Recreation",
+  "section": "things-to-do",
+  "intro": "Play, watch and discover the sports and recreation that connect visitors and communities.",
+  "image": "/things-to-do/sports-and-active-recreation.jpg",
+  "source": "",
+  "topics": [
+   "Football",
+   "Golf",
+   "Traditional Wrestling",
+   "Beach Sports",
+   "Fitness Activities",
+   "Sporting Events"
+  ],
+  "guides": [
+   "Local Football Experience",
+   "Golf & Recreation",
+   "Traditional Wrestling Event",
+   "Beach Games & Activities"
+  ],
+  "slug": "sports-and-active-recreation"
+ },
+ {
+  "title": "Shopping, Markets & Handicrafts",
+  "section": "things-to-do",
+  "intro": "Browse market stalls, textiles, crafts and locally made products while meeting the makers.",
+  "image": "/things-to-do/shopping,-markets-and-handicrafts.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg",
+  "topics": [
+   "Local Markets",
+   "Craft Markets",
+   "Textiles & Batik",
+   "Basketry & Woodwork",
+   "Artisan Workshops",
+   "Shopping Etiquette"
+  ],
+  "guides": [
+   "Albert Market Visit",
+   "Brikama Craft Market",
+   "Batik & Textile Shopping",
+   "Meet Gambian Artisans"
+  ],
+  "slug": "shopping,-markets-and-handicrafts"
+ },
+ {
+  "title": "Guided Tours, Routes & Excursions",
+  "section": "things-to-do",
+  "intro": "Choose a guided experience that matches your time, interests and preferred pace.",
+  "image": "/things-to-do/guided-tours,-routes-and-excursions.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boat_in_Gambia.jpg",
+  "topics": [
+   "City Tours",
+   "Heritage Excursions",
+   "Nature Excursions",
+   "Community Visits",
+   "Private Guides",
+   "Booking & Accessibility"
+  ],
+  "guides": [
+   "Guided Banjul Highlights",
+   "Heritage Day Excursion",
+   "Nature & Birding Tour",
+   "Community-Led Visit"
+  ],
+  "slug": "guided-tours,-routes-and-excursions"
+ },
+ {
+  "title": "Spiritual Journey",
+  "section": "things-to-do",
+  "intro": "Explore places of worship and spiritual heritage with care and respect for local customs.",
+  "image": "/things-to-do/spiritual-journey.jpg",
+  "source": "",
+  "topics": [
+   "Mosques",
+   "Churches",
+   "Sacred Places",
+   "Pilgrimage Visits",
+   "Faith Heritage",
+   "Visitor Etiquette"
+  ],
+  "guides": [
+   "Historic Mosque Visit",
+   "Church & Cathedral Heritage",
+   "Sacred Site Etiquette",
+   "Faith Heritage Journey"
+  ],
+  "slug": "spiritual-journey"
+ },
+ {
+  "title": "Wellness, Spa & Relaxation",
+  "section": "things-to-do",
+  "intro": "Slow the pace with treatments, restorative activities and peaceful places to unwind.",
+  "image": "/things-to-do/wellness,-spa-and-relaxation.jpg",
+  "source": "",
+  "topics": [
+   "Spa & Massage",
+   "Yoga",
+   "Wellness Retreats",
+   "Beach Relaxation",
+   "Mindfulness",
+   "Wellness Providers"
+  ],
+  "guides": [
+   "Coastal Spa Day",
+   "Yoga & Mindful Movement",
+   "Relaxation Retreat",
+   "Wellness by the Atlantic"
+  ],
+  "slug": "wellness,-spa-and-relaxation"
+ },
+ {
+  "title": "Dine",
+  "section": "things-to-do",
+  "intro": "Taste The Gambia, from everyday local dishes to restaurants, bars and memorable dining experiences.",
+  "image": "/things-to-do/dine.jpg",
+  "source": "",
+  "topics": [
+   "Local Food & Drinks",
+   "Best Restaurants",
+   "The Gambia’s Top Bars",
+   "Unique Dining Experiences",
+   "Vegetarian & Vegan Food"
+  ],
+  "guides": [
+   "Gambian Dishes & Local Drinks",
+   "Find Restaurants by Area",
+   "Bars & Evening Social Spots",
+   "Distinctive Dining & Plant-Based Choices"
+  ],
+  "slug": "dine"
+ },
+ {
+  "title": "MICE and Business",
+  "section": "things-to-do",
+  "intro": "Bring people together for meetings, incentives, conferences and exhibitions in The Gambia.",
+  "image": "/things-to-do/mice-and-business.jpg",
+  "source": "",
+  "topics": [
+   "Meetings",
+   "Incentives",
+   "Conferences",
+   "Exhibitions"
+  ],
+  "guides": [
+   "Meeting Venues & Planning",
+   "Incentive Group Experiences",
+   "Conference Facilities & Services",
+   "Exhibition Spaces & Organisers"
+  ],
+  "slug": "mice-and-business"
+ },
+ {
+  "title": "Sustainable Travel",
+  "section": "things-to-do",
+  "intro": "Explore responsibly, support local communities and travel with care.",
+  "image": "/things-to-do/sustainable-travel.jpg",
+  "source": "",
+  "topics": [
+   "Eco-Friendly Experiences",
+   "Community-Based Travel",
+   "Responsible Wildlife Encounters",
+   "Sustainable Stays",
+   "Low-Impact Adventures",
+   "Support Local Communities",
+   "Conservation Experiences"
+  ],
+  "guides": [
+   "Eco-Friendly Experiences",
+   "Community-Based Travel",
+   "Responsible Wildlife Encounters",
+   "Sustainable Stays",
+   "Low-Impact Adventures"
+  ],
+  "slug": "sustainable-travel"
+ },
+ {
+  "title": "Backpacking",
+  "section": "things-to-do",
+  "intro": "Travel light and discover The Gambia on your own terms.",
+  "image": "/things-to-do/backpacking.jpg",
+  "source": "",
+  "topics": [
+   "Backpacking Routes",
+   "Budget Accommodation",
+   "Public Transport",
+   "Independent Travel",
+   "Budget-Friendly Experiences",
+   "Backpacker Essentials",
+   "Safety & Travel Tips"
+  ],
+  "guides": [
+   "Backpacking Routes",
+   "Budget Accommodation",
+   "Public Transport",
+   "Independent Travel",
+   "Budget-Friendly Experiences"
+  ],
+  "slug": "backpacking"
+ },
+ {
+  "title": "Road Trips & Scenic Routes",
+  "section": "top-things-to-do",
+  "intro": "Take the long way. Follow the river, discover changing landscapes and experience The Gambia beyond the coast.",
+  "image": "/things-to-do/road-trips-and-scenic-routes.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1911140-Trans_Gambia_Highway_lodge-The_Gambia.jpg",
+  "topics": [
+   "Banjul to Koina",
+   "Coastal Drives",
+   "North Bank Journeys",
+   "South Bank Journeys",
+   "Countryside Routes",
+   "Planning & Road Safety"
+  ],
+  "guides": [
+   "The Gambia End-to-End: Banjul to Koina",
+   "Atlantic Coast Scenic Drive",
+   "North Bank Heritage Road Journey",
+   "River Communities & Countryside Stops"
+  ],
+  "slug": "road-trips-and-scenic-routes"
+ },
+ {
+  "title": "Neighbourhood & Town Walks",
+  "section": "top-things-to-do",
+  "intro": "Walk through lively streets, market corners and neighbourhoods where everyday Gambian life unfolds.",
+  "image": "/things-to-do/neighbourhood-and-town-walks.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg",
+  "topics": [
+   "Banjul Walks",
+   "Serrekunda & KMC",
+   "Coastal Communities",
+   "Historic Towns",
+   "Market Walks",
+   "Self-Guided Walks"
+  ],
+  "guides": [
+   "Banjul City & Market Walk",
+   "Serrekunda Street-Life Walk",
+   "Bakau Community Walk",
+   "Janjanbureh Historic Town Walk"
+  ],
+  "slug": "neighbourhood-and-town-walks"
+ },
+ {
+  "title": "Cruises & Boat Trips",
+  "section": "top-things-to-do",
+  "intro": "See the destination from its waterways, from mangrove-lined bolongs to journeys along the River Gambia.",
+  "image": "/things-to-do/cruises-and-boat-trips.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Georgetown_tourist_boat.jpg",
+  "topics": [
+   "River Cruises",
+   "Mangrove Excursions",
+   "Creek Trips",
+   "Sunset Cruises",
+   "Traditional Boat Journeys",
+   "Private Charters"
+  ],
+  "guides": [
+   "River Gambia Sightseeing",
+   "Tanbi Mangrove Boat Experience",
+   "Creek & Bolong Excursions",
+   "Sunset-on-the-Water Experience"
+  ],
+  "slug": "cruises-and-boat-trips"
+ },
+ {
+  "title": "Music, Performing Arts & Live Shows",
+  "section": "top-things-to-do",
+  "intro": "Find the rhythms, voices and performances that bring Gambian creativity to life.",
+  "image": "/things-to-do/music,-performing-arts-and-live-shows.jpg",
+  "source": "",
+  "topics": [
+   "Live Music",
+   "Traditional Drumming",
+   "Dance Performances",
+   "Theatre & Storytelling",
+   "Cultural Shows",
+   "Event Listings"
+  ],
+  "guides": [
+   "Live Gambian Music Nights",
+   "Drumming & Dance Showcases",
+   "Community Cultural Performances",
+   "Contemporary Performing Arts"
+  ],
+  "slug": "music,-performing-arts-and-live-shows"
+ },
+ {
+  "title": "Nightlife & After-Dark",
+  "section": "top-things-to-do",
+  "intro": "Discover evenings out, live entertainment and social spaces after the sun goes down.",
+  "image": "/things-to-do/nightlife-and-after-dark.jpg",
+  "source": "",
+  "topics": [
+   "Live Music Venues",
+   "Bars & Lounges",
+   "Evening Entertainment",
+   "Beachfront Evenings",
+   "Late-Night Dining",
+   "Safety & Transport"
+  ],
+  "guides": [
+   "Senegambia Evening Scene",
+   "Live Music & Social Venues",
+   "Beachfront Sunset Evenings",
+   "After-Dark Visitor Guide"
+  ],
+  "slug": "nightlife-and-after-dark"
+ },
+ {
+  "title": "Local Dining Experiences",
+  "section": "top-things-to-do",
+  "intro": "Taste your way through Gambian dishes, local kitchens and memorable food-led encounters.",
+  "image": "/things-to-do/local-dining-experiences.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fish_market.jpg",
+  "topics": [
+   "Local Kitchens",
+   "Cooking Experiences",
+   "Seafood Dining",
+   "Food Markets",
+   "Shared Meals",
+   "Food Stories"
+  ],
+  "guides": [
+   "Taste Domoda & Benachin",
+   "Cook with a Local Host",
+   "Fresh Seafood Experiences",
+   "Market-to-Table Food Walk"
+  ],
+  "slug": "local-dining-experiences"
+ },
+ {
+  "title": "Family-Friendly Activities",
+  "section": "top-things-to-do",
+  "intro": "Make memories together with age-appropriate experiences and relaxed outings.",
+  "image": "/things-to-do/family-friendly-activities.jpg",
+  "source": "",
+  "topics": [
+   "Family Beach Days",
+   "Nature Visits",
+   "Educational Outings",
+   "Active Play",
+   "Short Excursions",
+   "Family Planning"
+  ],
+  "guides": [
+   "Family-Friendly Coastal Day",
+   "Nature & Wildlife Learning",
+   "Market & Craft Discovery",
+   "Short River Excursion"
+  ],
+  "slug": "family-friendly-activities"
+ },
+ {
+  "title": "Hands-On Local Experiences",
+  "section": "top-things-to-do",
+  "intro": "Go beyond watching: meet local makers, try something new and take part respectfully.",
+  "image": "/things-to-do/hands-on-local-experiences.jpg",
+  "source": "",
+  "topics": [
+   "Cooking Workshops",
+   "Craft Making",
+   "Village Encounters",
+   "Traditional Skills",
+   "Community Hosts",
+   "Booking Etiquette"
+  ],
+  "guides": [
+   "Gambian Cooking Session",
+   "Batik & Tie-Dye Workshop",
+   "Meet Local Craft Makers",
+   "Community-Hosted Activity"
+  ],
+  "slug": "hands-on-local-experiences"
+ },
+ {
+  "title": "Romantic Escapes & Getaways",
+  "section": "top-things-to-do",
+  "intro": "Make room for shared moments, peaceful escapes and memorable experiences for two.",
+  "image": "/things-to-do/romantic-escapes-and-getaways.jpg",
+  "source": "",
+  "topics": [
+   "Sunset Moments",
+   "Couples Dining",
+   "Coastal Escapes",
+   "Private Boat Trips",
+   "Wellness for Two",
+   "Special Occasions"
+  ],
+  "guides": [
+   "Sunset Coastal Escape",
+   "Romantic Dining Experience",
+   "Private River Outing",
+   "Couples Wellness Retreat"
+  ],
+  "slug": "romantic-escapes-and-getaways"
+ },
+ {
+  "title": "Cruise Visitors & Shore Excursions",
+  "section": "top-things-to-do",
+  "intro": "Make the most of your time ashore with short, well-planned Gambian experiences.",
+  "image": "/things-to-do/cruise-visitors-and-shore-excursions.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Banjul_Ferry_%285197915925%29.jpg",
+  "topics": [
+   "Half-Day Excursions",
+   "Banjul Highlights",
+   "Market Visits",
+   "Culture & Heritage",
+   "Nature Visits",
+   "Port Logistics"
+  ],
+  "guides": [
+   "Banjul in a Few Hours",
+   "Market & Craft Shore Visit",
+   "Heritage Highlights Ashore",
+   "Short Nature Excursion"
+  ],
+  "slug": "cruise-visitors-and-shore-excursions"
+ }
+]

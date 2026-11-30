@@ -3,8 +3,8 @@ import { useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, LocateFixed, MapPin, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { TourismMap } from "@/components/tourism/TourismMap";
-import { regions, themes } from "@/lib/tourism";
-import { distanceKm, filterPlaces, mapPlaces, mapTypes } from "@/lib/tourism-map";
+import { regions } from "@/lib/tourism";
+import { distanceKm, filterPlaces, mapPlaces, mapThemes, mapTypes } from "@/lib/tourism-map";
 
 const str = (v: unknown) => (typeof v === "string" && v ? v : undefined);
 type MapSearch = { q?: string | undefined; tier?: string | undefined; region?: string | undefined; type?: string | undefined; theme?: string | undefined; site?: string | undefined };
@@ -54,7 +54,7 @@ function MapPage() {
           {["Diamond", "Platinum", "Gold"].map(t => <button key={t} type="button" data-tier={t.toLowerCase()} aria-pressed={search.tier === t} onClick={() => set({ tier: search.tier === t ? undefined : t })}>{t}</button>)}
         </div>
         <label className="tmap-label">Region<select value={search.region ?? ""} onChange={e => set({ region: e.target.value || undefined })}><option value="">All regions</option>{regions.map(r => <option key={r}>{r}</option>)}</select></label>
-        <label className="tmap-label">Theme<select value={search.theme ?? ""} onChange={e => set({ theme: e.target.value || undefined })}><option value="">All themes</option>{themes.map(r => <option key={r}>{r}</option>)}</select></label>
+        <label className="tmap-label">Theme<select value={search.theme ?? ""} onChange={e => set({ theme: e.target.value || undefined })}><option value="">All themes</option>{mapThemes.map(t => <option key={t.slug} value={t.slug}>{t.name} ({t.keys.size})</option>)}</select></label>
         <label className="tmap-label">Place type<select value={search.type ?? ""} onChange={e => set({ type: e.target.value || undefined })}><option value="">All place types</option>{mapTypes.map(r => <option key={r}>{r}</option>)}</select></label>
         <div className="tmap-near">
           <button type="button" onClick={findMe}><LocateFixed aria-hidden="true" />Find places near me</button>

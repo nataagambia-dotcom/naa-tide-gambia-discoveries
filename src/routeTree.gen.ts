@@ -22,8 +22,11 @@ import { Route as RegionsRegionRouteImport } from './routes/regions/$region'
 import { Route as SitesSiteIdRouteImport } from './routes/sites.$siteId'
 import { Route as ThemesIndexRouteImport } from './routes/themes/index'
 import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
+import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index'
+import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/$collection'
 import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
 import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
+import { Route as ThingsToDoCollectionGuideRouteImport } from './routes/things-to-do/$collection_.$guide'
 import { Route as TopPicksAreaAreaRouteImport } from './routes/top-picks/area/$area'
 
 const IndexRoute = IndexRouteImport.update({
@@ -92,6 +95,16 @@ const ThemesThemeRoute = ThemesThemeRouteImport.update({
   path: '/themes/$theme',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoIndexRoute = ThingsToDoIndexRouteImport.update({
+  id: '/things-to-do/',
+  path: '/things-to-do/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThingsToDoCollectionRoute = ThingsToDoCollectionRouteImport.update({
+  id: '/things-to-do/$collection',
+  path: '/things-to-do/$collection',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TopPicksIndexRoute = TopPicksIndexRouteImport.update({
   id: '/top-picks/',
   path: '/top-picks/',
@@ -102,6 +115,12 @@ const TopPicksIdRoute = TopPicksIdRouteImport.update({
   path: '/top-picks/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoCollectionGuideRoute =
+  ThingsToDoCollectionGuideRouteImport.update({
+    id: '/things-to-do/$collection_/$guide',
+    path: '/things-to-do/$collection/$guide',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TopPicksAreaAreaRoute = TopPicksAreaAreaRouteImport.update({
   id: '/top-picks/area/$area',
   path: '/top-picks/area/$area',
@@ -118,12 +137,15 @@ export interface FileRoutesByFullPath {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/regions/': typeof RegionsIndexRoute
   '/themes/': typeof ThemesIndexRoute
+  '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
+  '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
 export interface FileRoutesByTo {
@@ -136,12 +158,15 @@ export interface FileRoutesByTo {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/classification': typeof ClassificationIndexRoute
   '/culture-heritage': typeof CultureHeritageIndexRoute
   '/regions': typeof RegionsIndexRoute
   '/themes': typeof ThemesIndexRoute
+  '/things-to-do': typeof ThingsToDoIndexRoute
   '/top-picks': typeof TopPicksIndexRoute
+  '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
 export interface FileRoutesById {
@@ -155,12 +180,15 @@ export interface FileRoutesById {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/regions/': typeof RegionsIndexRoute
   '/themes/': typeof ThemesIndexRoute
+  '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
+  '/things-to-do/$collection_/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
 export interface FileRouteTypes {
@@ -175,12 +203,15 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/things-to-do/$collection'
     | '/top-picks/$id'
     | '/classification/'
     | '/culture-heritage/'
     | '/regions/'
     | '/themes/'
+    | '/things-to-do/'
     | '/top-picks/'
+    | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -193,12 +224,15 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/things-to-do/$collection'
     | '/top-picks/$id'
     | '/classification'
     | '/culture-heritage'
     | '/regions'
     | '/themes'
+    | '/things-to-do'
     | '/top-picks'
+    | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
   id:
     | '__root__'
@@ -211,12 +245,15 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/things-to-do/$collection'
     | '/top-picks/$id'
     | '/classification/'
     | '/culture-heritage/'
     | '/regions/'
     | '/themes/'
+    | '/things-to-do/'
     | '/top-picks/'
+    | '/things-to-do/$collection_/$guide'
     | '/top-picks/area/$area'
   fileRoutesById: FileRoutesById
 }
@@ -230,12 +267,15 @@ export interface RootRouteChildren {
   RegionsRegionRoute: typeof RegionsRegionRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
   ThemesThemeRoute: typeof ThemesThemeRoute
+  ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
   ClassificationIndexRoute: typeof ClassificationIndexRoute
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
   RegionsIndexRoute: typeof RegionsIndexRoute
   ThemesIndexRoute: typeof ThemesIndexRoute
+  ThingsToDoIndexRoute: typeof ThingsToDoIndexRoute
   TopPicksIndexRoute: typeof TopPicksIndexRoute
+  ThingsToDoCollectionGuideRoute: typeof ThingsToDoCollectionGuideRoute
   TopPicksAreaAreaRoute: typeof TopPicksAreaAreaRoute
 }
 
@@ -332,6 +372,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThemesThemeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/': {
+      id: '/things-to-do/'
+      path: '/things-to-do'
+      fullPath: '/things-to-do/'
+      preLoaderRoute: typeof ThingsToDoIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/things-to-do/$collection': {
+      id: '/things-to-do/$collection'
+      path: '/things-to-do/$collection'
+      fullPath: '/things-to-do/$collection'
+      preLoaderRoute: typeof ThingsToDoCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/top-picks/': {
       id: '/top-picks/'
       path: '/top-picks'
@@ -344,6 +398,13 @@ declare module '@tanstack/react-router' {
       path: '/top-picks/$id'
       fullPath: '/top-picks/$id'
       preLoaderRoute: typeof TopPicksIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/things-to-do/$collection_/$guide': {
+      id: '/things-to-do/$collection_/$guide'
+      path: '/things-to-do/$collection/$guide'
+      fullPath: '/things-to-do/$collection/$guide'
+      preLoaderRoute: typeof ThingsToDoCollectionGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/top-picks/area/$area': {
@@ -366,12 +427,15 @@ const rootRouteChildren: RootRouteChildren = {
   RegionsRegionRoute: RegionsRegionRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
   ThemesThemeRoute: ThemesThemeRoute,
+  ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   TopPicksIdRoute: TopPicksIdRoute,
   ClassificationIndexRoute: ClassificationIndexRoute,
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
   RegionsIndexRoute: RegionsIndexRoute,
   ThemesIndexRoute: ThemesIndexRoute,
+  ThingsToDoIndexRoute: ThingsToDoIndexRoute,
   TopPicksIndexRoute: TopPicksIndexRoute,
+  ThingsToDoCollectionGuideRoute: ThingsToDoCollectionGuideRoute,
   TopPicksAreaAreaRoute: TopPicksAreaAreaRoute,
 }
 export const routeTree = rootRouteImport

@@ -45,3 +45,5 @@ use the editor.
 - Regions (6) live in src/data/regions.json listing site keys in the user's region-guide order; River Gambia is nationwide, and guide IDs never override manuscript IDs. Why: the region guide numbers differ from permanent IDs.
 - Top Picks & Hotspots data lives in src/data/top-picks.json (listings, areas, partners) from the user's research file; partner photos are real files in public/partners, and listings without their own photo show a labelled "Area photo" of their town. Why: portability and honest photo use.
 - Tourism map pins live in src/data/map-points.json (keyed by permanent site key, from the user's map file) and render with Leaflet + OpenStreetMap tiles, imported client-side only. Why: keyless, portable, SSR-safe.
+- Things to Do (tab 03) data lives in src/data/things-to-do.json (26 collections, 2 sections) with photos as real files in public/things-to-do; guide pages derive from collection guide names. Why: portability; user's Tab 03 design file.
+- Tourism map theme filter uses the 27 themes (src/data/themes.json, by slug), not manuscript theme tags. Why: user correction.

@@ -690,3 +690,47 @@ body { font-family: var(--font-sans); }
   .tmap-card { left: 10px; right: 10px; width: auto; bottom: 10px; }
   .tmap-card figure { display: none; }
 }
+
+/* Things to Do & See (tab 03) */
+.ttd-section { margin-top: 36px; }
+.ttd-section > h2 { font-family: var(--font-display); font-size: 26px; color: var(--brand-navy); }
+.ttd-section > p { color: var(--muted-foreground); margin-bottom: 16px; }
+.ttd-thumbs { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 640px) { .ttd-thumbs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .ttd-thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1150px) { .ttd-thumbs { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.ttd-thumb { margin: 0; }
+.ttd-thumb a { position: relative; display: block; aspect-ratio: 1; border-radius: 16px; overflow: hidden; }
+.ttd-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 300ms; }
+.ttd-thumb a:hover img { transform: scale(1.05); }
+.ttd-thumb a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgb(0 0 0 / .75)); }
+.ttd-thumb strong { position: absolute; z-index: 1; left: 12px; right: 12px; bottom: 12px; color: #fff; font-size: 15px; line-height: 1.25; font-weight: 800; }
+.ttd-thumb figcaption, .ttd-hero-credit { font-size: 10px; color: var(--muted-foreground); margin-top: 4px; overflow-wrap: anywhere; }
+.ttd-hero { position: relative; min-height: 360px; display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: var(--brand-navy); }
+.ttd-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ttd-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(0 0 0 / .05), rgb(10 20 40 / .85)); }
+.ttd-hero-text { position: relative; z-index: 1; padding: 40px max(24px, calc((100% - 1180px) / 2)); max-width: 900px; }
+.ttd-hero-text p { font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--gold, #e8b84a); }
+.ttd-hero-text h1 { font-family: var(--font-display); font-size: clamp(32px, 6vw, 56px); line-height: 1.05; }
+.ttd-hero-text span { display: block; margin-top: 8px; font-size: 17px; }
+.ttd-hero-credit { padding: 0 max(24px, calc((100% - 1180px) / 2)); }
+.ttd-lead { margin: 20px 0; padding: 22px; border-radius: 14px; background: #fbf5ea; border-left: 5px solid #c8902a; }
+.ttd-lead h2 { font-family: var(--font-display); font-size: 24px; color: var(--brand-navy); }
+.ttd-lead p { margin-top: 6px; line-height: 1.6; }
+.ttd-h2 { font-family: var(--font-display); font-size: 22px; color: var(--brand-navy); margin: 28px 0 12px; }
+.ttd-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.ttd-filter { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); font-size: 14px; font-weight: 700; background: var(--card); }
+.ttd-filter.active { background: var(--brand-navy); color: #fff; border-color: var(--brand-navy); }
+.ttd-guides { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.ttd-guide { display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); background: var(--card); transition: transform 180ms; }
+.ttd-guide:hover { transform: translateY(-3px); }
+.ttd-guide img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.ttd-guide div { padding: 14px; }
+.ttd-guide strong { display: block; font-size: 17px; color: var(--brand-navy); }
+.ttd-guide span { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 13px; font-weight: 800; color: #b5762a; }
+.ttd-guide span svg { width: 14px; height: 14px; }
+.ttd-more { display: flex; flex-wrap: wrap; gap: 8px; }
+.ttd-more a { padding: 8px 14px; border-radius: 10px; background: #eef2f7; font-weight: 700; font-size: 14px; color: var(--brand-navy); }
+.ttd-info { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.ttd-info div { padding: 18px; border-radius: 12px; background: #1f3350; color: #f3ede2; }
+.ttd-info h3 { font-weight: 800; color: #e8b84a; margin-bottom: 6px; }
