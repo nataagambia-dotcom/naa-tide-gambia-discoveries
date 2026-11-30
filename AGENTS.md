@@ -43,3 +43,4 @@ use the editor.
 - Themes (27) live in src/data/themes.json linking sites by key; the Food & Gastronomy theme renders src/data/food-guide.json. Why: user's themes guide and separate food research belong together.
 - Classification pages (src/lib/classification.ts) order sites by the user's master list and show a tier-coloured ribbon across the top of each card. Why: user's classification guide rule.
 - Regions (6) live in src/data/regions.json listing site keys in the user's region-guide order; River Gambia is nationwide, and guide IDs never override manuscript IDs. Why: the region guide numbers differ from permanent IDs.
+- Top Picks & Hotspots data lives in src/data/top-picks.json (listings, areas, partners) from the user's research file; partner photos are real files in public/partners, and listings without their own photo show a labelled "Area photo" of their town. Why: portability and honest photo use.

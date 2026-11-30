@@ -43,7 +43,7 @@ export const leftTabs: NavTab[] = [
       { title: "NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
       { title: "Explore by Region", image: riverAerial, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
       { title: "Tourism Map", image: tourismMap, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
-      { title: "Top Picks & Hotspots", image: restaurantSunset, items: ["Restaurants & Cafés", "Leisure Venues", "Wellness", "Shopping"] },
+      { title: "Top Picks & Hotspots", image: restaurantSunset, items: ["Neighbourhoods & Towns", "Featured Places & Local Hotspots", "Newly Added Services", "Visitor Essentials", "NaTAA Tourism Partners"] },
     ],
   },
   {

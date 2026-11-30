@@ -21,6 +21,9 @@ import { Route as RegionsRegionRouteImport } from './routes/regions/$region'
 import { Route as SitesSiteIdRouteImport } from './routes/sites.$siteId'
 import { Route as ThemesIndexRouteImport } from './routes/themes/index'
 import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
+import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
+import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
+import { Route as TopPicksAreaAreaRouteImport } from './routes/top-picks/area/$area'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -83,6 +86,21 @@ const ThemesThemeRoute = ThemesThemeRouteImport.update({
   path: '/themes/$theme',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TopPicksIndexRoute = TopPicksIndexRouteImport.update({
+  id: '/top-picks/',
+  path: '/top-picks/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TopPicksIdRoute = TopPicksIdRouteImport.update({
+  id: '/top-picks/$id',
+  path: '/top-picks/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TopPicksAreaAreaRoute = TopPicksAreaAreaRouteImport.update({
+  id: '/top-picks/area/$area',
+  path: '/top-picks/area/$area',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -93,10 +111,13 @@ export interface FileRoutesByFullPath {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/top-picks/$id': typeof TopPicksIdRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/regions/': typeof RegionsIndexRoute
   '/themes/': typeof ThemesIndexRoute
+  '/top-picks/': typeof TopPicksIndexRoute
+  '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -107,10 +128,13 @@ export interface FileRoutesByTo {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/top-picks/$id': typeof TopPicksIdRoute
   '/classification': typeof ClassificationIndexRoute
   '/culture-heritage': typeof CultureHeritageIndexRoute
   '/regions': typeof RegionsIndexRoute
   '/themes': typeof ThemesIndexRoute
+  '/top-picks': typeof TopPicksIndexRoute
+  '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -122,10 +146,13 @@ export interface FileRoutesById {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/top-picks/$id': typeof TopPicksIdRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/regions/': typeof RegionsIndexRoute
   '/themes/': typeof ThemesIndexRoute
+  '/top-picks/': typeof TopPicksIndexRoute
+  '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -138,10 +165,13 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/top-picks/$id'
     | '/classification/'
     | '/culture-heritage/'
     | '/regions/'
     | '/themes/'
+    | '/top-picks/'
+    | '/top-picks/area/$area'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -152,10 +182,13 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/top-picks/$id'
     | '/classification'
     | '/culture-heritage'
     | '/regions'
     | '/themes'
+    | '/top-picks'
+    | '/top-picks/area/$area'
   id:
     | '__root__'
     | '/'
@@ -166,10 +199,13 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/top-picks/$id'
     | '/classification/'
     | '/culture-heritage/'
     | '/regions/'
     | '/themes/'
+    | '/top-picks/'
+    | '/top-picks/area/$area'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -181,10 +217,13 @@ export interface RootRouteChildren {
   RegionsRegionRoute: typeof RegionsRegionRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
   ThemesThemeRoute: typeof ThemesThemeRoute
+  TopPicksIdRoute: typeof TopPicksIdRoute
   ClassificationIndexRoute: typeof ClassificationIndexRoute
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
   RegionsIndexRoute: typeof RegionsIndexRoute
   ThemesIndexRoute: typeof ThemesIndexRoute
+  TopPicksIndexRoute: typeof TopPicksIndexRoute
+  TopPicksAreaAreaRoute: typeof TopPicksAreaAreaRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -273,6 +312,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThemesThemeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/top-picks/': {
+      id: '/top-picks/'
+      path: '/top-picks'
+      fullPath: '/top-picks/'
+      preLoaderRoute: typeof TopPicksIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/top-picks/$id': {
+      id: '/top-picks/$id'
+      path: '/top-picks/$id'
+      fullPath: '/top-picks/$id'
+      preLoaderRoute: typeof TopPicksIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/top-picks/area/$area': {
+      id: '/top-picks/area/$area'
+      path: '/top-picks/area/$area'
+      fullPath: '/top-picks/area/$area'
+      preLoaderRoute: typeof TopPicksAreaAreaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -285,10 +345,13 @@ const rootRouteChildren: RootRouteChildren = {
   RegionsRegionRoute: RegionsRegionRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
   ThemesThemeRoute: ThemesThemeRoute,
+  TopPicksIdRoute: TopPicksIdRoute,
   ClassificationIndexRoute: ClassificationIndexRoute,
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
   RegionsIndexRoute: RegionsIndexRoute,
   ThemesIndexRoute: ThemesIndexRoute,
+  TopPicksIndexRoute: TopPicksIndexRoute,
+  TopPicksAreaAreaRoute: TopPicksAreaAreaRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
