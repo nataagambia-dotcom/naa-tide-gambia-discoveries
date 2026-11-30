@@ -1,0 +1,685 @@
+{
+ "collections": [
+  {
+   "slug": "peoples",
+   "name": "Peoples & Languages",
+   "intro": "Meet the peoples, hear their languages and explore their living histories.",
+   "subtitle": "One nation, many identities",
+   "displayOrder": 1
+  },
+  {
+   "slug": "intangible",
+   "name": "Intangible Cultural Heritage",
+   "intro": "Discover traditions, knowledge and skills kept alive by communities.",
+   "subtitle": "Heritage carried by generations",
+   "displayOrder": 2
+  },
+  {
+   "slug": "practices",
+   "name": "Cultural Practices & Ways of Life",
+   "intro": "Understand the customs and celebrations that bring people together.",
+   "subtitle": "Discover what brings communities together",
+   "displayOrder": 3
+  },
+  {
+   "slug": "music",
+   "name": "Music, Dance & Oral Traditions",
+   "intro": "Hear the rhythms and stories carried through generations.",
+   "subtitle": "Hear the stories behind the rhythm",
+   "displayOrder": 4
+  },
+  {
+   "slug": "craft",
+   "name": "Traditional Arts & Handicrafts",
+   "intro": "Meet the makers and discover the skill behind everyday masterpieces.",
+   "subtitle": "Where skilled hands keep tradition alive",
+   "displayOrder": 5
+  },
+  {
+   "slug": "food",
+   "name": "Culinary Heritage",
+   "intro": "Taste the stories behind Gambian food and drink.",
+   "subtitle": "A taste of The Gambia, served with history",
+   "displayOrder": 6
+  },
+  {
+   "slug": "monuments",
+   "name": "National Monuments & Historic Sites",
+   "intro": "Visit the places where Gambian history unfolded.",
+   "subtitle": "The places where history stands",
+   "displayOrder": 7
+  },
+  {
+   "slug": "unesco",
+   "name": "UNESCO World Heritage Sites",
+   "intro": "Discover internationally recognised heritage landscapes.",
+   "subtitle": "The Gambia’s heritage on the world stage",
+   "displayOrder": 8
+  },
+  {
+   "slug": "sacred",
+   "name": "Sacred Sites & Spiritual Heritage",
+   "intro": "Encounter sacred places with respect for their custodians.",
+   "subtitle": "Places where faith, history and tradition meet",
+   "displayOrder": 9
+  },
+  {
+   "slug": "roots",
+   "name": "Roots, Genealogy & Ancestral Connections",
+   "intro": "Explore family memory, diaspora connections and historical journeys.",
+   "subtitle": "Trace your roots. Discover your connection.",
+   "displayOrder": 10
+  },
+  {
+   "slug": "symbols",
+   "name": "National Identity & Symbols",
+   "intro": "Discover the flag, anthem, coat of arms and national story.",
+   "subtitle": "The emblems of a nation",
+   "displayOrder": 11
+  }
+ ],
+ "topics": [
+  {
+   "category_slug": "peoples",
+   "topic_slug": "ethnic-groups-communities",
+   "title": "Ethnic Groups & Communities",
+   "sort_order": 1,
+   "filter_group": "community"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "languages-local-expressions",
+   "title": "Languages & Local Expressions",
+   "sort_order": 2,
+   "filter_group": "language"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "origins-history-migration",
+   "title": "Origins, History & Migration",
+   "sort_order": 3,
+   "filter_group": "history"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "traditional-dress-adornment",
+   "title": "Traditional Dress & Adornment",
+   "sort_order": 4,
+   "filter_group": "community"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "food-music-instruments",
+   "title": "Food, Music & Instruments",
+   "sort_order": 5,
+   "filter_group": "community"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "marriage-customs-rites-of-passage",
+   "title": "Marriage, Customs & Rites of Passage",
+   "sort_order": 6,
+   "filter_group": "community"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "masquerades-festivals-ceremonies",
+   "title": "Masquerades, Festivals & Ceremonies",
+   "sort_order": 7,
+   "filter_group": "community"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "cultural-festivals",
+   "title": "Cultural Festivals",
+   "sort_order": 8,
+   "filter_group": "community"
+  },
+  {
+   "category_slug": "peoples",
+   "topic_slug": "community-histories",
+   "title": "Community Histories",
+   "sort_order": 9,
+   "filter_group": "community"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "national-ich-register-30-elements",
+   "title": "National ICH Register — 30 Elements",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "oral-traditions-expressions",
+   "title": "Oral Traditions & Expressions",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "rituals-ceremonies-rites-of-passage",
+   "title": "Rituals, Ceremonies & Rites of Passage",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "traditional-music-dance-performance",
+   "title": "Traditional Music, Dance & Performance",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "traditional-craftsmanship-skills",
+   "title": "Traditional Craftsmanship & Skills",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "traditional-knowledge-concerning-nature",
+   "title": "Traditional Knowledge Concerning Nature",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "indigenous-food-knowledge-foodways",
+   "title": "Indigenous Food Knowledge & Foodways",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "community-heritage-custodians",
+   "title": "Community Heritage Custodians",
+   "sort_order": 8,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "safeguarding-documentation",
+   "title": "Safeguarding & Documentation",
+   "sort_order": 9,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "national-heritage-inventory",
+   "title": "National Heritage Inventory",
+   "sort_order": 10,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "intangible",
+   "topic_slug": "unesco-recognised-elements",
+   "title": "UNESCO-Recognised Elements",
+   "sort_order": 11,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "greetings-hospitality",
+   "title": "Greetings & Hospitality",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "marriage-family-life",
+   "title": "Marriage & Family Life",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "naming-ceremonies",
+   "title": "Naming Ceremonies",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "rites-of-passage",
+   "title": "Rites of Passage",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "festivals-celebrations",
+   "title": "Festivals & Celebrations",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "everyday-customs",
+   "title": "Everyday Customs",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "community-solidarity",
+   "title": "Community Solidarity",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "practices",
+   "topic_slug": "traditional-dress-etiquette",
+   "title": "Traditional Dress & Etiquette",
+   "sort_order": 8,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "traditional-instruments",
+   "title": "Traditional Instruments",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "jali-griot-traditions",
+   "title": "Jali & Griot Traditions",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "oral-history-folktales",
+   "title": "Oral History & Folktales",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "traditional-dance",
+   "title": "Traditional Dance",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "modern-gambian-music",
+   "title": "Modern Gambian Music",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "musicians-cultural-legends",
+   "title": "Musicians & Cultural Legends",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "historian-s-chair",
+   "title": "Historian’s Chair",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "music",
+   "topic_slug": "proverbs-storytelling",
+   "title": "Proverbs & Storytelling",
+   "sort_order": 8,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "textiles-batik-tie-dye",
+   "title": "Textiles, Batik & Tie-Dye",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "pottery-clay",
+   "title": "Pottery & Clay",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "basketry-weaving",
+   "title": "Basketry & Weaving",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "woodcarving-furniture",
+   "title": "Woodcarving & Furniture",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "leatherwork-jewellery",
+   "title": "Leatherwork & Jewellery",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "metalwork-silversmithing",
+   "title": "Metalwork & Silversmithing",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "artisan-workshops",
+   "title": "Artisan Workshops",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "craft",
+   "topic_slug": "craft-markets",
+   "title": "Craft Markets",
+   "sort_order": 8,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "traditional-main-dishes",
+   "title": "Traditional Main Dishes",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "rice-grain-heritage",
+   "title": "Rice & Grain Heritage",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "breakfast-street-food",
+   "title": "Breakfast & Street Food",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "traditional-drinks",
+   "title": "Traditional Drinks",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "cooking-methods-ingredients",
+   "title": "Cooking Methods & Ingredients",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "food-markets",
+   "title": "Food Markets",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "festive-ceremonial-food",
+   "title": "Festive & Ceremonial Food",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "community-dining",
+   "title": "Community Dining",
+   "sort_order": 8,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "food",
+   "topic_slug": "regional-foodways",
+   "title": "Regional Foodways",
+   "sort_order": 9,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "national-monuments",
+   "title": "National Monuments",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "museums-cultural-centres",
+   "title": "Museums & Cultural Centres",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "historic-forts-batteries",
+   "title": "Historic Forts & Batteries",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "colonial-era-buildings",
+   "title": "Colonial-Era Buildings",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "historic-towns-settlements",
+   "title": "Historic Towns & Settlements",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "archaeological-sites",
+   "title": "Archaeological Sites",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "riverfront-heritage",
+   "title": "Riverfront Heritage",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "monuments",
+   "topic_slug": "conservation-restoration",
+   "title": "Conservation & Restoration",
+   "sort_order": 8,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "unesco",
+   "topic_slug": "inscribed-world-heritage-sites",
+   "title": "Inscribed World Heritage Sites",
+   "sort_order": 1,
+   "filter_group": "inscribed"
+  },
+  {
+   "category_slug": "unesco",
+   "topic_slug": "unesco-tentative-list",
+   "title": "UNESCO Tentative List",
+   "sort_order": 2,
+   "filter_group": "tentative"
+  },
+  {
+   "category_slug": "unesco",
+   "topic_slug": "nomination-assessment-updates",
+   "title": "Nomination & Assessment Updates",
+   "sort_order": 3,
+   "filter_group": "assessment"
+  },
+  {
+   "category_slug": "unesco",
+   "topic_slug": "conservation-management",
+   "title": "Conservation & Management",
+   "sort_order": 4,
+   "filter_group": "conservation"
+  },
+  {
+   "category_slug": "sacred",
+   "topic_slug": "historic-mosques",
+   "title": "Historic Mosques",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "sacred",
+   "topic_slug": "churches-christian-heritage",
+   "title": "Churches & Christian Heritage",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "sacred",
+   "topic_slug": "sacred-groves-forests",
+   "title": "Sacred Groves & Forests",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "sacred",
+   "topic_slug": "shrines-pilgrimage",
+   "title": "Shrines & Pilgrimage",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "sacred",
+   "topic_slug": "spiritual-practices",
+   "title": "Spiritual Practices",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "sacred",
+   "topic_slug": "religious-festivals",
+   "title": "Religious Festivals",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "sacred",
+   "topic_slug": "sacred-site-etiquette",
+   "title": "Sacred Site Etiquette",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "roots",
+   "topic_slug": "kunta-kinteh-historical-memory",
+   "title": "Kunta Kinteh & Historical Memory",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "roots",
+   "topic_slug": "juffureh-albreda",
+   "title": "Juffureh & Albreda",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "roots",
+   "topic_slug": "transatlantic-slave-trade",
+   "title": "Transatlantic Slave Trade",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "roots",
+   "topic_slug": "diaspora-homecoming",
+   "title": "Diaspora & Homecoming",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "roots",
+   "topic_slug": "genealogy-family-history",
+   "title": "Genealogy & Family History",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "roots",
+   "topic_slug": "archives-oral-histories",
+   "title": "Archives & Oral Histories",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "roots",
+   "topic_slug": "ethical-heritage-visits",
+   "title": "Ethical Heritage Visits",
+   "sort_order": 7,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "symbols",
+   "topic_slug": "national-flag",
+   "title": "National Flag",
+   "sort_order": 1,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "symbols",
+   "topic_slug": "national-anthem",
+   "title": "National Anthem",
+   "sort_order": 2,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "symbols",
+   "topic_slug": "national-coat-of-arms",
+   "title": "National Coat of Arms",
+   "sort_order": 3,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "symbols",
+   "topic_slug": "national-motto-pledge",
+   "title": "National Motto & Pledge",
+   "sort_order": 4,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "symbols",
+   "topic_slug": "independence-nationhood",
+   "title": "Independence & Nationhood",
+   "sort_order": 5,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "symbols",
+   "topic_slug": "national-days-commemorations",
+   "title": "National Days & Commemorations",
+   "sort_order": 6,
+   "filter_group": "all"
+  },
+  {
+   "category_slug": "symbols",
+   "topic_slug": "civic-traditions-national-identity",
+   "title": "Civic Traditions & National Identity",
+   "sort_order": 7,
+   "filter_group": "all"
+  }
+ ]
+}

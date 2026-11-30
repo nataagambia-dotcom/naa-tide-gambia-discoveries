@@ -3,6 +3,7 @@ import { ArrowUpRight, Check, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "@tanstack/react-router";
 import type { NavTab } from "@/lib/navigation";
+import { collectionByName, heritageCount } from "@/lib/culture";
 
 export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -19,7 +20,7 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
       <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
-            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}</h3></div>
+            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
               <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>
                 <img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" />
@@ -28,12 +29,17 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
               <figcaption>Photo: AI-generated placeholder</figcaption>
             </figure>
             {tab.slug === "explore" && index === 0 && <Button asChild variant="outline" className="mb-3 w-full whitespace-normal text-xs"><Link to="/tourism-sites" onClick={onClose}>Discover all 198 places<ArrowUpRight /></Link></Button>}
+            {tab.slug === "culture-heritage" && index === 0 && <Button asChild variant="outline" className="mb-3 w-full whitespace-normal text-xs"><Link to="/culture-heritage" onClick={onClose}>Discover all {heritageCount} heritage records<ArrowUpRight /></Link></Button>}
             <ul className="menu-category-list">
-              {group.items.map(item => (
-                <li key={item}><Button variant="category" aria-pressed={selected === item} onClick={() => setSelected(item)}>
+              {group.items.map(item => {
+                const collection = tab.slug === "culture-heritage" ? collectionByName(item) : undefined;
+                if (collection) {
+                  return <li key={item}><Button asChild variant="category"><Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                }
+                return <li key={item}><Button variant="category" aria-pressed={selected === item} onClick={() => setSelected(item)}>
                   <span>{item}</span>{selected === item ? <Check /> : <ArrowUpRight />}
-                </Button></li>
-              ))}
+                </Button></li>;
+              })}
             </ul>
           </article>
         ))}

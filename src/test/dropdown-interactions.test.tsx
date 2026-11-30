@@ -3,12 +3,12 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { SiteHeader } from "@/components/SiteHeader";
 import { allTabs } from "@/lib/navigation";
 
-vi.mock("@tanstack/react-router", () => ({ Link: ({ children }: { children: React.ReactNode }) => <a href="/">{children}</a> }));
+vi.mock("@tanstack/react-router", () => ({ Link: ({ children, to }: { children: React.ReactNode; to?: string }) => <a href={to ?? "/"}>{children}</a> }));
 afterEach(cleanup);
 
 describe("Photo dropdown interactions", () => {
   for (const tab of allTabs) {
-    it(`opens, selects a placeholder and closes ${tab.label}`, () => {
+    it(`opens, selects or links the first category and closes ${tab.label}`, () => {
       render(<SiteHeader />);
       const trigger = screen.getAllByRole("button", { name: tab.label })[0];
       if (!trigger) throw new Error("Missing dropdown trigger");
@@ -18,9 +18,13 @@ describe("Photo dropdown interactions", () => {
       const firstGroup = tab.groups[0];
       const item = firstGroup?.items[0];
       if (!panel || !item) throw new Error("Missing dropdown categories");
-      const category = within(panel).getByRole("button", { name: item });
-      fireEvent.click(category);
-      expect(category.getAttribute("aria-pressed")).toBe("true");
+      const category = within(panel).queryByRole("button", { name: item }) ?? within(panel).getByRole("link", { name: item });
+      if (category.tagName === "A") {
+        expect(category.getAttribute("href")).toBe("/culture-heritage/$collection");
+      } else {
+        fireEvent.click(category);
+        expect(category.getAttribute("aria-pressed")).toBe("true");
+      }
       fireEvent.click(within(panel).getByRole("button", { name: "Close dropdown" }));
       expect(trigger.getAttribute("aria-expanded")).toBe("false");
     });

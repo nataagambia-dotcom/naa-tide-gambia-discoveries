@@ -9,3 +9,11 @@
 - [ ] Per-site hours, fees, distances, contacts, tips (user supplies; only Kunta Kinteh Island has them).
 - [x] All places marked part of the Discovery Visitor Pass (user request).
 - [ ] Trip Planner section (later, user will specify).
+
+# Culture & Heritage — section 02
+- [x] Import all 134 records (CH-0001–CH-0134) into eleven collections with supplied text.
+- [x] Landing "Eleven ways into Gambian heritage", collection pages with topic pathways and search.
+- [x] Dedicated record pages at /heritage/CH-#### with permanent NaTAA ID.
+- [x] Culture dropdown items link to their real collection.
+- [ ] Subject photographs for the 94 records the archive has none for (user archive or permissioned shoots).
+- [ ] Topic pathway review per record and per-record visitor details (user supplies).

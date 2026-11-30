@@ -20,6 +20,7 @@ const buttonVariants = cva(
         visit: "visit-cta text-primary-foreground font-extrabold",
         category: "menu-category-control",
         photo: "menu-photo-control",
+        topic: "culture-pill",
       },
       size: {
         default: "h-9 px-4 py-2",

@@ -11,6 +11,9 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
+import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
+import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
+import { Route as HeritageEntryIdRouteImport } from './routes/heritage.$entryId'
 import { Route as SitesSiteIdRouteImport } from './routes/sites.$siteId'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +26,22 @@ const TourismSitesRoute = TourismSitesRouteImport.update({
   path: '/tourism-sites',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CultureHeritageIndexRoute = CultureHeritageIndexRouteImport.update({
+  id: '/culture-heritage/',
+  path: '/culture-heritage/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CultureHeritageCollectionRoute =
+  CultureHeritageCollectionRouteImport.update({
+    id: '/culture-heritage/$collection',
+    path: '/culture-heritage/$collection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const HeritageEntryIdRoute = HeritageEntryIdRouteImport.update({
+  id: '/heritage/$entryId',
+  path: '/heritage/$entryId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitesSiteIdRoute = SitesSiteIdRouteImport.update({
   id: '/sites/$siteId',
   path: '/sites/$siteId',
@@ -32,31 +51,62 @@ const SitesSiteIdRoute = SitesSiteIdRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/culture-heritage/': typeof CultureHeritageIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/culture-heritage': typeof CultureHeritageIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/culture-heritage/': typeof CultureHeritageIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/tourism-sites' | '/sites/$siteId'
+  fullPaths:
+    | '/'
+    | '/tourism-sites'
+    | '/culture-heritage/$collection'
+    | '/heritage/$entryId'
+    | '/sites/$siteId'
+    | '/culture-heritage/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/tourism-sites' | '/sites/$siteId'
-  id: '__root__' | '/' | '/tourism-sites' | '/sites/$siteId'
+  to:
+    | '/'
+    | '/tourism-sites'
+    | '/culture-heritage/$collection'
+    | '/heritage/$entryId'
+    | '/sites/$siteId'
+    | '/culture-heritage'
+  id:
+    | '__root__'
+    | '/'
+    | '/tourism-sites'
+    | '/culture-heritage/$collection'
+    | '/heritage/$entryId'
+    | '/sites/$siteId'
+    | '/culture-heritage/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   TourismSitesRoute: typeof TourismSitesRoute
+  CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
+  HeritageEntryIdRoute: typeof HeritageEntryIdRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
+  CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -75,6 +125,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TourismSitesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/culture-heritage/': {
+      id: '/culture-heritage/'
+      path: '/culture-heritage'
+      fullPath: '/culture-heritage/'
+      preLoaderRoute: typeof CultureHeritageIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/culture-heritage/$collection': {
+      id: '/culture-heritage/$collection'
+      path: '/culture-heritage/$collection'
+      fullPath: '/culture-heritage/$collection'
+      preLoaderRoute: typeof CultureHeritageCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/heritage/$entryId': {
+      id: '/heritage/$entryId'
+      path: '/heritage/$entryId'
+      fullPath: '/heritage/$entryId'
+      preLoaderRoute: typeof HeritageEntryIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sites/$siteId': {
       id: '/sites/$siteId'
       path: '/sites/$siteId'
@@ -88,7 +159,10 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   TourismSitesRoute: TourismSitesRoute,
+  CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
+  HeritageEntryIdRoute: HeritageEntryIdRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
+  CultureHeritageIndexRoute: CultureHeritageIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
