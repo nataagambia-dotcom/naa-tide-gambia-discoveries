@@ -9,6 +9,7 @@ export const Route = createFileRoute("/classification/")({
     { name: "description", content: "Three ways to discover The Gambia: Diamond, Platinum and Gold NaTAA classifications." },
     { property: "og:title", content: "Explore by Classification — NaTAA Gambia" },
     { property: "og:description", content: "Three ways to discover The Gambia." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: ClassificationLanding,
 });

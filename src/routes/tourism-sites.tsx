@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Compass, MapPin, Search, X } from "lucide-react"
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { SeeMore } from "@/components/SeeMore";
 import { ClassificationBadge } from "@/components/tourism/ClassificationBadge";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
 import { TripPlannerButton } from "@/components/tourism/TripPlannerButton";
@@ -58,7 +59,7 @@ function Directory() {
       <div className="site-card-content"><p className="site-category">{site.themes[0]}</p><h2><Link to="/sites/$siteId" params={{ siteId: site.key }}>{site.title}</Link></h2><p className="site-card-description">{site.description}</p><p className="site-card-location"><MapPin />{site.locality ?? site.region}</p><div className="site-card-bottom"><span>{site.registryId ?? site.manuscriptId}</span><TripPlannerButton siteKey={site.key} compact /><Link to="/sites/$siteId" params={{ siteId: site.key }} aria-label={`Read about ${site.title}`}><ArrowRight /></Link></div></div>
     </article>)}</div>
     {results.length === 0 && <div className="empty-collection"><Compass /><h2>No places found</h2><p>Try another name or widen your filters.</p><Button variant="outline" onClick={() => void navigate({ search: {} })}>Show all {tourismSites.length} places</Button></div>}
-    {page < pages && <div className="load-more"><span>Showing {visible.length} of {results.length}</span><Button variant="outline" onClick={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })}>Show 24 more<ArrowRight /></Button><Button onClick={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })}>Show all {results.length}</Button></div>}
+    {page < pages && <SeeMore shown={visible.length} total={results.length} onMore={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })} onAll={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })} />}
     <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;
 }

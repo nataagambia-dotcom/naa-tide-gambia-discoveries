@@ -1,6 +1,6 @@
 import data from "@/data/beyond.json";
 
-export type BeyondPhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
+export type BeyondPhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string; context?: string; originalUrl?: string };
 export type BeyondItem = {
   id: string; label: string; title: string; meta?: string; hook?: string; paras: string[]; bullets?: string[];
   coords?: number[]; time?: string; howTo?: string; directions?: string; siteKey?: string; photos: BeyondPhoto[];

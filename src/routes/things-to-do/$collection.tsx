@@ -8,7 +8,7 @@ export const Route = createFileRoute("/things-to-do/$collection")({
   validateSearch: (s: Record<string, unknown>): { topic?: string | undefined } => ({ topic: typeof s["topic"] === "string" && s["topic"] ? s["topic"] : undefined }),
   loader: ({ params }) => { const c = findTtd(params.collection); if (!c) throw notFound(); return c; },
   head: ({ loaderData }) => ({ meta: loaderData
-    ? [{ title: `${loaderData.title} — Things to Do | NaTAA Gambia` }, { name: "description", content: loaderData.intro }, { property: "og:title", content: `${loaderData.title} — NaTAA Gambia` }, { property: "og:description", content: loaderData.intro }]
+    ? [{ title: `${loaderData.title} — Things to Do | NaTAA Gambia` }, { name: "description", content: loaderData.intro }, { property: "og:title", content: `${loaderData.title} — NaTAA Gambia` }, { property: "og:description", content: loaderData.intro }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }]
     : [{ title: "Things to Do | NaTAA Gambia" }, { name: "robots", content: "noindex" }] }),
   notFoundComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Collection not found</h1><Link to="/things-to-do">All Things to Do & See</Link></main></div>,
   errorComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Something went wrong</h1><Link to="/things-to-do">All Things to Do & See</Link></main></div>,

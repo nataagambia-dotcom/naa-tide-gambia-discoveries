@@ -15,6 +15,8 @@ export const Route = createFileRoute("/map")({
     { title: "Interactive Tourism Map of The Gambia | NaTAA Gambia" },
     { name: "description", content: "Find every NaTAA tourism site on one map. Filter by classification, region, theme and place type, or find places near you." },
     { property: "og:title", content: "Interactive Tourism Map — NaTAA Gambia" },
+    { property: "og:description", content: "Find every NaTAA tourism site on one map with classification, region and theme filters." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: MapPage,
 });

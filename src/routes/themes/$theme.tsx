@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, ChevronDown } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
-import { Button } from "@/components/ui/button";
+import { SeeMore } from "@/components/SeeMore";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
 import { ClassificationBadge } from "@/components/tourism/ClassificationBadge";
 import { allThemes, categorySites, findTheme, foodGuide, themeLook, type ThemeCategory, type ThemePhoto } from "@/lib/themes";
@@ -13,7 +13,8 @@ export const Route = createFileRoute("/themes/$theme")({
     const title = theme ? `${theme.name} | NaTAA Gambia` : "Theme | NaTAA Gambia";
     const img = theme?.photo?.url;
     return { meta: [{ title }, { name: "description", content: theme?.description ?? "" }, { property: "og:title", content: title }, { property: "og:description", content: theme?.intro ?? "" },
-      ...(img ? [{ property: "og:image", content: img }, { name: "twitter:image", content: img }] : [])] };
+      { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
+      ...(img?.startsWith("https://") ? [{ property: "og:image", content: img }, { name: "twitter:image", content: img }] : [])] };
   },
   component: ThemePage,
 });
@@ -32,7 +33,7 @@ function CategoryBlock({ category, id }: { category: ThemeCategory; id: string }
       <div className="theme-site-media"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><ClassificationBadge classification={site.classification} /></div>
       <strong>{site.title}</strong><small>{site.locality ?? site.region}</small>
     </Link>)}</div>
-    {sites.length > 8 && <Button variant="outline" className="mt-4" onClick={() => setAll(!all)}><ChevronDown className={all ? "rotate-180" : ""} />{all ? "Show fewer" : `Show all ${sites.length} places`}</Button>}
+    {sites.length > 8 && !all && <SeeMore shown={shown.length} total={sites.length} onMore={() => setAll(true)} />}
   </section>;
 }
 

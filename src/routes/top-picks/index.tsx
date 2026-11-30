@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, BadgeCheck, Building2, Compass, Flame, MapPin, S
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { SeeMore } from "@/components/SeeMore";
 import { TpGallery } from "@/components/top-picks/TpGallery";
 import { areas, categories, matches, partners, sectionListings, sections, topPicksNote, type SectionSlug } from "@/lib/top-picks";
 
@@ -22,6 +23,7 @@ export const Route = createFileRoute("/top-picks/")({
     { name: "description", content: "Find places, neighbourhoods and trusted visitor services across The Gambia." },
     { property: "og:title", content: "Top Picks & Hotspots — NaTAA Gambia" },
     { property: "og:description", content: "Eat. Stay. Shop. Relax. Discover." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: TopPicks,
 });
@@ -76,7 +78,7 @@ function TopPicks() {
     </Link>)}</div>}
 
     {total === 0 && <div className="empty-collection"><h2>Nothing found</h2><p>Try another name or town.</p></div>}
-    {page < pages && <div className="load-more"><span>Showing {shown} of {total}</span><Button variant="outline" onClick={() => set({ ...s, page: page + 1 })}>Show {BATCH} more<ArrowRight /></Button><Button onClick={() => set({ ...s, page: pages })}>Show all {total}</Button></div>}
+    {page < pages && <SeeMore shown={Math.min(shown, total)} total={total} onMore={() => set({ ...s, page: page + 1 })} onAll={() => set({ ...s, page: pages })} />}
     <p className="tp-note">{topPicksNote}</p>
     <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;

@@ -13,6 +13,7 @@ export const Route = createFileRoute("/trip-planner")({
     { name: "description", content: "Mark the sites and experiences you want to explore on the Smiling Coast, travel with a verified guide and follow your route on the map." },
     { property: "og:title", content: "My Trip Planner — NaTAA Gambia" },
     { property: "og:description", content: "Choose your places. Travel with a verified guide. Follow your route with GPS." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: TripPlannerPage,
 });

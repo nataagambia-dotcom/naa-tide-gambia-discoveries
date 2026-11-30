@@ -7,7 +7,7 @@ import { expSlug, findCollection, findExp, photoCredit, traditional } from "@/li
 export const Route = createFileRoute("/experience/$id")({
   loader: ({ params }) => { const e = findExp(params.id); if (!e) throw notFound(); return e; },
   head: ({ loaderData }) => ({ meta: loaderData
-    ? [{ title: `${loaderData.title} — Experience The Gambia | NaTAA Gambia` }, { name: "description", content: loaderData.intro }, { property: "og:title", content: loaderData.title }, { property: "og:description", content: loaderData.intro }, ...(loaderData.photo ? [{ property: "og:image", content: loaderData.photo.url }, { name: "twitter:image", content: loaderData.photo.url }] : [])]
+    ? [{ title: `${loaderData.title} — Experience The Gambia | NaTAA Gambia` }, { name: "description", content: loaderData.intro }, { property: "og:title", content: loaderData.title }, { property: "og:description", content: loaderData.intro }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }, ...(loaderData.photo?.url.startsWith("https://") ? [{ property: "og:image", content: loaderData.photo.url }, { name: "twitter:image", content: loaderData.photo.url }] : [])]
     : [{ title: "Experience The Gambia | NaTAA Gambia" }, { name: "robots", content: "noindex" }] }),
   notFoundComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Experience not found</h1><Link to="/experience">Experience The Gambia</Link></main></div>,
   errorComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Something went wrong</h1><Link to="/experience">Experience The Gambia</Link></main></div>,

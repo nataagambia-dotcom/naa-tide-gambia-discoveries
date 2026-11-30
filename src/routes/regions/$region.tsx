@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, MapPin, Search, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { SeeMore } from "@/components/SeeMore";
 import { RibbonCard } from "@/components/tourism/RibbonCard";
 import { siteType } from "@/lib/classification";
 import { filterRegion, findRegion, regions, regionSites, type RegionFilters } from "@/lib/regions";
@@ -18,7 +19,7 @@ export const Route = createFileRoute("/regions/$region")({
   head: ({ params }) => {
     const r = findRegion(params.region);
     const title = r ? `${r.name} — ${r.tagline} | NaTAA Gambia` : "Explore by Region | NaTAA Gambia";
-    return { meta: [{ title }, { name: "description", content: r?.intro ?? "" }, { property: "og:title", content: title }] };
+    return { meta: [{ title }, { name: "description", content: r?.intro ?? "Explore the regions of The Gambia." }, { property: "og:title", content: title }, { property: "og:description", content: r?.intro ?? "Explore the regions of The Gambia." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
   },
   component: RegionPage,
 });
@@ -54,13 +55,13 @@ function RegionPage() {
         <label className="search-field"><Search aria-hidden="true" /><Input aria-label={`Search places in ${region.name}`} placeholder="Search a place, town or NaTAA ID" value={filters.q ?? ""} onChange={e => set("q", e.target.value)} /></label>
         <div className="tier-type-pills" role="group" aria-label="Filter by classification">
           <Button variant="topic" data-active={!filters.tier} onClick={() => set("tier", "")}>All ({all.length})</Button>
-          {TIERS.filter(t => count(t) > 0).map(t => <Button key={t} variant="topic" data-active={filters.tier === t} onClick={() => set("tier", t)}>{t[0]!.toUpperCase() + t.slice(1)} ({count(t)})</Button>)}
+          {TIERS.filter(t => count(t) > 0).map(t => <Button key={t} variant="topic" data-active={filters.tier === t} onClick={() => set("tier", t)}>{t.charAt(0).toUpperCase() + t.slice(1)} ({count(t)})</Button>)}
         </div>
       </div>
       <div className="results-heading"><p role="status"><strong>{results.length}</strong> {results.length === 1 ? "place" : "places"}</p>{(filters.q || filters.tier) && <Button variant="ghost" onClick={() => void navigate({ search: {} })}><X />Clear filters</Button>}</div>
       <div className="ribbon-grid">{visible.map(site => <RibbonCard key={site.key} site={site} type={siteType(site)} />)}</div>
       {results.length === 0 && <div className="empty-collection"><h2>No places found</h2><p>Try another name or classification.</p></div>}
-      {page < pages && <div className="load-more"><span>Showing {visible.length} of {results.length}</span><Button variant="outline" onClick={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })}>Show {BATCH} more<ArrowRight /></Button><Button onClick={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })}>Show all {results.length}</Button></div>}
+      {page < pages && <SeeMore shown={visible.length} total={results.length} onMore={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })} onAll={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })} />}
       <nav className="region-switch" aria-label="Other regions">{regions.filter(r => r !== region).map(r => <Link key={r.slug} to="/regions/$region" params={{ region: r.slug }} data-region={r.slug}><MapPin aria-hidden="true" />{r.name}<ArrowRight /></Link>)}</nav>
       {idx >= 0 && <p className="collection-signoff">Come. Experience. Belong.</p>}
     </main></div>;

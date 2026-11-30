@@ -86,7 +86,7 @@ export const rightTabs: NavTab[] = [
       { title: "Gambia Uncharted", image: unchartedVillage, items: ["Traditional Riverside Communities", "Border Tourism: Frontier Villages"] },
       { title: "Dark Tourism", image: darkHistory, items: ["Journey I — Colonial Shadows", "Journey II — Twenty-Two Years of Fear", "Journey III — Forty Days of Terror"] },
       { title: "Green Season", image: riverAerial, items: ["Green Landscapes & Countryside", "Seasonal Waterways & Floodplains", "Rice Fields & Agricultural Life", "Wetlands & Nature", "Green Season Birdwatching", "Rural Villages", "Green Season Photography", "Rainy-Season Nature", "Fruit Season & Harvests"] },
-      { title: "Nearby Escapes", image: boatTour, items: ["Cross-Border Escapes", "Casamance Escapes", "Extended Senegal Adventures"] },
+      { title: "Nearby Escapes", image: boatTour, items: ["Little Ghana in Gambia", "Close Cross-Border Escapes", "Southern Senegal Coast & Culture", "Dakar & Surrounds", "Extended Senegal Adventures"] },
     ],
   },
   {

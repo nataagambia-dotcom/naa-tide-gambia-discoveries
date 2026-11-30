@@ -8,7 +8,7 @@ export const Route = createFileRoute("/top-picks/$id")({
   head: ({ params }) => {
     const x = findListing(params.id) ?? findPartner(params.id);
     const title = x ? `${x.name} — Top Picks & Hotspots | NaTAA Gambia` : "Top Picks & Hotspots | NaTAA Gambia";
-    return { meta: [{ title }, { name: "description", content: x?.description ?? "" }, { property: "og:title", content: title }] };
+    return { meta: [{ title }, { name: "description", content: x?.description ?? "Discover NaTAA Top Picks and Hotspots." }, { property: "og:title", content: title }, { property: "og:description", content: x?.description ?? "Discover NaTAA Top Picks and Hotspots." }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }] };
   },
   component: Detail,
 });

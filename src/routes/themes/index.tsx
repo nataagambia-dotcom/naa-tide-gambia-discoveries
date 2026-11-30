@@ -9,6 +9,7 @@ export const Route = createFileRoute("/themes/")({
     { name: "description", content: "27 travel themes across The Gambia: heritage, beaches, birding, rivers, food, crafts, adventure, wellness and more." },
     { property: "og:title", content: "Explore by Theme — NaTAA Gambia" },
     { property: "og:description", content: "27 ways to discover The Gambia. Come. Experience. Belong." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: ThemesLanding,
 });

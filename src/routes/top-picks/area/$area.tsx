@@ -10,7 +10,7 @@ export const Route = createFileRoute("/top-picks/area/$area")({
   head: ({ params }) => {
     const a = findArea(params.area);
     const title = a ? `${a.name} — ${a.tag} | NaTAA Gambia` : "Neighbourhoods & Towns | NaTAA Gambia";
-    return { meta: [{ title }, { name: "description", content: a?.description ?? "" }, { property: "og:title", content: title }] };
+    return { meta: [{ title }, { name: "description", content: a?.description ?? "Explore Gambian neighbourhoods and towns." }, { property: "og:title", content: title }, { property: "og:description", content: a?.description ?? "Explore Gambian neighbourhoods and towns." }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }] };
   },
   component: AreaPage,
 });

@@ -7,7 +7,7 @@ import { expCollections, expSlug, findCollection, subsections } from "@/lib/expe
 export const Route = createFileRoute("/experience/traditional/$collection")({
   loader: ({ params }) => { const c = findCollection(params.collection); if (!c) throw notFound(); return c; },
   head: ({ loaderData }) => ({ meta: loaderData
-    ? [{ title: `${loaderData.name} — Experience The Gambia | NaTAA Gambia` }, { name: "description", content: `${loaderData.count} traditional and cultural experiences in The Gambia.` }]
+    ? [{ title: `${loaderData.name} — Experience The Gambia | NaTAA Gambia` }, { name: "description", content: `${loaderData.count} traditional and cultural experiences in The Gambia.` }, { property: "og:title", content: `${loaderData.name} — NaTAA Gambia` }, { property: "og:description", content: `${loaderData.count} traditional and cultural experiences in The Gambia.` }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }]
     : [{ title: "Experience The Gambia | NaTAA Gambia" }, { name: "robots", content: "noindex" }] }),
   notFoundComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Collection not found</h1><Link to="/experience">Experience The Gambia</Link></main></div>,
   errorComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Something went wrong</h1><Link to="/experience">Experience The Gambia</Link></main></div>,

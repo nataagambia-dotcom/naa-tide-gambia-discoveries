@@ -11,6 +11,7 @@ export const Route = createFileRoute("/regions/")({
     { name: "description", content: regionsLede },
     { property: "og:title", content: "Explore by Region — NaTAA Gambia" },
     { property: "og:description", content: regionsHeadline },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: RegionsLanding,
 });

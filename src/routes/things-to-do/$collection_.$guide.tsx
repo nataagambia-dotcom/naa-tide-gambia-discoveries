@@ -10,7 +10,7 @@ export const Route = createFileRoute("/things-to-do/$collection_/$guide")({
     return { c, name };
   },
   head: ({ loaderData }) => ({ meta: loaderData
-    ? [{ title: `${loaderData.name} — ${loaderData.c.title} | NaTAA Gambia` }, { name: "description", content: `${loaderData.name}: part of the ${loaderData.c.title} collection.` }]
+    ? [{ title: `${loaderData.name} — ${loaderData.c.title} | NaTAA Gambia` }, { name: "description", content: `${loaderData.name}: part of the ${loaderData.c.title} collection.` }, { property: "og:title", content: `${loaderData.name} — NaTAA Gambia` }, { property: "og:description", content: `${loaderData.name}: part of the ${loaderData.c.title} collection.` }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }]
     : [{ title: "Things to Do | NaTAA Gambia" }, { name: "robots", content: "noindex" }] }),
   notFoundComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Guide not found</h1><Link to="/things-to-do">All Things to Do & See</Link></main></div>,
   errorComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Something went wrong</h1><Link to="/things-to-do">All Things to Do & See</Link></main></div>,

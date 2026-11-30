@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Gem, Search, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { SeeMore } from "@/components/SeeMore";
 import { RibbonCard } from "@/components/tourism/RibbonCard";
 import { filterTier, findTier, siteType, tiers, tierSites, tierTypes, type TierFilters } from "@/lib/classification";
 
@@ -16,7 +17,7 @@ export const Route = createFileRoute("/classification/$tier")({
   head: ({ params }) => {
     const tier = findTier(params.tier);
     const title = tier ? `${tier.name} — ${tier.title} | NaTAA Gambia` : "Classification | NaTAA Gambia";
-    return { meta: [{ title }, { name: "description", content: tier?.description ?? "" }, { property: "og:title", content: title }] };
+    return { meta: [{ title }, { name: "description", content: tier?.description ?? "Explore NaTAA classifications." }, { property: "og:title", content: title }, { property: "og:description", content: tier?.description ?? "Explore NaTAA classifications." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] };
   },
   component: TierPage,
 });
@@ -56,7 +57,7 @@ function TierPage() {
       <div className="results-heading"><p role="status"><strong>{results.length}</strong> {results.length === 1 ? "place" : "places"}</p>{(filters.q || filters.type) && <Button variant="ghost" onClick={() => void navigate({ search: {} })}><X />Clear filters</Button>}</div>
       <div className="ribbon-grid">{visible.map(site => <RibbonCard key={site.key} site={site} type={siteType(site)} />)}</div>
       {results.length === 0 && <div className="empty-collection"><h2>No places found</h2><p>Try another name or type.</p></div>}
-      {page < pages && <div className="load-more"><span>Showing {visible.length} of {results.length}</span><Button variant="outline" onClick={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })}>Show {BATCH} more<ArrowRight /></Button><Button onClick={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })}>Show all {results.length}</Button></div>}
+      {page < pages && <SeeMore shown={visible.length} total={results.length} onMore={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })} onAll={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })} />}
       <nav className="tier-switch" aria-label="Other classifications">{tiers.filter(t => t.slug !== tier.slug).map(t => <Link key={t.slug} to="/classification/$tier" params={{ tier: t.slug }} data-tier={t.slug}><Gem aria-hidden="true" />Explore {t.name}<ArrowRight /></Link>)}</nav>
       <p className="collection-signoff">Come. Experience. Belong.</p>
     </main></div>;

@@ -9,6 +9,7 @@ export const Route = createFileRoute("/things-to-do/")({
     { name: "description", content: "Find your next experience in The Gambia: beaches, birdwatching, boat trips, markets, food, music and more." },
     { property: "og:title", content: "Things to Do & See — NaTAA Gambia" },
     { property: "og:description", content: "From the Atlantic coast to the River Gambia and beyond. Come. Experience. Belong." },
+    { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: TtdLanding,
 });

@@ -1,4 +1,7 @@
 # Tourism Sites & Places — section 01
+- [x] Update Gambia Beyond from the latest PDF, expose full introductions and stories, correct Nearby Escapes groups and map, review photos, and modernize blue list expansion controls.
+- [x] Include Saint-Louis with the user's approved short description, “UNESCO colonial island city”.
+- [ ] Replace labelled Beyond context photos with exact-subject photographs (waiting for verified reusable photos of rare sites; all items currently have credited real photos).
 - [x] Separate Gambia Beyond menu destinations, organize all five journeys into chapters and readable place cards, and label 03 Smiling Coast Experience.
 - [x] Import all 198 entries (195 + 3 additions) without replacing manuscript descriptions.
 - [x] Searchable directory and dedicated full-page dossiers with classification badges.
