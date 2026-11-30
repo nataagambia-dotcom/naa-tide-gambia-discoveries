@@ -32,6 +32,9 @@ use the editor.
 ## NaTAA project rules
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
-- All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; category clicks select placeholders without navigating. Why: consistent accessible interactions while real pages are not yet supplied.
+- All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; only section 01 links to the real directory, while unsupplied categories stay placeholders. Why: content is supplied section by section.
 - Desktop header: logo centred on the viewport via symmetric grid; Visit button sits absolutely in the right gutter so it never shifts the logo. Why: user's alignment requirement.
 - Every photo gets a visible credit line beneath it. Why: compulsory per user.
+- Tourism records use source-controlled JSON with manuscript IDs preserved; duplicate identities remain unresolved and use entry-number URLs until clarified. Why: permanent identities must never be silently reassigned.
+- Directory filters live in validated URL search parameters and detail pages use shared dossier components. Why: searches and individual places stay shareable without duplicating 195 page implementations.
+- Publish only reviewed, licensed photographs and explicitly mark missing logistics, coordinates, contact details and account connections. Why: visitor safety and data integrity require evidence rather than invented values.

@@ -242,3 +242,104 @@ body { font-family: var(--font-sans); }
 @media (prefers-reduced-motion: reduce) {
   .photo-menu, .menu-trigger svg, .menu-photo-control img, .visit-cta { animation: none; transition: none; }
 }
+
+/* Tourism editorial pages: unframed reading bands and repeated place cards. */
+:root { --registry-surface: oklch(1 0 0); --registry-ink: oklch(0.24 0.035 164); --logistics-surface: oklch(0.96 0.025 166); --logistics-ink: oklch(0.35 0.065 165); --review-surface: oklch(0.97 0.035 85); --review-ink: oklch(0.39 0.07 75); }
+.dark { --logistics-surface: oklch(0.25 0.035 166); --logistics-ink: oklch(0.86 0.055 165); --review-surface: oklch(0.28 0.035 85); --review-ink: oklch(0.9 0.06 85); }
+.tourism-main { max-width: 1280px; margin: auto; padding: 32px 28px 48px; letter-spacing: 0; }
+.tourism-main h1, .tourism-main h2, .tourism-main h3 { overflow-wrap: anywhere; }
+.editorial-back { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--brand-green); font-weight: 600; }
+.editorial-back svg { width: 16px; }
+.section-number { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--brand-red); margin: 24px 0 12px; }
+.directory-title-row { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.tourism-main h1 { font-family: var(--font-display); font-size: 36px; line-height: 1.3; color: var(--foreground); }
+.directory-lede { font-family: Georgia, serif; font-size: 22px; margin-top: 14px; color: var(--brand-green); }
+.directory-copy { max-width: 720px; margin-top: 20px; line-height: 1.8; font-size: 15px; }
+.collection-count { border-left: 1px solid var(--gold); padding-left: 28px; flex-shrink: 0; display: flex; flex-direction: column; }
+.collection-count strong { font-family: Georgia, serif; font-size: 68px; line-height: 1; color: var(--brand-green); }
+.collection-count span { margin-top: 8px; font-size: 12px; }
+.editorial-note { color: var(--muted-foreground); font-size: 12px; line-height: 1.7; margin: 16px 0; }
+.directory-filters { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 16px; padding: 24px 0; margin-top: 24px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); align-items: end; }
+.directory-filters label { min-width: 0; }
+.directory-filters label > span { display: block; font-size: 11px; color: var(--muted-foreground); margin-bottom: 8px; }
+.directory-filters select { width: 100%; height: 42px; background: var(--card); border: 1px solid var(--border); color: var(--foreground); border-radius: 6px; font-size: 12px; padding: 0 10px; }
+.search-field { position: relative; }
+.search-field > svg { position: absolute; left: 12px; top: 13px; width: 17px; height: 17px; color: var(--brand-green); }
+.search-field input { height: 42px; padding-left: 38px; background: var(--card); font-size: 13px; }
+.results-heading { display: flex; justify-content: space-between; align-items: center; min-height: 76px; gap: 12px; font-size: 13px; }
+.site-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 28px; }
+.site-card { overflow: hidden; border: 1px solid var(--border); border-radius: 8px; background: var(--card); transition: box-shadow 180ms; }
+.site-card:hover { box-shadow: var(--shadow-elegant); }
+.site-card-media { display: block; position: relative; }
+.site-photo { min-width: 0; }
+.site-photo img, .site-photo-awaiting { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.site-photo-awaiting { background: var(--secondary); color: var(--muted-foreground); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px; padding: 45px 24px 20px; text-align: center; }
+.site-photo-awaiting > svg { width: 30px; height: 30px; opacity: .5; }
+.site-photo-awaiting > span { font-family: Georgia, serif; font-size: 18px; }
+.site-photo-awaiting small { font-size: 10px; }
+.site-photo figcaption { padding: 7px 12px; font-size: 9px; line-height: 1.6; color: var(--muted-foreground); overflow-wrap: anywhere; }
+.site-photo figcaption a:hover { text-decoration: underline; }
+.registry-badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; background: var(--registry-surface); color: var(--registry-ink); font-size: 11px; font-weight: 800; text-transform: uppercase; box-shadow: var(--shadow-elegant); }
+.registry-badge svg { width: 16px; height: 16px; }
+.site-card-media > .registry-badge { position: absolute; top: 12px; left: 12px; }
+.site-card-content { padding: 18px 20px; }
+.site-category { color: var(--brand-red); font-size: 10px; font-weight: 700; text-transform: uppercase; }
+.site-card h2 { font-family: Georgia, serif; font-size: 22px; line-height: 1.35; margin: 9px 0; }
+.site-card h2 a:hover { color: var(--brand-green); }
+.site-card-description { font-size: 13px; color: var(--muted-foreground); line-height: 1.7; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 66px; }
+.site-card-location { display: flex; align-items: start; gap: 6px; font-size: 11px; margin: 16px 0; color: var(--brand-green); }
+.site-card-location svg { width: 14px; height: 14px; flex-shrink: 0; }
+.site-card-bottom { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 10px; color: var(--muted-foreground); }
+.site-card-bottom svg { width: 19px; color: var(--brand-green); }
+.directory-pagination, .dossier-neighbours { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 40px; font-size: 12px; }
+.collection-signoff { font-family: Georgia, serif; color: var(--brand-green); text-align: center; font-style: italic; font-size: 21px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
+.empty-collection { padding: 60px 20px; text-align: center; display: grid; gap: 16px; justify-items: center; }
+.dossier-heading { margin: 20px 0 28px; }
+.dossier-registry { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 18px; font-size: 11px; color: var(--muted-foreground); }
+.dossier-location { display: flex; gap: 8px; align-items: start; color: var(--brand-green); font-size: 13px; margin: 16px 0; }
+.dossier-location svg { width: 17px; height: 17px; flex-shrink: 0; }
+.dossier-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 11px; }
+.visit-record-button { color: var(--brand-green); border-color: var(--brand-green); }
+.review-notice { border-left: 3px solid var(--gold); background: var(--review-surface); color: var(--review-ink); padding: 14px 18px; font-size: 12px; line-height: 1.7; margin-bottom: 24px; }
+.dossier-gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 14px; align-items: start; }
+.dossier-gallery .site-photo:first-child img, .dossier-gallery .site-photo:first-child .site-photo-awaiting { aspect-ratio: 2 / 1; }
+.dossier-gallery .site-photo:not(:first-child) img, .dossier-gallery .site-photo:not(:first-child) .site-photo-awaiting { aspect-ratio: 1 / 1; }
+.dossier-gallery img, .dossier-gallery .site-photo-awaiting { border-radius: 6px; }
+.dossier-jump { display: flex; flex-wrap: wrap; gap: 8px; border-block: 1px solid var(--border); padding: 12px 0; margin: 24px 0; }
+.dossier-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 64px; }
+.dossier-section { padding: 28px 0; border-bottom: 1px solid var(--border); scroll-margin-top: 20px; }
+.dossier-section h2, .plan-visit h2 { font-family: Georgia, serif; font-size: 27px; margin-bottom: 20px; }
+.dossier-section h3 { font-family: Georgia, serif; font-size: 20px; margin: 20px 0 12px; }
+.dossier-section p, .dossier-section li { font-size: 14px; line-height: 1.95; }
+.dossier-section p.editorial-note { font-size: 12px; }
+.editorial-narrative { font-size: 17px !important; }
+.closer-look { border-left: 2px solid var(--gold); padding: 8px 0 8px 24px; margin-top: 30px; }
+.closer-look > svg { width: 20px; height: 20px; color: var(--gold); }
+.highlight-list { padding-left: 20px; list-style: disc; }
+.highlight-list li { margin-bottom: 12px; }
+.highlight-list li::marker { color: var(--brand-green); }
+.location-callout { display: flex; gap: 10px; color: var(--logistics-ink); background: var(--logistics-surface); padding: 14px; margin-bottom: 20px; }
+.location-callout svg { flex-shrink: 0; width: 20px; margin-top: 4px; }
+.map-surface { min-height: 300px; background: var(--secondary); margin: 20px 0; display: grid; place-items: center; }
+.map-surface > div { padding: 36px; text-align: center; }
+.map-surface svg { margin: auto; color: var(--brand-green); }
+.map-surface iframe { display: block; border: 0; height: 360px; }
+.distance-list > div { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--border); padding: 14px 0; }
+.distance-list strong { font-size: 13px; }
+.distance-list p { font-size: 12px; color: var(--muted-foreground); }
+.plan-visit { background: var(--logistics-surface); color: var(--logistics-ink); padding: 24px; margin-top: 28px; }
+.plan-visit .section-number { margin-top: 0; }
+.plan-visit dl > div { padding: 16px 0; border-bottom: 1px solid color-mix(in oklab, var(--logistics-ink) 18%, transparent); }
+.plan-visit dt { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; }
+.plan-visit dt svg { width: 16px; height: 16px; }
+.plan-visit dd { font-size: 13px; line-height: 1.85; margin-top: 8px; }
+.dossier-sidebar > .dossier-section p svg { display: inline; width: 14px; height: 14px; margin-right: 6px; }
+.asset-info dt { color: var(--muted-foreground); font-size: 11px; margin-top: 16px; }
+.asset-info dd { font-size: 13px; margin-top: 6px; line-height: 1.7; }
+.sources-section ul { padding-left: 18px; list-style: disc; }
+.sources-section li { font-size: 12px; margin: 8px 0; }
+.sources-section a { color: var(--brand-green); text-decoration: underline; }
+.sources-section svg { display: inline; width: 12px; height: 12px; }
+@media (max-width: 1000px) { .directory-filters { grid-template-columns: repeat(3,minmax(0,1fr)); } .search-field { grid-column: 1 / -1; } .site-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .dossier-layout { gap: 28px; grid-template-columns: minmax(0,1fr) 280px; } }
+@media (max-width: 700px) { .tourism-main { padding: 24px 18px 40px; } .tourism-main h1 { font-size: 28px; } .directory-title-row { align-items: start; gap: 12px; } .collection-count { padding-left: 14px; } .collection-count strong { font-size: 42px; } .collection-count span { font-size: 10px; max-width: 75px; } .directory-lede { font-size: 18px; } .directory-filters { grid-template-columns: 1fr; gap: 12px; } .directory-filters label > span { margin-bottom: 5px; } .site-grid { grid-template-columns: 1fr; gap: 22px; } .dossier-layout { display: flex; flex-direction: column; gap: 0; } .dossier-sidebar { order: -1; } .dossier-gallery { grid-template-columns: 1fr 1fr; } .dossier-gallery .site-photo:first-child { grid-column: 1 / -1; } .dossier-gallery .site-photo-awaiting > span { font-size: 14px; } .dossier-jump { gap: 0; } .dossier-jump a { font-size: 11px; padding-inline: 10px; } .dossier-section { padding: 24px 0; } .dossier-neighbours a, .directory-pagination button { padding-inline: 12px; font-size: 11px; } }
+@media (prefers-reduced-motion: reduce) { .site-card { transition: none; } }

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ArrowUpRight, Check, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Link } from "@tanstack/react-router";
 import type { NavTab } from "@/lib/navigation";
 
 export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
@@ -18,7 +19,7 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
       <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
-            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}</h3></div>
+            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">195 places to discover</small>}</h3></div>
             <figure>
               <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>
                 <img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" />
@@ -26,6 +27,7 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
               </Button>
               <figcaption>Photo: AI-generated placeholder</figcaption>
             </figure>
+            {tab.slug === "explore" && index === 0 && <Button asChild variant="outline" className="mb-3 w-full whitespace-normal text-xs"><Link to="/tourism-sites" onClick={onClose}>Discover all 195 places<ArrowUpRight /></Link></Button>}
             <ul className="menu-category-list">
               {group.items.map(item => (
                 <li key={item}><Button variant="category" aria-pressed={selected === item} onClick={() => setSelected(item)}>
