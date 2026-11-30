@@ -9,7 +9,7 @@ import { Link } from "@tanstack/react-router";
 import type { NavTab } from "@/lib/navigation";
 import { collectionByName, heritageCount } from "@/lib/culture";
 import { allThemes, themeByName } from "@/lib/themes";
-import { ttdByTitle, ttdCredit } from "@/lib/things-to-do";
+import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
 
 export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -23,12 +23,13 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
         </div>
         <Button variant="ghost" size="icon" onClick={onClose} aria-label="Close dropdown" title="Close dropdown"><X /></Button>
       </div>
-      {tab.slug === "things-to-do" ? <div className="ttd-menu-grid">
-        {tab.groups.flatMap(g => g.items).map(item => { const c = ttdByTitle(item); return c ? <figure key={item} className="ttd-thumb">
+      {tab.slug === "things-to-do" ? <div className="ttd-menu-sections">{ttdSections.map(sec => <div key={sec.slug} className="ttd-menu-section">
+        <div className="ttd-menu-head"><h3>{sec.label}</h3><p>{sec.sub}</p></div>
+        <div className="ttd-menu-grid">{ttdCollections.filter(c => c.section === sec.slug).map(c => <figure key={c.slug} className="ttd-thumb">
           <Link to="/things-to-do/$collection" params={{ collection: c.slug }} onClick={onClose} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={400} height={300} /><strong>{c.title}</strong></Link>
           <figcaption title={ttdCredit(c)}>{ttdCredit(c)}</figcaption>
-        </figure> : null; })}
-      </div> : <div className="photo-menu-grid">
+        </figure>)}</div>
+      </div>)}</div> : <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
             <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>

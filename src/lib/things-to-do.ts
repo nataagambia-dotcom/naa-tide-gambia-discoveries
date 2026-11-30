@@ -11,7 +11,7 @@ export const guideSlug = (name: string) => name.toLowerCase().replace(/&/g, "and
 export const findTtd = (slug: string) => ttdCollections.find(c => c.slug === slug);
 export const ttdByTitle = (title: string) => ttdCollections.find(c => c.title.toLowerCase() === title.toLowerCase());
 export const ttdCredit = (c: TtdCollection) => c.source
-  ? `Photo: Wikimedia Commons (${decodeURIComponent(c.source.split("File:")[1] ?? "").replace(/_/g, " ")}) · illustrative`
+  ? `Photo: Wikimedia Commons (${decodeURIComponent(c.source.split("File:")[1] ?? "").replace(/_/g, " ")})`
   : "Photo: NaTAA visual guide · illustrative";
 
 /** Topic filter: guides whose name shares the topic's first word; all guides when none match. */

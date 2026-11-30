@@ -757,3 +757,12 @@ body { font-family: var(--font-sans); }
 .trip-item img { width: 88px; height: 66px; object-fit: cover; border-radius: 10px; }
 .trip-item strong { display: block; } .trip-item span { font-size: 13px; color: var(--muted-foreground); }
 .trip-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+
+.ttd-menu-sections { display: grid; gap: 18px; padding-top: 16px; }
+.ttd-menu-section { border-radius: 16px; padding: 14px; background: color-mix(in oklab, var(--primary) 5%, var(--card)); border: 1px solid var(--border); }
+.ttd-menu-section + .ttd-menu-section { background: color-mix(in oklab, var(--gold, #c9a227) 9%, var(--card)); }
+.ttd-menu-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.ttd-menu-head h3 { font-weight: 800; font-size: 18px; color: var(--primary); }
+.ttd-menu-head p { font-size: 13px; color: var(--muted-foreground); }
+.ttd-menu-section .ttd-menu-grid { padding-top: 10px; }
+@media (min-width: 1100px) { .ttd-menu-section .ttd-menu-grid { grid-template-columns: repeat(9, minmax(0, 1fr)); } }
