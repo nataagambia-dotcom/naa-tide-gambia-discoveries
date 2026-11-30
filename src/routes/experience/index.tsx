@@ -44,7 +44,7 @@ function ExperienceLanding() {
     </section>
 
     <section className="exp-section exp-section-gold" id="smiling-coast">
-      <p className="exp-eyebrow">03 · The Smiling Coast Experience</p>
+      <p className="exp-eyebrow">03 · Smiling Coast Experience</p>
       <div className="exp-coast">
         <ExpFigure photo={coastCover} alt="The Smiling Coast" />
         <div><h2>A Year on the Smiling Coast</h2>

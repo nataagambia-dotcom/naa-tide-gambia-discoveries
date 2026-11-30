@@ -1,12 +1,13 @@
+import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarDays, LayoutGrid } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { months } from "@/lib/experience";
 
 export const Route = createFileRoute("/experience/smiling-coast")({
   head: () => ({ meta: [
-    { title: "The Smiling Coast Experience | NaTAA Gambia" },
+    { title: "Smiling Coast Experience | NaTAA Gambia" },
     { name: "description", content: "Twelve months of festivals, living traditions, migratory wildlife, river expeditions and coastal retreats across The Gambia." },
   ] }),
   component: SmilingCoast,
@@ -23,7 +24,7 @@ function SmilingCoast() {
     <Link to="/experience" className="editorial-back"><ArrowLeft />Experience The Gambia</Link>
     <div className="directory-intro">
       <p className="section-number">National Signature · The Gambia</p>
-      <h1>The Smiling Coast Experience</h1>
+      <h1>Smiling Coast Experience</h1>
       <p className="directory-lede">Discover the living spirit of The Gambia—shaped by the gentle curve of the River Gambia, centuries of peaceful coexistence, and the everyday generosity of communities from the Atlantic shore to the Upper River.</p>
     </div>
     <section className="exp-story">
@@ -38,12 +39,45 @@ function SmilingCoast() {
     </section>
     <h2 className="ttd-h2" id="calendar">A Year on the Smiling Coast</h2>
     <p className="exp-sub">Explore twelve months of festivals, living traditions, migratory wildlife, river expeditions, and coastal retreats across The Gambia. Dates are not confirmed yet — check with organisers before travelling.</p>
-    <nav className="ttd-filters" aria-label="Months">{months.map(m => <a key={m.num} href={`#m${m.num}`} className="ttd-filter">{m.short}</a>)}</nav>
-    {months.map(m => <section key={m.num} id={`m${m.num}`} className="exp-month">
-      <header><span>{m.num}</span><div><h3>{m.headline}</h3><p>{m.theme} · {m.season}</p></div></header>
-      <p>{m.summary}</p>
-      <div className="exp-month-strip">{m.items.map(it => <div key={it.title} className="exp-month-item"><ExpFigure photo={it.photo} alt={it.title} /><strong>{it.title}</strong><span>{it.place}</span></div>)}</div>
-    </section>)}
+    <MonthCalendar />
     <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;
+}
+
+const monthColors = ["#c0392b", "#d35400", "#e1a21b", "#7a9a1e", "#1e8449", "#138d75", "#1f7fb8", "#2e4fa3", "#6c3fa0", "#a93279", "#8e5a2b", "#0f2a4a"];
+
+function MonthCard({ m, color }: { m: (typeof months)[number]; color: string }) {
+  return <section className="sc-month" style={{ ["--mc" as string]: color }}>
+    <header className="sc-month-head">
+      <span className="sc-month-num">{m.num}</span>
+      <div className="min-w-0"><p className="sc-month-name">{m.name}</p><h3>{m.headline}</h3><p className="sc-month-meta">{m.theme} · {m.season}</p></div>
+    </header>
+    <p className="sc-month-summary">{m.summary}</p>
+    <div className="sc-photos">{m.items.map(it => <button type="button" key={it.title} className="sc-photo">
+      <ExpFigure photo={it.photo} alt={it.title} />
+      <strong>{it.title}</strong><span>{it.place}</span>
+    </button>)}</div>
+  </section>;
+}
+
+function MonthCalendar() {
+  const [active, setActive] = useState(0);
+  const [fullYear, setFullYear] = useState(false);
+  const m = months[active]!;
+  return <div className="sc-cal">
+    <div className="sc-views">
+      <button type="button" className={!fullYear ? "active" : ""} onClick={() => setFullYear(false)}><CalendarDays />Month Spotlight</button>
+      <button type="button" className={fullYear ? "active" : ""} onClick={() => setFullYear(true)}><LayoutGrid />View Full Year (12 Months)</button>
+    </div>
+    <div className="sc-pills" role="tablist" aria-label="Months">{months.map((mm, i) => <button key={mm.num} type="button" role="tab" aria-selected={!fullYear && i === active}
+      className={!fullYear && i === active ? "sc-pill active" : "sc-pill"} style={{ ["--mc" as string]: monthColors[i] }}
+      onClick={() => { setActive(i); setFullYear(false); }}><b>{mm.short}</b><small>{mm.num}</small></button>)}</div>
+    {fullYear ? months.map((mm, i) => <MonthCard key={mm.num} m={mm} color={monthColors[i]!} />) : <>
+      <MonthCard key={m.num} m={m} color={monthColors[active]!} />
+      <div className="sc-nav">
+        <button type="button" onClick={() => setActive((active + 11) % 12)}><ArrowLeft />{months[(active + 11) % 12]!.name}</button>
+        <button type="button" onClick={() => setActive((active + 1) % 12)}>{months[(active + 1) % 12]!.name}<ArrowRight /></button>
+      </div>
+    </>}
+  </div>;
 }
