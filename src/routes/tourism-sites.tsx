@@ -30,9 +30,9 @@ function Directory() {
   const filters = Route.useSearch();
   const navigate = Route.useNavigate();
   const results = filterSites(filters);
-  const pages = Math.max(1, Math.ceil(results.length / 18));
+  const pages = Math.max(1, Math.ceil(results.length / 24));
   const page = Math.min(filters.page ?? 1, pages);
-  const visible = results.slice((page - 1) * 18, page * 18);
+  const visible = results.slice(0, page * 24);
   const update = (key: "q" | "region" | "classification" | "theme", value: string) => {
     const next = { ...filters }; delete next.page;
     if (value) next[key] = value; else delete next[key];
@@ -58,7 +58,7 @@ function Directory() {
       <div className="site-card-content"><p className="site-category">{site.themes[0]}</p><h2><Link to="/sites/$siteId" params={{ siteId: site.key }}>{site.title}</Link></h2><p className="site-card-description">{site.description}</p><p className="site-card-location"><MapPin />{site.locality ?? site.region}</p><div className="site-card-bottom"><span>{site.registryId ?? site.manuscriptId}</span><TripPlannerButton siteKey={site.key} compact /><Link to="/sites/$siteId" params={{ siteId: site.key }} aria-label={`Read about ${site.title}`}><ArrowRight /></Link></div></div>
     </article>)}</div>
     {results.length === 0 && <div className="empty-collection"><Compass /><h2>No places found</h2><p>Try another name or widen your filters.</p><Button variant="outline" onClick={() => void navigate({ search: {} })}>Show all {tourismSites.length} places</Button></div>}
-    {pages > 1 && <nav className="directory-pagination" aria-label="Collection pages"><Button variant="outline" disabled={page === 1} onClick={() => void navigate({ search: { ...filters, page: page - 1 } })}><ArrowLeft />Previous</Button><span>Page {page} of {pages}</span><Button variant="outline" disabled={page === pages} onClick={() => void navigate({ search: { ...filters, page: page + 1 } })}>Next<ArrowRight /></Button></nav>}
+    {page < pages && <div className="load-more"><span>Showing {visible.length} of {results.length}</span><Button variant="outline" onClick={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })}>Show 24 more<ArrowRight /></Button><Button onClick={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })}>Show all {results.length}</Button></div>}
     <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;
 }

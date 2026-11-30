@@ -39,3 +39,5 @@ use the editor.
 - Directory filters live in validated URL search parameters and detail pages use shared dossier components. Why: searches and individual places stay shareable without duplicating 195 page implementations.
 - Site photos come from openly licensed online sources (Wikimedia Commons) with credit; unknown hours/fees read "Not confirmed yet". Why: user wants full pages now, refined later.
 - Trip planner selections live in browser storage (src/lib/trip-planner.ts) until the user's own Supabase is connected. Why: no backend yet.
+- Long lists use "Show more / Show all" (page param = batches shown), never page-by-page Previous/Next. Why: user finds paging through pages tedious.
+- Themes (27) live in src/data/themes.json linking sites by key; the Food & Gastronomy theme renders src/data/food-guide.json. Why: user's themes guide and separate food research belong together.

@@ -1,0 +1,2856 @@
+[
+ {
+  "num": 1,
+  "slug": "heritage-culture",
+  "name": "Heritage & Culture",
+  "intro": "Step into The Gambia’s story.",
+  "description": "Discover historic sites & monuments, museums, UNESCO heritage, historic villages & towns, spiritual heritage, traditions & living culture, music & dance, stories & people, colonial & independence heritage and archaeology.",
+  "categories": [
+   {
+    "code": "01.01",
+    "name": "Historic Sites & Monuments",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P019",
+     "NATAA-ID-P029",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P053",
+     "NATAA-ID-P056",
+     "NATAA-ID-P058",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-P063",
+     "NATAA-ID-P070"
+    ]
+   },
+   {
+    "code": "01.02",
+    "name": "Museums",
+    "siteKeys": [
+     "NATAA-ID-P002",
+     "NATAA-ID-P022",
+     "NATAA-ID-P032",
+     "NATAA-ID-P048",
+     "NATAA-ID-P050",
+     "NATAA-ID-P055",
+     "NATAA-ID-P067"
+    ]
+   },
+   {
+    "code": "01.03",
+    "name": "Unesco Heritage",
+    "siteKeys": [
+     "NATAA-ID-P003",
+     "NATAA-ID-P029",
+     "NATAA-ID-P033",
+     "NATAA-ID-D001",
+     "NATAA-ID-P035",
+     "NATAA-ID-P041",
+     "NATAA-ID-P042",
+     "NATAA-ID-P043",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003"
+    ]
+   },
+   {
+    "code": "01.04",
+    "name": "Historic Villages & Towns",
+    "siteKeys": [
+     "NATAA-ID-P006",
+     "NATAA-ID-P008",
+     "NATAA-ID-P030",
+     "NATAA-ID-P031",
+     "NATAA-ID-P039",
+     "NATAA-ID-P040",
+     "NATAA-ID-P046",
+     "NATAA-ID-P049",
+     "NATAA-ID-P062",
+     "NATAA-ID-P065",
+     "NATAA-ID-P068"
+    ]
+   },
+   {
+    "code": "01.05",
+    "name": "Spiritual Heritage",
+    "siteKeys": [
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P047",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P057",
+     "NATAA-ID-P059"
+    ]
+   },
+   {
+    "code": "01.06",
+    "name": "Traditions & Living Culture",
+    "siteKeys": []
+   },
+   {
+    "code": "01.07",
+    "name": "Music & Dance",
+    "siteKeys": []
+   },
+   {
+    "code": "01.08",
+    "name": "Stories & People",
+    "siteKeys": []
+   },
+   {
+    "code": "01.09",
+    "name": "Colonial & Independence Heritage",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P003",
+     "NATAA-ID-P004",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-G029",
+     "NATAA-ID-P029",
+     "NATAA-ID-P057"
+    ]
+   },
+   {
+    "code": "01.10",
+    "name": "Archaeology",
+    "siteKeys": [
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-P062"
+    ]
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Banjul_Arch_22.jpg/960px-Banjul_Arch_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Banjul Arch 22",
+   "credit": "Photo: Ikiwaner / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Banjul_Arch_22.jpg"
+  }
+ },
+ {
+  "num": 2,
+  "slug": "beaches-coast",
+  "name": "Beaches & Coast",
+  "intro": "Find your own stretch of paradise.",
+  "description": "Discover beaches, beach escapes, fishing villages, coastal walks, surfing, swimming, beach activities, coastal wildlife and beachfront dining.",
+  "categories": [
+   {
+    "code": "02.01",
+    "name": "Beaches",
+    "siteKeys": [
+     "NATAA-ID-G012",
+     "NATAA-ID-G016",
+     "NATAA-ID-G017",
+     "NATAA-ID-G018",
+     "NATAA-ID-G033",
+     "NATAA-ID-G037",
+     "NATAA-ID-G038",
+     "NATAA-ID-G040",
+     "NATAA-ID-G041",
+     "NATAA-ID-G060",
+     "NATAA-ID-G062",
+     "NATAA-ID-G069"
+    ]
+   },
+   {
+    "code": "02.02",
+    "name": "Beach Escapes",
+    "siteKeys": [
+     "NATAA-ID-G012",
+     "NATAA-ID-G016",
+     "NATAA-ID-G017",
+     "NATAA-ID-G018",
+     "NATAA-ID-G033",
+     "NATAA-ID-G037",
+     "NATAA-ID-G038",
+     "NATAA-ID-G040",
+     "NATAA-ID-G041",
+     "NATAA-ID-G060",
+     "NATAA-ID-G062",
+     "NATAA-ID-G069"
+    ]
+   },
+   {
+    "code": "02.03",
+    "name": "Fishing Villages",
+    "siteKeys": []
+   },
+   {
+    "code": "02.04",
+    "name": "Coastal Walks",
+    "siteKeys": []
+   },
+   {
+    "code": "02.05",
+    "name": "Surfing",
+    "siteKeys": []
+   },
+   {
+    "code": "02.06",
+    "name": "Swimming",
+    "siteKeys": []
+   },
+   {
+    "code": "02.07",
+    "name": "Beach Activities",
+    "siteKeys": [
+     "NATAA-ID-G012",
+     "NATAA-ID-G016",
+     "NATAA-ID-G017",
+     "NATAA-ID-G018",
+     "NATAA-ID-G033",
+     "NATAA-ID-G037",
+     "NATAA-ID-G038",
+     "NATAA-ID-G040",
+     "NATAA-ID-G041",
+     "NATAA-ID-G060",
+     "NATAA-ID-G062",
+     "NATAA-ID-G069"
+    ]
+   },
+   {
+    "code": "02.08",
+    "name": "Coastal Wildlife",
+    "siteKeys": []
+   },
+   {
+    "code": "02.09",
+    "name": "Beachfront Dining",
+    "siteKeys": [
+     "NATAA-ID-G012",
+     "NATAA-ID-G016",
+     "NATAA-ID-G017",
+     "NATAA-ID-G018",
+     "NATAA-ID-G033",
+     "NATAA-ID-G037",
+     "NATAA-ID-G038",
+     "NATAA-ID-G040",
+     "NATAA-ID-G041",
+     "NATAA-ID-G060",
+     "NATAA-ID-G062",
+     "NATAA-ID-G069"
+    ]
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Gambia_kololi_beach.jpg/960px-Gambia_kololi_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Gambia kololi beach",
+   "credit": "Photo: No machine-readable author provided. Kotoviski assumed (base / Wikimedia Commons (CC BY 2.5)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_kololi_beach.jpg"
+  }
+ },
+ {
+  "num": 3,
+  "slug": "nature-wildlife",
+  "name": "Nature & Wildlife",
+  "intro": "Get closer to nature.",
+  "description": "Discover wildlife, national parks, nature reserves, forest parks, conservation areas, nature trails, natural wonders and wildlife experiences.",
+  "categories": [
+   {
+    "code": "03.01",
+    "name": "Wildlife",
+    "siteKeys": []
+   },
+   {
+    "code": "03.02",
+    "name": "National Parks",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-G084",
+     "NATAA-ID-G092",
+     "NATAA-ID-G093",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "03.03",
+    "name": "Nature Reserves",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-G084",
+     "NATAA-ID-G092",
+     "NATAA-ID-G093",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "03.04",
+    "name": "Forest Parks",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-P047",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "03.05",
+    "name": "Conservation Areas",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-G084",
+     "NATAA-ID-G092",
+     "NATAA-ID-G093",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "03.06",
+    "name": "Nature Trails",
+    "siteKeys": []
+   },
+   {
+    "code": "03.07",
+    "name": "Natural Wonders",
+    "siteKeys": []
+   },
+   {
+    "code": "03.08",
+    "name": "Wildlife Experiences",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gambia_abuko_001.jpg/960px-Gambia_abuko_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Gambia abuko 001",
+   "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_abuko_001.jpg"
+  }
+ },
+ {
+  "num": 4,
+  "slug": "birding",
+  "name": "Birding",
+  "intro": "Look up and discover.",
+  "description": "Discover birdwatching spots, wetland birding, forest birding, coastal birding, river birding, birding trails, guided birding, birds of The Gambia and birding seasons.",
+  "categories": [
+   {
+    "code": "04.01",
+    "name": "Birdwatching Spots",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "04.02",
+    "name": "Wetland Birding",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "04.03",
+    "name": "Forest Birding",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-P047",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "04.04",
+    "name": "Coastal Birding",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "04.05",
+    "name": "River Birding",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "04.06",
+    "name": "Birding Trails",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "04.07",
+    "name": "Guided Birding",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "04.08",
+    "name": "Birds Of The Gambia",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "04.09",
+    "name": "Birding Seasons",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G084",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G096",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Little_Bee-eater_%28Merops_pusillus_pusillus%29%2C_Kotu_Beach%2C_Gambia.jpg/960px-Little_Bee-eater_%28Merops_pusillus_pusillus%29%2C_Kotu_Beach%2C_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Little Bee-eater (Merops pusillus pusillus), Kotu Beach, Gambia",
+   "credit": "Photo: Charles J. Sharp / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Little_Bee-eater_(Merops_pusillus_pusillus),_Kotu_Beach,_Gambia.jpg"
+  }
+ },
+ {
+  "num": 5,
+  "slug": "rivers-wetlands",
+  "name": "Rivers & Wetlands",
+  "intro": "Follow the river.",
+  "description": "Discover river landscapes, wetlands, mangroves, islands, river journeys, boat trips, creeks & bolongs, river communities, kayaking & canoeing and river crossings.",
+  "categories": [
+   {
+    "code": "05.01",
+    "name": "River Landscapes",
+    "siteKeys": [
+     "NATAA-ID-G003",
+     "NATAA-ID-G012",
+     "NATAA-ID-G027",
+     "NATAA-ID-G056",
+     "NATAA-ID-P030",
+     "NATAA-ID-P040",
+     "NATAA-ID-G096",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-G104",
+     "NATAA-ID-G105",
+     "NATAA-ID-P064",
+     "NATAA-ID-P065"
+    ]
+   },
+   {
+    "code": "05.02",
+    "name": "Wetlands",
+    "siteKeys": [
+     "NATAA-ID-G004",
+     "NATAA-ID-G005",
+     "NATAA-ID-G007",
+     "NATAA-ID-G010",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G072",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G083",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "05.03",
+    "name": "Mangroves",
+    "siteKeys": [
+     "NATAA-ID-G004",
+     "NATAA-ID-G005",
+     "NATAA-ID-G007",
+     "NATAA-ID-G010",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G072",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G083",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "05.04",
+    "name": "Islands",
+    "siteKeys": [
+     "NATAA-ID-G064",
+     "NATAA-ID-D001",
+     "NATAA-ID-G071",
+     "NATAA-ID-G082",
+     "NATAA-ID-P049",
+     "NATAA-ID-G099",
+     "NATAA-ID-G106"
+    ]
+   },
+   {
+    "code": "05.05",
+    "name": "River Journeys",
+    "siteKeys": [
+     "NATAA-ID-G003",
+     "NATAA-ID-G012",
+     "NATAA-ID-G027",
+     "NATAA-ID-G056",
+     "NATAA-ID-P030",
+     "NATAA-ID-P040",
+     "NATAA-ID-G096",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-G104",
+     "NATAA-ID-G105",
+     "NATAA-ID-P064",
+     "NATAA-ID-P065"
+    ]
+   },
+   {
+    "code": "05.06",
+    "name": "Boat Trips",
+    "siteKeys": []
+   },
+   {
+    "code": "05.07",
+    "name": "Creeks & Bolongs",
+    "siteKeys": []
+   },
+   {
+    "code": "05.08",
+    "name": "River Communities",
+    "siteKeys": [
+     "NATAA-ID-G003",
+     "NATAA-ID-G012",
+     "NATAA-ID-G027",
+     "NATAA-ID-G056",
+     "NATAA-ID-P030",
+     "NATAA-ID-P040",
+     "NATAA-ID-G096",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-G104",
+     "NATAA-ID-G105",
+     "NATAA-ID-P064",
+     "NATAA-ID-P065"
+    ]
+   },
+   {
+    "code": "05.09",
+    "name": "Kayaking & Canoeing",
+    "siteKeys": []
+   },
+   {
+    "code": "05.10",
+    "name": "River Crossings",
+    "siteKeys": [
+     "NATAA-ID-G003",
+     "NATAA-ID-G012",
+     "NATAA-ID-G027",
+     "NATAA-ID-G056",
+     "NATAA-ID-P030",
+     "NATAA-ID-P040",
+     "NATAA-ID-G096",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-G104",
+     "NATAA-ID-G105",
+     "NATAA-ID-P064",
+     "NATAA-ID-P065"
+    ]
+   }
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/River_gambia_Niokolokoba_National_Park.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "River gambia Niokolokoba National Park",
+   "credit": "Photo: United States government / Wikimedia Commons (Public domain)",
+   "source": "https://commons.wikimedia.org/wiki/File:River_gambia_Niokolokoba_National_Park.gif"
+  }
+ },
+ {
+  "num": 6,
+  "slug": "ecotourism",
+  "name": "Ecotourism",
+  "intro": "Explore nature. Protect its future.",
+  "description": "Discover eco-lodges, community conservation, eco-trails, mangrove experiences, wildlife conservation, protected areas, eco-experiences and conservation stories.",
+  "categories": [
+   {
+    "code": "06.01",
+    "name": "Eco-lodges",
+    "siteKeys": []
+   },
+   {
+    "code": "06.02",
+    "name": "Community Conservation",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-G084",
+     "NATAA-ID-G092",
+     "NATAA-ID-G093",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "06.03",
+    "name": "Eco-trails",
+    "siteKeys": []
+   },
+   {
+    "code": "06.04",
+    "name": "Mangrove Experiences",
+    "siteKeys": [
+     "NATAA-ID-G004",
+     "NATAA-ID-G005",
+     "NATAA-ID-G007",
+     "NATAA-ID-G010",
+     "NATAA-ID-G031",
+     "NATAA-ID-G032",
+     "NATAA-ID-G046",
+     "NATAA-ID-G047",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G067",
+     "NATAA-ID-G072",
+     "NATAA-ID-G074",
+     "NATAA-ID-G081",
+     "NATAA-ID-G083",
+     "NATAA-ID-G091",
+     "NATAA-ID-G094",
+     "NATAA-ID-G099",
+     "NATAA-ID-G104"
+    ]
+   },
+   {
+    "code": "06.05",
+    "name": "Wildlife Conservation",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-G084",
+     "NATAA-ID-G092",
+     "NATAA-ID-G093",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "06.06",
+    "name": "Protected Areas",
+    "siteKeys": []
+   },
+   {
+    "code": "06.07",
+    "name": "Eco-experiences",
+    "siteKeys": []
+   },
+   {
+    "code": "06.08",
+    "name": "Conservation Stories",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-G084",
+     "NATAA-ID-G092",
+     "NATAA-ID-G093",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sun_setting_over_the_mangrove_swamps_along_Bintang_Bolong%2C_The_Gambia.jpg/960px-Sun_setting_over_the_mangrove_swamps_along_Bintang_Bolong%2C_The_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Sun setting over the mangrove swamps along Bintang Bolong, The Gambia",
+   "credit": "Photo: Katim Seringe Touray / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Sun_setting_over_the_mangrove_swamps_along_Bintang_Bolong,_The_Gambia.jpg"
+  }
+ },
+ {
+  "num": 7,
+  "slug": "genealogy-roots-tourism",
+  "name": "Genealogy & Roots Tourism",
+  "intro": "Reconnect with the stories that shaped generations.",
+  "description": "Discover roots journeys, ancestral villages, slave trade heritage, family history, historical archives, oral histories, diaspora connections and roots experiences.",
+  "categories": [
+   {
+    "code": "07.01",
+    "name": "Roots Journeys",
+    "siteKeys": []
+   },
+   {
+    "code": "07.02",
+    "name": "Ancestral Villages",
+    "siteKeys": []
+   },
+   {
+    "code": "07.03",
+    "name": "Slave Trade Heritage",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P002",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-P008",
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P019",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P022",
+     "NATAA-ID-G036",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P029",
+     "NATAA-ID-P030",
+     "NATAA-ID-P031",
+     "NATAA-ID-P032",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P039",
+     "NATAA-ID-P040",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-P046",
+     "NATAA-ID-G085",
+     "NATAA-ID-P047",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P049",
+     "NATAA-ID-P050",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P053",
+     "NATAA-ID-P055",
+     "NATAA-ID-P056",
+     "NATAA-ID-P057",
+     "NATAA-ID-P058",
+     "NATAA-ID-P059",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-P062",
+     "NATAA-ID-P063",
+     "NATAA-ID-P065",
+     "NATAA-ID-P067",
+     "NATAA-ID-P068",
+     "NATAA-ID-P070"
+    ]
+   },
+   {
+    "code": "07.04",
+    "name": "Family History",
+    "siteKeys": []
+   },
+   {
+    "code": "07.05",
+    "name": "Historical Archives",
+    "siteKeys": []
+   },
+   {
+    "code": "07.06",
+    "name": "Oral Histories",
+    "siteKeys": []
+   },
+   {
+    "code": "07.07",
+    "name": "Diaspora Connections",
+    "siteKeys": []
+   },
+   {
+    "code": "07.08",
+    "name": "Roots Experiences",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg/960px-Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Kunta Kinteh Island seen from Albadar beach",
+   "credit": "Photo: Kenneth Aitchison / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg"
+  }
+ },
+ {
+  "num": 8,
+  "slug": "food-gastronomy",
+  "name": "Food & Gastronomy",
+  "intro": "Taste The Gambia.",
+  "description": "Discover gambian dishes, street food, food markets, cooking experiences, traditional ingredients, local drinks, seafood, local restaurants, food stories and food events.",
+  "categories": [
+   {
+    "code": "08.01",
+    "name": "Gambian Dishes",
+    "siteKeys": []
+   },
+   {
+    "code": "08.02",
+    "name": "Street Food",
+    "siteKeys": []
+   },
+   {
+    "code": "08.03",
+    "name": "Food Markets",
+    "siteKeys": [
+     "NATAA-ID-G001",
+     "NATAA-ID-G002",
+     "NATAA-ID-G009",
+     "NATAA-ID-G015",
+     "NATAA-ID-G021",
+     "NATAA-ID-G030",
+     "NATAA-ID-G034",
+     "NATAA-ID-G039",
+     "NATAA-ID-G053",
+     "NATAA-ID-G066",
+     "NATAA-ID-G076",
+     "NATAA-ID-G077",
+     "NATAA-ID-G080",
+     "NATAA-ID-G086",
+     "NATAA-ID-G095",
+     "NATAA-ID-G105",
+     "NATAA-ID-G110"
+    ]
+   },
+   {
+    "code": "08.04",
+    "name": "Cooking Experiences",
+    "siteKeys": []
+   },
+   {
+    "code": "08.05",
+    "name": "Traditional Ingredients",
+    "siteKeys": []
+   },
+   {
+    "code": "08.06",
+    "name": "Local Drinks",
+    "siteKeys": []
+   },
+   {
+    "code": "08.07",
+    "name": "Seafood",
+    "siteKeys": []
+   },
+   {
+    "code": "08.08",
+    "name": "Local Restaurants",
+    "siteKeys": []
+   },
+   {
+    "code": "08.09",
+    "name": "Food Stories",
+    "siteKeys": []
+   },
+   {
+    "code": "08.10",
+    "name": "Food Events",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Domoda_ingredients_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Domoda ingredients detail",
+   "credit": "Photo: T.K. Naliaka / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Domoda_ingredients_detail.jpg"
+  }
+ },
+ {
+  "num": 9,
+  "slug": "arts-craft",
+  "name": "Arts & Craft",
+  "intro": "Meet the makers.",
+  "description": "Discover craft markets, woodwork, textiles, batik & tie-dye, basketry, pottery, jewellery, art galleries, artisan workshops, local products and artists & makers.",
+  "categories": [
+   {
+    "code": "09.01",
+    "name": "Craft Markets",
+    "siteKeys": [
+     "NATAA-ID-G001",
+     "NATAA-ID-G002",
+     "NATAA-ID-G009",
+     "NATAA-ID-G015",
+     "NATAA-ID-G021",
+     "NATAA-ID-G030",
+     "NATAA-ID-G034",
+     "NATAA-ID-G039",
+     "NATAA-ID-G053",
+     "NATAA-ID-G066",
+     "NATAA-ID-G076",
+     "NATAA-ID-G077",
+     "NATAA-ID-G080",
+     "NATAA-ID-G086",
+     "NATAA-ID-G095",
+     "NATAA-ID-G105",
+     "NATAA-ID-G110"
+    ]
+   },
+   {
+    "code": "09.02",
+    "name": "Woodwork",
+    "siteKeys": []
+   },
+   {
+    "code": "09.03",
+    "name": "Textiles",
+    "siteKeys": []
+   },
+   {
+    "code": "09.04",
+    "name": "Batik & Tie-dye",
+    "siteKeys": []
+   },
+   {
+    "code": "09.05",
+    "name": "Basketry",
+    "siteKeys": []
+   },
+   {
+    "code": "09.06",
+    "name": "Pottery",
+    "siteKeys": []
+   },
+   {
+    "code": "09.07",
+    "name": "Jewellery",
+    "siteKeys": []
+   },
+   {
+    "code": "09.08",
+    "name": "Art Galleries",
+    "siteKeys": []
+   },
+   {
+    "code": "09.09",
+    "name": "Artisan Workshops",
+    "siteKeys": [
+     "NATAA-ID-G002",
+     "NATAA-ID-G006",
+     "NATAA-ID-G009",
+     "NATAA-ID-G026",
+     "NATAA-ID-G028",
+     "NATAA-ID-G030",
+     "NATAA-ID-G034",
+     "NATAA-ID-G075",
+     "NATAA-ID-G076",
+     "NATAA-ID-G107",
+     "NATAA-ID-G108",
+     "NATAA-ID-G109"
+    ]
+   },
+   {
+    "code": "09.10",
+    "name": "Local Products",
+    "siteKeys": []
+   },
+   {
+    "code": "09.11",
+    "name": "Artists & Makers",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Brikama_Gambia_banner.jpg/960px-Brikama_Gambia_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Brikama Gambia banner",
+   "credit": "Photo: ZcarstvnzAuthor of original photo: Niels Elgaard Larsen - Us / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Brikama_Gambia_banner.jpg"
+  }
+ },
+ {
+  "num": 10,
+  "slug": "community-tourism",
+  "name": "Community Tourism",
+  "intro": "Meet the people. Share the experience.",
+  "description": "Discover community visits, community stays, cultural encounters, women’s cooperatives, community projects, local experiences, community guides and community stories.",
+  "categories": [
+   {
+    "code": "10.01",
+    "name": "Community Visits",
+    "siteKeys": []
+   },
+   {
+    "code": "10.02",
+    "name": "Community Stays",
+    "siteKeys": []
+   },
+   {
+    "code": "10.03",
+    "name": "Cultural Encounters",
+    "siteKeys": []
+   },
+   {
+    "code": "10.04",
+    "name": "Women’s Cooperatives",
+    "siteKeys": []
+   },
+   {
+    "code": "10.05",
+    "name": "Community Projects",
+    "siteKeys": []
+   },
+   {
+    "code": "10.06",
+    "name": "Local Experiences",
+    "siteKeys": []
+   },
+   {
+    "code": "10.07",
+    "name": "Community Guides",
+    "siteKeys": []
+   },
+   {
+    "code": "10.08",
+    "name": "Community Stories",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Epicerie%2C_Lamin_village%2C_Gambia.jpg/960px-Epicerie%2C_Lamin_village%2C_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Epicerie, Lamin village, Gambia",
+   "credit": "Photo: Julien saison / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Epicerie,_Lamin_village,_Gambia.jpg"
+  }
+ },
+ {
+  "num": 11,
+  "slug": "rural-tourism",
+  "name": "Rural Tourism",
+  "intro": "Discover The Gambia beyond the usual routes.",
+  "description": "Discover villages, rural landscapes, village life, rural markets, farm visits, rural stays, countryside journeys and traditional architecture.",
+  "categories": [
+   {
+    "code": "11.01",
+    "name": "Villages",
+    "siteKeys": []
+   },
+   {
+    "code": "11.02",
+    "name": "Rural Landscapes",
+    "siteKeys": []
+   },
+   {
+    "code": "11.03",
+    "name": "Village Life",
+    "siteKeys": []
+   },
+   {
+    "code": "11.04",
+    "name": "Rural Markets",
+    "siteKeys": [
+     "NATAA-ID-G001",
+     "NATAA-ID-G002",
+     "NATAA-ID-G009",
+     "NATAA-ID-G015",
+     "NATAA-ID-G021",
+     "NATAA-ID-G030",
+     "NATAA-ID-G034",
+     "NATAA-ID-G039",
+     "NATAA-ID-G053",
+     "NATAA-ID-G066",
+     "NATAA-ID-G076",
+     "NATAA-ID-G077",
+     "NATAA-ID-G080",
+     "NATAA-ID-G086",
+     "NATAA-ID-G095",
+     "NATAA-ID-G105",
+     "NATAA-ID-G110"
+    ]
+   },
+   {
+    "code": "11.05",
+    "name": "Farm Visits",
+    "siteKeys": []
+   },
+   {
+    "code": "11.06",
+    "name": "Rural Stays",
+    "siteKeys": []
+   },
+   {
+    "code": "11.07",
+    "name": "Countryside Journeys",
+    "siteKeys": []
+   },
+   {
+    "code": "11.08",
+    "name": "Traditional Architecture",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gambia_girl.jpg/960px-Gambia_girl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Gambia girl",
+   "credit": "Photo: Ferdinand Reus from Arnhem, Holland / Wikimedia Commons (CC BY-SA 2.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_girl.jpg"
+  }
+ },
+ {
+  "num": 12,
+  "slug": "adventure-tourism",
+  "name": "Adventure Tourism",
+  "intro": "Get outside and get moving.",
+  "description": "Discover hiking, cycling, horse riding, quad biking, outdoor adventures, off-road adventures, water adventures and adventure tours.",
+  "categories": [
+   {
+    "code": "12.01",
+    "name": "Hiking",
+    "siteKeys": []
+   },
+   {
+    "code": "12.02",
+    "name": "Cycling",
+    "siteKeys": []
+   },
+   {
+    "code": "12.03",
+    "name": "Horse Riding",
+    "siteKeys": []
+   },
+   {
+    "code": "12.04",
+    "name": "Quad Biking",
+    "siteKeys": []
+   },
+   {
+    "code": "12.05",
+    "name": "Outdoor Adventures",
+    "siteKeys": []
+   },
+   {
+    "code": "12.06",
+    "name": "Off-road Adventures",
+    "siteKeys": []
+   },
+   {
+    "code": "12.07",
+    "name": "Water Adventures",
+    "siteKeys": []
+   },
+   {
+    "code": "12.08",
+    "name": "Adventure Tours",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Gambia_-_panoramio.jpg/960px-Gambia_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Gambia - panoramio",
+   "credit": "Photo: Peter Millican / Wikimedia Commons (CC BY 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_panoramio.jpg"
+  }
+ },
+ {
+  "num": 13,
+  "slug": "festivals-events-tourism",
+  "name": "Festivals & Events Tourism",
+  "intro": "Celebrate The Gambia.",
+  "description": "Discover cultural festivals, music festivals, heritage events, food festivals, religious celebrations, arts & craft events, sports events, community festivals and what’s happening!.",
+  "categories": [
+   {
+    "code": "13.01",
+    "name": "Cultural Festivals",
+    "siteKeys": []
+   },
+   {
+    "code": "13.02",
+    "name": "Music Festivals",
+    "siteKeys": []
+   },
+   {
+    "code": "13.03",
+    "name": "Heritage Events",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P002",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-P008",
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P019",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P022",
+     "NATAA-ID-G036",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P029",
+     "NATAA-ID-P030",
+     "NATAA-ID-P031",
+     "NATAA-ID-P032",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P039",
+     "NATAA-ID-P040",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-P046",
+     "NATAA-ID-G085",
+     "NATAA-ID-P047",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P049",
+     "NATAA-ID-P050",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P053",
+     "NATAA-ID-P055",
+     "NATAA-ID-P056",
+     "NATAA-ID-P057",
+     "NATAA-ID-P058",
+     "NATAA-ID-P059",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-P062",
+     "NATAA-ID-P063",
+     "NATAA-ID-P065",
+     "NATAA-ID-P067",
+     "NATAA-ID-P068",
+     "NATAA-ID-P070"
+    ]
+   },
+   {
+    "code": "13.04",
+    "name": "Food Festivals",
+    "siteKeys": []
+   },
+   {
+    "code": "13.05",
+    "name": "Religious Celebrations",
+    "siteKeys": [
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P047",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P057",
+     "NATAA-ID-P059"
+    ]
+   },
+   {
+    "code": "13.06",
+    "name": "Arts & Craft Events",
+    "siteKeys": [
+     "NATAA-ID-G002",
+     "NATAA-ID-G006",
+     "NATAA-ID-G009",
+     "NATAA-ID-G026",
+     "NATAA-ID-G028",
+     "NATAA-ID-G030",
+     "NATAA-ID-G034",
+     "NATAA-ID-G075",
+     "NATAA-ID-G076",
+     "NATAA-ID-G107",
+     "NATAA-ID-G108",
+     "NATAA-ID-G109"
+    ]
+   },
+   {
+    "code": "13.07",
+    "name": "Sports Events",
+    "siteKeys": []
+   },
+   {
+    "code": "13.08",
+    "name": "Community Festivals",
+    "siteKeys": []
+   },
+   {
+    "code": "13.09",
+    "name": "What’s Happening!",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Gambia_-_drummer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Gambia - drummer",
+   "credit": "Photo: Unknown / Wikimedia Commons (Public domain)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_drummer.jpg"
+  }
+ },
+ {
+  "num": 14,
+  "slug": "fishing-angling-tourism",
+  "name": "Fishing & Angling Tourism",
+  "intro": "Cast your line into adventure.",
+  "description": "Discover river fishing, creek fishing, beach fishing, deep-sea fishing, sport fishing, fishing villages, fishing guides, fishing seasons and fishing heritage.",
+  "categories": [
+   {
+    "code": "14.01",
+    "name": "River Fishing",
+    "siteKeys": [
+     "NATAA-ID-G003",
+     "NATAA-ID-G012",
+     "NATAA-ID-G027",
+     "NATAA-ID-G056",
+     "NATAA-ID-P030",
+     "NATAA-ID-P040",
+     "NATAA-ID-G096",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-G104",
+     "NATAA-ID-G105",
+     "NATAA-ID-P064",
+     "NATAA-ID-P065"
+    ]
+   },
+   {
+    "code": "14.02",
+    "name": "Creek Fishing",
+    "siteKeys": []
+   },
+   {
+    "code": "14.03",
+    "name": "Beach Fishing",
+    "siteKeys": [
+     "NATAA-ID-G012",
+     "NATAA-ID-G016",
+     "NATAA-ID-G017",
+     "NATAA-ID-G018",
+     "NATAA-ID-G033",
+     "NATAA-ID-G037",
+     "NATAA-ID-G038",
+     "NATAA-ID-G040",
+     "NATAA-ID-G041",
+     "NATAA-ID-G060",
+     "NATAA-ID-G062",
+     "NATAA-ID-G069"
+    ]
+   },
+   {
+    "code": "14.04",
+    "name": "Deep-sea Fishing",
+    "siteKeys": []
+   },
+   {
+    "code": "14.05",
+    "name": "Sport Fishing",
+    "siteKeys": []
+   },
+   {
+    "code": "14.06",
+    "name": "Fishing Villages",
+    "siteKeys": []
+   },
+   {
+    "code": "14.07",
+    "name": "Fishing Guides",
+    "siteKeys": []
+   },
+   {
+    "code": "14.08",
+    "name": "Fishing Seasons",
+    "siteKeys": []
+   },
+   {
+    "code": "14.09",
+    "name": "Fishing Heritage",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P002",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-P008",
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P019",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P022",
+     "NATAA-ID-G036",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P029",
+     "NATAA-ID-P030",
+     "NATAA-ID-P031",
+     "NATAA-ID-P032",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P039",
+     "NATAA-ID-P040",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-P046",
+     "NATAA-ID-G085",
+     "NATAA-ID-P047",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P049",
+     "NATAA-ID-P050",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P053",
+     "NATAA-ID-P055",
+     "NATAA-ID-P056",
+     "NATAA-ID-P057",
+     "NATAA-ID-P058",
+     "NATAA-ID-P059",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-P062",
+     "NATAA-ID-P063",
+     "NATAA-ID-P065",
+     "NATAA-ID-P067",
+     "NATAA-ID-P068",
+     "NATAA-ID-P070"
+    ]
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Fishing_boat%2C_Tanji%2C_The_Gambia_%2815600641374%29.jpg/960px-Fishing_boat%2C_Tanji%2C_The_Gambia_%2815600641374%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Fishing boat, Tanji, The Gambia (15600641374)",
+   "credit": "Photo: Mark Hodson Photos / Wikimedia Commons (CC BY 2.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Fishing_boat,_Tanji,_The_Gambia_(15600641374).jpg"
+  }
+ },
+ {
+  "num": 15,
+  "slug": "water-sports-marine-activities",
+  "name": "Water Sports & Marine Activities",
+  "intro": "Make a splash in The Gambia.",
+  "description": "Discover kayaking, canoeing, surfing, paddleboarding, boat excursions, sailing, water activities, marine discovery and water safety.",
+  "categories": [
+   {
+    "code": "15.01",
+    "name": "Kayaking",
+    "siteKeys": []
+   },
+   {
+    "code": "15.02",
+    "name": "Canoeing",
+    "siteKeys": []
+   },
+   {
+    "code": "15.03",
+    "name": "Surfing",
+    "siteKeys": []
+   },
+   {
+    "code": "15.04",
+    "name": "Paddleboarding",
+    "siteKeys": []
+   },
+   {
+    "code": "15.05",
+    "name": "Boat Excursions",
+    "siteKeys": []
+   },
+   {
+    "code": "15.06",
+    "name": "Sailing",
+    "siteKeys": []
+   },
+   {
+    "code": "15.07",
+    "name": "Water Activities",
+    "siteKeys": []
+   },
+   {
+    "code": "15.08",
+    "name": "Marine Discovery",
+    "siteKeys": []
+   },
+   {
+    "code": "15.09",
+    "name": "Water Safety",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kayaking_the_mangrove_in_Isla_de_Damas_-_panoramio.jpg/960px-Kayaking_the_mangrove_in_Isla_de_Damas_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Kayaking the mangrove in Isla de Damas - panoramio",
+   "credit": "Photo: diego_cue / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Kayaking_the_mangrove_in_Isla_de_Damas_-_panoramio.jpg"
+  }
+ },
+ {
+  "num": 16,
+  "slug": "wellness-escape",
+  "name": "Wellness Escape",
+  "intro": "Slow down and breathe.",
+  "description": "Discover spas, massage, yoga, fitness, wellness retreats, beach relaxation, mindfulness and wellness experiences.",
+  "categories": [
+   {
+    "code": "16.01",
+    "name": "Spas",
+    "siteKeys": []
+   },
+   {
+    "code": "16.02",
+    "name": "Massage",
+    "siteKeys": []
+   },
+   {
+    "code": "16.03",
+    "name": "Yoga",
+    "siteKeys": []
+   },
+   {
+    "code": "16.04",
+    "name": "Fitness",
+    "siteKeys": []
+   },
+   {
+    "code": "16.05",
+    "name": "Wellness Retreats",
+    "siteKeys": []
+   },
+   {
+    "code": "16.06",
+    "name": "Beach Relaxation",
+    "siteKeys": [
+     "NATAA-ID-G012",
+     "NATAA-ID-G016",
+     "NATAA-ID-G017",
+     "NATAA-ID-G018",
+     "NATAA-ID-G033",
+     "NATAA-ID-G037",
+     "NATAA-ID-G038",
+     "NATAA-ID-G040",
+     "NATAA-ID-G041",
+     "NATAA-ID-G060",
+     "NATAA-ID-G062",
+     "NATAA-ID-G069"
+    ]
+   },
+   {
+    "code": "16.07",
+    "name": "Mindfulness",
+    "siteKeys": []
+   },
+   {
+    "code": "16.08",
+    "name": "Wellness Experiences",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Gambia_%282112440553%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Gambia (2112440553)",
+   "credit": "Photo: Camilla Faurholdt-Löfvall from Denmark / Wikimedia Commons (CC BY-SA 2.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_(2112440553).jpg"
+  }
+ },
+ {
+  "num": 17,
+  "slug": "educational-tourism",
+  "name": "Educational Tourism",
+  "intro": "Every journey is a chance to learn.",
+  "description": "Discover educational visits, heritage learning, cultural learning, nature education, study tours, research & discovery and learning experiences.",
+  "categories": [
+   {
+    "code": "17.01",
+    "name": "Educational Visits",
+    "siteKeys": []
+   },
+   {
+    "code": "17.02",
+    "name": "Heritage Learning",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P002",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-P008",
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P019",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P022",
+     "NATAA-ID-G036",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P029",
+     "NATAA-ID-P030",
+     "NATAA-ID-P031",
+     "NATAA-ID-P032",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P039",
+     "NATAA-ID-P040",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-P046",
+     "NATAA-ID-G085",
+     "NATAA-ID-P047",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P049",
+     "NATAA-ID-P050",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P053",
+     "NATAA-ID-P055",
+     "NATAA-ID-P056",
+     "NATAA-ID-P057",
+     "NATAA-ID-P058",
+     "NATAA-ID-P059",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-P062",
+     "NATAA-ID-P063",
+     "NATAA-ID-P065",
+     "NATAA-ID-P067",
+     "NATAA-ID-P068",
+     "NATAA-ID-P070"
+    ]
+   },
+   {
+    "code": "17.03",
+    "name": "Cultural Learning",
+    "siteKeys": []
+   },
+   {
+    "code": "17.04",
+    "name": "Nature Education",
+    "siteKeys": []
+   },
+   {
+    "code": "17.05",
+    "name": "Study Tours",
+    "siteKeys": []
+   },
+   {
+    "code": "17.06",
+    "name": "Research & Discovery",
+    "siteKeys": []
+   },
+   {
+    "code": "17.07",
+    "name": "Learning Experiences",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gambia_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Gambia museum",
+   "credit": "Photo: Hassoumceesay / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_museum.jpg"
+  }
+ },
+ {
+  "num": 18,
+  "slug": "agritourism",
+  "name": "Agritourism",
+  "intro": "From the land to your table.",
+  "description": "Discover farm visits, rice farming, groundnut farming, fruit & cashew farms, market gardening, livestock farming, harvest experiences, farm-to-table and agricultural stories.",
+  "categories": [
+   {
+    "code": "18.01",
+    "name": "Farm Visits",
+    "siteKeys": []
+   },
+   {
+    "code": "18.02",
+    "name": "Rice Farming",
+    "siteKeys": [
+     "NATAA-ID-G044",
+     "NATAA-ID-G054",
+     "NATAA-ID-G057"
+    ]
+   },
+   {
+    "code": "18.03",
+    "name": "Groundnut Farming",
+    "siteKeys": []
+   },
+   {
+    "code": "18.04",
+    "name": "Fruit & Cashew Farms",
+    "siteKeys": []
+   },
+   {
+    "code": "18.05",
+    "name": "Market Gardening",
+    "siteKeys": [
+     "NATAA-ID-G001",
+     "NATAA-ID-G002",
+     "NATAA-ID-G009",
+     "NATAA-ID-G015",
+     "NATAA-ID-G021",
+     "NATAA-ID-G030",
+     "NATAA-ID-G034",
+     "NATAA-ID-G039",
+     "NATAA-ID-G053",
+     "NATAA-ID-G066",
+     "NATAA-ID-G076",
+     "NATAA-ID-G077",
+     "NATAA-ID-G080",
+     "NATAA-ID-G086",
+     "NATAA-ID-G095",
+     "NATAA-ID-G105",
+     "NATAA-ID-G110"
+    ]
+   },
+   {
+    "code": "18.06",
+    "name": "Livestock Farming",
+    "siteKeys": []
+   },
+   {
+    "code": "18.07",
+    "name": "Harvest Experiences",
+    "siteKeys": []
+   },
+   {
+    "code": "18.08",
+    "name": "Farm-to-table",
+    "siteKeys": []
+   },
+   {
+    "code": "18.09",
+    "name": "Agricultural Stories",
+    "siteKeys": [
+     "NATAA-ID-G044",
+     "NATAA-ID-G054",
+     "NATAA-ID-G057"
+    ]
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gambian_Rice_Fields.jpg/960px-Gambian_Rice_Fields.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Gambian Rice Fields",
+   "credit": "Photo: Sheena / Wikimedia Commons (Public domain)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambian_Rice_Fields.jpg"
+  }
+ },
+ {
+  "num": 19,
+  "slug": "religious-spiritual-travel",
+  "name": "Religious & Spiritual Travel",
+  "intro": "Discover places of faith, reflection and belonging.",
+  "description": "Discover historic mosques, churches & cathedrals, spiritual landmarks, sacred groves, pilgrimage sites, religious heritage, spiritual journeys, religious festivals and faith & people.",
+  "categories": [
+   {
+    "code": "19.01",
+    "name": "Historic Mosques",
+    "siteKeys": []
+   },
+   {
+    "code": "19.02",
+    "name": "Churches & Cathedrals",
+    "siteKeys": []
+   },
+   {
+    "code": "19.03",
+    "name": "Spiritual Landmarks",
+    "siteKeys": []
+   },
+   {
+    "code": "19.04",
+    "name": "Sacred Groves",
+    "siteKeys": []
+   },
+   {
+    "code": "19.05",
+    "name": "Pilgrimage Sites",
+    "siteKeys": []
+   },
+   {
+    "code": "19.06",
+    "name": "Religious Heritage",
+    "siteKeys": [
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P047",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P057",
+     "NATAA-ID-P059"
+    ]
+   },
+   {
+    "code": "19.07",
+    "name": "Spiritual Journeys",
+    "siteKeys": []
+   },
+   {
+    "code": "19.08",
+    "name": "Religious Festivals",
+    "siteKeys": [
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P047",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P057",
+     "NATAA-ID-P059"
+    ]
+   },
+   {
+    "code": "19.09",
+    "name": "Faith & People",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Banjul-King-Fahad-Mosque-2007.jpg/960px-Banjul-King-Fahad-Mosque-2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Banjul-King-Fahad-Mosque-2007",
+   "credit": "Photo: Bjørn Christian Tørrissen / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Banjul-King-Fahad-Mosque-2007.jpg"
+  }
+ },
+ {
+  "num": 20,
+  "slug": "sustainable-tourism",
+  "name": "Sustainable Tourism",
+  "intro": "Travel today. Preserve tomorrow.",
+  "description": "Discover sustainable stays, green initiatives, local enterprise, waste & recycling, renewable energy, sustainable experiences and sustainability stories.",
+  "categories": [
+   {
+    "code": "20.01",
+    "name": "Sustainable Stays",
+    "siteKeys": []
+   },
+   {
+    "code": "20.02",
+    "name": "Green Initiatives",
+    "siteKeys": []
+   },
+   {
+    "code": "20.03",
+    "name": "Local Enterprise",
+    "siteKeys": []
+   },
+   {
+    "code": "20.04",
+    "name": "Waste & Recycling",
+    "siteKeys": []
+   },
+   {
+    "code": "20.05",
+    "name": "Renewable Energy",
+    "siteKeys": []
+   },
+   {
+    "code": "20.06",
+    "name": "Sustainable Experiences",
+    "siteKeys": []
+   },
+   {
+    "code": "20.07",
+    "name": "Sustainability Stories",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Panneau_solaire_install%C3%A9_dans_une_maison%2C_dans_un_village_pr%C3%A8s_de_Mongo_au_Tchad.jpg/960px-Panneau_solaire_install%C3%A9_dans_une_maison%2C_dans_un_village_pr%C3%A8s_de_Mongo_au_Tchad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Panneau solaire installé dans une maison, dans un village près de Mongo au Tchad",
+   "credit": "Photo: Fatakaya / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Panneau_solaire_install%C3%A9_dans_une_maison,_dans_un_village_pr%C3%A8s_de_Mongo_au_Tchad.jpg"
+  }
+ },
+ {
+  "num": 21,
+  "slug": "responsible-tourism",
+  "name": "Responsible Tourism",
+  "intro": "Make every journey matter.",
+  "description": "Discover ethical travel, cultural respect, responsible wildlife, support local, accessible travel, travel responsibly and responsible travel stories.",
+  "categories": [
+   {
+    "code": "21.01",
+    "name": "Ethical Travel",
+    "siteKeys": []
+   },
+   {
+    "code": "21.02",
+    "name": "Cultural Respect",
+    "siteKeys": []
+   },
+   {
+    "code": "21.03",
+    "name": "Responsible Wildlife",
+    "siteKeys": []
+   },
+   {
+    "code": "21.04",
+    "name": "Support Local",
+    "siteKeys": []
+   },
+   {
+    "code": "21.05",
+    "name": "Accessible Travel",
+    "siteKeys": []
+   },
+   {
+    "code": "21.06",
+    "name": "Travel Responsibly",
+    "siteKeys": []
+   },
+   {
+    "code": "21.07",
+    "name": "Responsible Travel Stories",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/GambiaOfficialTouristGuide.jpg/960px-GambiaOfficialTouristGuide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "GambiaOfficialTouristGuide",
+   "credit": "Photo: Niels Elgaard Larsen - User: (WT-shared) Elgaard at  wts wik / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:GambiaOfficialTouristGuide.jpg"
+  }
+ },
+ {
+  "num": 22,
+  "slug": "bike-touring",
+  "name": "Bike Touring",
+  "intro": "Two wheels. Endless discoveries.",
+  "description": "Discover cycling routes, coastal cycling, village cycling, heritage cycling, long-distance touring, guided cycling, bike rentals and cycling guides.",
+  "categories": [
+   {
+    "code": "22.01",
+    "name": "Cycling Routes",
+    "siteKeys": []
+   },
+   {
+    "code": "22.02",
+    "name": "Coastal Cycling",
+    "siteKeys": []
+   },
+   {
+    "code": "22.03",
+    "name": "Village Cycling",
+    "siteKeys": []
+   },
+   {
+    "code": "22.04",
+    "name": "Heritage Cycling",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P002",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-P008",
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P019",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P022",
+     "NATAA-ID-G036",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P029",
+     "NATAA-ID-P030",
+     "NATAA-ID-P031",
+     "NATAA-ID-P032",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P039",
+     "NATAA-ID-P040",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-P046",
+     "NATAA-ID-G085",
+     "NATAA-ID-P047",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P049",
+     "NATAA-ID-P050",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P053",
+     "NATAA-ID-P055",
+     "NATAA-ID-P056",
+     "NATAA-ID-P057",
+     "NATAA-ID-P058",
+     "NATAA-ID-P059",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-P062",
+     "NATAA-ID-P063",
+     "NATAA-ID-P065",
+     "NATAA-ID-P067",
+     "NATAA-ID-P068",
+     "NATAA-ID-P070"
+    ]
+   },
+   {
+    "code": "22.05",
+    "name": "Long-distance Touring",
+    "siteKeys": []
+   },
+   {
+    "code": "22.06",
+    "name": "Guided Cycling",
+    "siteKeys": []
+   },
+   {
+    "code": "22.07",
+    "name": "Bike Rentals",
+    "siteKeys": []
+   },
+   {
+    "code": "22.08",
+    "name": "Cycling Guides",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bicycle_Bound.jpg/960px-Bicycle_Bound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Bicycle Bound",
+   "credit": "Photo: KamauxKamau / Wikimedia Commons (CC BY-SA 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Bicycle_Bound.jpg"
+  }
+ },
+ {
+  "num": 23,
+  "slug": "sports-tourism",
+  "name": "Sports Tourism",
+  "intro": "Feel the energy of The Gambia.",
+  "description": "Discover football, traditional wrestling, golf, beach sports, athletics, sports venues, sports events and sporting stories.",
+  "categories": [
+   {
+    "code": "23.01",
+    "name": "Football",
+    "siteKeys": []
+   },
+   {
+    "code": "23.02",
+    "name": "Traditional Wrestling",
+    "siteKeys": []
+   },
+   {
+    "code": "23.03",
+    "name": "Golf",
+    "siteKeys": []
+   },
+   {
+    "code": "23.04",
+    "name": "Beach Sports",
+    "siteKeys": [
+     "NATAA-ID-G012",
+     "NATAA-ID-G016",
+     "NATAA-ID-G017",
+     "NATAA-ID-G018",
+     "NATAA-ID-G033",
+     "NATAA-ID-G037",
+     "NATAA-ID-G038",
+     "NATAA-ID-G040",
+     "NATAA-ID-G041",
+     "NATAA-ID-G060",
+     "NATAA-ID-G062",
+     "NATAA-ID-G069"
+    ]
+   },
+   {
+    "code": "23.05",
+    "name": "Athletics",
+    "siteKeys": []
+   },
+   {
+    "code": "23.06",
+    "name": "Sports Venues",
+    "siteKeys": []
+   },
+   {
+    "code": "23.07",
+    "name": "Sports Events",
+    "siteKeys": []
+   },
+   {
+    "code": "23.08",
+    "name": "Sporting Stories",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/1014067-Serrekunda_arena_for_wrestling-The_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "1014067-Serrekunda arena for wrestling-The Gambia",
+   "credit": "Photo: uploader Atamari has eMail-contact with the photograph „sach / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:1014067-Serrekunda_arena_for_wrestling-The_Gambia.jpg"
+  }
+ },
+ {
+  "num": 24,
+  "slug": "voluntourism",
+  "name": "Voluntourism",
+  "intro": "Travel with purpose.",
+  "description": "Discover conservation volunteering, community volunteering, skills sharing, educational support, environmental projects, volunteer stories and responsible volunteering.",
+  "categories": [
+   {
+    "code": "24.01",
+    "name": "Conservation Volunteering",
+    "siteKeys": [
+     "NATAA-ID-G007",
+     "NATAA-ID-G013",
+     "NATAA-ID-G020",
+     "NATAA-ID-G032",
+     "NATAA-ID-G043",
+     "NATAA-ID-G048",
+     "NATAA-ID-G049",
+     "NATAA-ID-G050",
+     "NATAA-ID-G051",
+     "NATAA-ID-G055",
+     "NATAA-ID-G058",
+     "NATAA-ID-G063",
+     "NATAA-ID-G065",
+     "NATAA-ID-G073",
+     "NATAA-ID-G074",
+     "NATAA-ID-G078",
+     "NATAA-ID-G084",
+     "NATAA-ID-G092",
+     "NATAA-ID-G093",
+     "NATAA-ID-G097",
+     "NATAA-ID-G111"
+    ]
+   },
+   {
+    "code": "24.02",
+    "name": "Community Volunteering",
+    "siteKeys": []
+   },
+   {
+    "code": "24.03",
+    "name": "Skills Sharing",
+    "siteKeys": []
+   },
+   {
+    "code": "24.04",
+    "name": "Educational Support",
+    "siteKeys": []
+   },
+   {
+    "code": "24.05",
+    "name": "Environmental Projects",
+    "siteKeys": []
+   },
+   {
+    "code": "24.06",
+    "name": "Volunteer Stories",
+    "siteKeys": []
+   },
+   {
+    "code": "24.07",
+    "name": "Responsible Volunteering",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/School_Children%2C_Farafenni_Gambia_%284064394583%29.jpg/960px-School_Children%2C_Farafenni_Gambia_%284064394583%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "School Children, Farafenni Gambia (4064394583)",
+   "credit": "Photo: Mishimoto from Leiden, Netherlands / Wikimedia Commons (CC BY 2.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:School_Children,_Farafenni_Gambia_(4064394583).jpg"
+  }
+ },
+ {
+  "num": 25,
+  "slug": "traditional-healing",
+  "name": "Traditional Healing",
+  "intro": "Discover generations of traditional knowledge.",
+  "description": "Discover medicinal plants, traditional healers, herbal traditions, healing heritage, spiritual traditions, traditional knowledge and healing stories.",
+  "categories": [
+   {
+    "code": "25.01",
+    "name": "Medicinal Plants",
+    "siteKeys": []
+   },
+   {
+    "code": "25.02",
+    "name": "Traditional Healers",
+    "siteKeys": []
+   },
+   {
+    "code": "25.03",
+    "name": "Herbal Traditions",
+    "siteKeys": []
+   },
+   {
+    "code": "25.04",
+    "name": "Healing Heritage",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P002",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-P008",
+     "NATAA-ID-P009",
+     "NATAA-ID-G008",
+     "NATAA-ID-P010",
+     "NATAA-ID-P012",
+     "NATAA-ID-P013",
+     "NATAA-ID-P014",
+     "NATAA-ID-P015",
+     "NATAA-ID-P018",
+     "NATAA-ID-P019",
+     "NATAA-ID-P020",
+     "NATAA-ID-P021",
+     "NATAA-ID-P022",
+     "NATAA-ID-G036",
+     "NATAA-ID-P023",
+     "NATAA-ID-P024",
+     "NATAA-ID-P026",
+     "NATAA-ID-P029",
+     "NATAA-ID-P030",
+     "NATAA-ID-P031",
+     "NATAA-ID-P032",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P039",
+     "NATAA-ID-P040",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-P046",
+     "NATAA-ID-G085",
+     "NATAA-ID-P047",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P049",
+     "NATAA-ID-P050",
+     "NATAA-ID-P051",
+     "NATAA-ID-P052",
+     "NATAA-ID-P053",
+     "NATAA-ID-P055",
+     "NATAA-ID-P056",
+     "NATAA-ID-P057",
+     "NATAA-ID-P058",
+     "NATAA-ID-P059",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-G101",
+     "NATAA-ID-G102",
+     "NATAA-ID-P062",
+     "NATAA-ID-P063",
+     "NATAA-ID-P065",
+     "NATAA-ID-P067",
+     "NATAA-ID-P068",
+     "NATAA-ID-P070"
+    ]
+   },
+   {
+    "code": "25.05",
+    "name": "Spiritual Traditions",
+    "siteKeys": []
+   },
+   {
+    "code": "25.06",
+    "name": "Traditional Knowledge",
+    "siteKeys": []
+   },
+   {
+    "code": "25.07",
+    "name": "Healing Stories",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Gambia_Kachikally_0002.jpg/960px-Gambia_Kachikally_0002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Gambia Kachikally 0002",
+   "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Gambia_Kachikally_0002.jpg"
+  }
+ },
+ {
+  "num": 26,
+  "slug": "stargazing-astrotourism",
+  "name": "Stargazing & Astrotourism",
+  "intro": "Discover The Gambia after dark.",
+  "description": "Discover stargazing spots, dark-sky experiences, night photography, astronomy, celestial events, night-sky stories and stargazing guides.",
+  "categories": [
+   {
+    "code": "26.01",
+    "name": "Stargazing Spots",
+    "siteKeys": []
+   },
+   {
+    "code": "26.02",
+    "name": "Dark-sky Experiences",
+    "siteKeys": []
+   },
+   {
+    "code": "26.03",
+    "name": "Night Photography",
+    "siteKeys": []
+   },
+   {
+    "code": "26.04",
+    "name": "Astronomy",
+    "siteKeys": []
+   },
+   {
+    "code": "26.05",
+    "name": "Celestial Events",
+    "siteKeys": []
+   },
+   {
+    "code": "26.06",
+    "name": "Night-sky Stories",
+    "siteKeys": []
+   },
+   {
+    "code": "26.07",
+    "name": "Stargazing Guides",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Night_Sky_from_Hawai%E2%80%98i_and_Chile_%28iotw2225c%29.jpg/960px-Night_Sky_from_Hawai%E2%80%98i_and_Chile_%28iotw2225c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "alt": "Night Sky from Hawai‘i and Chile (iotw2225c)",
+   "credit": "Photo: NOIRLab/NSF/AURA/ P. Horálek (Institute of Physics in Opava) / Wikimedia Commons (CC BY 4.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Night_Sky_from_Hawai%E2%80%98i_and_Chile_(iotw2225c).jpg"
+  }
+ },
+ {
+  "num": 27,
+  "slug": "cemetery-tourism",
+  "name": "Cemetery Tourism",
+  "intro": "Remember the lives. Discover the history.",
+  "description": "Discover historic cemeteries, historic tombs, burial monuments, memorial sites, colonial heritage, royal burial sites, remembrance journeys and stories of remembrance.",
+  "categories": [
+   {
+    "code": "27.01",
+    "name": "Historic Cemeteries",
+    "siteKeys": []
+   },
+   {
+    "code": "27.02",
+    "name": "Historic Tombs",
+    "siteKeys": []
+   },
+   {
+    "code": "27.03",
+    "name": "Burial Monuments",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P003",
+     "NATAA-ID-P005",
+     "NATAA-ID-P019",
+     "NATAA-ID-P029",
+     "NATAA-ID-P034",
+     "NATAA-ID-P035",
+     "NATAA-ID-P037",
+     "NATAA-ID-P038",
+     "NATAA-ID-P041",
+     "NATAA-ID-P044",
+     "NATAA-ID-P045",
+     "NATAA-ID-D002",
+     "NATAA-ID-P048",
+     "NATAA-ID-D003",
+     "NATAA-ID-P053",
+     "NATAA-ID-P056",
+     "NATAA-ID-P058",
+     "NATAA-ID-D004",
+     "NATAA-ID-D005",
+     "NATAA-ID-D006",
+     "NATAA-ID-D007",
+     "NATAA-ID-D008",
+     "NATAA-ID-D009",
+     "NATAA-ID-D010",
+     "NATAA-ID-D011",
+     "NATAA-ID-D012",
+     "NATAA-ID-D013",
+     "NATAA-ID-P063",
+     "NATAA-ID-P070"
+    ]
+   },
+   {
+    "code": "27.04",
+    "name": "Memorial Sites",
+    "siteKeys": []
+   },
+   {
+    "code": "27.05",
+    "name": "Colonial Heritage",
+    "siteKeys": [
+     "NATAA-ID-P001",
+     "NATAA-ID-P003",
+     "NATAA-ID-P004",
+     "NATAA-ID-P005",
+     "NATAA-ID-P006",
+     "NATAA-ID-G029",
+     "NATAA-ID-P029",
+     "NATAA-ID-P057"
+    ]
+   },
+   {
+    "code": "27.06",
+    "name": "Royal Burial Sites",
+    "siteKeys": []
+   },
+   {
+    "code": "27.07",
+    "name": "Remembrance Journeys",
+    "siteKeys": []
+   },
+   {
+    "code": "27.08",
+    "name": "Stories Of Remembrance",
+    "siteKeys": []
+   }
+  ],
+  "photo": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Banjul_cemetery_galleryfull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "alt": "Banjul cemetery galleryfull",
+   "credit": "Photo: Ian Mackay / Wikimedia Commons (CC BY-SA 1.0)",
+   "source": "https://commons.wikimedia.org/wiki/File:Banjul_cemetery_galleryfull.jpg"
+  }
+ }
+]

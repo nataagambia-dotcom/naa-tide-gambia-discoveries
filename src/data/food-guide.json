@@ -1,0 +1,1173 @@
+{
+ "sections": [
+  {
+   "id": "dishes",
+   "title": "Dishes & Stews",
+   "intro": "Every pot has a story — of groundnuts, garden greens, fish from the coast and recipes handed from one kitchen to the next.",
+   "items": [
+    {
+     "id": "NATAA-FOOD001",
+     "category": "Traditional Dishes & Stews",
+     "title": "Domoda — Gambian Groundnut Stew",
+     "description": "A beloved Gambian groundnut stew, often called the national dish in food writing; related to Senegalese mafé.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Groundnut paste; onion; tomato; water or stock; vegetables; fish or meat; salt and pepper."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook onion and tomato; dissolve groundnut paste into liquid; simmer with protein and vegetables until the sauce thickens; serve with rice."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Domoda_ingredients_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Domoda ingredients detail",
+      "credit": "Photo: T.K. Naliaka / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Domoda_ingredients_detail.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD002",
+     "category": "Traditional Dishes & Stews",
+     "title": "Benachin — One-Pot Gambian Jollof Rice",
+     "description": "Rice cooked in a seasoned pot with vegetables and fish or meat.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Rice; tomatoes or tomato paste; onion; vegetables; fish or meat; oil; spices."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Build a seasoned tomato base; cook the fish or meat and vegetables; add rice and measured liquid; cover and cook until tender."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Jollof_rice_with_vegetable.jpg/960px-Jollof_rice_with_vegetable.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Jollof rice with vegetable",
+      "credit": "Photo: Segun Famisa / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Jollof_rice_with_vegetable.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD003",
+     "category": "Traditional Dishes & Stews",
+     "title": "Superkanja — Okra Stew",
+     "description": "Okra-rich stew, often with palm oil, fish and meat.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fresh okra; palm oil; onion; fish or meat; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook aromatics and proteins; add chopped okra and enough liquid; simmer until tender and cohesive."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Okra_soup%2C_melon_soup_and_catfish_stew.jpg/960px-Okra_soup%2C_melon_soup_and_catfish_stew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Okra soup, melon soup and catfish stew",
+      "credit": "Photo: Joan Onanyo / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Okra_soup,_melon_soup_and_catfish_stew.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD004",
+     "category": "Traditional Dishes & Stews",
+     "title": "Mbahal — Salted Fish Rice",
+     "description": "Seasoned one-pot rice associated with salted or dried fish.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Rice; salted or dried fish; onion; vegetables; oil; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Desalt fish as needed; prepare seasoned broth; add rice and fish; cook together until the rice absorbs the flavour."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg/960px-Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Chilli by the dozen, Serrekunda market, The Gambia (6646713697)",
+      "credit": "Photo: Forbes Johnston from Winchester, UK / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilli_by_the_dozen,_Serrekunda_market,_The_Gambia_(6646713697).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD005",
+     "category": "Traditional Dishes & Stews",
+     "title": "Chewi Kong — Catfish Stew",
+     "description": "Catfish in a seasoned Gambian stew.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Catfish; onion; tomato; oil; chilli; seasoning."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Prepare seasoned sauce, add cleaned catfish and simmer gently until fully cooked."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/White_rice_and_catfish_stew_garnished_with_spinach.jpg/960px-White_rice_and_catfish_stew_garnished_with_spinach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "White rice and catfish stew garnished with spinach",
+      "credit": "Photo: Halima Waziri / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:White_rice_and_catfish_stew_garnished_with_spinach.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD006",
+     "category": "Traditional Dishes & Stews",
+     "title": "Fish Yassa",
+     "description": "Fish served with tangy onion-and-citrus sauce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fish; onions; lemon or lime; mustard; oil; pepper."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Marinate fish; grill or pan-cook; soften onions with citrus and seasoning; combine and serve."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Le_yassa_au_poisson_03.jpg/960px-Le_yassa_au_poisson_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Le yassa au poisson 03",
+      "credit": "Photo: Kalamuh 045 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_yassa_au_poisson_03.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD007",
+     "category": "Traditional Dishes & Stews",
+     "title": "Chicken Yassa",
+     "description": "Chicken served in a tangy onion-and-citrus sauce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Chicken; onions; lemon or lime; mustard; oil; pepper."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Marinate chicken; brown or roast; simmer onions in the marinade and cook chicken thoroughly in the sauce."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Yassapoulet.JPG/960px-Yassapoulet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Yassapoulet",
+      "credit": "Photo: KVDP at English Wikipedia / Wikimedia Commons (Public domain)",
+      "source": "https://commons.wikimedia.org/wiki/File:Yassapoulet.JPG"
+     }
+    },
+    {
+     "id": "NATAA-FOOD008",
+     "category": "Traditional Dishes & Stews",
+     "title": "Plasas — Leafy-Green Stew",
+     "description": "A Gambian leafy-green stew, sometimes made with sweet-potato leaves or other greens.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Leafy greens; onion; smoked fish or meat; palm oil; optional groundnut paste."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Wash and chop leaves; simmer with aromatics and fish or meat; add palm oil and cook until tender."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palava_sauce_w-_cocoyam_leaf_%285612472154%29.jpg/960px-Palava_sauce_w-_cocoyam_leaf_%285612472154%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Palava sauce w- cocoyam leaf (5612472154)",
+      "credit": "Photo: benketaro from San Francisco / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Palava_sauce_w-_cocoyam_leaf_(5612472154).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD009",
+     "category": "Traditional Dishes & Stews",
+     "title": "Caldo — Fish in Tangy Sauce",
+     "description": "Fish in a light, seasoned sauce; household preparations vary.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fish; onion; citrus; pepper; oil."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Season fish; prepare a light onion sauce; cook fish gently until done."
+      }
+     ],
+     "note": "Local preparation and naming need host verification",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Caldo_de_peixe.jpg/960px-Caldo_de_peixe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Caldo de peixe",
+      "credit": "Photo: Vitória213 / Wikimedia Commons (CC0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Caldo_de_peixe.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD010",
+     "category": "Traditional Dishes & Stews",
+     "title": "Hakou — Potato or Cassava Leaf Stew",
+     "description": "Leafy stew prepared with sweet-potato or cassava leaves depending on household tradition.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Edible sweet-potato leaves or properly prepared cassava leaves; onion; fish or meat; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Use locally established safe leaf-preparation methods; cook leaves thoroughly with aromatics and protein."
+      }
+     ],
+     "note": "Cassava leaves require correct processing; host-verified recipe essential",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sombe_sauce_with_meat_and_ovacado_01.jpg/960px-Sombe_sauce_with_meat_and_ovacado_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Sombe sauce with meat and ovacado 01",
+      "credit": "Photo: BalukuBrian / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Sombe_sauce_with_meat_and_ovacado_01.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD011",
+     "category": "Traditional Dishes & Stews",
+     "title": "Chewi Dewtir — Palm-Oil Stew",
+     "description": "A richly coloured palm-oil-based stew.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Palm oil; onion; tomato; fish or meat; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Build a seasoned palm-oil sauce; simmer with chosen protein until cooked."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pounded_cassava_leaves_mixed_with_palm_oil_02.jpg/960px-Pounded_cassava_leaves_mixed_with_palm_oil_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Pounded cassava leaves mixed with palm oil 02",
+      "credit": "Photo: B722N / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Pounded_cassava_leaves_mixed_with_palm_oil_02.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD012",
+     "category": "Traditional Dishes & Stews",
+     "title": "Chewi Jenn — Fish Stew",
+     "description": "Fish in a savoury sauce traditionally served with rice.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fish; onion; tomato; oil; chilli; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Prepare a seasoned sauce; add fish and simmer gently until done."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Soupou_Kandja_%28Okra_stew%29basic_ingredients.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Soupou Kandja (Okra stew)basic ingredients",
+      "credit": "Photo: T.K. Naliaka / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Soupou_Kandja_(Okra_stew)basic_ingredients.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD013",
+     "category": "Traditional Dishes & Stews",
+     "title": "Chewi Yapa — Meat or Chicken Stew",
+     "description": "A savoury meat stew, with chicken variations in some households.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Meat or chicken; onion; tomato; oil; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Brown protein; soften onions; add tomato and liquid; simmer until tender."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg/960px-Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Chilli by the dozen, Serrekunda market, The Gambia (6646713697)",
+      "credit": "Photo: Forbes Johnston from Winchester, UK / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilli_by_the_dozen,_Serrekunda_market,_The_Gambia_(6646713697).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD014",
+     "category": "Traditional Dishes & Stews",
+     "title": "Chewi Bullet — Fish or Chicken Ball Stew",
+     "description": "Seasoned fish or chicken balls in sauce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Minced fish or chicken; onion; herbs; seasonings; tomato sauce."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Shape seasoned mixture into balls; cook fully in a simmering sauce."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg/960px-Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Chilli by the dozen, Serrekunda market, The Gambia (6646713697)",
+      "credit": "Photo: Forbes Johnston from Winchester, UK / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilli_by_the_dozen,_Serrekunda_market,_The_Gambia_(6646713697).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD015",
+     "category": "Traditional Dishes & Stews",
+     "title": "Cowfoot Stew",
+     "description": "Slow-cooked cowfoot in a savoury sauce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Cleaned cowfoot; onion; tomato; pepper; spices."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Simmer cowfoot until tender; add a seasoned sauce and cook together."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg/960px-Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Chilli by the dozen, Serrekunda market, The Gambia (6646713697)",
+      "credit": "Photo: Forbes Johnston from Winchester, UK / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilli_by_the_dozen,_Serrekunda_market,_The_Gambia_(6646713697).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD016",
+     "category": "Traditional Dishes & Stews",
+     "title": "Domoda Farine — Flour-Thickened Stew",
+     "description": "A flour-thickened sauce distinct from groundnut Domoda.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Flour; onion; tomato; stock; fish or meat; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook a seasoned sauce; whisk flour into cool liquid to prevent lumps; add gradually and simmer until thick."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Maf%C3%A9_S%C3%A9n%C3%A9galais.jpg/960px-Maf%C3%A9_S%C3%A9n%C3%A9galais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Mafé Sénégalais",
+      "credit": "Photo: Nicolas PHULPIN / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Maf%C3%A9_S%C3%A9n%C3%A9galais.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD017",
+     "category": "Traditional Dishes & Stews",
+     "title": "Pepper Soup",
+     "description": "A warming peppery broth with fish or meat.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fish or meat; chilli; onion; aromatic spices; water."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Simmer protein with aromatics until cooked; season to desired heat."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Dry_fish_pepper_soup_1.jpg/960px-Dry_fish_pepper_soup_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Dry fish pepper soup 1",
+      "credit": "Photo: Halima Waziri / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Dry_fish_pepper_soup_1.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD018",
+     "category": "Traditional Dishes & Stews",
+     "title": "Tentulou — Palm-Nut Stew",
+     "description": "A traditional palm-nut stew with a rich palm-fruit base.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Palm fruit extract; fish or meat; onion; pepper; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Prepare or use safely processed palm-fruit extract; simmer with aromatics and protein until rich and cooked."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Palm_nut_soup_close_up.jpg/960px-Palm_nut_soup_close_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Palm nut soup close up",
+      "credit": "Photo: Nkansahrexford / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Palm_nut_soup_close_up.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD019",
+     "category": "Traditional Dishes & Stews",
+     "title": "Fúti / Footi — Fula-Associated Dish",
+     "description": "A Fula-associated preparation; the linked Guinea-Bissau recipe combines rice, hibiscus leaves, okra and dried fish.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Rice; red palm oil; smoked dried fish; fermented locust bean seasoning; hibiscus leaves; tomatoes; okra; chilli."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook rice; pound dried fish with seasoning and palm oil; simmer hibiscus leaves, tomatoes and okra until tender; mash and arrange with rice and fish mixture."
+      }
+     ],
+     "note": "Adapted overview of the cited Guinea-Bissau recipe; Gambian variant unverified",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Fonio_Grains_%28Digitaria_Exilis%29.jpg/960px-Fonio_Grains_%28Digitaria_Exilis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Fonio Grains (Digitaria Exilis)",
+      "credit": "Photo: Gabbri.gabbri / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Fonio_Grains_(Digitaria_Exilis).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD020",
+     "category": "Traditional Dishes & Stews",
+     "title": "Vermicelli ak Sauce",
+     "description": "Vermicelli served with a savoury meat or chicken sauce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Vermicelli; meat or chicken; onion; tomato; oil; seasonings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Steam or cook vermicelli; prepare and simmer meat or chicken sauce until tender; serve together."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Vermicelle_04.jpg/960px-Vermicelle_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Vermicelle 04",
+      "credit": "Photo: Adamplume / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Vermicelle_04.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD021",
+     "category": "Traditional Dishes & Stews",
+     "title": "Rangha Bissap / Kucha — Hibiscus-Leaf Stew",
+     "description": "A tart, savoury leaf stew made with edible hibiscus or sorrel leaves, not a drink.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Edible hibiscus leaves; onion; fish or meat; oil; seasoning."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Wash leaves and cook down with a seasoned sauce and optional protein until tender."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Deep_maroon_palmate_leaves_of_Hibiscus_sabdariffa_cultivar%2C_locally_known_as_Tengamora_in_Assam%2C_growing_in_a_garden._02.jpg/960px-Deep_maroon_palmate_leaves_of_Hibiscus_sabdariffa_cultivar%2C_locally_known_as_Tengamora_in_Assam%2C_growing_in_a_garden._02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Deep maroon palmate leaves of Hibiscus sabdariffa cultivar, locally known as Tengamora in Assam, growing in a garden. 02",
+      "credit": "Photo: AjayDas / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Deep_maroon_palmate_leaves_of_Hibiscus_sabdariffa_cultivar,_locally_known_as_Tengamora_in_Assam,_growing_in_a_garden._02.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD022",
+     "category": "Traditional Dishes & Stews",
+     "title": "Souraumbulak — Okra-Rich Domoda",
+     "description": "A variant of Domoda distinguished by much more okra alongside groundnut paste.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Groundnut paste; generous fresh okra; onion; tomato; fish or meat; seasoning."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Start a groundnut-based Domoda sauce; add abundant sliced okra; simmer with protein until the okra is tender and sauce cohesive."
+      }
+     ],
+     "note": "User-supplied culinary distinction; verify local spelling and recipe",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg/960px-Chilli_by_the_dozen%2C_Serrekunda_market%2C_The_Gambia_%286646713697%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Chilli by the dozen, Serrekunda market, The Gambia (6646713697)",
+      "credit": "Photo: Forbes Johnston from Winchester, UK / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Chilli_by_the_dozen,_Serrekunda_market,_The_Gambia_(6646713697).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD023",
+     "category": "Traditional Dishes & Stews",
+     "title": "Nyeleno with Domoda Sauce — Fonio / Hungry Rice",
+     "description": "A traditional steamed-grain preparation described here with fonio (findi/fondo) and Domoda sauce; some households add beans. Nyeleno is a preparation name, not simply another botanical name for fonio.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fonio (findi); water; Domoda sauce; optional beans."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Rinse fonio carefully to remove grit; steam or cook with measured water until fluffy; serve with groundnut sauce, optionally prepared with beans."
+      }
+     ],
+     "note": "Specific grain/recipe combination based on user description; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Fonio_Grains_%28Digitaria_Exilis%29.jpg/960px-Fonio_Grains_%28Digitaria_Exilis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Fonio Grains (Digitaria Exilis)",
+      "credit": "Photo: Gabbri.gabbri / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Fonio_Grains_(Digitaria_Exilis).jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "title": "Street Food & Snacks",
+   "intro": "Follow the smoke from the grill, the sound of frying batter and the rhythm of the neighbourhood market.",
+   "items": [
+    {
+     "id": "NATAA-FOOD024",
+     "category": "Street Food & Snacks",
+     "title": "Afra — Charcoal-Grilled Meat",
+     "description": "Spiced meat grilled at roadside stalls.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Beef or other meat; onion; spice mix; oil; bread optional."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Season meat, grill thoroughly over charcoal, slice and serve with onion or bread."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Serrekunda_market_2006.jpg/960px-Serrekunda_market_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Serrekunda market 2006",
+      "credit": "Photo: http://de.wikipedia.org/wiki/User:sebbothebutcher (Joseph Le / Wikimedia Commons (CC BY-SA 2.0 de)",
+      "source": "https://commons.wikimedia.org/wiki/File:Serrekunda_market_2006.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD025",
+     "category": "Street Food & Snacks",
+     "title": "Ebbeh — Spicy Cassava & Fish",
+     "description": "Popular spicy cassava and fish street dish.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Cassava; fish; onion; chilli; seasoning."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook cassava thoroughly; simmer with fish and seasoned broth."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Serrekunda_market_2006.jpg/960px-Serrekunda_market_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Serrekunda market 2006",
+      "credit": "Photo: http://de.wikipedia.org/wiki/User:sebbothebutcher (Joseph Le / Wikimedia Commons (CC BY-SA 2.0 de)",
+      "source": "https://commons.wikimedia.org/wiki/File:Serrekunda_market_2006.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD026",
+     "category": "Street Food & Snacks",
+     "title": "Fish Cake",
+     "description": "Seasoned fried fish snack.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Cooked boneless fish; flour or starch; onion; seasoning; oil."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Mix ingredients, form cakes and fry until golden and cooked through."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Serrekunda_market_2006.jpg/960px-Serrekunda_market_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Serrekunda market 2006",
+      "credit": "Photo: http://de.wikipedia.org/wiki/User:sebbothebutcher (Joseph Le / Wikimedia Commons (CC BY-SA 2.0 de)",
+      "source": "https://commons.wikimedia.org/wiki/File:Serrekunda_market_2006.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD027",
+     "category": "Street Food & Snacks",
+     "title": "Akara — Bean Fritters",
+     "description": "Fried black-eyed-pea fritters eaten as breakfast or a snack.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Black-eyed peas; onion; chilli; salt; frying oil."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Soak and peel peas; blend with seasonings; whip batter and fry spoonfuls until cooked."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Beans_Ball-Akara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Beans Ball-Akara",
+      "credit": "Photo: AkinkuotuFunmi / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Beans_Ball-Akara.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD028",
+     "category": "Street Food & Snacks",
+     "title": "Fataya / Fattaya",
+     "description": "Fried pastries with savoury fish or meat fillings.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Flour; oil; water; fish or meat; onion; seasoning."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Make dough; cook filling; fill and seal pastry; fry until golden."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fatayer.jpg/960px-Fatayer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Fatayer",
+      "credit": "Photo: Joe Foodie / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Fatayer.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD029",
+     "category": "Street Food & Snacks",
+     "title": "Lahas",
+     "description": "Locally named snack retained for further field documentation.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Ingredients to be confirmed by a Gambian cook."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Method to be documented from a verified local preparation."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Serrekunda_market_2006.jpg/960px-Serrekunda_market_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Serrekunda market 2006",
+      "credit": "Photo: http://de.wikipedia.org/wiki/User:sebbothebutcher (Joseph Le / Wikimedia Commons (CC BY-SA 2.0 de)",
+      "source": "https://commons.wikimedia.org/wiki/File:Serrekunda_market_2006.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD030",
+     "category": "Street Food & Snacks",
+     "title": "Roasted Groundnuts",
+     "description": "Warm roasted groundnuts sold at markets and roadside stalls.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Raw groundnuts; salt optional."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Roast evenly until fragrant and cooked; cool before serving."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Roasted_Peanuts_with_shell.jpg/960px-Roasted_Peanuts_with_shell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Roasted Peanuts with shell",
+      "credit": "Photo: Sanjay Acharya / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD031",
+     "category": "Street Food & Snacks",
+     "title": "Seasonal Fruits — Jurr Mango & More",
+     "description": "Discover Jurr mango, prized locally for sweetness and juiciness, alongside cashew apples and nuts, oranges, kaba, watermelon, mandarins and seasonal produce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Jurr mango; cashew apple; cashew nuts; oranges; kaba; watermelon; mandarin; other seasonal fruits."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Wash and prepare fruit safely; serve fresh. Cashew nuts must be properly processed before eating."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Gambia_009_from_KG.jpg/960px-Gambia_009_from_KG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Gambia 009 from KG",
+      "credit": "Photo: uploader Atamari has eMail-contact with the photograph „KG“ / Wikimedia Commons (CC BY-SA 2.5)",
+      "source": "https://commons.wikimedia.org/wiki/File:Gambia_009_from_KG.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "title": "Traditional Drinks",
+   "intro": "Cool down with hibiscus, taste baobab and linger over the conversations that make attaya more than tea.",
+   "items": [
+    {
+     "id": "NATAA-FOOD032",
+     "category": "Traditional Drinks",
+     "title": "Wonjo — Hibiscus Drink",
+     "description": "Tart, refreshing hibiscus infusion.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Dried hibiscus calyces; water; optional sugar and flavourings."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Steep or simmer hibiscus; strain, sweeten to taste and chill."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bissap_%26_Ginger_Juice_%287558541174%29.jpg/960px-Bissap_%26_Ginger_Juice_%287558541174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Bissap & Ginger Juice (7558541174)",
+      "credit": "Photo: Jen Arrr / Wikimedia Commons (CC BY-SA 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Bissap_%26_Ginger_Juice_(7558541174).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD033",
+     "category": "Traditional Drinks",
+     "title": "Bouy — Baobab Juice",
+     "description": "Creamy, tangy baobab drink.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Baobab fruit pulp; water; optional milk and sugar."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Soak and loosen baobab pulp; strain; blend with water or milk and sweeten."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Baobab_juice_-_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Baobab juice - color",
+      "credit": "Photo: T.K. Naliaka / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Baobab_juice_-_color.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD034",
+     "category": "Traditional Drinks",
+     "title": "Ginger Juice",
+     "description": "Bright, spicy ginger beverage.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fresh ginger; water; optional lemon and sugar."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Blend or steep ginger with water; strain and adjust flavour."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ginger_Juice.jpg/960px-Ginger_Juice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Ginger Juice",
+      "credit": "Photo: Kkekana / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Ginger_Juice.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD035",
+     "category": "Traditional Drinks",
+     "title": "Attaya — Green Tea Ritual",
+     "description": "Strong green tea brewed and poured in several social rounds.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Green tea; water; sugar; mint optional."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Brew tea in a small kettle; add sugar; pour between glasses to aerate; share over rounds."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Tea_pot_and_stove_%27attaya%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Tea pot and stove 'attaya'",
+      "credit": "Photo: T.K. Naliaka / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Tea_pot_and_stove_%27attaya%27.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD036",
+     "category": "Traditional Drinks",
+     "title": "Palm Wine — Fermented Palm Sap",
+     "description": "A traditional fermented beverage with regional cultural associations.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Fresh tapped palm sap."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Production involves specialist tapping and fermentation; demonstrate only through experienced local practitioners."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Palm_Wine_in_Its_Traditional_Pot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Palm Wine in Its Traditional Pot",
+      "credit": "Photo: Kwabenabaop / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Palm_Wine_in_Its_Traditional_Pot.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "breakfast",
+   "title": "Traditional Breakfasts & Morning Foods",
+   "intro": "Discover how The Gambia wakes up — fresh bread, warm porridge, bean fritters and familiar family flavours.",
+   "items": [
+    {
+     "id": "NATAA-FOOD037",
+     "category": "Traditional Breakfasts",
+     "title": "Tapalapa — Traditional Gambian Bread",
+     "description": "Crusty, chewy bakery bread enjoyed with breakfast accompaniments.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Wheat flour; water; yeast; salt."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Mix and knead dough; proof; shape loaves; bake until crusty."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Tapalapa_Bakery.jpg/960px-Tapalapa_Bakery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tapalapa Bakery",
+      "credit": "Photo: Catjacket / Wikimedia Commons (CC0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Tapalapa_Bakery.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD038",
+     "category": "Traditional Breakfasts",
+     "title": "Chura Gerteh / Sombi Tiga",
+     "description": "Comforting rice-and-groundnut breakfast porridge.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Rice; groundnuts or groundnut paste; water; optional sweetener."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook rice until soft; add prepared groundnuts and simmer to a porridge consistency."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Senegalese_breakfast_sandwich.jpg/960px-Senegalese_breakfast_sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Senegalese breakfast sandwich",
+      "credit": "Photo: MoussaGaye87 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Senegalese_breakfast_sandwich.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD039",
+     "category": "Traditional Breakfasts",
+     "title": "Mono/Rui — Traditional Cereal Porridge",
+     "description": "Traditional porridge; Mono is Mandinka and Rui is Wolof usage.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Millet or other local cereal; water; optional sugar or milk."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Whisk cereal into simmering water; stir until cooked and smooth."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Oat_porridge_in_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Oat porridge in Ghana",
+      "credit": "Photo: Edithobayaa1 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Oat_porridge_in_Ghana.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD040",
+     "category": "Traditional Breakfasts",
+     "title": "Akara — Bean Fritters",
+     "description": "Fried bean fritters often eaten with bread.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Black-eyed peas; onion; salt; oil."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Soak, peel and blend peas; season and fry spoonfuls until golden."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Beans_Ball-Akara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Beans Ball-Akara",
+      "credit": "Photo: AkinkuotuFunmi / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Beans_Ball-Akara.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD041",
+     "category": "Traditional Breakfasts",
+     "title": "Malo Bu Tanga — Hot Rice",
+     "description": "Freshly cooked hot rice eaten with household accompaniments.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Rice; water; household accompaniments."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook rice until tender; serve hot with preferred accompaniments."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Senegalese_breakfast_sandwich.jpg/960px-Senegalese_breakfast_sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Senegalese breakfast sandwich",
+      "credit": "Photo: MoussaGaye87 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Senegalese_breakfast_sandwich.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD042",
+     "category": "Traditional Breakfasts",
+     "title": "Lakh — Millet Porridge",
+     "description": "Millet-based preparation with milk or yoghurt.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Millet; water; milk or yoghurt; optional sugar."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook millet until tender; serve with milk or yoghurt."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Lakh_au_yaourt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Lakh au yaourt",
+      "credit": "Photo: Cheikh cherif / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Lakh_au_yaourt.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD043",
+     "category": "Traditional Breakfasts",
+     "title": "Latcheri — Fula Cereal Dish",
+     "description": "Cereal preparation associated with Fula culinary heritage.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Maize or other cereal; milk or yoghurt."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Prepare cereal grains by locally preferred steaming or cooking method; serve with dairy."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Gambia_Chakery_0001.jpg/960px-Gambia_Chakery_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Gambia Chakery 0001",
+      "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Gambia_Chakery_0001.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD044",
+     "category": "Traditional Breakfasts",
+     "title": "Nyambeh Nyebeh — Cassava & Beans",
+     "description": "Cassava and beans with a savoury sauce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Cassava; beans; onion; tomato; pepper."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook cassava thoroughly and beans until soft; serve with seasoned onion-tomato sauce."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tshaka_Madesu_%28Beans_%EF%BC%86_cassava_leaves_stew%29.jpg/960px-Tshaka_Madesu_%28Beans_%EF%BC%86_cassava_leaves_stew%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tshaka Madesu (Beans ＆ cassava leaves stew)",
+      "credit": "Photo: OussamaHamama / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Tshaka_Madesu_(Beans_%EF%BC%86_cassava_leaves_stew).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD045",
+     "category": "Traditional Breakfasts",
+     "title": "Chereh ak Sow — Millet Couscous with Sour Milk",
+     "description": "Millet couscous served with sour milk or yoghurt.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Millet couscous; sour milk or yoghurt; optional sugar."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Steam millet couscous until tender; cool slightly and serve with sour milk."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Couscous_de_mil_%28thi%C3%A9r%C3%A9%29.jpg/960px-Couscous_de_mil_%28thi%C3%A9r%C3%A9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Couscous de mil (thiéré)",
+      "credit": "Photo: Cheikh cherif / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Couscous_de_mil_(thi%C3%A9r%C3%A9).jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD046",
+     "category": "Traditional Breakfasts",
+     "title": "Chura Malo — Rice Porridge",
+     "description": "A warm rice-based breakfast porridge.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Rice; water; optional milk and sweetener."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Simmer rice in extra liquid until soft and creamy."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Senegalese_breakfast_sandwich.jpg/960px-Senegalese_breakfast_sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Senegalese breakfast sandwich",
+      "credit": "Photo: MoussaGaye87 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Senegalese_breakfast_sandwich.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD047",
+     "category": "Traditional Breakfasts",
+     "title": "Traditional Bread & Sauce",
+     "description": "Bread with beans, egg or savoury sauce.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Bread; beans or eggs; onion; savoury sauce."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Prepare preferred filling and serve with fresh bread."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Senegalese_breakfast_sandwich.jpg/960px-Senegalese_breakfast_sandwich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Senegalese breakfast sandwich",
+      "credit": "Photo: MoussaGaye87 / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Senegalese_breakfast_sandwich.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD048",
+     "category": "Traditional Breakfasts",
+     "title": "Lakh Njineh Job — Millet, Groundnut & Baobab",
+     "description": "Millet with a rich groundnut-and-baobab accompaniment.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Millet; groundnuts; baobab powder; optional nutmeg and vanilla."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Cook millet; prepare groundnut-baobab mixture; serve together."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Adansonia_grandidieri04.jpg/960px-Adansonia_grandidieri04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Adansonia grandidieri04",
+      "credit": "Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri04.jpg"
+     }
+    },
+    {
+     "id": "NATAA-FOOD049",
+     "category": "Traditional Breakfasts",
+     "title": "Senfur — Traditional Light Bread",
+     "description": "A lighter, softer bread than tapalapa.",
+     "details": [
+      {
+       "label": "Ingredients",
+       "text": "Flour; water; yeast; salt; recipe variations."
+      },
+      {
+       "label": "How it is prepared",
+       "text": "Mix, proof and bake according to locally verified bakery method."
+      }
+     ],
+     "note": "Editorial preparation guide; verify with Gambian cook",
+     "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kalo_%28African_Millet_Bread%29_1.jpg/960px-Kalo_%28African_Millet_Bread%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Kalo (African Millet Bread) 1",
+      "credit": "Photo: Ssemmanda will / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Kalo_(African_Millet_Bread)_1.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "culture": {
+  "title": "Eating Together — Gambian Food Culture",
+  "paragraphs": [
+   "In many Gambian homes, people gather around a shared bowl. Eating with the right hand is traditional in some households, while spoons are also common. Wash hands before meals, take food from the portion nearest you, and follow your host’s guidance. The spirit of hospitality — teranga in Wolof — makes a shared meal an invitation to belong.",
+   "Related NaTAA experiences: NATAA-EXP020 through NATAA-EXP030, NATAA-EXP047 and NATAA-EXP086."
+  ]
+ },
+ "sources": [
+  "FAO Food Composition Table for The Gambia",
+  "National Academies — Fonio / Hungry Rice",
+  "Fúti — Fabulous Fusion Food",
+  "My Gambia — Mango Varieties",
+  "GIEPA — Gambia Mangoes"
+ ]
+}

@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "@tanstack/react-router";
 import type { NavTab } from "@/lib/navigation";
 import { collectionByName, heritageCount } from "@/lib/culture";
+import { allThemes, themeByName } from "@/lib/themes";
 
 export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -25,8 +26,8 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
             <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
               {(() => {
-                const dest = tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : null;
-                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" ? "Discover all 198 places" : `Discover all ${heritageCount} records`}</span>}</>;
+                const dest = tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : null;
+                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : `Discover all ${heritageCount} records`}</span>}</>;
                 return dest
                   ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
                   : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
@@ -36,6 +37,10 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
             <ul className={tab.slug === "culture-heritage" ? "menu-category-list menu-icon-list" : "menu-category-list"}>
               {group.items.map(item => {
                 const collection = tab.slug === "culture-heritage" ? collectionByName(item) : undefined;
+                const theme = tab.slug === "explore" && index === 1 ? themeByName(item) : undefined;
+                if (theme) {
+                  return <li key={item}><Button asChild variant="category"><Link to="/themes/$theme" params={{ theme: theme.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                }
                 if (collection) {
                   return <li key={item}><Button asChild variant="category"><Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} onClick={onClose} className="menu-icon-link">{(() => { const Icon = cultureIcons[collection.slug] ?? Landmark; return <Icon className="menu-big-icon" aria-hidden="true" />; })()}<span>{item}</span></Link></Button></li>;
                 }

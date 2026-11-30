@@ -15,6 +15,8 @@ import { Route as CultureHeritageIndexRouteImport } from './routes/culture-herit
 import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
 import { Route as HeritageEntryIdRouteImport } from './routes/heritage.$entryId'
 import { Route as SitesSiteIdRouteImport } from './routes/sites.$siteId'
+import { Route as ThemesIndexRouteImport } from './routes/themes/index'
+import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -47,6 +49,16 @@ const SitesSiteIdRoute = SitesSiteIdRouteImport.update({
   path: '/sites/$siteId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThemesIndexRoute = ThemesIndexRouteImport.update({
+  id: '/themes/',
+  path: '/themes/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThemesThemeRoute = ThemesThemeRouteImport.update({
+  id: '/themes/$theme',
+  path: '/themes/$theme',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -54,7 +66,9 @@ export interface FileRoutesByFullPath {
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/themes/$theme': typeof ThemesThemeRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
+  '/themes/': typeof ThemesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -62,7 +76,9 @@ export interface FileRoutesByTo {
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/themes/$theme': typeof ThemesThemeRoute
   '/culture-heritage': typeof CultureHeritageIndexRoute
+  '/themes': typeof ThemesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -71,7 +87,9 @@ export interface FileRoutesById {
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
+  '/themes/$theme': typeof ThemesThemeRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
+  '/themes/': typeof ThemesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -81,7 +99,9 @@ export interface FileRouteTypes {
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
     | '/sites/$siteId'
+    | '/themes/$theme'
     | '/culture-heritage/'
+    | '/themes/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -89,7 +109,9 @@ export interface FileRouteTypes {
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
     | '/sites/$siteId'
+    | '/themes/$theme'
     | '/culture-heritage'
+    | '/themes'
   id:
     | '__root__'
     | '/'
@@ -97,7 +119,9 @@ export interface FileRouteTypes {
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
     | '/sites/$siteId'
+    | '/themes/$theme'
     | '/culture-heritage/'
+    | '/themes/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -106,7 +130,9 @@ export interface RootRouteChildren {
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
   HeritageEntryIdRoute: typeof HeritageEntryIdRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
+  ThemesThemeRoute: typeof ThemesThemeRoute
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
+  ThemesIndexRoute: typeof ThemesIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -153,6 +179,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitesSiteIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/themes/': {
+      id: '/themes/'
+      path: '/themes'
+      fullPath: '/themes/'
+      preLoaderRoute: typeof ThemesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/themes/$theme': {
+      id: '/themes/$theme'
+      path: '/themes/$theme'
+      fullPath: '/themes/$theme'
+      preLoaderRoute: typeof ThemesThemeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -162,7 +202,9 @@ const rootRouteChildren: RootRouteChildren = {
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
   HeritageEntryIdRoute: HeritageEntryIdRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
+  ThemesThemeRoute: ThemesThemeRoute,
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
+  ThemesIndexRoute: ThemesIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
