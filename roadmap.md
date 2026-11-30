@@ -7,5 +7,5 @@
 - [x] Duplicate P016 resolved: cemetery keeps P016, Kachikally is Gold G111; added 196–198.
 - [ ] Signed-in Challenge visit saving (waiting for user's own Supabase connection).
 - [ ] Per-site hours, fees, distances, contacts, tips (user supplies; only Kunta Kinteh Island has them).
-- [ ] Discovery Visitor Pass list (waiting for user; all grey now).
+- [x] All places marked part of the Discovery Visitor Pass (user request).
 - [ ] Trip Planner section (later, user will specify).

@@ -365,3 +365,7 @@ body { font-family: var(--font-sans); }
 .distance-list > div p { color: var(--brand-green); font-weight: 600; font-size: 13px; }
 .site-card-media .pass-dot { position: absolute; top: 14px; right: 12px; width: 12px; height: 12px; border-radius: 50%; background: var(--pass-no); border: 2px solid var(--card); }
 .site-card-media .pass-dot[data-included="true"] { background: var(--pass-yes); }
+.pass-indicator { gap: 10px; padding: 6px 14px 6px 8px; border-radius: 999px; background: linear-gradient(135deg, var(--brand-navy), oklch(0.26 0.09 262)); color: var(--gold-light); border: 1px solid var(--gold); box-shadow: 0 6px 18px -8px color-mix(in oklab, var(--gold) 70%, transparent); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.pass-indicator > svg { width: 26px; height: 26px; padding: 5px; border-radius: 50%; background: var(--tier-gold); color: var(--tier-gold-ink); }
+.pass-indicator > span { display: flex; flex-direction: column; line-height: 1.15; width: auto; height: auto; background: none; border-radius: 0; box-shadow: none; }
+.pass-indicator small { font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: color-mix(in oklab, var(--primary-foreground) 75%, transparent); }
