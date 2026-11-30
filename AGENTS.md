@@ -35,6 +35,6 @@ use the editor.
 - All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; only section 01 links to the real directory, while unsupplied categories stay placeholders. Why: content is supplied section by section.
 - Desktop header: logo centred on the viewport via symmetric grid; Visit button sits absolutely in the right gutter so it never shifts the logo. Why: user's alignment requirement.
 - Every photo gets a visible credit line beneath it. Why: compulsory per user.
-- Tourism records use source-controlled JSON with manuscript IDs preserved; duplicate identities remain unresolved and use entry-number URLs until clarified. Why: permanent identities must never be silently reassigned.
+- Tourism records use source-controlled JSON with manuscript IDs preserved; registry IDs come only from user-supplied corrections. Why: permanent identities must never be silently reassigned.
 - Directory filters live in validated URL search parameters and detail pages use shared dossier components. Why: searches and individual places stay shareable without duplicating 195 page implementations.
 - Publish only reviewed, licensed photographs and explicitly mark missing logistics, coordinates, contact details and account connections. Why: visitor safety and data integrity require evidence rather than invented values.

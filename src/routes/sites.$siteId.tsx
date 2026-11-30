@@ -29,7 +29,7 @@ function SiteDossier() {
   const previous = tourismSites.find(s => s.number === site.number - 1);
   const next = tourismSites.find(s => s.number === site.number + 1);
   const mapKey = import.meta.env["VITE_GOOGLE_MAPS_EMBED_KEY"] as string | undefined;
-  const mapQuery = `${site.title}, ${site.location}`;
+  const mapQuery = site.mapQuery ?? `${site.title}, ${site.location}`;
   const highlights = visit?.highlights ?? site.description.split(/(?<=[.!?])\s+/).filter(Boolean);
   const share = async () => {
     try {
@@ -39,7 +39,7 @@ function SiteDossier() {
   };
   const unknown = "Not yet confirmed — contact the site before travelling.";
   return <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main dossier-main">
-    <Link to="/tourism-sites" className="editorial-back"><ArrowLeft />All 195 Tourism Sites & Places</Link>
+    <Link to="/tourism-sites" className="editorial-back"><ArrowLeft />All {tourismSites.length} Tourism Sites & Places</Link>
     <header className="dossier-heading"><p className="section-number">{String(site.number).padStart(3, "0")} / {site.region}</p><div className="dossier-registry"><ClassificationBadge classification={site.classification} /><span>{site.registryId ?? `Manuscript ID ${site.manuscriptId} · duplicate under review`}</span></div><h1>{site.title}</h1><p className="dossier-location"><MapPin />{site.location}</p><div className="dossier-actions"><VisitAction /><Button variant="ghost" onClick={() => void share()}><Share2 />Share this place</Button><span role="status">{shareStatus}</span></div></header>
     {(site.reviewRequired || !site.registryId) && <aside className="review-notice">{site.reviewRequired ? "Editorial research entry: site-specific evidence and public access need confirmation before planning a visit." : "Permanent registry identity is awaiting clarification because the manuscript contains a duplicate ID."}</aside>}
     <div className="dossier-gallery">{[0, 1, 2].map((index) => <SitePhoto key={index} title={site.title} priority={index === 0} {...(site.photos[index] ? { photo: site.photos[index] } : {})} />)}</div>

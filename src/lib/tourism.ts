@@ -17,7 +17,7 @@ export function filterSites(filters: SiteFilters) {
 export function findSite(key: string) { return tourismSites.find(site => site.key === key); }
 export const hubs = ["Kololi / Senegambia strip", "Banjul city centre", "Banjul International Airport", "Kotu", "Janjanbureh"];
 export function mapsUrl(site: TourismSite, origin?: string) {
-  const destination = `${site.title}, ${site.location}`;
+  const destination = site.mapQuery ?? `${site.title}, ${site.location}`;
   return origin
     ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(`${origin}, The Gambia`)}&destination=${encodeURIComponent(destination)}`
     : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;

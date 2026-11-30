@@ -16,10 +16,10 @@ export const Route = createFileRoute("/tourism-sites")({
     ...(Number(raw["page"]) > 1 ? { page: Math.floor(Number(raw["page"])) } : {}),
   }),
   head: () => ({ meta: [
-    { title: "195 Tourism Sites & Places | NaTAA Gambia" },
-    { name: "description", content: "Explore NaTAA Gambia's 195-place editorial collection with original stories, classifications, regional filters and visitor information." },
+    { title: `${tourismSites.length} Tourism Sites & Places | NaTAA Gambia` },
+    { name: "description", content: `Explore NaTAA Gambia's ${tourismSites.length}-place editorial collection with original stories, classifications, regional filters and visitor information.` },
     { property: "og:title", content: "Tourism Sites & Places — NaTAA Gambia" },
-    { property: "og:description", content: "195 places. One remarkable country. Discover the heritage and landscapes of The Gambia." },
+    { property: "og:description", content: `${tourismSites.length} places. One remarkable country. Discover the heritage and landscapes of The Gambia.` },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: Directory,
@@ -56,7 +56,7 @@ function Directory() {
       <Link to="/sites/$siteId" params={{ siteId: site.key }} className="site-card-media" aria-label={`Discover ${site.title}`}><SitePhoto title={site.title} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><ClassificationBadge classification={site.classification} /></Link>
       <div className="site-card-content"><p className="site-category">{site.themes[0]}</p><h2><Link to="/sites/$siteId" params={{ siteId: site.key }}>{site.title}</Link></h2><p className="site-card-description">{site.description}</p><p className="site-card-location"><MapPin />{site.locality ?? site.region}</p><div className="site-card-bottom"><span>{site.registryId ?? "Registry ID under review"}</span><Link to="/sites/$siteId" params={{ siteId: site.key }} aria-label={`Read about ${site.title}`}><ArrowRight /></Link></div></div>
     </article>)}</div>
-    {results.length === 0 && <div className="empty-collection"><Compass /><h2>No places found</h2><p>Try another name or widen your filters.</p><Button variant="outline" onClick={() => void navigate({ search: {} })}>Show all 195 places</Button></div>}
+    {results.length === 0 && <div className="empty-collection"><Compass /><h2>No places found</h2><p>Try another name or widen your filters.</p><Button variant="outline" onClick={() => void navigate({ search: {} })}>Show all {tourismSites.length} places</Button></div>}
     {pages > 1 && <nav className="directory-pagination" aria-label="Collection pages"><Button variant="outline" disabled={page === 1} onClick={() => void navigate({ search: { ...filters, page: page - 1 } })}><ArrowLeft />Previous</Button><span>Page {page} of {pages}</span><Button variant="outline" disabled={page === pages} onClick={() => void navigate({ search: { ...filters, page: page + 1 } })}>Next<ArrowRight /></Button></nav>}
     <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;
