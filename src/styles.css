@@ -521,3 +521,41 @@ body { font-family: var(--font-sans); }
 @media (min-width: 700px) { .tier-switch { grid-template-columns: 1fr 1fr; } }
 .tier-switch a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 16px; border-radius: 12px; background: var(--tier-bg); color: var(--tier-ink); font-weight: 800; }
 .tier-switch svg { width: 18px; }
+
+/* Explore by Region — each region heading has its own colour (user's region guide) */
+[data-region="greater-banjul"] { --region: oklch(0.42 0.12 25); }
+[data-region="west-coast"] { --region: oklch(0.5 0.11 200); }
+[data-region="north-bank"] { --region: oklch(0.45 0.1 150); }
+[data-region="lower-river"] { --region: oklch(0.5 0.1 120); }
+[data-region="central-river"] { --region: oklch(0.48 0.12 55); }
+[data-region="upper-river"] { --region: oklch(0.38 0.1 290); }
+.region-panels { display: grid; gap: 22px; margin-top: 26px; }
+@media (min-width: 768px) { .region-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .region-panels { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.region-panel { display: flex; flex-direction: column; border-radius: 18px; overflow: hidden; background: var(--card); border: 1px solid var(--border); border-top: 8px solid var(--region); color: inherit; transition: transform 180ms, box-shadow 180ms; }
+.region-panel:hover { transform: translateY(-4px); box-shadow: 0 18px 36px -16px var(--region); }
+.region-panel figure img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.region-panel figcaption { font-size: 11px; color: var(--muted-foreground); padding: 4px 18px 0; }
+.region-panel-body { display: flex; flex-direction: column; gap: 8px; padding: 14px 20px 20px; flex: 1; }
+.region-num { font-weight: 800; color: var(--region); letter-spacing: .12em; font-size: 13px; }
+.region-panel h2 { font-family: var(--font-display); font-size: 23px; color: var(--region); line-height: 1.2; }
+.region-tagline { font-weight: 700; color: var(--brand-navy); }
+.region-intro { font-size: 14px; line-height: 1.6; color: var(--muted-foreground); flex: 1; }
+.region-go { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--region); margin-top: 6px; }
+.region-go svg { width: 18px; height: 18px; }
+.region-national { margin-top: 40px; }
+.region-national h2 { font-family: var(--font-display); font-size: 26px; color: var(--brand-navy); }
+.region-national > p { margin: 6px 0 16px; color: var(--muted-foreground); }
+.region-hero { background: var(--region); color: white; }
+.region-hero .theme-back, .region-hero .region-num { color: white; opacity: .9; }
+.region-hero h1 { font-family: var(--font-display); font-size: clamp(32px, 5vw, 54px); line-height: 1.1; }
+.region-num--big { font-size: 16px; margin-top: 14px; }
+.region-hero-tag { font-size: 20px; font-weight: 700; margin-top: 6px; }
+.region-experience { margin-top: 16px; max-width: 720px; padding: 14px 18px; border-radius: 14px; background: rgb(255 255 255 / .14); border-left: 4px solid white; }
+.region-experience strong { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; }
+.region-experience p { margin-top: 4px; line-height: 1.6; }
+.region-hero .tier-hero-count { color: var(--brand-navy); }
+.region-switch { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; }
+.region-switch a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 999px; border: 2px solid var(--region); color: var(--region); font-weight: 700; font-size: 14px; }
+.region-switch a:hover { background: var(--region); color: white; }
+.region-switch svg { width: 16px; height: 16px; }

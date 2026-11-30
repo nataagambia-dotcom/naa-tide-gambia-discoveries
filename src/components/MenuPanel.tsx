@@ -1,3 +1,4 @@
+import { regionByMenuItem } from "@/lib/regions";
 import { useState } from "react";
 import { ArrowUpRight, Check, X, Languages, Sparkles, Users, Music, Palette, UtensilsCrossed, Landmark, Globe2, Flame, Sprout, Flag, type LucideIcon } from "lucide-react";
 
@@ -26,8 +27,8 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
             <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
               {(() => {
-                const dest = tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : null;
-                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : `Discover all ${heritageCount} records`}</span>}</>;
+                const dest = tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : null;
+                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : `Discover all ${heritageCount} records`}</span>}</>;
                 return dest
                   ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
                   : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
@@ -39,6 +40,10 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
                 const collection = tab.slug === "culture-heritage" ? collectionByName(item) : undefined;
                 const theme = tab.slug === "explore" && index === 1 ? themeByName(item) : undefined;
                 const tierSlug = tab.slug === "explore" && index === 2 ? (["gold", "platinum", "diamond"] as const).find(t => item.toLowerCase().startsWith(t)) : undefined;
+                const region = tab.slug === "explore" && index === 3 ? regionByMenuItem(item) : undefined;
+                if (region) {
+                  return <li key={item}><Button asChild variant="category"><Link to="/regions/$region" params={{ region: region.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                }
                 if (tierSlug) {
                   return <li key={item}><Button asChild variant="category"><Link to="/classification/$tier" params={{ tier: tierSlug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }

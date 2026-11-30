@@ -41,7 +41,7 @@ export const leftTabs: NavTab[] = [
       { title: "Tourism Sites & Places", image: historicFort, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places"] },
       { title: "Browse by Themes", image: birdThemes, items: ["Heritage & Culture", "Nature & Wildlife", "Birding", "Beaches & Coast", "Food & Gastronomy"] },
       { title: "NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
-      { title: "Explore by Region", image: riverAerial, items: ["West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
+      { title: "Explore by Region", image: riverAerial, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
       { title: "Tourism Map", image: tourismMap, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
       { title: "Top Picks & Hotspots", image: restaurantSunset, items: ["Restaurants & Cafés", "Leisure Venues", "Wellness", "Shopping"] },
     ],
