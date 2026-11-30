@@ -54,3 +54,5 @@ use the editor.
 - List expansion uses shared SeeMore controls without replacing URL batch state. Why: consistent presentation preserves shareable searches.
 - Beyond CDN photos retain original licensed image URLs as fallbacks. Why: exported sites still display their photos on independent hosting.
 - Homepage "Discover The Gambia" map: towns in src/lib/discover.ts; each site joins its nearest town and town photos reuse its sites' credited photos. Why: only towns/sites already in the system, no new photo sources.
+- Stories of The Gambia (tab 06) data lives in src/data/stories.json (7 sections, sub-collections, filter tabs verbatim from the user file); section photos reuse credited site photos; stories themselves are pending. Why: user's Stories file gives structure, not articles.
+- Beyond item site links open an in-page SitePreviewDialog, not a navigation. Why: user wants visitors to stay on the page.
