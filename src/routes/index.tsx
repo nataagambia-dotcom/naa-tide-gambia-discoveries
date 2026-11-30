@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
+import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import hero from "@/assets/river-gambia-sunset.jpg";
 
 export const Route = createFileRoute("/")({
@@ -50,6 +51,8 @@ function Index() {
           </div>
           <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Photo: AI-generated illustration (placeholder — to be replaced)</figcaption>
         </figure>
+
+        <DiscoverGambia />
 
         <section id="discover" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
           <div className="mb-12 max-w-2xl">
