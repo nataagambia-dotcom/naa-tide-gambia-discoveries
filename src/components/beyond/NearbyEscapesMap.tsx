@@ -2,8 +2,9 @@ import { useEffect, useRef } from "react";
 import type { Map as LeafletMap } from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { escapeDestinations, escapeMapLink } from "@/lib/nearby-escapes";
+import type { BeyondPhoto } from "@/lib/beyond";
 
-export default function NearbyEscapesMap({ ids }: { ids: string[] }) {
+export default function NearbyEscapesMap({ ids, photos }: { ids: string[]; photos: Record<string, BeyondPhoto> }) {
   const element = useRef<HTMLDivElement>(null);
   const map = useRef<LeafletMap | null>(null);
   useEffect(() => {
@@ -29,8 +30,27 @@ export default function NearbyEscapesMap({ ids }: { ids: string[] }) {
         link.target = "_blank";
         link.rel = "noopener noreferrer";
         link.textContent = "Open in Google Maps";
-        popup.append(title, description, link);
-        L.marker(position, { icon: L.divIcon({ className: "escape-pin", html: '<span aria-hidden="true"></span>', iconSize: [20, 20], iconAnchor: [10, 10] }), title: d.name }).addTo(instance).bindPopup(popup);
+        const photo = photos[id];
+        const ours = document.createElement("a");
+        ours.href = `#${id}`;
+        ours.className = "escape-popup-ours";
+        ours.textContent = "Read about it on this page";
+        ours.addEventListener("click", () => instance.closePopup());
+        popup.className = "escape-popup";
+        if (photo) {
+          const img = document.createElement("img");
+          img.src = photo.url; img.alt = photo.alt; img.width = 240; img.height = 150;
+          const credit = document.createElement("a");
+          credit.href = photo.source; credit.target = "_blank"; credit.rel = "noopener noreferrer";
+          credit.className = "escape-popup-credit"; credit.textContent = photo.credit;
+          popup.append(img, credit);
+        }
+        popup.append(title, description, ours, link);
+        const pin = document.createElement("span");
+        pin.className = "escape-photo-pin";
+        if (photo) { const thumb = document.createElement("img"); thumb.src = photo.url; thumb.alt = ""; pin.append(thumb); }
+        const label = document.createElement("small"); label.textContent = d.name; pin.append(label);
+        L.marker(position, { icon: L.divIcon({ className: "escape-pin-photo", html: pin.outerHTML, iconSize: [56, 56], iconAnchor: [28, 56], popupAnchor: [0, -54] }), title: d.name }).addTo(instance).bindPopup(popup, { maxWidth: 260 });
       });
       if (bounds.isValid()) instance.fitBounds(bounds.pad(0.15), { maxZoom: 10 });
       const observer = new ResizeObserver(() => instance.invalidateSize());
@@ -38,6 +58,6 @@ export default function NearbyEscapesMap({ ids }: { ids: string[] }) {
       instance.on("unload", () => observer.disconnect());
     });
     return () => { cancelled = true; map.current?.remove(); map.current = null; };
-  }, [ids]);
+  }, [ids, photos]);
   return <div ref={element} className="escape-map" role="region" aria-label="Nearby Escapes destination map" />;
 }

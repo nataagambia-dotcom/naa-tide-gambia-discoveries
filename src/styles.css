@@ -1083,3 +1083,38 @@ body { font-family: var(--font-sans); }
 @keyframes dgfade { from { opacity: 0; } }
 @keyframes dgpop { from { transform: translateY(20px) scale(.97); opacity: 0; } }
 @media (max-width: 640px) { .dmap-canvas { height: 460px; } }
+
+/* Gambia Beyond: collection tabs, journey tones, overview tones, photo pins, place preview */
+.by-collection-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 28px; }
+.by-ctab { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; border: 2px solid var(--tab, var(--brand-blue)); color: var(--tab, var(--brand-blue)); font-weight: 700; font-size: 14px; background: var(--card); transition: transform .15s; }
+.by-ctab span { font-family: var(--font-display); opacity: .75; }
+.by-ctab:hover { transform: translateY(-2px); }
+.by-ctab[aria-current="page"] { background: var(--tab, var(--brand-blue)); color: #fff; }
+.by-ctab-0 { --tab: #1f6b4f; } .by-ctab-1 { --tab: #8a5a1f; } .by-ctab-2 { --tab: #5b2430; } .by-ctab-3 { --tab: #3f7d2a; } .by-ctab-4 { --tab: #1d4f7a; }
+.by-chapter-tone-0 { --jt: #7a2e1f; --jt-bg: #fbf1ec; } .by-chapter-tone-1 { --jt: #1d3f6e; --jt-bg: #edf2fa; } .by-chapter-tone-2 { --jt: #6b4a12; --jt-bg: #fbf5e6; } .by-chapter-tone-3 { --jt: #1f5c45; --jt-bg: #ecf6f1; }
+.by-tone-2 .by-chapter[class*="by-chapter-tone-"] { background: var(--jt-bg); border-left: 6px solid var(--jt); border-radius: 16px; padding: 4px 24px 24px; margin-bottom: 32px; }
+.by-tone-2 .by-chapter[class*="by-chapter-tone-"] .by-chapter-heading { border-top-color: var(--jt); }
+.by-tone-2 .by-chapter[class*="by-chapter-tone-"] .by-chapter-heading > span, .by-tone-2 .by-chapter[class*="by-chapter-tone-"] .by-chapter-heading h2 { color: var(--jt); }
+.by-chapter-nav-tone-0 { border-color: #7a2e1f !important; color: #7a2e1f !important; background: #fbf1ec !important; }
+.by-chapter-nav-tone-1 { border-color: #1d3f6e !important; color: #1d3f6e !important; background: #edf2fa !important; }
+.by-chapter-nav-tone-2 { border-color: #6b4a12 !important; color: #6b4a12 !important; background: #fbf5e6 !important; }
+.by-chapter-nav-tone-3 { border-color: #1f5c45 !important; color: #1f5c45 !important; background: #ecf6f1 !important; }
+.by-overview { border-radius: 14px; padding: 18px 22px; margin-top: 16px; }
+.by-overview-0 { background: #eaf1fb; border-left: 5px solid #1d4f7a; }
+.by-overview-1 { background: #fdf3e2; border-left: 5px solid #b07a1a; }
+.by-overview-1 .by-h2 { color: #8a5a10; }
+.by-overview-2 { background: #ecf6ef; border-left: 5px solid #2f7a4a; }
+.escape-filter-bar { margin: 8px 0 24px; }
+.escape-pin-photo { background: none; border: 0; }
+.escape-photo-pin { position: relative; display: block; width: 56px; height: 56px; border-radius: 50% 50% 50% 6px; transform: rotate(-45deg); overflow: hidden; border: 3px solid #fff; background: #1d4f7a; box-shadow: 0 6px 16px rgb(0 0 0 / .35); transition: transform .15s; }
+.escape-photo-pin:hover { transform: rotate(-45deg) scale(1.12); }
+.escape-photo-pin img { width: 100%; height: 100%; object-fit: cover; transform: rotate(45deg) scale(1.4); }
+.escape-photo-pin small { display: none; }
+.escape-popup img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px; }
+.escape-popup-credit { display: block; font-size: 11px; color: #555 !important; margin: 4px 0 8px; }
+.escape-popup-ours { display: block; font-weight: 700; margin: 6px 0; }
+.site-preview-title { font-family: var(--font-display); font-size: 28px; }
+.site-preview-h { font-weight: 700; margin-bottom: 6px; }
+.site-preview-facts { display: grid; gap: 10px; background: #eaf1fb; border-radius: 12px; padding: 14px 16px; }
+.site-preview-facts strong { display: block; color: #1d4f7a; }
+button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; text-align: left; }
