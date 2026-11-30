@@ -11,6 +11,8 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
+import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
+import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
 import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
 import { Route as HeritageEntryIdRouteImport } from './routes/heritage.$entryId'
@@ -26,6 +28,16 @@ const IndexRoute = IndexRouteImport.update({
 const TourismSitesRoute = TourismSitesRouteImport.update({
   id: '/tourism-sites',
   path: '/tourism-sites',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClassificationIndexRoute = ClassificationIndexRouteImport.update({
+  id: '/classification/',
+  path: '/classification/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClassificationTierRoute = ClassificationTierRouteImport.update({
+  id: '/classification/$tier',
+  path: '/classification/$tier',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CultureHeritageIndexRoute = CultureHeritageIndexRouteImport.update({
@@ -63,20 +75,24 @@ const ThemesThemeRoute = ThemesThemeRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/themes/': typeof ThemesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/classification': typeof ClassificationIndexRoute
   '/culture-heritage': typeof CultureHeritageIndexRoute
   '/themes': typeof ThemesIndexRoute
 }
@@ -84,10 +100,12 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/tourism-sites': typeof TourismSitesRoute
+  '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/themes/$theme': typeof ThemesThemeRoute
+  '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/themes/': typeof ThemesIndexRoute
 }
@@ -96,30 +114,36 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/tourism-sites'
+    | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/classification/'
     | '/culture-heritage/'
     | '/themes/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/tourism-sites'
+    | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/classification'
     | '/culture-heritage'
     | '/themes'
   id:
     | '__root__'
     | '/'
     | '/tourism-sites'
+    | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/heritage/$entryId'
     | '/sites/$siteId'
     | '/themes/$theme'
+    | '/classification/'
     | '/culture-heritage/'
     | '/themes/'
   fileRoutesById: FileRoutesById
@@ -127,10 +151,12 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   TourismSitesRoute: typeof TourismSitesRoute
+  ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
   HeritageEntryIdRoute: typeof HeritageEntryIdRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
   ThemesThemeRoute: typeof ThemesThemeRoute
+  ClassificationIndexRoute: typeof ClassificationIndexRoute
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
   ThemesIndexRoute: typeof ThemesIndexRoute
 }
@@ -149,6 +175,20 @@ declare module '@tanstack/react-router' {
       path: '/tourism-sites'
       fullPath: '/tourism-sites'
       preLoaderRoute: typeof TourismSitesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/classification/': {
+      id: '/classification/'
+      path: '/classification'
+      fullPath: '/classification/'
+      preLoaderRoute: typeof ClassificationIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/classification/$tier': {
+      id: '/classification/$tier'
+      path: '/classification/$tier'
+      fullPath: '/classification/$tier'
+      preLoaderRoute: typeof ClassificationTierRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/culture-heritage/': {
@@ -199,10 +239,12 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   TourismSitesRoute: TourismSitesRoute,
+  ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
   HeritageEntryIdRoute: HeritageEntryIdRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
   ThemesThemeRoute: ThemesThemeRoute,
+  ClassificationIndexRoute: ClassificationIndexRoute,
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
   ThemesIndexRoute: ThemesIndexRoute,
 }

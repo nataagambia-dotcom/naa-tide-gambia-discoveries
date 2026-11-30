@@ -41,3 +41,4 @@ use the editor.
 - Trip planner selections live in browser storage (src/lib/trip-planner.ts) until the user's own Supabase is connected. Why: no backend yet.
 - Long lists use "Show more / Show all" (page param = batches shown), never page-by-page Previous/Next. Why: user finds paging through pages tedious.
 - Themes (27) live in src/data/themes.json linking sites by key; the Food & Gastronomy theme renders src/data/food-guide.json. Why: user's themes guide and separate food research belong together.
+- Classification pages (src/lib/classification.ts) order sites by the user's master list and show a tier-coloured ribbon across the top of each card. Why: user's classification guide rule.
