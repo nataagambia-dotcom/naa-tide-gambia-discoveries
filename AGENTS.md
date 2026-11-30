@@ -37,4 +37,5 @@ use the editor.
 - Every photo gets a visible credit line beneath it. Why: compulsory per user.
 - Tourism records use source-controlled JSON with manuscript IDs preserved; registry IDs come only from user-supplied corrections. Why: permanent identities must never be silently reassigned.
 - Directory filters live in validated URL search parameters and detail pages use shared dossier components. Why: searches and individual places stay shareable without duplicating 195 page implementations.
-- Publish only reviewed, licensed photographs and explicitly mark missing logistics, coordinates, contact details and account connections. Why: visitor safety and data integrity require evidence rather than invented values.
+- Site photos come from openly licensed online sources (Wikimedia Commons) with credit; unknown hours/fees read "Not confirmed yet". Why: user wants full pages now, refined later.
+- Trip planner selections live in browser storage (src/lib/trip-planner.ts) until the user's own Supabase is connected. Why: no backend yet.

@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ClassificationBadge } from "@/components/tourism/ClassificationBadge";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
+import { TripPlannerButton } from "@/components/tourism/TripPlannerButton";
 import { filterSites, regions, themes, tourismSites, type SiteFilters } from "@/lib/tourism";
 
 export const Route = createFileRoute("/tourism-sites")({
@@ -43,7 +44,7 @@ function Directory() {
       <p className="section-number">01 / Explore The Gambia</p>
       <div className="directory-title-row"><div><h1>Tourism Sites & Places</h1><p className="directory-lede">The Home of The Gambia’s Tourism Treasures</p></div><div className="collection-count"><strong>{tourismSites.length}</strong><span>places to discover</span></div></div>
       <p className="directory-copy">From the capital to the river’s eastern reaches, find the places, stories and landscapes that draw you into The Gambia.</p>
-      <p className="editorial-note">Editorial collection · Some locations, access details and photographs are still awaiting verification.</p>
+      
     </div>
     <section aria-label="Find a place" className="directory-filters">
       <label className="search-field"><Search aria-hidden="true" /><Input aria-label="Search places" placeholder="Search a place, locality or NaTAA ID" value={filters.q ?? ""} onChange={e => update("q", e.target.value)} /></label>
@@ -53,8 +54,8 @@ function Directory() {
     </section>
     <div className="results-heading"><p role="status"><strong>{results.length}</strong> {results.length === 1 ? "place" : "places"}{filters.region ? ` in ${filters.region}` : " in the collection"}</p>{Object.keys(filters).some(k => k !== "page") && <Button variant="ghost" onClick={() => void navigate({ search: {} })}><X />Clear filters</Button>}</div>
     <div className="site-grid">{visible.map(site => <article key={site.key} className="site-card">
-      <Link to="/sites/$siteId" params={{ siteId: site.key }} className="site-card-media" aria-label={`Discover ${site.title}`}><SitePhoto title={site.title} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><ClassificationBadge classification={site.classification} /></Link>
-      <div className="site-card-content"><p className="site-category">{site.themes[0]}</p><h2><Link to="/sites/$siteId" params={{ siteId: site.key }}>{site.title}</Link></h2><p className="site-card-description">{site.description}</p><p className="site-card-location"><MapPin />{site.locality ?? site.region}</p><div className="site-card-bottom"><span>{site.registryId ?? "Registry ID under review"}</span><Link to="/sites/$siteId" params={{ siteId: site.key }} aria-label={`Read about ${site.title}`}><ArrowRight /></Link></div></div>
+      <Link to="/sites/$siteId" params={{ siteId: site.key }} className="site-card-media" aria-label={`Discover ${site.title}`}><SitePhoto title={site.title} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><ClassificationBadge classification={site.classification} /><span className="pass-dot" data-included={site.passIncluded} title={site.passIncluded ? "Included in the Discovery Visitor Pass" : "Not part of the Discovery Visitor Pass"} /></Link>
+      <div className="site-card-content"><p className="site-category">{site.themes[0]}</p><h2><Link to="/sites/$siteId" params={{ siteId: site.key }}>{site.title}</Link></h2><p className="site-card-description">{site.description}</p><p className="site-card-location"><MapPin />{site.locality ?? site.region}</p><div className="site-card-bottom"><span>{site.registryId ?? site.manuscriptId}</span><TripPlannerButton siteKey={site.key} compact /><Link to="/sites/$siteId" params={{ siteId: site.key }} aria-label={`Read about ${site.title}`}><ArrowRight /></Link></div></div>
     </article>)}</div>
     {results.length === 0 && <div className="empty-collection"><Compass /><h2>No places found</h2><p>Try another name or widen your filters.</p><Button variant="outline" onClick={() => void navigate({ search: {} })}>Show all {tourismSites.length} places</Button></div>}
     {pages > 1 && <nav className="directory-pagination" aria-label="Collection pages"><Button variant="outline" disabled={page === 1} onClick={() => void navigate({ search: { ...filters, page: page - 1 } })}><ArrowLeft />Previous</Button><span>Page {page} of {pages}</span><Button variant="outline" disabled={page === pages} onClick={() => void navigate({ search: { ...filters, page: page + 1 } })}>Next<ArrowRight /></Button></nav>}

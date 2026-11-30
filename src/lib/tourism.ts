@@ -1,8 +1,8 @@
 import records from "@/data/tourism-sites.json";
 
 export type SitePhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
-export type TourismSite = Omit<(typeof records)[number], "photos"> & { photos: SitePhoto[] };
-export const tourismSites: TourismSite[] = records;
+export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean };
+export const tourismSites: TourismSite[] = records as TourismSite[];
 export const regions = [...new Set(tourismSites.map(site => site.region))];
 export const themes = [...new Set(tourismSites.flatMap(site => site.themes))].sort();
 export type SiteFilters = { q?: string; region?: string; classification?: string; theme?: string; page?: number };
