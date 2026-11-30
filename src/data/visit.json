@@ -1,0 +1,538 @@
+{
+ "title": "Visit The Gambia",
+ "subtitle": "Welcome to The Smiling Coast",
+ "intro": "Your journey to The Gambia begins here. Discover everything you need to plan, prepare and make the most of your unforgettable experience.",
+ "sections": [
+  {
+   "id": "s1",
+   "cards": [
+    {
+     "title": "Where to Stay in The Gambia",
+     "text": "Discover coastal resorts in Kotu, Kololi, Cape Point and Brufut, locally managed guesthouses, forest retreats, upriver camps and family stays.",
+     "tabs": [
+      "Hotels & Resorts",
+      "Guesthouses & Boutique Stays",
+      "Eco-Lodges & Nature Retreats",
+      "Riverside & Inland Accommodation",
+      "Community-Based Accommodation & Homestays"
+     ]
+    },
+    {
+     "title": "Food & Drinks",
+     "text": "Taste Domoda (peanut stew), Benachin (one-pot rice), Yassa (onion and tangy sauce), Supakanja (okra stew), fresh seafood and local cookshop meals. Enjoy Wonjo, baobab juice, Attaya, Ditakh and coconut water.",
+     "tabs": [
+      "Gambian Cuisine",
+      "Local Food & Dining Experiences",
+      "Restaurants, Dining & Cafés",
+      "Local Beverages"
+     ]
+    },
+    {
+     "title": "Weather & Time Zone",
+     "text": "Dry season: November–May; green season: June–October. GMT (UTC+0), no daylight saving. Bring sun protection and insect repellent.",
+     "tabs": [
+      "Weather & Seasonal Conditions",
+      "Dry & Rainy Seasons",
+      "Seasonal Travel Considerations",
+      "Local Time"
+     ]
+    },
+    {
+     "title": "Language & Essential Phrases",
+     "text": "English is official. Mandinka: Abaraka (thank you); Wolof: Nanga def? (How are you?), Mangi fi (I am fine); Jola: Kasumay?, Kasumay kep. Other languages include Serer, Aku and Manjago. Pronunciation and translations require review.",
+     "tabs": [
+      "Mandinka",
+      "Wolof",
+      "Fula",
+      "Jola",
+      "Serahule",
+      "Other Gambian Languages",
+      "Everyday Expressions & Greetings"
+     ]
+    },
+    {
+     "title": "Partner Services You May Need",
+     "text": "Discover local tourism professionals. Partner status requires verification.",
+     "tabs": [
+      "Local Tour Guides",
+      "Tour Operators",
+      "Tourism Service Providers"
+     ]
+    },
+    {
+     "title": "Gambia Tourism Board",
+     "text": "Official visitor information and destination guidance.",
+     "tabs": []
+    },
+    {
+     "title": "Head Office",
+     "text": "Bertil Harding Highway, Kololi, The Gambia. +220 4462496 / 4462491; info@gtboard.gm; https://visitthegambia.com/",
+     "tabs": []
+    },
+    {
+     "title": "Airport Visitor Information Desk",
+     "text": "Banjul International Airport, Yundum. Visitor guidance, brochures and arrival assistance. Direct contact and hours to confirm.",
+     "tabs": []
+    },
+    {
+     "title": "GTBoard Madrid, Spain Office",
+     "text": "Madrid, Spain. +34 914361792; lfatty@gtboard.gm. Precise address to confirm.",
+     "tabs": []
+    },
+    {
+     "title": "Gambian High Commission — UK",
+     "text": "57 Kensington Court, London W8 5DG, United Kingdom. +44 7453 924160; info@gambiahc.org",
+     "tabs": []
+    },
+    {
+     "title": "Gambian Embassy — Brussels",
+     "text": "Avenue Franklin D Roosevelt 126, 1050 Brussels, Belgium. +32 26401049; info@gambiaembassybrussels.be",
+     "tabs": []
+    }
+   ],
+   "title": "Hospitality & Accommodation",
+   "tagline": "Experience the Warmth of the Smiling Coast",
+   "intro": "From beachfront resorts to community homestays, experience genuine Gambian hospitality."
+  },
+  {
+   "id": "s2",
+   "cards": [
+    {
+     "title": "Visa & Entry Requirements",
+     "text": "Check requirements for your nationality and ensure documents are valid.",
+     "tabs": [
+      "Visa Information",
+      "Passport Requirements",
+      "Entry Procedures",
+      "Immigration Information"
+     ]
+    },
+    {
+     "title": "Health & Wellbeing",
+     "text": "Seek professional travel health advice on malaria prevention and yellow fever certificate requirements based on origin and transit.",
+     "tabs": [
+      "Health Guidance",
+      "Vaccination Information",
+      "Medical Facilities",
+      "Pharmacies",
+      "Travel Health Preparation"
+     ]
+    },
+    {
+     "title": "Safety & Travel Advice",
+     "text": "Consult official travel advice before departure.",
+     "tabs": [
+      "Official Travel Advisories",
+      "Personal Safety",
+      "Responsible Travel Guidance",
+      "Emergency Preparedness"
+     ]
+    },
+    {
+     "title": "Currency & Exchange Rates",
+     "text": "The official currency is GMD. Use licensed exchange bureaux and banks. Live converter proposed.",
+     "tabs": [
+      "Gambian Dalasi",
+      "Currency Exchange",
+      "Banking & ATMs"
+     ]
+    },
+    {
+     "title": "Payment Methods",
+     "text": "Carry local cash, especially outside tourism areas. Card and contactless acceptance varies.",
+     "tabs": [
+      "Cash Payments",
+      "Credit & Debit Cards",
+      "Digital & Contactless Payments"
+     ]
+    },
+    {
+     "title": "Tipping",
+     "text": "Tipping is discretionary; small tips in dalasi are appreciated.",
+     "tabs": []
+    },
+    {
+     "title": "Customs & Etiquette",
+     "text": "Greet people, dress respectfully at religious sites, ask permission before photography and keep public spaces clean.",
+     "tabs": [
+      "Cultural Courtesy",
+      "Local Customs",
+      "Appropriate Dress",
+      "Respectful Visitor Conduct",
+      "Responsible Photography",
+      "Environmental Responsibility"
+     ]
+    },
+    {
+     "title": "Useful Contacts",
+     "text": "Emergency numbers require confirmation before publication.",
+     "tabs": [
+      "Emergency Services",
+      "Police & Tourist Security",
+      "Hospitals & Medical Facilities",
+      "Important Visitor Contacts"
+     ]
+    },
+    {
+     "title": "Travel Documents & Insurance",
+     "text": "Arrange appropriate medical and emergency assistance coverage.",
+     "tabs": [
+      "Essential Documentation",
+      "Travel Insurance",
+      "Important Travel Preparations"
+     ]
+    },
+    {
+     "title": "Practical Information",
+     "text": "Respect smoking restrictions. Confirm socket types and voltage. Drink bottled or treated water. Respect religious freedom and places of worship.",
+     "tabs": [
+      "Smoking Regulations",
+      "Power Plugs & Electricity",
+      "Safe Drinking Water",
+      "Prayer Facilities"
+     ]
+    }
+   ],
+   "title": "Before You Travel",
+   "tagline": "Prepare Well. Travel with Confidence.",
+   "intro": "Everything you need to know before travelling to The Gambia."
+  },
+  {
+   "id": "s3",
+   "cards": [
+    {
+     "title": "Travelling by Air",
+     "text": "Banjul International Airport (BJL), Yundum, is the principal international gateway.",
+     "tabs": []
+    },
+    {
+     "title": "International Flight Connections",
+     "text": "Route-card concepts to Banjul. Direct flights, airports, airlines, durations and distances must be verified.",
+     "tabs": [
+      "London",
+      "Brussels",
+      "Amsterdam",
+      "Barcelona",
+      "Frankfurt",
+      "Dakar",
+      "Casablanca",
+      "Accra",
+      "Freetown"
+     ]
+    },
+    {
+     "title": "Airlines Serving The Gambia",
+     "text": "Directory of scheduled, seasonal and charter airlines with official links, pending verification.",
+     "tabs": []
+    },
+    {
+     "title": "Banjul International Airport",
+     "text": "Practical arrival and departure guidance.",
+     "tabs": [
+      "Airport Facilities",
+      "Arrival Procedures",
+      "Baggage Collection",
+      "Currency Exchange",
+      "Visitor Information",
+      "Departure Information"
+     ]
+    },
+    {
+     "title": "Airport Arrival Information & Transfers",
+     "text": "Arrange onward transport on arrival.",
+     "tabs": [
+      "Tourist Taxis",
+      "Hotel Shuttles",
+      "Private Transfers",
+      "Car Hire"
+     ]
+    },
+    {
+     "title": "Ferry & Overland Connections from Senegal",
+     "text": "Explore road connections through neighbouring Senegal and river crossings.",
+     "tabs": [
+      "Northern Border Connections",
+      "Southern Border Connections",
+      "Senegambia Bridge",
+      "Banjul–Barra Ferry",
+      "Border Entry Information"
+     ]
+    }
+   ],
+   "title": "Getting to The Gambia",
+   "tagline": "How to Get to The Gambia",
+   "intro": "Discover air and overland arrival options for the Smiling Coast."
+  },
+  {
+   "id": "s4",
+   "cards": [
+    {
+     "title": "Local Transport & Transfers",
+     "text": "Green tourist taxis primarily offer private visitor journeys. Yellow local taxis offer shared and private trips. Gelli-gellis connect towns and villages; ferries and bicycles offer other ways to explore.",
+     "tabs": [
+      "Local Taxis — Green & Yellow Taxis",
+      "Buses & Gelli-Gellis",
+      "Private Hire & Car Rental",
+      "River Transport & Ferries",
+      "Cycling"
+     ]
+    },
+    {
+     "title": "Taxi Fares & Negotiations",
+     "text": "Agree fares before departure; consult tourist taxi tariff boards where available.",
+     "tabs": []
+    },
+    {
+     "title": "Guides & Tour Operators",
+     "text": "Discover local expertise and check licensing.",
+     "tabs": [
+      "Local Tour Guides",
+      "Birdwatching Guides",
+      "Cultural & Heritage Guides",
+      "Tour Operators",
+      "Private Guided Tours"
+     ]
+    },
+    {
+     "title": "Communications & SIM Cards",
+     "text": "Buy from official outlets or authorised retailers; bring identification, use an unlocked phone and check rural coverage.",
+     "tabs": [
+      "All Networks",
+      "SIM Cards",
+      "Internet & Data Packages",
+      "Airtime & Top-ups",
+      "Mobile Money",
+      "International Roaming",
+      "Customer Support",
+      "Network Coverage"
+     ]
+    },
+    {
+     "title": "QCell",
+     "text": "Calls, prepaid data, roaming and broadband. Customer care 111; +220 3333222; data *303#; balance *101#; QCell Mobile App. https://qcell.gm/",
+     "tabs": []
+    },
+    {
+     "title": "Africell",
+     "text": "Calls, data and Afrimoney. Customer care 111; info@africell.gm; data *120#; MyAfricellGM. https://www.africell.gm/",
+     "tabs": []
+    },
+    {
+     "title": "Comium",
+     "text": "Voice, data, SMS and ComCash. Data *606#; MyComium. https://www.comium.gm/",
+     "tabs": []
+    },
+    {
+     "title": "Compare Mobile Data Packages",
+     "text": "Illustrative advertised Africell / Comium prices in GMD: 1 GB 130/65; 2 GB 180/120; 3 GB 255/150; 5 GB 595/250; 10 GB 950/500. Validity differs; verify current prices and QCell packages.",
+     "tabs": []
+    },
+    {
+     "title": "Useful Travel Apps",
+     "text": "The Gambia at Your Fingertips.",
+     "tabs": []
+    },
+    {
+     "title": "NaTAA Gambia App",
+     "text": "Your digital travel companion. Coming soon; proposed features. https://nataagambia.com/",
+     "tabs": [
+      "Discover Attractions",
+      "Interactive Tourism Map",
+      "Plan Your Trip",
+      "Explore Nearby Places",
+      "Stories of The Gambia",
+      "Food & Gastronomy",
+      "Digital Visitor Pass",
+      "NaTAA Gambia Challenge",
+      "Save Your Favourite Places",
+      "Visitor Information"
+     ]
+    },
+    {
+     "title": "Other Useful Travel Apps",
+     "text": "Navigation, offline maps, communication, exchange rates and translation. https://maps.google.com/ ; https://organicmaps.app/ ; https://www.whatsapp.com/ ; https://xe.com/ ; https://translate.google.com/",
+     "tabs": [
+      "Google Maps",
+      "Organic Maps",
+      "WhatsApp",
+      "Xe Currency",
+      "Google Translate"
+     ]
+    },
+    {
+     "title": "Accessibility & Mobility",
+     "text": "Help visitors with reduced mobility plan their journeys.",
+     "tabs": [
+      "Accessible Transport",
+      "Mobility Assistance",
+      "Accessible Visitor Facilities",
+      "Travel Support"
+     ]
+    }
+   ],
+   "title": "Getting Around The Gambia",
+   "tagline": "Travel All Across the Country",
+   "intro": "From coastal towns to upriver villages, choose the transport option that suits your journey."
+  },
+  {
+   "id": "s5",
+   "cards": [
+    {
+     "title": "Suggested Tours",
+     "text": "Discover recommended journeys.",
+     "tabs": [
+      "All Tours",
+      "Birdwatching Special",
+      "Heritage & Ancestry Trail",
+      "Beach & Wellness",
+      "River Safari Expedition"
+     ]
+    },
+    {
+     "title": "Custom Itineraries",
+     "text": "Select places, experiences and activities.",
+     "tabs": []
+    },
+    {
+     "title": "Regional Routes",
+     "text": "Coastal circuit: Banjul, Bakau, Kotu, Kololi, Tanji, Sanyang. Inland circuit: Tendaba, Janjanbureh, Kuntaur and Central River Region.",
+     "tabs": [
+      "Banjul & KMC",
+      "West Coast Region",
+      "North Bank Region",
+      "Lower River Region",
+      "Central River Region",
+      "Upper River Region"
+     ]
+    },
+    {
+     "title": "Multi-day Journeys",
+     "text": "Balance rest, nature and cultural discovery.",
+     "tabs": [
+      "3 Days — Short Escape",
+      "7 Days — Discover The Gambia",
+      "14 Days — The Grand Journey"
+     ]
+    },
+    {
+     "title": "Get Recommendations",
+     "text": "Choose duration: 1–3, 4–7, 8–14 or more than 14 days. Interests: heritage, nature, birding, beaches, food, community life, adventure, river experiences, history and roots. Recommendation engine requires implementation.",
+     "tabs": [
+      "Solo Traveller",
+      "Couple",
+      "Family",
+      "Friends",
+      "Organised Group"
+     ]
+    },
+    {
+     "title": "Time Zone & Schedules",
+     "text": "GMT, seasonal ferry schedules and national holiday notices.",
+     "tabs": []
+    }
+   ],
+   "title": "Plan Your Trip",
+   "tagline": "Your Journey. Your Interests. Your Gambia.",
+   "intro": "From short getaways to multi-week cultural and river expeditions, tailor your journey."
+  },
+  {
+   "id": "s6",
+   "cards": [
+    {
+     "title": "Pass Options",
+     "text": "Short visits, extended stays and year-round exploration.",
+     "tabs": [
+      "Daily Pass",
+      "Weekly Pass",
+      "Monthly Pass",
+      "Annual Pass"
+     ]
+    },
+    {
+     "title": "Discover the Benefits",
+     "text": "Proposed national access concept, 80+ sites and experiences, nationwide QR access and best-value annual option; subject to agreements, prices and access conditions.",
+     "tabs": [
+      "Tourism Attractions",
+      "Visitor Experiences",
+      "Partner Services",
+      "One QR Code",
+      "Shared Community Benefit"
+     ]
+    },
+    {
+     "title": "About the DV Pass",
+     "text": "Get Your Digital Visitor Pass — Coming Soon.",
+     "tabs": [
+      "About the DV Pass",
+      "Pass Options",
+      "Participating Attractions",
+      "Participating Experiences",
+      "Partner Services",
+      "How It Works",
+      "Frequently Asked Questions"
+     ]
+    }
+   ],
+   "title": "Digital Visitor Pass",
+   "tagline": "One Pass. One Destination. Endless Discoveries.",
+   "intro": "Coming soon. Discover more with one digital pass, designed to connect participating attractions, experiences and local providers."
+  },
+  {
+   "id": "s7",
+   "cards": [
+    {
+     "title": "How It Works",
+     "text": "Visit registered sites, try experiences, taste local food, upload photos or selfies featuring NaTAA Gambia, track progress and share personalised cards.",
+     "tabs": [
+      "Explore The Gambia",
+      "Tick Off Your Discoveries",
+      "Capture Your Memories",
+      "Earn Your Explorer Level",
+      "Share Your Journey"
+     ]
+    },
+    {
+     "title": "Explorer Levels",
+     "text": "Begin your journey, explore the coast, venture inland, deepen cultural knowledge and discover across regions. Qualification criteria pending.",
+     "tabs": [
+      "Starter Explorer",
+      "Coastal Explorer",
+      "River Explorer",
+      "Heritage Explorer",
+      "Expert Explorer"
+     ]
+    },
+    {
+     "title": "What You Can Track",
+     "text": "Track discoveries in a personal dashboard.",
+     "tabs": [
+      "All Challenges",
+      "Tourism Sites Visited",
+      "Experiences Completed",
+      "Gambian Dishes Tasted",
+      "Regions Explored",
+      "Hidden Gems Discovered"
+     ]
+    },
+    {
+     "title": "My Explorer Progress",
+     "text": "Illustrative dashboard: 24/40 sites, 12/20 experiences, 8/15 dishes, 4/6 regional areas, 5/10 hidden gems.",
+     "tabs": []
+    },
+    {
+     "title": "Share Your Journey",
+     "text": "Personalised Challenge Card: explorer level, sites, experiences, country of origin and favourite discoveries. Example River Explorer: 24 sites, 12 experiences, 8 dishes.",
+     "tabs": [
+      "Start the Challenge",
+      "Log What I’ve Seen",
+      "View My Progress",
+      "Share My Results"
+     ]
+    }
+   ],
+   "title": "NaTAA Gambia Challenge",
+   "tagline": "How Well Do You Know The Gambia?",
+   "intro": "Collect memories. Earn your Explorer Level. Share your journey."
+  }
+ ]
+}

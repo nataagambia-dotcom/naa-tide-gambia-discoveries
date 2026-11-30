@@ -56,3 +56,6 @@ use the editor.
 - Homepage "Discover The Gambia" map: towns in src/lib/discover.ts; each site joins its nearest town and town photos reuse its sites' credited photos. Why: only towns/sites already in the system, no new photo sources.
 - Stories of The Gambia (tab 06) data lives in src/data/stories.json (7 sections, sub-collections, filter tabs verbatim from the user file); section photos reuse credited site photos; stories themselves are pending. Why: user's Stories file gives structure, not articles.
 - Beyond item site links open an in-page SitePreviewDialog, not a navigation. Why: user wants visitors to stay on the page.
+- Visit The Gambia (tab 07) content lives in src/data/visit.json (7 sections, cards with tabs, text from the user's file); section photos reuse credited registry site photos via src/lib/visit.ts. Why: user's file holds only illustrative images.
+- Site counts in UI read tourismSites.length, never a hard-coded number. Why: the registry keeps growing (201+).
+- Gambia Beyond pages: Nearby Escapes map sits above the listings; destination link list and the five collection tabs sit at the bottom. Why: user's layout instruction.

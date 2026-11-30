@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { tourismSites } from "@/lib/tourism";
 import { Button } from "@/components/ui/button";
 import { Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -44,7 +45,7 @@ function Index() {
               <p className="mt-4 font-display text-xl italic text-gold-light sm:text-2xl">Come. Experience. Belong.</p>
               <p className="mt-5 max-w-xl text-base text-primary-foreground/90 sm:text-lg">Discover the heritage, landscapes, people and stories of The Gambia — all in one place.</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Button asChild variant="secondary" size="lg"><Link to="/tourism-sites">Explore 198 places</Link></Button>
+                <Button asChild variant="secondary" size="lg"><Link to="/tourism-sites">Explore {tourismSites.length} places</Link></Button>
                 <a href="#visit" className="visit-cta rounded-md px-6 py-3 font-extrabold text-primary-foreground">Visit The Gambia</a>
               </div>
             </div>

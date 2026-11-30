@@ -1,972 +1,987 @@
 {
-"NATAA-ID-P001": {
-"type": "Monument / historic structure",
-"lat": 13.4603198,
-"lng": -16.5824539
-},
-"NATAA-ID-P002": {
-"type": "Museum / archive",
-"lat": 13.4560249,
-"lng": -16.575807
-},
-"NATAA-ID-P003": {
-"type": "Monument / historic structure",
-"lat": 13.4559002,
-"lng": -16.5737196
-},
-"NATAA-ID-P004": {
-"type": "Physical identity requires review",
-"lat": 13.4541413,
-"lng": -16.5743119
-},
-"NATAA-ID-P005": {
-"type": "Monument / historic structure",
-"lat": 13.45398,
-"lng": -16.5737
-},
-"NATAA-ID-P006": {
-"type": "Village / town / settlement",
-"lat": 13.453056,
-"lng": -16.5775
-},
-"NATAA-ID-P007": {
-"type": "Market / trading place",
-"lat": 13.4538821,
-"lng": -16.5710007
-},
-"NATAA-ID-G001": {
-"type": "Market / trading place",
-"lat": 13.4543,
-"lng": -16.5719
-},
-"NATAA-ID-G002": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.44654,
-"lng": -16.57211
-},
-"NATAA-ID-P008": {
-"type": "Physical identity requires review",
-"lat": 13.4562483,
-"lng": -16.5746684
-},
-"NATAA-ID-P009": {
-"type": "Village / town / settlement",
-"lat": 13.445,
-"lng": -16.575
-},
-"NATAA-ID-P010": {
-"type": "Religious / sacred place",
-"lat": 13.45472,
-"lng": -16.57528
-},
-"NATAA-ID-G003": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.46694,
-"lng": -16.62972
-},
-"NATAA-ID-G004": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.46611,
-"lng": -16.62833
-},
-"NATAA-ID-G005": {
-"type": "Craft / production site",
-"lat": 13.4543,
-"lng": -16.5719
-},
-"NATAA-ID-G006": {
-"type": "Forest / park / conservation area",
-"lat": 13.41667,
-"lng": -16.61667
-},
-"NATAA-ID-G007": {
-"type": "Religious / sacred place",
-"lat": 13.4570988,
-"lng": -16.5826983
-},
-"NATAA-ID-G008": {
-"type": "Market / trading place",
-"lat": 13.4543,
-"lng": -16.57194
-},
-"NATAA-ID-P012": {
-"type": "Physical identity requires review",
-"lat": 13.4604,
-"lng": -16.5831
-},
-"NATAA-ID-G009": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.46833,
-"lng": -16.62972
-},
-"NATAA-ID-G010": {
-"type": "Physical identity requires review",
-"lat": 13.448,
-"lng": -16.572
-},
-"NATAA-ID-P013": {
-"type": "Religious / sacred place",
-"lat": 13.45106,
-"lng": -16.57441
-},
-"NATAA-ID-P014": {
-"type": "Religious / sacred place",
-"lat": 13.45181,
-"lng": -16.57585
-},
-"NATAA-ID-G011": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.4594,
-"lng": -16.5782
-},
-"NATAA-ID-P015": {
-"type": "Religious / sacred place",
-"lat": 13.46278,
-"lng": -16.58838
-},
-"NATAA-ID-P016": {
-"type": "Religious / sacred place",
-"lat": 13.46267,
-"lng": -16.58604
-},
-"NATAA-ID-G111": {
-"type": "Physical identity requires review",
-"lat": 13.4767541,
-"lng": -16.6722818
-},
-"NATAA-ID-P018": {
-"type": "Museum / archive",
-"lat": 13.47696,
-"lng": -16.67284
-},
-"NATAA-ID-G012": {
-"type": "Forest / park / conservation area",
-"lat": 13.3929471,
-"lng": -16.6484167
-},
-"NATAA-ID-G013": {
-"type": "Physical identity requires review",
-"lat": 13.48315,
-"lng": -16.67234
-},
-"NATAA-ID-G014": {
-"type": "Market / trading place",
-"lat": 13.48,
-"lng": -16.68
-},
-"NATAA-ID-G015": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.47,
-"lng": -16.69639
-},
-"NATAA-ID-G016": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.4636547,
-"lng": -16.7046581
-},
-"NATAA-ID-G017": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.4541478,
-"lng": -16.7187955
-},
-"NATAA-ID-G018": {
-"type": "Physical identity requires review",
-"lat": 13.4415815,
-"lng": -16.7205891
-},
-"NATAA-ID-G019": {
-"type": "Forest / park / conservation area",
-"lat": 13.4321538,
-"lng": -16.727942
-},
-"NATAA-ID-G020": {
-"type": "Market / trading place",
-"lat": 13.4408488,
-"lng": -16.6821634
-},
-"NATAA-ID-G021": {
-"type": "Physical identity requires review",
-"lat": 13.4494392,
-"lng": -16.6843734
-},
-"NATAA-ID-G022": {
-"type": "Physical identity requires review",
-"lat": 13.464289,
-"lng": -16.6989677
-},
-"NATAA-ID-G023": {
-"type": "Physical identity requires review",
-"lat": 13.4681759,
-"lng": -16.6672755
-},
-"NATAA-ID-G024": {
-"type": "Physical identity requires review",
-"lat": 13.46167,
-"lng": -16.70972
-},
-"NATAA-ID-G025": {
-"type": "Craft / production site",
-"lat": 13.45944,
-"lng": -16.70528
-},
-"NATAA-ID-G026": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.46136,
-"lng": -16.70609
-},
-"NATAA-ID-G027": {
-"type": "Craft / production site",
-"lat": 13.4348,
-"lng": -16.6783
-},
-"NATAA-ID-G028": {
-"type": "Physical identity requires review",
-"lat": 13.4687068,
-"lng": -16.6781546
-},
-"NATAA-ID-P019": {
-"type": "Religious / sacred place",
-"lat": 13.4502566,
-"lng": -15.5349308
-},
-"NATAA-ID-P020": {
-"type": "Monument / historic structure",
-"lat": 13.44512,
-"lng": -16.67556
-},
-"NATAA-ID-G029": {
-"type": "Market / trading place",
-"lat": 13.44085,
-"lng": -16.68216
-},
-"NATAA-ID-G030": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.46176,
-"lng": -16.70303
-},
-"NATAA-ID-G031": {
-"type": "Forest / park / conservation area",
-"lat": 13.46167,
-"lng": -16.70972
-},
-"NATAA-ID-P021": {
-"type": "Religious / sacred place",
-"lat": 13.46644,
-"lng": -16.69024
-},
-"NATAA-ID-P022": {
-"type": "Religious / sacred place",
-"lat": 13.4797,
-"lng": -16.6736
-},
-"NATAA-ID-G032": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.483865,
-"lng": -16.667887
-},
-"NATAA-ID-G033": {
-"type": "Market / trading place",
-"lat": 13.47,
-"lng": -16.69639
-},
-"NATAA-ID-G034": {
-"type": "Physical identity requires review",
-"lat": 13.44512,
-"lng": -16.67556
-},
-"NATAA-ID-P023": {
-"type": "Museum / archive",
-"lat": 13.3396,
-"lng": -16.7959
-},
-"NATAA-ID-G035": {
-"type": "Village / town / settlement",
-"lat": 13.27186,
-"lng": -16.64635
-},
-"NATAA-ID-G036": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.18204,
-"lng": -16.78239
-},
-"NATAA-ID-G037": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.26331,
-"lng": -16.78959
-},
-"NATAA-ID-G039": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.44,
-"lng": -16.57
-},
-"NATAA-ID-G040": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.383,
-"lng": -16.75
-},
-"NATAA-ID-G042": {
-"type": "Forest / park / conservation area",
-"lat": 13.3800828,
-"lng": -16.7812195
-},
-"NATAA-ID-G043": {
-"type": "Agricultural landscape / production site",
-"lat": 13.1219986,
-"lng": -16.7575381
-},
-"NATAA-ID-P025": {
-"type": "Religious / sacred place",
-"lat": 13.267,
-"lng": -16.76
-},
-"NATAA-ID-G044": {
-"type": "Physical identity requires review",
-"lat": 13.275328,
-"lng": -16.806583
-},
-"NATAA-ID-G045": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.2633,
-"lng": -16.7896
-},
-"NATAA-ID-G046": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.08416,
-"lng": -16.76757
-},
-"NATAA-ID-P026": {
-"type": "Physical identity requires review",
-"lat": 13.0906,
-"lng": -16.7614
-},
-"NATAA-ID-G049": {
-"type": "Forest / park / conservation area",
-"lat": 13.2684253,
-"lng": -16.6131485
-},
-"NATAA-ID-G052": {
-"type": "Market / trading place",
-"lat": 13.3151746,
-"lng": -16.6631922
-},
-"NATAA-ID-G053": {
-"type": "Agricultural landscape / production site",
-"lat": 13.21585,
-"lng": -16.47509
-},
-"NATAA-ID-G054": {
-"type": "Forest / park / conservation area",
-"lat": 13.2833,
-"lng": -16.5333
-},
-"NATAA-ID-G055": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.06667,
-"lng": -16.75
-},
-"NATAA-ID-G056": {
-"type": "Agricultural landscape / production site",
-"lat": 13.2606,
-"lng": -16.5356
-},
-"NATAA-ID-G058": {
-"type": "Physical identity requires review",
-"lat": null,
-"lng": null
-},
-"NATAA-ID-G059": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.408,
-"lng": -16.743
-},
-"NATAA-ID-G060": {
-"type": "Physical identity requires review",
-"lat": 13.2633,
-"lng": -16.7896
-},
-"NATAA-ID-G061": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.31611,
-"lng": -16.78694
-},
-"NATAA-ID-G062": {
-"type": "Forest / park / conservation area",
-"lat": 13.3936352,
-"lng": -16.6244541
-},
-"NATAA-ID-G063": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.38528,
-"lng": -16.81694
-},
-"NATAA-ID-G064": {
-"type": "Forest / park / conservation area",
-"lat": 13.30332,
-"lng": -16.61608
-},
-"NATAA-ID-G065": {
-"type": "Market / trading place",
-"lat": 13.2893321,
-"lng": -16.65714
-},
-"NATAA-ID-G066": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.2508489,
-"lng": -16.2120441
-},
-"NATAA-ID-P028": {
-"type": "Physical identity requires review",
-"lat": 13.24194,
-"lng": -16.12611
-},
-"NATAA-ID-G067": {
-"type": "Physical identity requires review",
-"lat": 13.233,
-"lng": -16.083
-},
-"NATAA-ID-P029": {
-"type": "Physical identity requires review",
-"lat": 13.233,
-"lng": -16.083
-},
-"NATAA-ID-G068": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.3257,
-"lng": -16.7982
-},
-"NATAA-ID-P030": {
-"type": "Monument / historic structure",
-"lat": 13.4874898,
-"lng": -16.5486828
-},
-"NATAA-ID-P031": {
-"type": "Village / town / settlement",
-"lat": 13.333,
-"lng": -16.387
-},
-"NATAA-ID-P032": {
-"type": "Village / town / settlement",
-"lat": 13.3382386,
-"lng": -16.3814975
-},
-"NATAA-ID-P033": {
-"type": "Museum / archive",
-"lat": 13.334,
-"lng": -16.387
-},
-"NATAA-ID-P034": {
-"type": "Physical identity requires review",
-"lat": 13.3386,
-"lng": -16.3825
-},
-"NATAA-ID-P035": {
-"type": "Monument / historic structure",
-"lat": 13.334,
-"lng": -16.387
-},
-"NATAA-ID-D001": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.3248097,
-"lng": -16.374124
-},
-"NATAA-ID-P036": {
-"type": "Monument / historic structure",
-"lat": 13.3363889,
-"lng": -16.3794722
-},
-"NATAA-ID-P037": {
-"type": "Physical identity requires review",
-"lat": 13.49,
-"lng": -16.4639
-},
-"NATAA-ID-P038": {
-"type": "Monument / historic structure",
-"lat": 13.5389,
-"lng": -15.6074
-},
-"NATAA-ID-G070": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.539594,
-"lng": -16.524281
-},
-"NATAA-ID-G071": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.45,
-"lng": -15.783333
-},
-"NATAA-ID-P039": {
-"type": "Monument / historic structure",
-"lat": 13.48775,
-"lng": -16.548722
-},
-"NATAA-ID-G072": {
-"type": "Forest / park / conservation area",
-"lat": 13.56667,
-"lng": -16.5
-},
-"NATAA-ID-G073": {
-"type": "Forest / park / conservation area",
-"lat": 13.5016,
-"lng": -16.1282
-},
-"NATAA-ID-G074": {
-"type": "Craft / production site",
-"lat": 13.3344,
-"lng": -16.3867
-},
-"NATAA-ID-G075": {
-"type": "Market / trading place",
-"lat": 13.33861,
-"lng": -16.3825
-},
-"NATAA-ID-G076": {
-"type": "Market / trading place",
-"lat": 13.49,
-"lng": -16.09
-},
-"NATAA-ID-G077": {
-"type": "Forest / park / conservation area",
-"lat": 13.53333,
-"lng": -16.18333
-},
-"NATAA-ID-G078": {
-"type": "Physical identity requires review",
-"lat": 13.51639,
-"lng": -15.5725
-},
-"NATAA-ID-G079": {
-"type": "Market / trading place",
-"lat": 13.567,
-"lng": -15.6
-},
-"NATAA-ID-G080": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.5689523,
-"lng": -15.5639255
-},
-"NATAA-ID-P040": {
-"type": "Village / town / settlement",
-"lat": 13.49128,
-"lng": -16.41054
-},
-"NATAA-ID-P041": {
-"type": "Village / town / settlement",
-"lat": 13.397129,
-"lng": -16.457308
-},
-"NATAA-ID-P042": {
-"type": "Monument / historic structure",
-"lat": 13.333527,
-"lng": -16.3853023
-},
-"NATAA-ID-P043": {
-"type": "Physical identity requires review",
-"lat": 13.3334484,
-"lng": -16.3839081
-},
-"NATAA-ID-P044": {
-"type": "Physical identity requires review",
-"lat": 13.3364032,
-"lng": -16.3823647
-},
-"NATAA-ID-P045": {
-"type": "Monument / historic structure",
-"lat": 13.46034,
-"lng": -16.58243
-},
-"NATAA-ID-P046": {
-"type": "Monument / historic structure",
-"lat": 13.3174662,
-"lng": -16.361387
-},
-"NATAA-ID-G081": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.36472,
-"lng": -16.50944
-},
-"NATAA-ID-G082": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.500719,
-"lng": -16.100188
-},
-"NATAA-ID-G083": {
-"type": "Forest / park / conservation area",
-"lat": 13.3477814,
-"lng": -15.8501497
-},
-"NATAA-ID-P047": {
-"type": "Village / town / settlement",
-"lat": 13.458544,
-"lng": -15.53404
-},
-"NATAA-ID-G084": {
-"type": "Village / town / settlement",
-"lat": 13.433,
-"lng": -15.533
-},
-"NATAA-ID-G085": {
-"type": "Market / trading place",
-"lat": 13.39306,
-"lng": -15.79955
-},
-"NATAA-ID-G086": {
-"type": "Physical identity requires review",
-"lat": 13.45,
-"lng": -15.86667
-},
-"NATAA-ID-G087": {
-"type": "Physical identity requires review",
-"lat": 13.3911458,
-"lng": -15.8696403
-},
-"NATAA-ID-G088": {
-"type": "Physical identity requires review",
-"lat": 13.4,
-"lng": -15.9333
-},
-"NATAA-ID-G089": {
-"type": "Physical identity requires review",
-"lat": 13.3786741,
-"lng": -15.7592831
-},
-"NATAA-ID-G090": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.5,
-"lng": -15.3
-},
-"NATAA-ID-P048": {
-"type": "Religious / sacred place",
-"lat": 13.30917,
-"lng": -16.77861
-},
-"NATAA-ID-G091": {
-"type": "Forest / park / conservation area",
-"lat": 13.46667,
-"lng": -15.55
-},
-"NATAA-ID-G092": {
-"type": "Forest / park / conservation area",
-"lat": 13.23028,
-"lng": -16.06694
-},
-"NATAA-ID-G094": {
-"type": "Market / trading place",
-"lat": 13.4333,
-"lng": -15.5333
-},
-"NATAA-ID-G095": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.4333,
-"lng": -15.8167
-},
-"NATAA-ID-D002": {
-"type": "Monument / historic structure",
-"lat": 13.692,
-"lng": -14.873
-},
-"NATAA-ID-P049": {
-"type": "Museum / archive",
-"lat": 13.6910835,
-"lng": -14.8737907
-},
-"NATAA-ID-D003": {
-"type": "Monument / historic structure",
-"lat": 13.7544085,
-"lng": -15.0684304
-},
-"NATAA-ID-P050": {
-"type": "Village / town / settlement",
-"lat": 13.535,
-"lng": -14.765
-},
-"NATAA-ID-P051": {
-"type": "Museum / archive",
-"lat": 13.5365699,
-"lng": -14.7660361
-},
-"NATAA-ID-P052": {
-"type": "Religious / sacred place",
-"lat": 13.55,
-"lng": -14.65
-},
-"NATAA-ID-P053": {
-"type": "Religious / sacred place",
-"lat": 13.5404,
-"lng": -14.7637
-},
-"NATAA-ID-P064": {
-"type": "Monument / historic structure",
-"lat": 13.55,
-"lng": -14.56667
-},
-"NATAA-ID-P055": {
-"type": "Physical identity requires review",
-"lat": 13.5404,
-"lng": -14.7637
-},
-"NATAA-ID-P056": {
-"type": "Museum / archive",
-"lat": 13.4333,
-"lng": -15.5167
-},
-"NATAA-ID-G096": {
-"type": "Forest / park / conservation area",
-"lat": 13.5255726,
-"lng": -14.7122449
-},
-"NATAA-ID-P057": {
-"type": "Monument / historic structure",
-"lat": 13.5429345,
-"lng": -14.7639818
-},
-"NATAA-ID-P058": {
-"type": "Religious / sacred place",
-"lat": 13.5404,
-"lng": -14.7637
-},
-"NATAA-ID-P059": {
-"type": "Monument / historic structure",
-"lat": 13.54039,
-"lng": -14.76374
-},
-"NATAA-ID-P060": {
-"type": "Religious / sacred place",
-"lat": 13.5404,
-"lng": -14.7637
-},
-"NATAA-ID-G097": {
-"type": "Physical identity requires review",
-"lat": 13.5341,
-"lng": -14.7662
-},
-"NATAA-ID-D005": {
-"type": "Monument / historic structure",
-"lat": 13.7545,
-"lng": -15.068
-},
-"NATAA-ID-D006": {
-"type": "Monument / historic structure",
-"lat": 13.7545,
-"lng": -15.068
-},
-"NATAA-ID-D007": {
-"type": "Monument / historic structure",
-"lat": 13.6222,
-"lng": -15.1028
-},
-"NATAA-ID-D008": {
-"type": "Monument / historic structure",
-"lat": 13.8,
-"lng": -15.05
-},
-"NATAA-ID-D009": {
-"type": "Monument / historic structure",
-"lat": 13.72111,
-"lng": -14.95806
-},
-"NATAA-ID-D010": {
-"type": "Monument / historic structure",
-"lat": 13.67584,
-"lng": -15.43797
-},
-"NATAA-ID-D011": {
-"type": "Monument / historic structure",
-"lat": 13.69111,
-"lng": -15.5225
-},
-"NATAA-ID-D012": {
-"type": "Monument / historic structure",
-"lat": 13.6011,
-"lng": -15.1377
-},
-"NATAA-ID-D013": {
-"type": "Monument / historic structure",
-"lat": 13.7333,
-"lng": -15.2
-},
-"NATAA-ID-G098": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.535,
-"lng": -14.765
-},
-"NATAA-ID-G099": {
-"type": "Physical identity requires review",
-"lat": 13.55,
-"lng": -14.9333
-},
-"NATAA-ID-G100": {
-"type": "Village / town / settlement",
-"lat": 13.4178,
-"lng": -16.0369
-},
-"NATAA-ID-G101": {
-"type": "Village / town / settlement",
-"lat": 13.5275,
-"lng": -14.6697
-},
-"NATAA-ID-G102": {
-"type": "Physical identity requires review",
-"lat": 13.433,
-"lng": -14.65
-},
-"NATAA-ID-G103": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.6,
-"lng": -15.37
-},
-"NATAA-ID-P061": {
-"type": "Physical identity requires review",
-"lat": 13.534,
-"lng": -14.766
-},
-"NATAA-ID-P062": {
-"type": "Physical identity requires review",
-"lat": 13.5341,
-"lng": -14.7662
-},
-"NATAA-ID-G104": {
-"type": "Market / trading place",
-"lat": 13.4333,
-"lng": -14.65
-},
-"NATAA-ID-G105": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.6470935,
-"lng": -14.9587134
-},
-"NATAA-ID-P063": {
-"type": "Village / town / settlement",
-"lat": 13.5,
-"lng": -14.017
-},
-"NATAA-ID-G106": {
-"type": "Craft / production site",
-"lat": 13.3099,
-"lng": -14.2137
-},
-"NATAA-ID-G107": {
-"type": "Craft / production site",
-"lat": 13.3167,
-"lng": -14.25
-},
-"NATAA-ID-G108": {
-"type": "Craft / production site",
-"lat": 13.3099,
-"lng": -14.2137
-},
-"NATAA-ID-P065": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.39925,
-"lng": -13.89103
-},
-"NATAA-ID-P066": {
-"type": "Village / town / settlement",
-"lat": 13.48333,
-"lng": -13.86667
-},
-"NATAA-ID-P067": {
-"type": "Physical identity requires review",
-"lat": 13.47477,
-"lng": -13.8638
-},
-"NATAA-ID-P068": {
-"type": "Museum / archive",
-"lat": 13.41667,
-"lng": -13.95
-},
-"NATAA-ID-P069": {
-"type": "Village / town / settlement",
-"lat": 13.25,
-"lng": -14.2667
-},
-"NATAA-ID-G109": {
-"type": "Market / trading place",
-"lat": 13.3109203,
-"lng": -14.2127836
-},
-"NATAA-ID-P070": {
-"type": "Physical identity requires review",
-"lat": 13.233,
-"lng": -14.317
-},
-"NATAA-ID-P071": {
-"type": "Monument / historic structure",
-"lat": 13.45,
-"lng": -14.067
-},
-"NATAA-ID-G110": {
-"type": "Forest / park / conservation area",
-"lat": 13.25056,
-"lng": -14.28778
-},
-"NATAA-ID-D014": {
-"type": "River / nationwide natural feature",
-"lat": 13.4667,
-"lng": -16.5667
-},
-"NATAA-ID-P011": {
-"type": "Religious / sacred place",
-"lat": 13.45471,
-"lng": -16.57515
-},
-"NATAA-ID-G038": {
-"type": "Market / trading place",
-"lat": 13.40417,
-"lng": -16.65583
-},
-"NATAA-ID-G041": {
-"type": "Physical identity requires review",
-"lat": 13.35861,
-"lng": -16.79944
-},
-"NATAA-ID-P024": {
-"type": "Religious / sacred place",
-"lat": 13.15,
-"lng": -16.767
-},
-"NATAA-ID-P027": {
-"type": "Religious / sacred place",
-"lat": 13.38758,
-"lng": -16.76651
-},
-"NATAA-ID-G047": {
-"type": "Forest / park / conservation area",
-"lat": 13.21139,
-"lng": -16.53194
-},
-"NATAA-ID-G048": {
-"type": "Forest / park / conservation area",
-"lat": 13.2253673,
-"lng": -16.4242035
-},
-"NATAA-ID-G050": {
-"type": "Forest / park / conservation area",
-"lat": 13.18167,
-"lng": -16.43861
-},
-"NATAA-ID-G051": {
-"type": "Physical identity requires review",
-"lat": 13.216901,
-"lng": -16.4729252
-},
-"NATAA-ID-G093": {
-"type": "Water / coastal / wetland landscape",
-"lat": 13.5201351,
-"lng": -15.8638016
-},
-"NATAA-ID-G069": {
-"type": "Physical identity requires review",
-"lat": 13.38482,
-"lng": -16.76781
-},
-"NATAA-ID-G057": {
-"type": "Forest / park / conservation area",
-"lat": 13.1560193,
-"lng": -16.7769215
-},
-"NATAA-ID-D004": {
-"type": "Monument / historic structure",
-"lat": 13.5586,
-"lng": -14.7645
-}
+ "NATAA-ID-P001": {
+  "type": "Monument / historic structure",
+  "lat": 13.4603198,
+  "lng": -16.5824539
+ },
+ "NATAA-ID-P002": {
+  "type": "Museum / archive",
+  "lat": 13.4560249,
+  "lng": -16.575807
+ },
+ "NATAA-ID-P003": {
+  "type": "Monument / historic structure",
+  "lat": 13.4559002,
+  "lng": -16.5737196
+ },
+ "NATAA-ID-P004": {
+  "type": "Physical identity requires review",
+  "lat": 13.4541413,
+  "lng": -16.5743119
+ },
+ "NATAA-ID-P005": {
+  "type": "Monument / historic structure",
+  "lat": 13.45398,
+  "lng": -16.5737
+ },
+ "NATAA-ID-P006": {
+  "type": "Village / town / settlement",
+  "lat": 13.453056,
+  "lng": -16.5775
+ },
+ "NATAA-ID-P007": {
+  "type": "Market / trading place",
+  "lat": 13.4538821,
+  "lng": -16.5710007
+ },
+ "NATAA-ID-G001": {
+  "type": "Market / trading place",
+  "lat": 13.4543,
+  "lng": -16.5719
+ },
+ "NATAA-ID-G002": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.44654,
+  "lng": -16.57211
+ },
+ "NATAA-ID-P008": {
+  "type": "Physical identity requires review",
+  "lat": 13.4562483,
+  "lng": -16.5746684
+ },
+ "NATAA-ID-P009": {
+  "type": "Village / town / settlement",
+  "lat": 13.445,
+  "lng": -16.575
+ },
+ "NATAA-ID-P010": {
+  "type": "Religious / sacred place",
+  "lat": 13.45472,
+  "lng": -16.57528
+ },
+ "NATAA-ID-G003": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.46694,
+  "lng": -16.62972
+ },
+ "NATAA-ID-G004": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.46611,
+  "lng": -16.62833
+ },
+ "NATAA-ID-G005": {
+  "type": "Craft / production site",
+  "lat": 13.4543,
+  "lng": -16.5719
+ },
+ "NATAA-ID-G006": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.41667,
+  "lng": -16.61667
+ },
+ "NATAA-ID-G007": {
+  "type": "Religious / sacred place",
+  "lat": 13.4570988,
+  "lng": -16.5826983
+ },
+ "NATAA-ID-G008": {
+  "type": "Market / trading place",
+  "lat": 13.4543,
+  "lng": -16.57194
+ },
+ "NATAA-ID-P012": {
+  "type": "Physical identity requires review",
+  "lat": 13.4604,
+  "lng": -16.5831
+ },
+ "NATAA-ID-G009": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.46833,
+  "lng": -16.62972
+ },
+ "NATAA-ID-G010": {
+  "type": "Physical identity requires review",
+  "lat": 13.448,
+  "lng": -16.572
+ },
+ "NATAA-ID-P013": {
+  "type": "Religious / sacred place",
+  "lat": 13.45106,
+  "lng": -16.57441
+ },
+ "NATAA-ID-P014": {
+  "type": "Religious / sacred place",
+  "lat": 13.45181,
+  "lng": -16.57585
+ },
+ "NATAA-ID-G011": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.4594,
+  "lng": -16.5782
+ },
+ "NATAA-ID-P015": {
+  "type": "Religious / sacred place",
+  "lat": 13.46278,
+  "lng": -16.58838
+ },
+ "NATAA-ID-P016": {
+  "type": "Religious / sacred place",
+  "lat": 13.46267,
+  "lng": -16.58604
+ },
+ "NATAA-ID-G111": {
+  "type": "Physical identity requires review",
+  "lat": 13.4767541,
+  "lng": -16.6722818
+ },
+ "NATAA-ID-P018": {
+  "type": "Museum / archive",
+  "lat": 13.47696,
+  "lng": -16.67284
+ },
+ "NATAA-ID-G012": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.3929471,
+  "lng": -16.6484167
+ },
+ "NATAA-ID-G013": {
+  "type": "Physical identity requires review",
+  "lat": 13.48315,
+  "lng": -16.67234
+ },
+ "NATAA-ID-G014": {
+  "type": "Market / trading place",
+  "lat": 13.48,
+  "lng": -16.68
+ },
+ "NATAA-ID-G015": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.47,
+  "lng": -16.69639
+ },
+ "NATAA-ID-G016": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.4636547,
+  "lng": -16.7046581
+ },
+ "NATAA-ID-G017": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.4541478,
+  "lng": -16.7187955
+ },
+ "NATAA-ID-G018": {
+  "type": "Physical identity requires review",
+  "lat": 13.4415815,
+  "lng": -16.7205891
+ },
+ "NATAA-ID-G019": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.4321538,
+  "lng": -16.727942
+ },
+ "NATAA-ID-G020": {
+  "type": "Market / trading place",
+  "lat": 13.4408488,
+  "lng": -16.6821634
+ },
+ "NATAA-ID-G021": {
+  "type": "Physical identity requires review",
+  "lat": 13.4494392,
+  "lng": -16.6843734
+ },
+ "NATAA-ID-G022": {
+  "type": "Physical identity requires review",
+  "lat": 13.464289,
+  "lng": -16.6989677
+ },
+ "NATAA-ID-G023": {
+  "type": "Physical identity requires review",
+  "lat": 13.4681759,
+  "lng": -16.6672755
+ },
+ "NATAA-ID-G024": {
+  "type": "Physical identity requires review",
+  "lat": 13.46167,
+  "lng": -16.70972
+ },
+ "NATAA-ID-G025": {
+  "type": "Craft / production site",
+  "lat": 13.45944,
+  "lng": -16.70528
+ },
+ "NATAA-ID-G026": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.46136,
+  "lng": -16.70609
+ },
+ "NATAA-ID-G027": {
+  "type": "Craft / production site",
+  "lat": 13.4348,
+  "lng": -16.6783
+ },
+ "NATAA-ID-G028": {
+  "type": "Physical identity requires review",
+  "lat": 13.4687068,
+  "lng": -16.6781546
+ },
+ "NATAA-ID-P019": {
+  "type": "Religious / sacred place",
+  "lat": 13.4502566,
+  "lng": -15.5349308
+ },
+ "NATAA-ID-P020": {
+  "type": "Monument / historic structure",
+  "lat": 13.44512,
+  "lng": -16.67556
+ },
+ "NATAA-ID-G029": {
+  "type": "Market / trading place",
+  "lat": 13.44085,
+  "lng": -16.68216
+ },
+ "NATAA-ID-G030": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.46176,
+  "lng": -16.70303
+ },
+ "NATAA-ID-G031": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.46167,
+  "lng": -16.70972
+ },
+ "NATAA-ID-P021": {
+  "type": "Religious / sacred place",
+  "lat": 13.46644,
+  "lng": -16.69024
+ },
+ "NATAA-ID-P022": {
+  "type": "Religious / sacred place",
+  "lat": 13.4797,
+  "lng": -16.6736
+ },
+ "NATAA-ID-G032": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.483865,
+  "lng": -16.667887
+ },
+ "NATAA-ID-G033": {
+  "type": "Market / trading place",
+  "lat": 13.47,
+  "lng": -16.69639
+ },
+ "NATAA-ID-G034": {
+  "type": "Physical identity requires review",
+  "lat": 13.44512,
+  "lng": -16.67556
+ },
+ "NATAA-ID-P023": {
+  "type": "Museum / archive",
+  "lat": 13.3396,
+  "lng": -16.7959
+ },
+ "NATAA-ID-G035": {
+  "type": "Village / town / settlement",
+  "lat": 13.27186,
+  "lng": -16.64635
+ },
+ "NATAA-ID-G036": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.18204,
+  "lng": -16.78239
+ },
+ "NATAA-ID-G037": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.26331,
+  "lng": -16.78959
+ },
+ "NATAA-ID-G039": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.44,
+  "lng": -16.57
+ },
+ "NATAA-ID-G040": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.383,
+  "lng": -16.75
+ },
+ "NATAA-ID-G042": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.3800828,
+  "lng": -16.7812195
+ },
+ "NATAA-ID-G043": {
+  "type": "Agricultural landscape / production site",
+  "lat": 13.1219986,
+  "lng": -16.7575381
+ },
+ "NATAA-ID-P025": {
+  "type": "Religious / sacred place",
+  "lat": 13.267,
+  "lng": -16.76
+ },
+ "NATAA-ID-G044": {
+  "type": "Physical identity requires review",
+  "lat": 13.275328,
+  "lng": -16.806583
+ },
+ "NATAA-ID-G045": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.2633,
+  "lng": -16.7896
+ },
+ "NATAA-ID-G046": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.08416,
+  "lng": -16.76757
+ },
+ "NATAA-ID-P026": {
+  "type": "Physical identity requires review",
+  "lat": 13.0906,
+  "lng": -16.7614
+ },
+ "NATAA-ID-G049": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.2684253,
+  "lng": -16.6131485
+ },
+ "NATAA-ID-G052": {
+  "type": "Market / trading place",
+  "lat": 13.3151746,
+  "lng": -16.6631922
+ },
+ "NATAA-ID-G053": {
+  "type": "Agricultural landscape / production site",
+  "lat": 13.21585,
+  "lng": -16.47509
+ },
+ "NATAA-ID-G054": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.2833,
+  "lng": -16.5333
+ },
+ "NATAA-ID-G055": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.06667,
+  "lng": -16.75
+ },
+ "NATAA-ID-G056": {
+  "type": "Agricultural landscape / production site",
+  "lat": 13.2606,
+  "lng": -16.5356
+ },
+ "NATAA-ID-G058": {
+  "type": "Physical identity requires review",
+  "lat": null,
+  "lng": null
+ },
+ "NATAA-ID-G059": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.408,
+  "lng": -16.743
+ },
+ "NATAA-ID-G060": {
+  "type": "Physical identity requires review",
+  "lat": 13.2633,
+  "lng": -16.7896
+ },
+ "NATAA-ID-G061": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.31611,
+  "lng": -16.78694
+ },
+ "NATAA-ID-G062": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.3936352,
+  "lng": -16.6244541
+ },
+ "NATAA-ID-G063": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.38528,
+  "lng": -16.81694
+ },
+ "NATAA-ID-G064": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.30332,
+  "lng": -16.61608
+ },
+ "NATAA-ID-G065": {
+  "type": "Market / trading place",
+  "lat": 13.2893321,
+  "lng": -16.65714
+ },
+ "NATAA-ID-G066": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.2508489,
+  "lng": -16.2120441
+ },
+ "NATAA-ID-P028": {
+  "type": "Physical identity requires review",
+  "lat": 13.24194,
+  "lng": -16.12611
+ },
+ "NATAA-ID-G067": {
+  "type": "Physical identity requires review",
+  "lat": 13.233,
+  "lng": -16.083
+ },
+ "NATAA-ID-P029": {
+  "type": "Physical identity requires review",
+  "lat": 13.233,
+  "lng": -16.083
+ },
+ "NATAA-ID-G068": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.3257,
+  "lng": -16.7982
+ },
+ "NATAA-ID-P030": {
+  "type": "Monument / historic structure",
+  "lat": 13.4874898,
+  "lng": -16.5486828
+ },
+ "NATAA-ID-P031": {
+  "type": "Village / town / settlement",
+  "lat": 13.333,
+  "lng": -16.387
+ },
+ "NATAA-ID-P032": {
+  "type": "Village / town / settlement",
+  "lat": 13.3382386,
+  "lng": -16.3814975
+ },
+ "NATAA-ID-P033": {
+  "type": "Museum / archive",
+  "lat": 13.334,
+  "lng": -16.387
+ },
+ "NATAA-ID-P034": {
+  "type": "Physical identity requires review",
+  "lat": 13.3386,
+  "lng": -16.3825
+ },
+ "NATAA-ID-P035": {
+  "type": "Monument / historic structure",
+  "lat": 13.334,
+  "lng": -16.387
+ },
+ "NATAA-ID-D001": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.3248097,
+  "lng": -16.374124
+ },
+ "NATAA-ID-P036": {
+  "type": "Monument / historic structure",
+  "lat": 13.3363889,
+  "lng": -16.3794722
+ },
+ "NATAA-ID-P037": {
+  "type": "Physical identity requires review",
+  "lat": 13.49,
+  "lng": -16.4639
+ },
+ "NATAA-ID-P038": {
+  "type": "Monument / historic structure",
+  "lat": 13.5389,
+  "lng": -15.6074
+ },
+ "NATAA-ID-G070": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.539594,
+  "lng": -16.524281
+ },
+ "NATAA-ID-G071": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.45,
+  "lng": -15.783333
+ },
+ "NATAA-ID-P039": {
+  "type": "Monument / historic structure",
+  "lat": 13.48775,
+  "lng": -16.548722
+ },
+ "NATAA-ID-G072": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.56667,
+  "lng": -16.5
+ },
+ "NATAA-ID-G073": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.5016,
+  "lng": -16.1282
+ },
+ "NATAA-ID-G074": {
+  "type": "Craft / production site",
+  "lat": 13.3344,
+  "lng": -16.3867
+ },
+ "NATAA-ID-G075": {
+  "type": "Market / trading place",
+  "lat": 13.33861,
+  "lng": -16.3825
+ },
+ "NATAA-ID-G076": {
+  "type": "Market / trading place",
+  "lat": 13.49,
+  "lng": -16.09
+ },
+ "NATAA-ID-G077": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.53333,
+  "lng": -16.18333
+ },
+ "NATAA-ID-G078": {
+  "type": "Physical identity requires review",
+  "lat": 13.51639,
+  "lng": -15.5725
+ },
+ "NATAA-ID-G079": {
+  "type": "Market / trading place",
+  "lat": 13.567,
+  "lng": -15.6
+ },
+ "NATAA-ID-G080": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.5689523,
+  "lng": -15.5639255
+ },
+ "NATAA-ID-P040": {
+  "type": "Village / town / settlement",
+  "lat": 13.49128,
+  "lng": -16.41054
+ },
+ "NATAA-ID-P041": {
+  "type": "Village / town / settlement",
+  "lat": 13.397129,
+  "lng": -16.457308
+ },
+ "NATAA-ID-P042": {
+  "type": "Monument / historic structure",
+  "lat": 13.333527,
+  "lng": -16.3853023
+ },
+ "NATAA-ID-P043": {
+  "type": "Physical identity requires review",
+  "lat": 13.3334484,
+  "lng": -16.3839081
+ },
+ "NATAA-ID-P044": {
+  "type": "Physical identity requires review",
+  "lat": 13.3364032,
+  "lng": -16.3823647
+ },
+ "NATAA-ID-P045": {
+  "type": "Monument / historic structure",
+  "lat": 13.46034,
+  "lng": -16.58243
+ },
+ "NATAA-ID-P046": {
+  "type": "Monument / historic structure",
+  "lat": 13.3174662,
+  "lng": -16.361387
+ },
+ "NATAA-ID-G081": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.36472,
+  "lng": -16.50944
+ },
+ "NATAA-ID-G082": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.500719,
+  "lng": -16.100188
+ },
+ "NATAA-ID-G083": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.3477814,
+  "lng": -15.8501497
+ },
+ "NATAA-ID-P047": {
+  "type": "Village / town / settlement",
+  "lat": 13.458544,
+  "lng": -15.53404
+ },
+ "NATAA-ID-G084": {
+  "type": "Village / town / settlement",
+  "lat": 13.433,
+  "lng": -15.533
+ },
+ "NATAA-ID-G085": {
+  "type": "Market / trading place",
+  "lat": 13.39306,
+  "lng": -15.79955
+ },
+ "NATAA-ID-G086": {
+  "type": "Physical identity requires review",
+  "lat": 13.45,
+  "lng": -15.86667
+ },
+ "NATAA-ID-G087": {
+  "type": "Physical identity requires review",
+  "lat": 13.3911458,
+  "lng": -15.8696403
+ },
+ "NATAA-ID-G088": {
+  "type": "Physical identity requires review",
+  "lat": 13.4,
+  "lng": -15.9333
+ },
+ "NATAA-ID-G089": {
+  "type": "Physical identity requires review",
+  "lat": 13.3786741,
+  "lng": -15.7592831
+ },
+ "NATAA-ID-G090": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.5,
+  "lng": -15.3
+ },
+ "NATAA-ID-P048": {
+  "type": "Religious / sacred place",
+  "lat": 13.30917,
+  "lng": -16.77861
+ },
+ "NATAA-ID-G091": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.46667,
+  "lng": -15.55
+ },
+ "NATAA-ID-G092": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.23028,
+  "lng": -16.06694
+ },
+ "NATAA-ID-G094": {
+  "type": "Market / trading place",
+  "lat": 13.4333,
+  "lng": -15.5333
+ },
+ "NATAA-ID-G095": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.4333,
+  "lng": -15.8167
+ },
+ "NATAA-ID-D002": {
+  "type": "Monument / historic structure",
+  "lat": 13.692,
+  "lng": -14.873
+ },
+ "NATAA-ID-P049": {
+  "type": "Museum / archive",
+  "lat": 13.6910835,
+  "lng": -14.8737907
+ },
+ "NATAA-ID-D003": {
+  "type": "Monument / historic structure",
+  "lat": 13.7544085,
+  "lng": -15.0684304
+ },
+ "NATAA-ID-P050": {
+  "type": "Village / town / settlement",
+  "lat": 13.535,
+  "lng": -14.765
+ },
+ "NATAA-ID-P051": {
+  "type": "Museum / archive",
+  "lat": 13.5365699,
+  "lng": -14.7660361
+ },
+ "NATAA-ID-P052": {
+  "type": "Religious / sacred place",
+  "lat": 13.55,
+  "lng": -14.65
+ },
+ "NATAA-ID-P053": {
+  "type": "Religious / sacred place",
+  "lat": 13.5404,
+  "lng": -14.7637
+ },
+ "NATAA-ID-P064": {
+  "type": "Monument / historic structure",
+  "lat": 13.55,
+  "lng": -14.56667
+ },
+ "NATAA-ID-P055": {
+  "type": "Physical identity requires review",
+  "lat": 13.5404,
+  "lng": -14.7637
+ },
+ "NATAA-ID-P056": {
+  "type": "Museum / archive",
+  "lat": 13.4333,
+  "lng": -15.5167
+ },
+ "NATAA-ID-G096": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.5255726,
+  "lng": -14.7122449
+ },
+ "NATAA-ID-P057": {
+  "type": "Monument / historic structure",
+  "lat": 13.5429345,
+  "lng": -14.7639818
+ },
+ "NATAA-ID-P058": {
+  "type": "Religious / sacred place",
+  "lat": 13.5404,
+  "lng": -14.7637
+ },
+ "NATAA-ID-P059": {
+  "type": "Monument / historic structure",
+  "lat": 13.54039,
+  "lng": -14.76374
+ },
+ "NATAA-ID-P060": {
+  "type": "Religious / sacred place",
+  "lat": 13.5404,
+  "lng": -14.7637
+ },
+ "NATAA-ID-G097": {
+  "type": "Physical identity requires review",
+  "lat": 13.5341,
+  "lng": -14.7662
+ },
+ "NATAA-ID-D005": {
+  "type": "Monument / historic structure",
+  "lat": 13.7545,
+  "lng": -15.068
+ },
+ "NATAA-ID-D006": {
+  "type": "Monument / historic structure",
+  "lat": 13.7545,
+  "lng": -15.068
+ },
+ "NATAA-ID-D007": {
+  "type": "Monument / historic structure",
+  "lat": 13.6222,
+  "lng": -15.1028
+ },
+ "NATAA-ID-D008": {
+  "type": "Monument / historic structure",
+  "lat": 13.8,
+  "lng": -15.05
+ },
+ "NATAA-ID-D009": {
+  "type": "Monument / historic structure",
+  "lat": 13.72111,
+  "lng": -14.95806
+ },
+ "NATAA-ID-D010": {
+  "type": "Monument / historic structure",
+  "lat": 13.67584,
+  "lng": -15.43797
+ },
+ "NATAA-ID-D011": {
+  "type": "Monument / historic structure",
+  "lat": 13.69111,
+  "lng": -15.5225
+ },
+ "NATAA-ID-D012": {
+  "type": "Monument / historic structure",
+  "lat": 13.6011,
+  "lng": -15.1377
+ },
+ "NATAA-ID-D013": {
+  "type": "Monument / historic structure",
+  "lat": 13.7333,
+  "lng": -15.2
+ },
+ "NATAA-ID-G098": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.535,
+  "lng": -14.765
+ },
+ "NATAA-ID-G099": {
+  "type": "Physical identity requires review",
+  "lat": 13.55,
+  "lng": -14.9333
+ },
+ "NATAA-ID-G100": {
+  "type": "Village / town / settlement",
+  "lat": 13.4178,
+  "lng": -16.0369
+ },
+ "NATAA-ID-G101": {
+  "type": "Village / town / settlement",
+  "lat": 13.5275,
+  "lng": -14.6697
+ },
+ "NATAA-ID-G102": {
+  "type": "Physical identity requires review",
+  "lat": 13.433,
+  "lng": -14.65
+ },
+ "NATAA-ID-G103": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.6,
+  "lng": -15.37
+ },
+ "NATAA-ID-P061": {
+  "type": "Physical identity requires review",
+  "lat": 13.534,
+  "lng": -14.766
+ },
+ "NATAA-ID-P062": {
+  "type": "Physical identity requires review",
+  "lat": 13.5341,
+  "lng": -14.7662
+ },
+ "NATAA-ID-G104": {
+  "type": "Market / trading place",
+  "lat": 13.4333,
+  "lng": -14.65
+ },
+ "NATAA-ID-G105": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.6470935,
+  "lng": -14.9587134
+ },
+ "NATAA-ID-P063": {
+  "type": "Village / town / settlement",
+  "lat": 13.5,
+  "lng": -14.017
+ },
+ "NATAA-ID-G106": {
+  "type": "Craft / production site",
+  "lat": 13.3099,
+  "lng": -14.2137
+ },
+ "NATAA-ID-G107": {
+  "type": "Craft / production site",
+  "lat": 13.3167,
+  "lng": -14.25
+ },
+ "NATAA-ID-G108": {
+  "type": "Craft / production site",
+  "lat": 13.3099,
+  "lng": -14.2137
+ },
+ "NATAA-ID-P065": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.39925,
+  "lng": -13.89103
+ },
+ "NATAA-ID-P066": {
+  "type": "Village / town / settlement",
+  "lat": 13.48333,
+  "lng": -13.86667
+ },
+ "NATAA-ID-P067": {
+  "type": "Physical identity requires review",
+  "lat": 13.47477,
+  "lng": -13.8638
+ },
+ "NATAA-ID-P068": {
+  "type": "Museum / archive",
+  "lat": 13.41667,
+  "lng": -13.95
+ },
+ "NATAA-ID-P069": {
+  "type": "Village / town / settlement",
+  "lat": 13.25,
+  "lng": -14.2667
+ },
+ "NATAA-ID-G109": {
+  "type": "Market / trading place",
+  "lat": 13.3109203,
+  "lng": -14.2127836
+ },
+ "NATAA-ID-P070": {
+  "type": "Physical identity requires review",
+  "lat": 13.233,
+  "lng": -14.317
+ },
+ "NATAA-ID-P071": {
+  "type": "Monument / historic structure",
+  "lat": 13.45,
+  "lng": -14.067
+ },
+ "NATAA-ID-G110": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.25056,
+  "lng": -14.28778
+ },
+ "NATAA-ID-D014": {
+  "type": "River / nationwide natural feature",
+  "lat": 13.4667,
+  "lng": -16.5667
+ },
+ "NATAA-ID-P011": {
+  "type": "Religious / sacred place",
+  "lat": 13.45471,
+  "lng": -16.57515
+ },
+ "NATAA-ID-G038": {
+  "type": "Market / trading place",
+  "lat": 13.40417,
+  "lng": -16.65583
+ },
+ "NATAA-ID-G041": {
+  "type": "Physical identity requires review",
+  "lat": 13.35861,
+  "lng": -16.79944
+ },
+ "NATAA-ID-P024": {
+  "type": "Religious / sacred place",
+  "lat": 13.15,
+  "lng": -16.767
+ },
+ "NATAA-ID-P027": {
+  "type": "Religious / sacred place",
+  "lat": 13.38758,
+  "lng": -16.76651
+ },
+ "NATAA-ID-G047": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.21139,
+  "lng": -16.53194
+ },
+ "NATAA-ID-G048": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.2253673,
+  "lng": -16.4242035
+ },
+ "NATAA-ID-G050": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.18167,
+  "lng": -16.43861
+ },
+ "NATAA-ID-G051": {
+  "type": "Physical identity requires review",
+  "lat": 13.216901,
+  "lng": -16.4729252
+ },
+ "NATAA-ID-G093": {
+  "type": "Water / coastal / wetland landscape",
+  "lat": 13.5201351,
+  "lng": -15.8638016
+ },
+ "NATAA-ID-G069": {
+  "type": "Physical identity requires review",
+  "lat": 13.38482,
+  "lng": -16.76781
+ },
+ "NATAA-ID-G057": {
+  "type": "Forest / park / conservation area",
+  "lat": 13.1560193,
+  "lng": -16.7769215
+ },
+ "NATAA-ID-D004": {
+  "type": "Monument / historic structure",
+  "lat": 13.5586,
+  "lng": -14.7645
+ },
+ "NATAA-ID-G114": {
+  "type": "Natural landmark",
+  "lat": 13.4787,
+  "lng": -16.6806
+ },
+ "NATAA-ID-P073": {
+  "type": "Historic settlement",
+  "lat": 13.4845,
+  "lng": -16.537
+ },
+ "NATAA-ID-P074": {
+  "type": "Monument / historic structure",
+  "lat": 13.4549,
+  "lng": -16.579
+ }
 }

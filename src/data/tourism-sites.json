@@ -13124,5 +13124,164 @@
   ],
   "hours": null,
   "passIncluded": true
+ },
+ {
+  "visitorNote": "Towering silk cotton tree on the Kachikally premises. Vast buttress roots. Steps from the Sacred Crocodile Pool and museum. Respect the site as a place of local meaning; ask before photographing people. Its exact age and size require verification.",
+  "directions": "Travel to the named locality; confirm the final approach locally.",
+  "sources": [
+   "NaTAA Gambia — Attraction Corrections & New Additions"
+  ],
+  "website": [
+   "Not available"
+  ],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Gambia_Kachikally_0002.jpg/960px-Gambia_Kachikally_0002.jpg",
+    "alt": "The tree-shaded Kachikally premises in Bakau",
+    "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_Kachikally_0002.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mapQuery": "Kachikally Crocodile Pool, Bakau, The Gambia",
+  "number": 199,
+  "title": "The Big Silk Cotton Tree — Kachikally Premises, Bakau",
+  "manuscriptId": "NATAA ID-G114",
+  "registryId": "NATAA ID-G114",
+  "key": "NATAA-ID-G114",
+  "classification": "Gold",
+  "region": "Kanifing Municipality",
+  "location": "Kachikally premises, Bakau · Kanifing Municipality, The Gambia",
+  "locality": "Kachikally, Bakau",
+  "themes": [
+   "Nature & Wildlife",
+   "Heritage & Culture",
+   "Spiritual Journey",
+   "Educational Tourism"
+  ],
+  "description": "Rising above the rooftops of old Bakau, close to the sacred Kachikally Crocodile Pool, stands a giant silk cotton tree whose vast buttress roots spread across the ground like the walls of a hidden room. For generations, families of Kachikally have gathered in its shade, and many Gambians regard such trees as places of memory, respect and quiet spiritual meaning.",
+  "storyTitle": "The Big Silk Cotton Tree — A closer look",
+  "story": "Pause beneath its towering trunk, look up into a canopy that has watched Bakau grow from a fishing village into a lively coastal town, and combine your visit with the crocodile pool and museum just steps away. A living landmark that most visitors walk past — and few forget once they stop.",
+  "coords": [
+   13.4787,
+   -16.6806
+  ],
+  "distances": [
+   "9 km · ~11 min",
+   "13 km · ~12 min",
+   "23 km · ~23 min",
+   "6 km · ~7 min",
+   "300 km · ~3 h 55 min"
+  ],
+  "hours": null,
+  "passIncluded": false
+ },
+ {
+  "visitorNote": "Guided heritage visits in Essau and Berending. Combine with Fort Bullen and the Barra ferry crossing. Ask a local guide about royal lineages and sacred places. Details of individual sites require verification.",
+  "directions": "Travel to the named locality; confirm the final approach locally.",
+  "sources": [
+   "NaTAA Gambia — Attraction Corrections & New Additions"
+  ],
+  "website": [
+   "Not available"
+  ],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Gambia_Barra_0001.jpg/960px-Gambia_Barra_0001.jpg",
+    "alt": "Barra Point on the Niumi shore, seen across the river",
+    "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_Barra_0001.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "context": "Area photo · Barra, Niumi"
+   }
+  ],
+  "mapQuery": "Essau, North Bank Region, The Gambia",
+  "number": 200,
+  "title": "Kingdom of Niumi — Historic Heartland",
+  "manuscriptId": "NATAA ID-P073",
+  "registryId": "NATAA ID-P073",
+  "key": "NATAA-ID-P073",
+  "classification": "Platinum",
+  "region": "North Bank Region",
+  "location": "Essau, Berending and the Niumi district · North Bank Region, The Gambia",
+  "locality": "Essau & Berending, Niumi",
+  "themes": [
+   "Heritage & Culture",
+   "Village & Community",
+   "Community Tourism",
+   "Educational Tourism"
+  ],
+  "description": "Across the river from Banjul lies Niumi, one of the oldest Mandinka kingdoms on the Gambia River. Its rulers controlled the river mouth for centuries, trading with Atlantic merchants and resisting colonial expansion in the Barra War of 1831. Today its villages, royal lineages and sacred places keep that history alive.",
+  "storyTitle": "Kingdom of Niumi — A closer look",
+  "story": "Cross on the Banjul–Barra ferry and step into the landscape of an old river kingdom. Visit Essau and Berending, learn about the Sonko ruling families, see Fort Bullen at Barra Point and hear how Niumi shaped the story of the river mouth. A local guide brings these villages and their memory to life.",
+  "coords": [
+   13.4845,
+   -16.537
+  ],
+  "distances": [
+   "26 km · ~1 h 19 min",
+   "8 km · ~1 h 3 min",
+   "36 km · ~1 h 27 min",
+   "23 km · ~1 h 16 min",
+   "227 km · ~2 h 46 min"
+  ],
+  "hours": null,
+  "passIncluded": false
+ },
+ {
+  "visitorNote": "History of the Barra War of 1831. Pair with Fort Bullen across the river. Exact monument location and access require verification.",
+  "directions": "Travel to the named locality; confirm the final approach locally.",
+  "sources": [
+   "NaTAA Gambia — Attraction Corrections & New Additions"
+  ],
+  "website": [
+   "Not available"
+  ],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Fort_Bullen.jpg",
+    "alt": "Fort Bullen at Barra, part of the Barra War landscape",
+    "credit": "Photo: VloErop / Wikimedia Commons (CC0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Fort_Bullen.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "context": "Context photo · Fort Bullen, not Fort Louvel"
+   }
+  ],
+  "mapQuery": "Fort Louvel, Banjul, The Gambia",
+  "number": 201,
+  "title": "Fort Louvel Monument",
+  "manuscriptId": "NATAA ID-P074",
+  "registryId": "NATAA ID-P074",
+  "key": "NATAA-ID-P074",
+  "classification": "Platinum",
+  "region": "Greater Banjul & Capital District",
+  "location": "Banjul · Greater Banjul, The Gambia",
+  "locality": "Banjul",
+  "themes": [
+   "Heritage & Culture",
+   "Educational Tourism"
+  ],
+  "description": "The Barra War of 1831 brought the forces of King Burungai Sonko into conflict with British colonial expansion around the river estuary. Fort Louvel belongs to the historical landscape associated with that struggle.",
+  "storyTitle": "Fort Louvel — The Forgotten War for the River",
+  "story": "Visit the Fort Louvel monument in Banjul and explore the history of the Barra War, with Fort Bullen across the river providing further context.",
+  "coords": [
+   13.4549,
+   -16.579
+  ],
+  "distances": [
+   "18 km · ~17 min",
+   "1 km · ~1 min",
+   "28 km · ~25 min",
+   "15 km · ~13 min",
+   "234 km · ~3 h 46 min"
+  ],
+  "hours": null,
+  "passIncluded": false
  }
 ]

@@ -1,4 +1,5 @@
 import { sectionByMenuItem } from "@/lib/top-picks";
+import { tourismSites } from "@/lib/tourism";
 import { regionByMenuItem } from "@/lib/regions";
 import { useState } from "react";
 import { ArrowUpRight, Check, X, Languages, Sparkles, Users, Music, Palette, UtensilsCrossed, Landmark, Globe2, Flame, Sprout, Flag, type LucideIcon } from "lucide-react";
@@ -46,11 +47,11 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
       })}</div> : <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
-            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">198 places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
+            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">{tourismSites.length} places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
               {(() => {
-                const dest = tab.slug === "explore" && index === 4 ? "/map" as const : tab.slug === "explore" && index === 5 ? "/top-picks" : tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : tab.slug === "experience" && index === 2 ? "/experience/smiling-coast" : tab.slug === "experience" ? "/experience" : tab.slug === "beyond" ? "/beyond" : tab.slug === "stories" ? "/stories" : null;
-                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 4 ? "See all places on the map" : tab.slug === "explore" && index === 5 ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? "Discover all 198 places" : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" ? "Open your Trip Planner" : tab.slug === "experience" || tab.slug === "beyond" || tab.slug === "stories" ? "Explore this journey" : `Discover all ${heritageCount} records`}</span>}</>;
+                const dest = tab.slug === "explore" && index === 4 ? "/map" as const : tab.slug === "explore" && index === 5 ? "/top-picks" : tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : tab.slug === "visit" ? "/visit" : tab.slug === "experience" && index === 2 ? "/experience/smiling-coast" : tab.slug === "experience" ? "/experience" : tab.slug === "beyond" ? "/beyond" : tab.slug === "stories" ? "/stories" : null;
+                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 4 ? "See all places on the map" : tab.slug === "explore" && index === 5 ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? `Discover all ${tourismSites.length} places` : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" && index === 4 ? "Open your Trip Planner" : tab.slug === "visit" ? "Plan & prepare your visit" : tab.slug === "experience" || tab.slug === "beyond" || tab.slug === "stories" ? "Explore this journey" : `Discover all ${heritageCount} records`}</span>}</>;
                 return dest
                   ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
                   : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
@@ -83,6 +84,9 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
                 }
                 if (ttd) {
                   return <li key={item}><Button asChild variant="category"><Link to="/things-to-do/$collection" params={{ collection: ttd.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                }
+                if (tab.slug === "visit" && item !== "My Trip Planner") {
+                  return <li key={item}><Button asChild variant="category"><Link to="/visit" hash={`s${index + 1}`} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
                 if (item === "My Trip Planner") {
                   return <li key={item}><Button asChild variant="category"><Link to="/trip-planner" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;

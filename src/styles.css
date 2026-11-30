@@ -1153,3 +1153,43 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .st-closing { margin-top: 28px; font-family: var(--font-display); font-size: 22px; text-align: center; color: var(--st); }
 .st-sign { text-align: center; margin: 18px 0 40px; display: grid; gap: 4px; color: #555; }
 .st-sign strong { color: var(--brand-red); }
+
+/* Tier badge visible on Gambia Beyond cards before opening */
+.by-item-media { position: relative; }
+.by-item > .by-item-media { position: sticky; top: 110px; align-self: start; }
+.by-item-media > .registry-badge { position: absolute; top: 12px; left: 12px; z-index: 1; }
+.by-item-tier { display: flex; align-items: center; gap: 10px; margin: 6px 0 10px; font-size: 12px; font-weight: 800; letter-spacing: .04em; color: var(--muted-foreground); }
+.by-more-collections { margin-top: 48px; }
+.by-destination-index { margin-top: 40px; }
+@media (max-width: 760px) { .by-item > .by-item-media { position: static; } }
+
+/* Visit The Gambia */
+.vg-main { max-width: 1200px; }
+.vg-landing { text-align: center; padding: 40px 16px 24px; }
+.vg-landing h1 { font-size: clamp(36px, 6vw, 60px); font-weight: 800; color: #0b3a6b; }
+.vg-landing h2 { font-size: 22px; color: #c8102e; margin-top: 6px; }
+.vg-landing p { max-width: 680px; margin: 14px auto 8px; font-size: 18px; line-height: 1.6; }
+.vg-landing em { color: #b8860b; font-weight: 700; }
+.vg-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0 36px; }
+.vg-nav a { display: inline-flex; gap: 8px; align-items: center; padding: 9px 16px; border-radius: 999px; border: 2px solid var(--vg); color: var(--vg); font-weight: 700; background: #fff; transition: background .2s, color .2s; }
+.vg-nav a:hover { background: var(--vg); color: #fff; }
+.vg-nav a span { opacity: .7; font-size: 13px; }
+.vg-tone-0 { --vg: #0b5394; } .vg-tone-1 { --vg: #2f7d32; } .vg-tone-2 { --vg: #8a5a12; } .vg-tone-3 { --vg: #1a6f7a; } .vg-tone-4 { --vg: #b3261e; } .vg-tone-5 { --vg: #5b3a8c; } .vg-tone-6 { --vg: #a8740a; }
+.vg-section { scroll-margin-top: 110px; margin: 0 0 56px; border-top: 6px solid var(--vg); border-radius: 18px; background: color-mix(in oklab, var(--vg) 5%, white); padding: 28px; }
+.vg-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 28px; align-items: center; margin-bottom: 24px; }
+.vg-head figure { margin: 0; } .vg-head img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 14px; }
+.vg-head figcaption { font-size: 12px; margin-top: 6px; color: var(--muted-foreground); }
+.vg-num { font-size: 15px; font-weight: 800; color: var(--vg); }
+.vg-head h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; color: var(--vg); line-height: 1.1; }
+.vg-tagline { font-size: 20px; font-weight: 700; margin: 8px 0; }
+.vg-head p { font-size: 17px; line-height: 1.6; }
+.vg-cta { display: inline-flex; gap: 8px; align-items: center; margin-top: 14px; padding: 11px 20px; border-radius: 999px; background: #c8102e; color: #fff; font-weight: 700; }
+.vg-cta svg { width: 18px; height: 18px; }
+.vg-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.vg-card { background: #fff; border-radius: 14px; padding: 20px; border-left: 4px solid var(--vg); box-shadow: 0 6px 18px rgb(0 0 0 / .06); }
+.vg-card h3 { font-size: 18px; font-weight: 800; color: #0b2a4a; margin-bottom: 8px; }
+.vg-card p { font-size: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+.vg-card a { color: #0b5394; text-decoration: underline; }
+.vg-card ul { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.vg-card li { font-size: 12.5px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: color-mix(in oklab, var(--vg) 12%, white); color: var(--vg); }
+@media (max-width: 760px) { .vg-head { grid-template-columns: 1fr; } .vg-section { padding: 18px; } }

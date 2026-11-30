@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
+import { Route as VisitRouteImport } from './routes/visit'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
@@ -57,6 +58,11 @@ const TourismSitesRoute = TourismSitesRouteImport.update({
 const TripPlannerRoute = TripPlannerRouteImport.update({
   id: '/trip-planner',
   path: '/trip-planner',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VisitRoute = VisitRouteImport.update({
+  id: '/visit',
+  path: '/visit',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BeyondIndexRoute = BeyondIndexRouteImport.update({
@@ -194,6 +200,7 @@ export interface FileRoutesByFullPath {
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/visit': typeof VisitRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -225,6 +232,7 @@ export interface FileRoutesByTo {
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/visit': typeof VisitRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -257,6 +265,7 @@ export interface FileRoutesById {
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/visit': typeof VisitRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -290,6 +299,7 @@ export interface FileRouteTypes {
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/visit'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -321,6 +331,7 @@ export interface FileRouteTypes {
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/visit'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -352,6 +363,7 @@ export interface FileRouteTypes {
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/visit'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -384,6 +396,7 @@ export interface RootRouteChildren {
   MapRoute: typeof MapRoute
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
+  VisitRoute: typeof VisitRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
@@ -439,6 +452,13 @@ declare module '@tanstack/react-router' {
       path: '/trip-planner'
       fullPath: '/trip-planner'
       preLoaderRoute: typeof TripPlannerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/visit': {
+      id: '/visit'
+      path: '/visit'
+      fullPath: '/visit'
+      preLoaderRoute: typeof VisitRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/beyond/': {
@@ -624,6 +644,7 @@ const rootRouteChildren: RootRouteChildren = {
   MapRoute: MapRoute,
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,
+  VisitRoute: VisitRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,

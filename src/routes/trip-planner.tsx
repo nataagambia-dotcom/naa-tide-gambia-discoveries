@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { tourismSites } from "@/lib/tourism";
 import { useState } from "react";
 import { ArrowLeft, MapPinned, ShieldCheck, Navigation, ListChecks, Trash2, Compass } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -56,7 +57,7 @@ function TripPlannerPage() {
       <div className="trip-perk"><Navigation /><h3>GPS made easy</h3><p>Turn on your location and follow the map from one site to the next, with verified geolocation.</p></div>
     </div>
     <h2 className="ttd-h2">Your chosen sites & experiences ({stops.length})</h2>
-    {stops.length === 0 ? <div className="trip-perk"><Compass /><h3>Nothing marked yet</h3><p>Start with the <Link to="/tourism-sites" className="underline">198 tourism sites</Link> or <Link to="/things-to-do" className="underline">Things to Do & See</Link>.</p></div>
+    {stops.length === 0 ? <div className="trip-perk"><Compass /><h3>Nothing marked yet</h3><p>Start with the <Link to="/tourism-sites" className="underline">{tourismSites.length} tourism sites</Link> or <Link to="/things-to-do" className="underline">Things to Do & See</Link>.</p></div>
       : <>
         <div className="trip-list">{stops.map((s, i) => <div key={s.key} className="trip-item">
           {s.image ? <img src={s.image} alt={s.title} loading="lazy" width={88} height={66} /> : <div />}
