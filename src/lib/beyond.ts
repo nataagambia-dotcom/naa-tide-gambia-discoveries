@@ -15,7 +15,8 @@ export type BeyondCollection = { slug: string; title: string; subtitle: string; 
 
 export const beyondCollections = data as BeyondCollection[];
 export const findBeyond = (slug: string) => beyondCollections.find(c => c.slug === slug);
-export const beyondCover = (c: BeyondCollection) => c.items.find(i => i.photos.length)?.photos[0];
+const coverItem: Record<string, string> = { "hidden-gems": "lamin-lodge-mangrove-creek", "dark-tourism": "kunta-kinteh-island", "nearby-escapes": "saloum-delta" };
+export const beyondCover = (c: BeyondCollection) => (c.items.find(i => i.id === coverItem[c.slug] && i.photos.length) ?? c.items.find(i => i.photos.length))?.photos[0];
 export const beyondItemCount = beyondCollections.reduce((n, c) => n + c.items.length, 0);
 
 export const anchorId = (title: string) => title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "").slice(0, 60);
