@@ -13,6 +13,8 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
+import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
+import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
@@ -53,6 +55,16 @@ const TourismSitesRoute = TourismSitesRouteImport.update({
 const TripPlannerRoute = TripPlannerRouteImport.update({
   id: '/trip-planner',
   path: '/trip-planner',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeyondIndexRoute = BeyondIndexRouteImport.update({
+  id: '/beyond/',
+  path: '/beyond/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeyondCollectionRoute = BeyondCollectionRouteImport.update({
+  id: '/beyond/$collection',
+  path: '/beyond/$collection',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ClassificationIndexRoute = ClassificationIndexRouteImport.update({
@@ -170,6 +182,7 @@ export interface FileRoutesByFullPath {
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/experience/$id': typeof ExperienceIdRoute
@@ -180,6 +193,7 @@ export interface FileRoutesByFullPath {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
+  '/beyond/': typeof BeyondIndexRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/experience/': typeof ExperienceIndexRoute
@@ -197,6 +211,7 @@ export interface FileRoutesByTo {
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/experience/$id': typeof ExperienceIdRoute
@@ -207,6 +222,7 @@ export interface FileRoutesByTo {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
+  '/beyond': typeof BeyondIndexRoute
   '/classification': typeof ClassificationIndexRoute
   '/culture-heritage': typeof CultureHeritageIndexRoute
   '/experience': typeof ExperienceIndexRoute
@@ -225,6 +241,7 @@ export interface FileRoutesById {
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/experience/$id': typeof ExperienceIdRoute
@@ -235,6 +252,7 @@ export interface FileRoutesById {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
+  '/beyond/': typeof BeyondIndexRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
   '/experience/': typeof ExperienceIndexRoute
@@ -254,6 +272,7 @@ export interface FileRouteTypes {
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/experience/$id'
@@ -264,6 +283,7 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
+    | '/beyond/'
     | '/classification/'
     | '/culture-heritage/'
     | '/experience/'
@@ -281,6 +301,7 @@ export interface FileRouteTypes {
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/experience/$id'
@@ -291,6 +312,7 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
+    | '/beyond'
     | '/classification'
     | '/culture-heritage'
     | '/experience'
@@ -308,6 +330,7 @@ export interface FileRouteTypes {
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
     | '/experience/$id'
@@ -318,6 +341,7 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
+    | '/beyond/'
     | '/classification/'
     | '/culture-heritage/'
     | '/experience/'
@@ -336,6 +360,7 @@ export interface RootRouteChildren {
   MapRoute: typeof MapRoute
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
+  BeyondCollectionRoute: typeof BeyondCollectionRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
   ExperienceIdRoute: typeof ExperienceIdRoute
@@ -346,6 +371,7 @@ export interface RootRouteChildren {
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
+  BeyondIndexRoute: typeof BeyondIndexRoute
   ClassificationIndexRoute: typeof ClassificationIndexRoute
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
   ExperienceIndexRoute: typeof ExperienceIndexRoute
@@ -387,6 +413,20 @@ declare module '@tanstack/react-router' {
       path: '/trip-planner'
       fullPath: '/trip-planner'
       preLoaderRoute: typeof TripPlannerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beyond/': {
+      id: '/beyond/'
+      path: '/beyond'
+      fullPath: '/beyond/'
+      preLoaderRoute: typeof BeyondIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beyond/$collection': {
+      id: '/beyond/$collection'
+      path: '/beyond/$collection'
+      fullPath: '/beyond/$collection'
+      preLoaderRoute: typeof BeyondCollectionRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/classification/': {
@@ -544,6 +584,7 @@ const rootRouteChildren: RootRouteChildren = {
   MapRoute: MapRoute,
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,
+  BeyondCollectionRoute: BeyondCollectionRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
   ExperienceIdRoute: ExperienceIdRoute,
@@ -554,6 +595,7 @@ const rootRouteChildren: RootRouteChildren = {
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   TopPicksIdRoute: TopPicksIdRoute,
+  BeyondIndexRoute: BeyondIndexRoute,
   ClassificationIndexRoute: ClassificationIndexRoute,
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
   ExperienceIndexRoute: ExperienceIndexRoute,
