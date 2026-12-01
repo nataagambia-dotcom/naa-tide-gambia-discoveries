@@ -4,6 +4,7 @@ import { tourismSites } from "@/lib/tourism";
 import { Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
+import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
 import { RiverOpening } from "@/components/discover/RiverOpening";
 
 export const Route = createFileRoute("/")({
@@ -64,7 +65,7 @@ function Index() {
       <main>
         <figure className="relative">
           <div className="home-opening relative overflow-hidden">
-            <RiverOpening />
+            <RiverOpening video={{ url: riverVideo.url }} />
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="home-opening-inner relative">
               <h1 className="font-display text-4xl leading-tight text-primary-foreground sm:text-6xl">Discover <em>The Gambia</em></h1>
