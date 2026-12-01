@@ -10,7 +10,7 @@ const bubbles: Record<string, [number, number]> = {
   bakau: [60, 150], banjul: [150, 140], barra: [240, 140], kerewan: [330, 140], farafenni: [440, 130],
   wassu: [620, 100], janjanbureh: [730, 120], kololi: [32, 220], tanji: [32, 300], serrekunda: [115, 350],
   gunjur: [50, 410], kartong: [130, 470], brikama: [210, 410], juffureh: [270, 330], tendaba: [380, 380],
-  soma: [490, 380], bansang: [760, 360], basse: [880, 400],
+  soma: [490, 380], abuko: [190, 265], kafuta: [225, 495], kanilai: [330, 470], fatoto: [1000, 330], bansang: [760, 360], basse: [880, 400],
 };
 const R = 26;
 const pt = (t: Town): [number, number] => [(t.lng + 16.85) * 305 + 42, (13.88 - t.lat) * 305 + 120];
@@ -24,7 +24,7 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
   const on = (slug: string) => ({ onMouseEnter: () => setHover(slug), onFocus: () => setHover(slug), onMouseLeave: () => setHover(null) });
   return <>
     <div className="dg-region-second">
-      <p className="dg-kicker">Search by region</p>
+      <p className="dg-region-intro">Gambia has 6 administrative regions each offering a distinct blend of Culture, Heritage, Natural landscapes and Lifestyle experiences.</p>
       <div className="dg-region-row">
         {discoverRegions.map(r => {
           const shape = outlines.regions.find(s => s.slug === r.slug);

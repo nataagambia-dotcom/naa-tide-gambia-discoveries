@@ -1,6 +1,6 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { useState } from "react";
 import { tourismSites } from "@/lib/tourism";
-import { Button } from "@/components/ui/button";
 import { Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
@@ -19,6 +19,33 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
+
+const stats = [
+  { top: `${tourismSites.length} Sites`, label: "Verified", tone: "is-gold", to: "/tourism-sites" },
+  { top: "560+ Birds", label: "Species", tone: "is-green", to: "/things-to-do" },
+  { top: "130+", label: "Immersive Experiences", tone: "is-red", to: "/experience" },
+  { top: "30+", label: "Living Culture", tone: "is-blue", to: "/culture-heritage" },
+] as const;
+
+const chips = [
+  { slug: "beaches-and-coastal-leisure", label: "Beaches" },
+  { slug: "birdwatching", label: "Birding" },
+  { slug: "cruises-and-boat-trips", label: "River trips" },
+  { slug: "wildlife-watching", label: "Wildlife" },
+  { slug: "shopping,-markets-and-handicrafts", label: "Markets" },
+  { slug: "local-dining-experiences", label: "Food" },
+  { slug: "music,-performing-arts-and-live-shows", label: "Music" },
+  { slug: "spiritual-journey", label: "Heritage" },
+];
+
+function HomeSearch() {
+  const navigate = useNavigate();
+  const [q, setQ] = useState("");
+  return <form role="search" className="home-search" onSubmit={e => { e.preventDefault(); void navigate({ to: "/tourism-sites", search: q.trim() ? { q: q.trim() } : {} }); }}>
+    <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search Banjul, birding, UNESCO sites, pirogues..." aria-label="Search The Gambia" />
+    <button type="submit">Search</button>
+  </form>;
+}
 
 const pillars = [
   { icon: Compass, title: "Explore The Gambia", text: "Sites, regions, themes and the tourism map." },
@@ -39,19 +66,21 @@ function Index() {
           <div className="home-opening relative overflow-hidden">
             <RiverOpening />
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
-            <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-center px-5 sm:px-8">
-              <p className="mb-4 text-xs font-bold uppercase tracking-[0.3em] text-gold-light">The Smiling Coast of Africa</p>
-              <h1 className="max-w-2xl font-display text-4xl leading-tight text-primary-foreground sm:text-6xl">NaTAA Gambia</h1>
-              <p className="mt-2 text-xl font-semibold text-primary-foreground sm:text-2xl">Let's Go2 Gambia</p>
-              <p className="mt-4 font-display text-xl italic text-gold-light sm:text-2xl">Come. Experience. Belong.</p>
-              <p className="mt-5 max-w-xl text-base text-primary-foreground/90 sm:text-lg">Discover the heritage, landscapes, people and stories of The Gambia — all in one place.</p>
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Button asChild variant="secondary" size="lg"><Link to="/tourism-sites">Explore {tourismSites.length} places</Link></Button>
-                <Button asChild variant="visit" size="lg"><Link to="/visit">Visit The Gambia</Link></Button>
+            <div className="home-opening-inner relative">
+              <h1 className="font-display text-4xl leading-tight text-primary-foreground sm:text-6xl">Discover <em>The Gambia</em></h1>
+              <HomeSearch />
+              <div className="home-stats">
+                {stats.map(s => <Link key={s.top} to={s.to} className={`home-stat ${s.tone}`}><small>{s.top}</small><strong>{s.label}</strong></Link>)}
+              </div>
+              <div className="home-chips" aria-label="Things to experience">
+                {chips.map(c => <Link key={c.slug} to="/things-to-do/$collection" params={{ collection: c.slug }} className="home-chip">
+                  <img src={`/things-to-do/${c.slug}.jpg`} alt="" loading="lazy" /><span>{c.label}</span>
+                </Link>)}
               </div>
             </div>
+            <p className="home-welcome"><span className="font-display">Welcome.</span> Africa's smallest mainland country, with one of its biggest hearts and smiles.</p>
           </div>
-          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground"><a href="https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg" target="_blank" rel="noreferrer">Photo: Tjeerd Wiersma / Wikimedia Commons · CC BY 2.0</a></figcaption>
+          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos credited on each Things to Do page</figcaption>
         </figure>
 
         <DiscoverGambia />

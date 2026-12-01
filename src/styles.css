@@ -1069,7 +1069,28 @@ body { font-family: var(--font-sans); }
 .dg-town-directory { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem 1rem; min-width: 0; }
 .dg-town-option { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .4rem; height: auto; min-height: 44px; padding: .5rem; text-align: left; white-space: normal; color: var(--brand-blue); font-size: 12px; border-radius: 4px; }
 .dg-town-option.is-active { color: var(--brand-green); background: color-mix(in oklab, var(--brand-green) 9%, var(--card)); }
-.home-opening { height: min(640px, 68svh); min-height: 340px; }
+.home-opening { height: min(820px, 88svh); min-height: 560px; }
+.home-opening-inner { height: 100%; width: 100%; max-width: 1600px; margin: 0 auto; padding: 2rem clamp(1.25rem, 4vw, 4rem); display: flex; flex-direction: column; justify-content: center; }
+.home-opening-inner h1 em { font-style: italic; }
+.home-search { margin-top: 1.5rem; max-width: 760px; display: flex; align-items: center; background: #fff; border-radius: 999px; padding: .4rem; box-shadow: 0 10px 30px rgb(0 0 0 / .25); }
+.home-search input { flex: 1; min-width: 0; border: 0; outline: none; background: transparent; padding: .7rem 1.2rem; font-size: 1.05rem; color: var(--brand-navy); }
+.home-search button { border-radius: 999px; background: var(--brand-blue); color: #fff; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: .75rem 1.6rem; }
+.home-stats { margin-top: 1.25rem; max-width: 760px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
+.home-stat { display: flex; flex-direction: column; padding: .7rem .9rem; border-radius: 12px; border: 1px solid; background: rgb(0 0 0 / .35); backdrop-filter: blur(6px); color: #fff; transition: transform .2s; }
+.home-stat:hover { transform: translateY(-2px); }
+.home-stat small { font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+.home-stat strong { font-weight: 600; }
+.home-stat.is-gold { border-color: oklch(0.75 0.13 85 / .7); } .home-stat.is-gold small { color: oklch(0.85 0.13 85); }
+.home-stat.is-green { border-color: oklch(0.7 0.15 150 / .7); } .home-stat.is-green small { color: oklch(0.85 0.13 150); }
+.home-stat.is-red { border-color: oklch(0.65 0.15 20 / .7); } .home-stat.is-red small { color: oklch(0.82 0.1 20); }
+.home-stat.is-blue { border-color: oklch(0.7 0.1 240 / .7); } .home-stat.is-blue small { color: oklch(0.85 0.08 240); }
+.home-chips { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: .9rem; max-width: 820px; }
+.home-chip { display: flex; flex-direction: column; align-items: center; gap: .3rem; width: 78px; color: #fff; font-size: .78rem; font-weight: 600; text-align: center; }
+.home-chip img { width: 62px; height: 62px; border-radius: 999px; object-fit: cover; border: 2px solid #fff; box-shadow: 0 4px 14px rgb(0 0 0 / .35); transition: transform .2s, border-color .2s; }
+.home-chip:hover img { transform: scale(1.1); border-color: oklch(0.85 0.13 85); }
+.home-welcome { position: absolute; right: clamp(1.25rem, 4vw, 4rem); bottom: 4.5rem; max-width: 420px; color: #fff; font-size: 1.15rem; line-height: 1.6; text-shadow: 0 2px 8px rgb(0 0 0 / .5); }
+.home-welcome span { color: oklch(0.8 0.13 85); font-size: 2rem; margin-right: .5rem; }
+.dg-region-intro { max-width: 760px; margin-bottom: 1rem; font-size: 1.1rem; line-height: 1.6; color: var(--brand-navy); }
 .home-page > header { background: var(--card); border-bottom-width: 0; }
 .home-page > header > .flag-band { height: 4px; }
 .home-opening-shade { background: linear-gradient(90deg, color-mix(in oklab, var(--brand-navy) 75%, transparent), transparent); }
@@ -1093,7 +1114,11 @@ body { font-family: var(--font-sans); }
   .dg-destination-strip { grid-template-columns: minmax(0, 1fr); }
   .dg-atlas-preview img { max-height: 200px; }
   .dg-map-label text { font-size: 18px; }
-  .home-opening { height: 54svh; min-height: 410px; }
+  .home-opening { height: auto; min-height: 0; }
+  .home-opening-inner { padding-top: 2.5rem; padding-bottom: 1rem; }
+  .home-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-welcome { position: relative; right: auto; bottom: auto; padding: 0 1.25rem 4rem; font-size: 1rem; }
+  .home-chip { width: 64px; } .home-chip img { width: 52px; height: 52px; }
 }
 @media (prefers-reduced-motion: reduce) { .dg-region-shape, .dg-map-label rect { transition: none; } }
 .dmap-canvas { height: 640px; border-radius: 18px; overflow: hidden; border: 3px solid var(--brand-blue); z-index: 0; background: oklch(0.85 0.06 240); }

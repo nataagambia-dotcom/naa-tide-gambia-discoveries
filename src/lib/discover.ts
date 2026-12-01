@@ -7,12 +7,15 @@ import { traditional, type TraditionalExp } from "@/lib/experience";
 /** Towns and cities already named in the site records; each tourism site belongs to its nearest town. */
 const townList: { slug: string; name: string; region: string; lat: number; lng: number; match: string[] }[] = [
   { slug: "banjul", name: "Banjul", region: "Capital city", lat: 13.4549, lng: -16.579, match: ["Banjul"] },
-  { slug: "barra", name: "Barra", region: "North Bank", lat: 13.4828, lng: -16.5456, match: ["Barra"] },
+  { slug: "barra", name: "Barra & Essau (Niumi)", region: "North Bank", lat: 13.4828, lng: -16.5456, match: ["Barra", "Essau", "Niumi"] },
   { slug: "bakau", name: "Bakau & Fajara", region: "Kanifing", lat: 13.4781, lng: -16.6819, match: ["Bakau", "Fajara"] },
   { slug: "serrekunda", name: "Serrekunda", region: "Kanifing", lat: 13.4383, lng: -16.6781, match: ["Serrekunda", "Serekunda", "Latrikunda"] },
   { slug: "kololi", name: "Kololi & Senegambia", region: "Kanifing", lat: 13.4497, lng: -16.7245, match: ["Kololi", "Senegambia", "Kotu"] },
   { slug: "tanji", name: "Brufut & Tanji", region: "West Coast", lat: 13.37, lng: -16.77, match: ["Tanji", "Tanje", "Brufut"] },
   { slug: "brikama", name: "Brikama", region: "West Coast", lat: 13.2711, lng: -16.6492, match: ["Brikama", "Lamin", "Marakissa"] },
+  { slug: "abuko", name: "Abuko", region: "West Coast", lat: 13.393, lng: -16.648, match: ["Abuko"] },
+  { slug: "kafuta", name: "Kafuta & Tumani Tenda", region: "West Coast", lat: 13.214, lng: -16.49, match: ["Kafuta", "Tumani Tenda"] },
+  { slug: "kanilai", name: "Kanilai & Foni", region: "West Coast", lat: 13.177, lng: -16.07, match: ["Kanilai", "Bwiam", "Foni"] },
   { slug: "gunjur", name: "Gunjur", region: "West Coast", lat: 13.18, lng: -16.76, match: ["Gunjur", "Sanyang"] },
   { slug: "kartong", name: "Kartong", region: "West Coast", lat: 13.09, lng: -16.76, match: ["Kartong", "Allahein"] },
   { slug: "juffureh", name: "Juffureh & Albreda", region: "North Bank", lat: 13.3417, lng: -16.3833, match: ["Juffureh", "Albreda", "Kunta Kinteh"] },
@@ -23,7 +26,8 @@ const townList: { slug: string; name: string; region: string; lat: number; lng: 
   { slug: "wassu", name: "Wassu & Kuntaur", region: "Central River", lat: 13.69, lng: -14.89, match: ["Wassu", "Kuntaur", "Baboon Islands"] },
   { slug: "janjanbureh", name: "Janjanbureh", region: "Central River", lat: 13.535, lng: -14.767, match: ["Janjanbureh", "Georgetown"] },
   { slug: "bansang", name: "Bansang", region: "Central River", lat: 13.4333, lng: -14.65, match: ["Bansang"] },
-  { slug: "basse", name: "Basse Santa Su", region: "Upper River", lat: 13.31, lng: -14.215, match: ["Basse", "Fatoto"] },
+  { slug: "basse", name: "Basse Santa Su", region: "Upper River", lat: 13.31, lng: -14.215, match: ["Basse"] },
+  { slug: "fatoto", name: "Fatoto", region: "Upper River", lat: 13.399, lng: -13.891, match: ["Fatoto"] },
 ];
 
 export type Town = (typeof townList)[number] & { sites: TourismSite[]; beyond: { item: BeyondItem; collection: string }[]; experiences: TraditionalExp[]; photos: SitePhoto[]; story: { photo: SitePhoto; site: TourismSite }[] };
