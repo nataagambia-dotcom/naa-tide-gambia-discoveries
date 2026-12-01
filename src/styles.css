@@ -1251,3 +1251,34 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .vg-card ul { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .vg-card li { font-size: 12.5px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: color-mix(in oklab, var(--vg) 12%, white); color: var(--vg); }
 @media (max-width: 760px) { .vg-head { grid-template-columns: 1fr; } .vg-section { padding: 18px; } }
+
+/* Discover map: city photo pins, city list, region as second option, full city page */
+.dg-region-shape.is-static { cursor: default; }
+.dg-pin { cursor: pointer; outline: none; }
+.dg-pin line { stroke: var(--brand-blue); stroke-width: 1.2; opacity: .55; }
+.dg-pin-dot { fill: var(--gold-light); stroke: var(--brand-blue); stroke-width: 1.5; }
+.dg-pin-ring { fill: transparent; pointer-events: all; stroke: var(--card); stroke-width: 3; filter: drop-shadow(0 2px 4px rgb(0 0 0 / .35)); transition: stroke .2s; }
+.dg-pin text { font-size: 12px; font-weight: 700; fill: var(--brand-blue); paint-order: stroke; stroke: var(--card); stroke-width: 4px; }
+.dg-pin.is-active .dg-pin-ring, .dg-pin:focus-visible .dg-pin-ring { stroke: var(--brand-green); stroke-width: 5; }
+.dg-pin.is-active line { stroke: var(--brand-green); opacity: 1; stroke-width: 2; }
+.dg-pin.is-active .dg-pin-dot { fill: var(--brand-green); }
+.dg-pin.is-active text { fill: var(--brand-green); }
+.dg-city-list { display: grid; gap: .2rem; max-height: 560px; overflow-y: auto; min-width: 0; padding-right: .25rem; }
+.dg-city { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: .6rem; padding: .35rem .4rem; border-radius: 10px; color: var(--brand-blue); transition: background .2s, color .2s; }
+.dg-city img { width: 44px; height: 44px; border-radius: 999px; object-fit: cover; border: 2px solid var(--card); box-shadow: 0 1px 3px rgb(0 0 0 / .25); }
+.dg-city strong { display: block; font-size: 13px; line-height: 1.25; }
+.dg-city small { display: block; color: var(--muted-foreground); font-size: 10px; }
+.dg-city.is-active, .dg-city:hover, .dg-city:focus-visible { color: var(--brand-green); background: color-mix(in oklab, var(--brand-green) 10%, var(--card)); }
+.dg-city.is-active img, .dg-city:hover img { border-color: var(--brand-green); }
+.dg-region-second { margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1.25rem; }
+.dg-region-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .5rem; }
+.dg-region-row .dg-region-option { grid-template-columns: 48px minmax(0, 1fr); border: 1px solid var(--border); border-radius: 10px; }
+.dg-region-row .dg-region-option:hover { color: var(--brand-green); background: color-mix(in oklab, var(--brand-green) 9%, var(--card)); }
+.dg-page { background: var(--background); padding-bottom: 2rem; }
+.dg-page > :not(.flag-band) { margin-inline: clamp(1rem, 3vw, 2rem); }
+.dg-page h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; color: var(--brand-blue); line-height: 1.1; }
+.dg-back { display: inline-flex; align-items: center; gap: .4rem; margin-top: 1rem; color: var(--brand-blue); font-size: 14px; font-weight: 600; }
+.dg-back:hover { color: var(--brand-green); }
+@media (max-width: 1024px) { .dg-region-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } .dg-city-list { grid-template-columns: repeat(3, minmax(0, 1fr)); max-height: none; } }
+@media (max-width: 640px) { .dg-region-row, .dg-city-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dg-region-row .dg-region-mini { width: 48px; height: 32px; }

@@ -1,93 +1,70 @@
 import { useState } from "react";
-import { ArrowUpRight, MapPin } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Link, useNavigate } from "@tanstack/react-router";
+import { ArrowUpRight } from "lucide-react";
 import outlines from "@/data/discover-outlines.json";
 import { discoverRegions, townRegion } from "@/lib/discover-regions";
 import type { Town } from "@/lib/discover";
 
-const labels: Record<string, { x: number; y: number; title: string }> = {
-  "greater-banjul": { x: 115, y: 92, title: "Banjul & Kanifing" },
-  "west-coast": { x: 155, y: 490, title: "West Coast" },
-  "north-bank": { x: 370, y: 92, title: "North Bank" },
-  "lower-river": { x: 460, y: 490, title: "Lower River" },
-  "central-river": { x: 700, y: 92, title: "Central River" },
-  "upper-river": { x: 970, y: 490, title: "Upper River" },
+/** Photo bubble positions (spread out so pins never sit on top of each other); a leader line joins each to the real town point. */
+const bubbles: Record<string, [number, number]> = {
+  bakau: [60, 150], banjul: [150, 140], barra: [240, 140], kerewan: [330, 140], farafenni: [440, 130],
+  wassu: [620, 100], janjanbureh: [730, 120], kololi: [32, 220], tanji: [32, 300], serrekunda: [115, 350],
+  gunjur: [50, 410], kartong: [130, 470], brikama: [210, 410], juffureh: [270, 330], tendaba: [380, 380],
+  soma: [490, 380], bansang: [760, 360], basse: [880, 400],
 };
-const anchors: Record<string, [number, number]> = {
-  "greater-banjul": [98, 251], "west-coast": [128, 320],
-  "north-bank": [370, 208], "lower-river": [460, 264],
-  "central-river": [700, 205], "upper-river": [910, 264],
-};
+const R = 26;
+const pt = (t: Town): [number, number] => [(t.lng + 16.85) * 305 + 42, (13.88 - t.lat) * 305 + 120];
+const short = (n: string) => n.split(" & ")[0];
 
-export function DiscoverMap({ towns, onSelect, onRegionSelect }: {
-  towns: Town[]; onSelect: (slug: string) => void; onRegionSelect: (slug: string) => void;
-}) {
-  const [highlight, setHighlight] = useState<string | null>(null);
-  const [preview, setPreview] = useState<string | null>(null);
-  const active = discoverRegions.find(r => r.slug === highlight);
-  const peek = towns.find(t => t.slug === preview);
-  const photo = peek?.photos[0] ?? active?.panel.photos[0];
-  const choose = (slug: string) => { setHighlight(slug); onRegionSelect(slug); };
+export function DiscoverMap({ towns }: { towns: Town[] }) {
+  const navigate = useNavigate();
+  const [hover, setHover] = useState<string | null>(null);
+  const region = hover ? townRegion(hover) : null;
+  const open = (slug: string) => navigate({ to: "/discover/$slug", params: { slug } });
+  const on = (slug: string) => ({ onMouseEnter: () => setHover(slug), onFocus: () => setHover(slug), onMouseLeave: () => setHover(null) });
   return <>
     <div className="dg-atlas-layout">
       <div className="dg-atlas">
-        <svg viewBox="0 0 1100 550" className="dg-country-map" role="group" aria-label="Map of The Gambia’s six tourism regions">
+        <svg viewBox="0 0 1100 550" className="dg-country-map" role="group" aria-label="Map of The Gambia’s towns and cities">
+          <defs>{towns.map(t => <clipPath key={t.slug} id={`dgc-${t.slug}`}><circle cx={bubbles[t.slug]?.[0] ?? pt(t)[0]} cy={bubbles[t.slug]?.[1] ?? pt(t)[1]} r={R} /></clipPath>)}</defs>
           <text x="45" y="55" className="dg-ocean-label">ATLANTIC OCEAN</text>
-          <text x="525" y="420" className="dg-neighbour-label">SENEGAL</text>
-          {outlines.regions.map(region => <path key={region.slug} d={region.path}
-            className={`dg-region-shape ${highlight === region.slug ? "is-active" : ""}`}
-            role="button" tabIndex={0} aria-label={`Explore ${discoverRegions.find(r => r.slug === region.slug)?.name ?? region.slug}`}
-            onMouseEnter={() => { setHighlight(region.slug); setPreview(null); }}
-            onFocus={() => { setHighlight(region.slug); setPreview(null); }}
-            onClick={() => choose(region.slug)}
-            onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(region.slug); } }} />)}
-          {towns.map(t => <circle key={t.slug} cx={(t.lng + 16.85) * 305 + 42} cy={(13.88 - t.lat) * 305 + 120} r="4"
-            className={`dg-town-dot ${preview === t.slug ? "is-active" : ""}`}
-            role="button" tabIndex={0} aria-label={`Explore ${t.name}`}
-            onMouseEnter={() => { setPreview(t.slug); setHighlight(townRegion(t.slug) ?? null); }}
-            onFocus={() => { setPreview(t.slug); setHighlight(townRegion(t.slug) ?? null); }}
-            onClick={() => onSelect(t.slug)}
-            onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onSelect(t.slug); } }} />)}
-          {outlines.regions.map(region => {
-            const label = labels[region.slug]; const anchor = anchors[region.slug];
-            if (!label || !anchor) return null;
-            return <g key={region.slug} className={`dg-map-label ${highlight === region.slug ? "is-active" : ""}`}
-              role="button" tabIndex={0} aria-label={`Open ${label.title}`}
-              onMouseEnter={() => { setHighlight(region.slug); setPreview(null); }}
-              onFocus={() => { setHighlight(region.slug); setPreview(null); }}
-              onClick={() => choose(region.slug)}
-              onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(region.slug); } }}>
-              <line x1={label.x} y1={label.y + (label.y < 200 ? 22 : -22)} x2={anchor[0]} y2={anchor[1]} />
-              <rect x={label.x - 102} y={label.y - 23} width="204" height="46" rx="23" />
-              <text x={label.x} y={label.y + 5} textAnchor="middle">{label.title}</text>
+          <text x="620" y="500" className="dg-neighbour-label">SENEGAL</text>
+          {outlines.regions.map(r => <path key={r.slug} d={r.path} className={`dg-region-shape is-static ${region === r.slug ? "is-active" : ""}`} aria-hidden />)}
+          {towns.map(t => {
+            const [x, y] = pt(t); const [bx, by] = bubbles[t.slug] ?? [x, y]; const photo = t.photos[0];
+            return <g key={t.slug} className={`dg-pin ${hover === t.slug ? "is-active" : ""}`} role="link" tabIndex={0}
+              aria-label={`Open ${t.name}`} {...on(t.slug)} onClick={() => open(t.slug)}
+              onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(t.slug); } }}>
+              <line x1={x} y1={y} x2={bx} y2={by} />
+              <circle cx={x} cy={y} r="3.5" className="dg-pin-dot" />
+              {photo ? <image href={photo.url} x={bx - R} y={by - R} width={R * 2} height={R * 2} preserveAspectRatio="xMidYMid slice" clipPath={`url(#dgc-${t.slug})`} /> : null}
+              <circle cx={bx} cy={by} r={R} className="dg-pin-ring" />
+              <text x={bx} y={by + R + 14} textAnchor="middle">{short(t.name)}</text>
             </g>;
           })}
         </svg>
-        <div className="dg-map-credit"><a href={outlines.source} target="_blank" rel="noreferrer">{outlines.credit}</a></div>
+        <div className="dg-map-credit"><a href={outlines.source} target="_blank" rel="noreferrer">{outlines.credit}</a> · City photos credited on each city page</div>
       </div>
-      <aside className="dg-region-nav" aria-label="Explore by region">
-        <p className="dg-kicker">Coast to river country</p>
+      <nav className="dg-city-list" aria-label="Towns and cities">
+        <p className="dg-kicker">Towns & cities</p>
+        {towns.map(t => <Link key={t.slug} to="/discover/$slug" params={{ slug: t.slug }} className={`dg-city ${hover === t.slug ? "is-active" : ""}`} {...on(t.slug)}>
+          {t.photos[0] && <img src={t.photos[0].url} alt="" loading="lazy" referrerPolicy="no-referrer" />}
+          <span className="min-w-0"><strong>{t.name}</strong><small>{t.sites.length} places · {t.region}</small></span>
+          <ArrowUpRight className="size-4 shrink-0" aria-hidden />
+        </Link>)}
+      </nav>
+    </div>
+    <div className="dg-region-second">
+      <p className="dg-kicker">Or search by region</p>
+      <div className="dg-region-row">
         {discoverRegions.map(r => {
           const shape = outlines.regions.find(s => s.slug === r.slug);
-          return <Button key={r.slug} variant="ghost" className={`dg-region-option ${highlight === r.slug ? "is-active" : ""}`}
-            onMouseEnter={() => { setHighlight(r.slug); setPreview(null); }}
-            onFocus={() => { setHighlight(r.slug); setPreview(null); }} onClick={() => choose(r.slug)}>
+          return <Link key={r.slug} to="/discover/$slug" params={{ slug: r.slug }} className="dg-region-option">
             <svg viewBox={shape?.viewBox ?? "0 100 1100 360"} className="dg-region-mini" aria-hidden>{shape && <path d={shape.path} />}</svg>
-            <span className="min-w-0"><strong>{labels[r.slug]?.title ?? r.name}</strong><small>{r.panel.sites.length} places to explore</small></span>
-            <ArrowUpRight className="size-4 shrink-0" aria-hidden />
-          </Button>;
+            <span className="min-w-0"><strong>{r.name}</strong><small>{r.panel.sites.length} places to explore</small></span>
+          </Link>;
         })}
-      </aside>
-    </div>
-    <div className="dg-destination-strip">
-      {photo && <figure className="dg-atlas-preview"><img src={photo.url} alt={photo.alt} referrerPolicy="no-referrer" /><figcaption>{photo.credit}</figcaption><strong>{peek?.name ?? active?.name}</strong></figure>}
-      <nav className="dg-town-directory" aria-label="Towns and cities">
-        {towns.map(t => <Button key={t.slug} variant="ghost" className={`dg-town-option ${preview === t.slug ? "is-active" : ""}`}
-          onMouseEnter={() => { setPreview(t.slug); setHighlight(townRegion(t.slug) ?? null); }}
-          onFocus={() => { setPreview(t.slug); setHighlight(townRegion(t.slug) ?? null); }} onClick={() => onSelect(t.slug)}>
-          <MapPin className="size-4 shrink-0" aria-hidden /><span className="min-w-0">{t.name}</span><ArrowUpRight className="size-3 shrink-0" aria-hidden />
-        </Button>)}
-      </nav>
+      </div>
     </div>
   </>;
 }

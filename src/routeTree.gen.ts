@@ -20,6 +20,7 @@ import { Route as ClassificationIndexRouteImport } from './routes/classification
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
 import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
+import { Route as DiscoverSlugRouteImport } from './routes/discover.$slug'
 import { Route as ExperienceIndexRouteImport } from './routes/experience/index'
 import { Route as ExperienceIdRouteImport } from './routes/experience/$id'
 import { Route as ExperienceSmilingCoastRouteImport } from './routes/experience/smiling-coast'
@@ -96,6 +97,11 @@ const CultureHeritageCollectionRoute =
     path: '/culture-heritage/$collection',
     getParentRoute: () => rootRouteImport,
   } as any)
+const DiscoverSlugRoute = DiscoverSlugRouteImport.update({
+  id: '/discover/$slug',
+  path: '/discover/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ExperienceIndexRoute = ExperienceIndexRouteImport.update({
   id: '/experience/',
   path: '/experience/',
@@ -204,6 +210,7 @@ export interface FileRoutesByFullPath {
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
   '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
@@ -236,6 +243,7 @@ export interface FileRoutesByTo {
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
   '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
@@ -269,6 +277,7 @@ export interface FileRoutesById {
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
   '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
@@ -303,6 +312,7 @@ export interface FileRouteTypes {
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
+    | '/discover/$slug'
     | '/experience/$id'
     | '/experience/smiling-coast'
     | '/heritage/$entryId'
@@ -335,6 +345,7 @@ export interface FileRouteTypes {
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
+    | '/discover/$slug'
     | '/experience/$id'
     | '/experience/smiling-coast'
     | '/heritage/$entryId'
@@ -367,6 +378,7 @@ export interface FileRouteTypes {
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
+    | '/discover/$slug'
     | '/experience/$id'
     | '/experience/smiling-coast'
     | '/heritage/$entryId'
@@ -400,6 +412,7 @@ export interface RootRouteChildren {
   BeyondCollectionRoute: typeof BeyondCollectionRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
+  DiscoverSlugRoute: typeof DiscoverSlugRoute
   ExperienceIdRoute: typeof ExperienceIdRoute
   ExperienceSmilingCoastRoute: typeof ExperienceSmilingCoastRoute
   HeritageEntryIdRoute: typeof HeritageEntryIdRoute
@@ -501,6 +514,13 @@ declare module '@tanstack/react-router' {
       path: '/culture-heritage/$collection'
       fullPath: '/culture-heritage/$collection'
       preLoaderRoute: typeof CultureHeritageCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/discover/$slug': {
+      id: '/discover/$slug'
+      path: '/discover/$slug'
+      fullPath: '/discover/$slug'
+      preLoaderRoute: typeof DiscoverSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/experience/': {
@@ -648,6 +668,7 @@ const rootRouteChildren: RootRouteChildren = {
   BeyondCollectionRoute: BeyondCollectionRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
+  DiscoverSlugRoute: DiscoverSlugRoute,
   ExperienceIdRoute: ExperienceIdRoute,
   ExperienceSmilingCoastRoute: ExperienceSmilingCoastRoute,
   HeritageEntryIdRoute: HeritageEntryIdRoute,
