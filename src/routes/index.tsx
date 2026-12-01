@@ -22,10 +22,10 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { top: `${tourismSites.length} Sites`, label: "Verified", tone: "is-gold", to: "/tourism-sites" },
-  { top: "560+ Birds", label: "Species", tone: "is-green", to: "/things-to-do" },
-  { top: "130+", label: "Immersive Experiences", tone: "is-red", to: "/experience" },
-  { top: "30+", label: "Living Culture", tone: "is-blue", to: "/culture-heritage" },
+  { top: `${tourismSites.length} Sites`, label: "Verified", tone: "is-gold", to: "/tourism-sites", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG", alt: "Arch 22, Banjul" },
+  { top: "560+ Birds", label: "Species", tone: "is-green", to: "/things-to-do", img: "/things-to-do/birdwatching.jpg", alt: "Gambian bird" },
+  { top: "130+", label: "Immersive Experiences", tone: "is-red", to: "/experience", img: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domoda.jpg", alt: "Domoda, Gambian food" },
+  { top: "30+", label: "Living Culture", tone: "is-blue", to: "/culture-heritage", img: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kankurang_Masquerade_from_Gambia.jpg", alt: "Kankurang masquerade" },
 ] as const;
 
 const chips = [
@@ -68,10 +68,11 @@ function Index() {
             <RiverOpening video={{ url: riverVideo.url }} />
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="home-opening-inner relative">
-              <h1 className="font-display text-4xl leading-tight text-primary-foreground sm:text-6xl">Discover <em>The Gambia</em></h1>
+              <p className="home-kicker">Your Gateway to</p>
+              <h1 className="home-title font-display text-primary-foreground">Discover <em>The Gambia</em></h1>
               <HomeSearch />
               <div className="home-stats">
-                {stats.map(s => <Link key={s.top} to={s.to} className={`home-stat ${s.tone}`}><small>{s.top}</small><strong>{s.label}</strong></Link>)}
+                {stats.map(s => <Link key={s.top} to={s.to} className={`home-stat ${s.tone}`}><img src={s.img} alt={s.alt} loading="lazy" /><span><small>{s.top}</small><strong>{s.label}</strong></span></Link>)}
               </div>
               <div className="home-chips" aria-label="Things to experience">
                 {chips.map(c => <Link key={c.slug} to="/things-to-do/$collection" params={{ collection: c.slug }} className="home-chip">
@@ -81,7 +82,7 @@ function Index() {
             </div>
             <p className="home-welcome"><span className="font-display">Welcome.</span> Africa's smallest mainland country, with one of its biggest hearts and smiles.</p>
           </div>
-          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos credited on each Things to Do page</figcaption>
+          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA); others credited on each Things to Do page</figcaption>
         </figure>
 
         <DiscoverGambia />
