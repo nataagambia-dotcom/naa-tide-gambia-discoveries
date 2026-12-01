@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
-import hero from "@/assets/river-gambia-sunset.jpg";
+import { RiverOpening } from "@/components/discover/RiverOpening";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -32,25 +32,26 @@ const pillars = [
 
 function Index() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="home-page min-h-screen bg-card">
       <SiteHeader />
       <main>
         <figure className="relative">
-          <div className="relative h-[clamp(420px,72vh,820px)] overflow-hidden">
-            <img src={hero} alt="Fisherman in a pirogue on the River Gambia at sunset" width={1920} height={1088} fetchPriority="high" className="absolute inset-0 size-full object-cover" />
-            <div className="absolute inset-0 bg-linear-to-r from-brand-navy/85 via-brand-navy/40 to-transparent" />
+          <div className="home-opening relative overflow-hidden">
+            <RiverOpening />
+            <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-center px-5 sm:px-8">
               <p className="mb-4 text-xs font-bold uppercase tracking-[0.3em] text-gold-light">The Smiling Coast of Africa</p>
-              <h1 className="max-w-2xl font-display text-4xl leading-tight text-primary-foreground sm:text-6xl">Let's Go2 Gambia</h1>
+              <h1 className="max-w-2xl font-display text-4xl leading-tight text-primary-foreground sm:text-6xl">NaTAA Gambia</h1>
+              <p className="mt-2 text-xl font-semibold text-primary-foreground sm:text-2xl">Let's Go2 Gambia</p>
               <p className="mt-4 font-display text-xl italic text-gold-light sm:text-2xl">Come. Experience. Belong.</p>
               <p className="mt-5 max-w-xl text-base text-primary-foreground/90 sm:text-lg">Discover the heritage, landscapes, people and stories of The Gambia — all in one place.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Button asChild variant="secondary" size="lg"><Link to="/tourism-sites">Explore {tourismSites.length} places</Link></Button>
-                <a href="#visit" className="visit-cta rounded-md px-6 py-3 font-extrabold text-primary-foreground">Visit The Gambia</a>
+                <Button asChild variant="visit" size="lg"><Link to="/visit">Visit The Gambia</Link></Button>
               </div>
             </div>
           </div>
-          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Photo: AI-generated illustration (placeholder — to be replaced)</figcaption>
+          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground"><a href="https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg" target="_blank" rel="noreferrer">Photo: Tjeerd Wiersma / Wikimedia Commons · CC BY 2.0</a></figcaption>
         </figure>
 
         <DiscoverGambia />

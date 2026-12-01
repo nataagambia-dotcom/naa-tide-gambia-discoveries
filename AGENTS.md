@@ -58,4 +58,5 @@ use the editor.
 - Beyond item site links open an in-page SitePreviewDialog, not a navigation. Why: user wants visitors to stay on the page.
 - Visit The Gambia (tab 07) content lives in src/data/visit.json (7 sections, cards with tabs, text from the user's file); section photos reuse credited registry site photos via src/lib/visit.ts. Why: user's file holds only illustrative images.
 - Site counts in UI read tourismSites.length, never a hard-coded number. Why: the registry keeps growing (201+).
+- Homepage atlas uses source-controlled geoBoundaries SVG paths and register-based region aggregates; linked selectors highlight the same shape. Why: avoid overlapping town labels and keep all region sites accessible.
 - Gambia Beyond pages: Nearby Escapes map sits above the listings; destination link list and the five collection tabs sit at the bottom. Why: user's layout instruction.

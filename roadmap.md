@@ -1,4 +1,6 @@
 # Tourism Sites & Places — section 01
+- [x] Reorganize the homepage map with spacious region outlines, linked green-highlighted selectors and town details; raise the opening section under a white header.
+- [ ] Add credited real River Gambia opening footage (free reuse rights not verified; needs permissioned footage or a purchased licence). Real credited river photograph displayed meanwhile; playback controls prepared.
 - [x] Update Gambia Beyond from the latest PDF, expose full introductions and stories, correct Nearby Escapes groups and map, review photos, and modernize blue list expansion controls.
 - [x] Include Saint-Louis with the user's approved short description, “UNESCO colonial island city”.
 - [ ] Replace labelled Beyond context photos with exact-subject photographs (waiting for verified reusable photos of rare sites; all items currently have credited real photos).

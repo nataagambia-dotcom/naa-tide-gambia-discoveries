@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { MapPin, X, Landmark, Sparkles, Compass } from "lucide-react";
-import { ClientOnly } from "@tanstack/react-router";
+import { X, Landmark, Sparkles, Compass } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { discoverRegions } from "@/lib/discover-regions";
 import { DiscoverMap } from "./DiscoverMap";
 import { RibbonCard } from "@/components/tourism/RibbonCard";
 import { discoverTowns, townThemes, type Town } from "@/lib/discover";
@@ -12,20 +13,16 @@ const typeOf = new Map(mapPlaces.map(p => [p.site.key, p.type]));
 
 export function DiscoverGambia() {
   const [open, setOpen] = useState<string | null>(null);
-  const town = discoverTowns.find(t => t.slug === open);
+  const town = discoverTowns.find(t => t.slug === open) ?? discoverRegions.find(r => r.slug === open)?.panel;
   return <section id="discover-gambia" className="dg-section">
-    <div className="mx-auto max-w-7xl px-5 sm:px-8">
+    <div className="mx-auto max-w-[1500px] px-5 sm:px-8">
       <p className="dg-kicker">Interactive tourism map</p>
       <h2 className="dg-title">Discover The Gambia</h2>
-      <p className="dg-lead">Tap a town or city to see its photos, story and every tourism site and experience you can enjoy there.</p>
       <div className="dg-layout">
-        <ClientOnly fallback={<div className="dmap-canvas" />}><DiscoverMap towns={discoverTowns} onSelect={setOpen} /></ClientOnly>
-        <nav className="dg-chips" aria-label="Towns and cities">
-          {discoverTowns.map(t => <button key={t.slug} type="button" onClick={() => setOpen(t.slug)} className="dg-chip"><MapPin aria-hidden />{t.name}<span>{t.sites.length}</span></button>)}
-        </nav>
+        <DiscoverMap towns={discoverTowns} onSelect={setOpen} onRegionSelect={setOpen} />
       </div>
     </div>
-    {town && <TownPanel town={town} onClose={() => setOpen(null)} />}
+    {town && <TownPanel key={town.slug} town={town} onClose={() => setOpen(null)} />}
   </section>;
 }
 
@@ -39,7 +36,7 @@ function TownPanel({ town, onClose }: { town: Town; onClose: () => void }) {
   return <div className="dg-overlay" role="dialog" aria-modal="true" aria-label={town.name} onClick={onClose}>
     <div className="dg-panel" onClick={e => e.stopPropagation()}>
       <div className="flag-band h-1.5" aria-hidden />
-      <button type="button" onClick={onClose} className="dg-close" aria-label="Close"><X /></button>
+      <Button variant="ghost" size="icon" onClick={onClose} className="dg-close" aria-label="Close"><X /></Button>
       <header className="dg-head">
         <p className="dg-kicker">{town.region}</p>
         <h3>{town.name}</h3>
@@ -53,8 +50,8 @@ function TownPanel({ town, onClose }: { town: Town; onClose: () => void }) {
         </figure>)}
       </div>
       <div className="dg-tabs" role="tablist">
-        <button role="tab" aria-selected={tab === "sites"} onClick={() => setTab("sites")}>Sites ({town.sites.length})</button>
-        <button role="tab" aria-selected={tab === "experiences"} onClick={() => setTab("experiences")}>Experiences ({town.experiences.length + town.beyond.length})</button>
+        <Button variant="ghost" role="tab" aria-selected={tab === "sites"} onClick={() => setTab("sites")}>Sites ({town.sites.length})</Button>
+        <Button variant="ghost" role="tab" aria-selected={tab === "experiences"} onClick={() => setTab("experiences")}>Experiences ({town.experiences.length + town.beyond.length})</Button>
       </div>
       {tab === "sites" ? <>
         <div className="dg-filters">
