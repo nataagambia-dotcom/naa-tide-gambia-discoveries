@@ -1270,7 +1270,11 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .dg-city small { display: block; color: var(--muted-foreground); font-size: 10px; }
 .dg-city.is-active, .dg-city:hover, .dg-city:focus-visible { color: var(--brand-green); background: color-mix(in oklab, var(--brand-green) 10%, var(--card)); }
 .dg-city.is-active img, .dg-city:hover img { border-color: var(--brand-green); }
-.dg-region-second { margin-top: 2rem; border-top: 1px solid var(--border); padding-top: 1.25rem; }
+.dg-region-second { margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; }
+.dg-region-option.is-active { border-color: var(--brand-green); }
+.dg-region-option.is-active .dg-region-mini path { fill: var(--brand-green); }
+.dg-pin-halo { fill: var(--brand-green); opacity: 0; transition: opacity .2s; }
+.dg-pin.is-active .dg-pin-halo { opacity: .35; }
 .dg-region-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .5rem; }
 .dg-region-row .dg-region-option { grid-template-columns: 48px minmax(0, 1fr); border: 1px solid var(--border); border-radius: 10px; }
 .dg-region-row .dg-region-option:hover { color: var(--brand-green); background: color-mix(in oklab, var(--brand-green) 9%, var(--card)); }

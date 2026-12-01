@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import outlines from "@/data/discover-outlines.json";
-import { discoverRegions, townRegion } from "@/lib/discover-regions";
+import { discoverRegions } from "@/lib/discover-regions";
 import type { Town } from "@/lib/discover";
 
 /** Photo bubble positions (spread out so pins never sit on top of each other); a leader line joins each to the real town point. */
@@ -19,10 +19,23 @@ const short = (n: string) => n.split(" & ")[0];
 export function DiscoverMap({ towns }: { towns: Town[] }) {
   const navigate = useNavigate();
   const [hover, setHover] = useState<string | null>(null);
-  const region = hover ? townRegion(hover) : null;
+  const [region, setRegion] = useState<string | null>(null);
   const open = (slug: string) => navigate({ to: "/discover/$slug", params: { slug } });
   const on = (slug: string) => ({ onMouseEnter: () => setHover(slug), onFocus: () => setHover(slug), onMouseLeave: () => setHover(null) });
   return <>
+    <div className="dg-region-second">
+      <p className="dg-kicker">Search by region</p>
+      <div className="dg-region-row">
+        {discoverRegions.map(r => {
+          const shape = outlines.regions.find(s => s.slug === r.slug);
+          return <Link key={r.slug} to="/discover/$slug" params={{ slug: r.slug }} className={`dg-region-option ${region === r.slug ? "is-active" : ""}`}
+            onMouseEnter={() => setRegion(r.slug)} onFocus={() => setRegion(r.slug)} onMouseLeave={() => setRegion(null)} onBlur={() => setRegion(null)}>
+            <svg viewBox={shape?.viewBox ?? "0 100 1100 360"} className="dg-region-mini" aria-hidden>{shape && <path d={shape.path} />}</svg>
+            <span className="min-w-0"><strong>{r.name}</strong><small>{r.panel.sites.length} places to explore</small></span>
+          </Link>;
+        })}
+      </div>
+    </div>
     <div className="dg-atlas-layout">
       <div className="dg-atlas">
         <svg viewBox="0 0 1100 550" className="dg-country-map" role="group" aria-label="Map of The Gambia’s towns and cities">
@@ -36,6 +49,7 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
               aria-label={`Open ${t.name}`} {...on(t.slug)} onClick={() => open(t.slug)}
               onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(t.slug); } }}>
               <line x1={x} y1={y} x2={bx} y2={by} />
+              <circle cx={x} cy={y} r="11" className="dg-pin-halo" />
               <circle cx={x} cy={y} r="3.5" className="dg-pin-dot" />
               {photo ? <image href={photo.url} x={bx - R} y={by - R} width={R * 2} height={R * 2} preserveAspectRatio="xMidYMid slice" clipPath={`url(#dgc-${t.slug})`} /> : null}
               <circle cx={bx} cy={by} r={R} className="dg-pin-ring" />
@@ -53,18 +67,6 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
           <ArrowUpRight className="size-4 shrink-0" aria-hidden />
         </Link>)}
       </nav>
-    </div>
-    <div className="dg-region-second">
-      <p className="dg-kicker">Or search by region</p>
-      <div className="dg-region-row">
-        {discoverRegions.map(r => {
-          const shape = outlines.regions.find(s => s.slug === r.slug);
-          return <Link key={r.slug} to="/discover/$slug" params={{ slug: r.slug }} className="dg-region-option">
-            <svg viewBox={shape?.viewBox ?? "0 100 1100 360"} className="dg-region-mini" aria-hidden>{shape && <path d={shape.path} />}</svg>
-            <span className="min-w-0"><strong>{r.name}</strong><small>{r.panel.sites.length} places to explore</small></span>
-          </Link>;
-        })}
-      </div>
     </div>
   </>;
 }
