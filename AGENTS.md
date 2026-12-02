@@ -33,7 +33,7 @@ use the editor.
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
 - All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; only section 01 links to the real directory, while unsupplied categories stay placeholders. Why: content is supplied section by section.
-- Desktop header: logo centred on the viewport via symmetric grid; Visit button sits in the top utility bar (right) so it never shifts the logo or crowds tabs; header uses one navy tone, no flag band. Why: user's alignment and single-colour requirement.
+- Desktop header: logo centred on the viewport via symmetric grid; Visit button sits in the top utility bar (right); one navy tone, no flag band. Why: user request.
 - Every photo gets a visible credit line beneath it. Why: compulsory per user.
 - Tourism records use source-controlled JSON with manuscript IDs preserved; registry IDs come only from user-supplied corrections. Why: permanent identities must never be silently reassigned.
 - Directory filters live in validated URL search parameters and detail pages use shared dossier components. Why: searches and individual places stay shareable without duplicating 195 page implementations.
@@ -51,7 +51,7 @@ use the editor.
 - Experience The Gambia (tab 04) data lives in src/data/experience.json (132 traditional experiences A–I, 8 regenerative categories with 37 activities, 12-month Smiling Coast calendar), photos hotlinked from Wikimedia Commons with author/licence credit; NaTAA EXP IDs from the user's master file. Why: user's Tab 04 master; real photos required, none left blank.
 - Gambia Beyond (tab 05) data lives in src/data/beyond.json (5 collections as ordered blocks + items, text verbatim from the user file), photos hotlinked from Wikimedia Commons with credit; working-register IDs in the file are hidden and items link to sites by name only. Why: permanent manuscript IDs must not be contradicted.
 - Gambia Beyond menu links isolate collections; manuscript introductions and stories render openly, with Nearby Escapes grouped by src/lib/nearby-escapes.ts and a client-only Leaflet map. Why: preserve readable copy and accurate destination grouping.
-- List expansion uses shared SeeMore with URL batch state. Why: shareable searches.
+
 - Beyond CDN photos keep original licensed URLs as fallbacks. Why: independent hosting.
 - Homepage "Discover The Gambia" map: towns in src/lib/discover.ts; each site joins its nearest town and town photos reuse its sites' credited photos. Why: only towns/sites already in the system, no new photo sources.
 - Stories of The Gambia (tab 06) data lives in src/data/stories.json (7 sections, sub-collections, filter tabs verbatim from the user file); section photos reuse credited site photos; stories themselves are pending. Why: user's Stories file gives structure, not articles.
