@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { ArrowRight, CloudSun, Sun, Cloud, CloudRain, CloudLightning, FileCheck2, HelpCircle, Plane, Route as RouteIcon, User, Heart, Users, PartyPopper, UsersRound, Leaf } from "lucide-react";
+import { ArrowRight, CloudSun, Sun, Cloud, CloudRain, CloudLightning, FileCheck2, HelpCircle, Plane, Route as RouteIcon, User, Heart, Users, PartyPopper, UsersRound, Leaf, Pause, Play } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import experience from "@/data/experience.json";
 import logo from "@/assets/nataa-logo.png.asset.json";
 
@@ -159,10 +160,27 @@ export function HomeRegenerative() {
 
 /* ---------- Ticker + footer ---------- */
 export function HomeTicker() {
-  const words = Array.from({ length: 6 }, () => "#SmilingCoastOfAfrica");
-  return <div className="ht" aria-label="#SmilingCoastOfAfrica">
-    <div className="ht-track">{[...words, ...words].map((w, i) => <span key={i} className={`font-display ht-${i % 3}`}>{w}<b aria-hidden>✦</b></span>)}</div>
-  </div>;
+  const [paused, setPaused] = useState(false);
+  const words = [
+    { label: "#NaTAAGambia", to: "/", style: "ht-brand" },
+    { label: "Let's GO2 Gambia", to: "/visit", style: "ht-invite" },
+    { label: "Come", to: "/tourism-sites", style: "ht-come" },
+    { label: "Taste", to: "/themes/$theme", params: { theme: "food-gastronomy" }, style: "ht-taste" },
+    { label: "Wear", to: "/culture-heritage", style: "ht-wear" },
+    { label: "Experience", to: "/experience", style: "ht-experience" },
+    { label: "Belong", to: "/challenge", style: "ht-belong" },
+    { label: "#SmilingCoastOfAfrica", to: "/experience/smiling-coast", style: "ht-coast" },
+  ] as const;
+  return <section className={`ht ${paused ? "is-paused" : ""}`} aria-label="NaTAA Gambia · Smiling Coast of Africa">
+    <div className="ht-track">
+      {[0, 1].map(copy => <div className="ht-group" key={copy} aria-hidden={copy === 1 ? true : undefined}>
+        {words.map(w => <Link key={w.label} to={w.to} {...("params" in w ? { params: w.params } : {})} tabIndex={copy === 1 ? -1 : 0} className={`ht-word ${w.style}`}>{w.label}<span className="ht-divider" aria-hidden>✦</span></Link>)}
+      </div>)}
+    </div>
+    <Button variant="ghost" size="icon" className="ht-control" onClick={() => setPaused(p => !p)} aria-label={paused ? "Play scroller" : "Pause scroller"} title={paused ? "Play scroller" : "Pause scroller"} aria-pressed={paused}>
+      {paused ? <Play /> : <Pause />}
+    </Button>
+  </section>;
 }
 
 export function HomeFooter() {
