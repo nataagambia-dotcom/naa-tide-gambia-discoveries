@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
 import { HomeHappening } from "@/components/happening/HomeHappening";
+import { HomeMoreThanMap } from "@/components/home/HomeMoreThanMap";
 import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
 import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { RiverOpening } from "@/components/discover/RiverOpening";
@@ -81,6 +82,7 @@ function Index() {
         <HomeRecommendations />
         <HomeResponsibleTravel />
         <HomeRegenerative />
+        <HomeMoreThanMap />
         <HomeWhenToGo />
         <HomeHappening />
 
