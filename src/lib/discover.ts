@@ -7,7 +7,8 @@ import { traditional, type TraditionalExp } from "@/lib/experience";
 /** Towns and cities already named in the site records; each tourism site belongs to its nearest town. */
 const townList: { slug: string; name: string; region: string; lat: number; lng: number; match: string[] }[] = [
   { slug: "banjul", name: "Banjul", region: "Capital city", lat: 13.4549, lng: -16.579, match: ["Banjul"] },
-  { slug: "barra", name: "Barra & Essau (Niumi)", region: "North Bank", lat: 13.4828, lng: -16.5456, match: ["Barra", "Essau", "Niumi"] },
+  { slug: "barra", name: "Barra & Essau", region: "North Bank", lat: 13.4828, lng: -16.5456, match: ["Barra", "Essau"] },
+  { slug: "niumi", name: "Niumi", region: "North Bank", lat: 13.54, lng: -16.37, match: ["Niumi", "Jinack"] },
   { slug: "bakau", name: "Bakau & Fajara", region: "Kanifing", lat: 13.4781, lng: -16.6819, match: ["Bakau", "Fajara"] },
   { slug: "serrekunda", name: "Serrekunda", region: "Kanifing", lat: 13.4383, lng: -16.6781, match: ["Serrekunda", "Serekunda", "Latrikunda"] },
   { slug: "kololi", name: "Kololi & Senegambia", region: "Kanifing", lat: 13.4497, lng: -16.7245, match: ["Kololi", "Senegambia", "Kotu"] },
@@ -16,7 +17,8 @@ const townList: { slug: string; name: string; region: string; lat: number; lng: 
   { slug: "abuko", name: "Abuko", region: "West Coast", lat: 13.393, lng: -16.648, match: ["Abuko"] },
   { slug: "kafuta", name: "Kafuta & Tumani Tenda", region: "West Coast", lat: 13.214, lng: -16.49, match: ["Kafuta", "Tumani Tenda"] },
   { slug: "kanilai", name: "Kanilai & Foni", region: "West Coast", lat: 13.177, lng: -16.07, match: ["Kanilai", "Bwiam", "Foni"] },
-  { slug: "gunjur", name: "Gunjur", region: "West Coast", lat: 13.18, lng: -16.76, match: ["Gunjur", "Sanyang"] },
+  { slug: "gunjur", name: "Gunjur", region: "West Coast", lat: 13.18, lng: -16.76, match: ["Gunjur"] },
+  { slug: "sanyang", name: "Sanyang", region: "West Coast", lat: 13.346, lng: -16.758, match: ["Sanyang"] },
   { slug: "kartong", name: "Kartong", region: "West Coast", lat: 13.09, lng: -16.76, match: ["Kartong", "Allahein"] },
   { slug: "juffureh", name: "Juffureh & Albreda", region: "North Bank", lat: 13.3417, lng: -16.3833, match: ["Juffureh", "Albreda", "Kunta Kinteh"] },
   { slug: "kerewan", name: "Kerewan", region: "North Bank", lat: 13.489, lng: -16.089, match: ["Kerewan", "Berending"] },
@@ -42,7 +44,14 @@ const tierRank: Record<string, number> = { Diamond: 0, Platinum: 1, Gold: 2 };
 
 export const towns: Town[] = townList.map(t => ({ ...t, sites: [] as TourismSite[], beyond: [] as Town["beyond"], experiences: [] as TraditionalExp[], photos: [] as SitePhoto[], story: [] as Town["story"] }));
 const bySlug = new Map(towns.map(t => [t.slug, t]));
-for (const p of mapPlaces) { const s = nearest(p.lat, p.lng, 60); if (s) bySlug.get(s)!.sites.push(p.site); }
+const mappedSites = new Map(mapPlaces.map(p => [p.site.key, p]));
+for (const site of tourismSites) {
+  const placeText = `${site.title} ${site.location}`.toLocaleLowerCase();
+  const namedTown = towns.find(t => t.match.some(m => placeText.includes(m.toLocaleLowerCase())));
+  const p = mappedSites.get(site.key);
+  const s = namedTown?.slug ?? (p ? nearest(p.lat, p.lng, 60) : undefined);
+  if (s) bySlug.get(s)!.sites.push(site);
+}
 for (const c of beyondCollections) for (const item of c.items) {
   const co = (item as BeyondItem & { coords?: [number, number] }).coords;
   const s = co ? nearest(co[0], co[1], 25) : undefined;

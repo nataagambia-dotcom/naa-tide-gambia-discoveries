@@ -3,11 +3,11 @@ import { discoverTowns, type Town } from "@/lib/discover";
 
 const townGroups: Record<string, string[]> = {
   "greater-banjul": ["banjul", "bakau", "serrekunda", "kololi"],
-  "west-coast": ["tanji", "brikama", "gunjur", "kartong"],
-  "north-bank": ["barra", "juffureh", "kerewan", "farafenni"],
+  "west-coast": ["tanji", "brikama", "abuko", "kafuta", "kanilai", "gunjur", "sanyang", "kartong"],
+  "north-bank": ["barra", "niumi", "juffureh", "kerewan", "farafenni"],
   "lower-river": ["tendaba", "soma"],
   "central-river": ["wassu", "janjanbureh", "bansang"],
-  "upper-river": ["basse"],
+  "upper-river": ["basse", "fatoto"],
 };
 
 export const discoverRegions = regions.map(region => {

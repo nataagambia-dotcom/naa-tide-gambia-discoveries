@@ -67,7 +67,12 @@ export function HomeWelcome() {
 }
 
 export function HomeEssentials() {
-  return <section className="hw hw-essentials" aria-label="Travel essentials">
+  return <section className="hw hw-essentials" aria-labelledby="planning-title">
+    <div className="hw-planning-head">
+      <p className="hw-kicker">Your journey starts here</p>
+      <h2 id="planning-title" className="font-display">Planning a trip to The Gambia?</h2>
+      <p>Start with these essentials, then explore the complete <Link to="/visit">Visit The Gambia guide <ArrowRight className="size-4" aria-hidden /></Link> for visas, transport, health, money, accommodation and practical travel advice.</p>
+    </div>
     <div className="hw-cards">
       {essentials.map(({ icon: Icon, ...e }) => <Link key={e.title} to="/visit" hash={e.hash} className="hw-card">
         <img src={e.img} alt="" loading="lazy" />

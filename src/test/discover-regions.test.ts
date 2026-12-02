@@ -16,5 +16,15 @@ describe("Homepage region selection", () => {
     expect([...slugs].sort()).toEqual(discoverTowns.map(t => t.slug).sort());
     expect(townRegion("banjul")).toBe("greater-banjul");
     expect(townRegion("basse")).toBe("upper-river");
+    expect(townRegion("sanyang")).toBe("west-coast");
+    expect(townRegion("niumi")).toBe("north-bank");
+  });
+  it("shows Sanyang and Niumi as separate destinations", () => {
+    expect(discoverTowns.find(t => t.slug === "sanyang")?.name).toBe("Sanyang");
+    expect(discoverTowns.find(t => t.slug === "niumi")?.name).toBe("Niumi");
+    expect(discoverTowns.find(t => t.slug === "gunjur")?.name).toBe("Gunjur");
+    expect(discoverTowns.find(t => t.slug === "barra")?.name).toBe("Barra & Essau");
+    expect(discoverTowns.find(t => t.slug === "sanyang")?.sites.some(s => s.title === "Sanyang Beach")).toBe(true);
+    expect(discoverTowns.find(t => t.slug === "niumi")?.sites.some(s => s.title === "Niumi National Park")).toBe(true);
   });
 });

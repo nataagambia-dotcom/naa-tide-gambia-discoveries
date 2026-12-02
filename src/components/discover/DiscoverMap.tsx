@@ -8,9 +8,9 @@ import type { Town } from "@/lib/discover";
 /** Photo bubble positions (spread out so pins never sit on top of each other); a leader line joins each to the real town point. */
 const bubbles: Record<string, [number, number]> = {
   bakau: [60, 150], banjul: [150, 140], barra: [240, 140], kerewan: [330, 140], farafenni: [440, 130],
-  wassu: [620, 100], janjanbureh: [730, 120], kololi: [32, 220], tanji: [32, 300], serrekunda: [115, 350],
-  gunjur: [50, 410], kartong: [130, 470], brikama: [210, 410], juffureh: [270, 330], tendaba: [380, 380],
-  soma: [490, 380], abuko: [190, 265], kafuta: [225, 495], kanilai: [330, 470], fatoto: [1000, 330], bansang: [760, 360], basse: [880, 400],
+  wassu: [620, 100], janjanbureh: [730, 120], kololi: [32, 220], tanji: [32, 300],
+  gunjur: [35, 420], sanyang: [110, 420], kartong: [70, 505], brikama: [215, 410], juffureh: [310, 300], niumi: [390, 215], tendaba: [430, 370],
+  soma: [535, 380], abuko: [190, 265], kafuta: [230, 490], kanilai: [355, 475], fatoto: [1000, 330], bansang: [760, 360], basse: [880, 400], serrekunda: [155, 335],
 };
 const R = 26;
 const pt = (t: Town): [number, number] => [(t.lng + 16.85) * 305 + 42, (13.88 - t.lat) * 305 + 120];
@@ -48,10 +48,7 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
             return <g key={t.slug} className={`dg-pin ${hover === t.slug ? "is-active" : ""}`} role="link" tabIndex={0}
               aria-label={`Open ${t.name}`} {...on(t.slug)} onClick={() => open(t.slug)}
               onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(t.slug); } }}>
-              <line x1={x} y1={y} x2={bx} y2={by} />
-              <circle cx={x} cy={y} r="34" className="dg-pin-area" />
-              <circle cx={x} cy={y} r="10" className="dg-pin-halo" />
-              <circle cx={x} cy={y} r="6" className="dg-pin-dot" />
+              <line x1={x} y1={y} x2={bx} y2={by} className="dg-pin-leader" />
               {photo ? <image href={photo.url} x={bx - R} y={by - R} width={R * 2} height={R * 2} preserveAspectRatio="xMidYMid slice" clipPath={`url(#dgc-${t.slug})`} /> : null}
               <circle cx={bx} cy={by} r={R} className="dg-pin-ring" />
               <text x={bx} y={by + R + 14} textAnchor="middle" className="dg-pin-name">{short(t.name)}</text>

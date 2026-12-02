@@ -1486,6 +1486,14 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .dg-pin.is-active line { stroke: var(--brand-navy); }
 .hw-inner-solo { grid-template-columns: 1fr !important; max-width: 60rem; }
 .hw-essentials { padding-top: 3rem; }
+.hw-planning-head { max-width: 58rem; margin-bottom: 2rem; }
+.hw-planning-head h2 { margin: .45rem 0 .75rem; color: var(--brand-navy); font-size: clamp(2.2rem, 4.5vw, 3.7rem); line-height: 1.08; }
+.hw-planning-head > p:last-child { color: var(--muted-foreground); font-size: 1.05rem; line-height: 1.75; }
+.hw-planning-head a { display: inline-flex; align-items: center; gap: .3rem; color: var(--brand-blue); font-weight: 800; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.hw-planning-head a:hover { color: var(--brand-green); }
+.dg-pin-leader { pointer-events: none; }
+.dg-pin .dg-pin-ring { fill: transparent; }
+.dg-pin.is-active .dg-pin-ring, .dg-pin:focus-visible .dg-pin-ring { stroke: var(--brand-green); stroke-width: 5; }
 
 /* City hover: green, with the city's area shown */
 .dg-pin .dg-pin-area { fill: var(--brand-green); }
