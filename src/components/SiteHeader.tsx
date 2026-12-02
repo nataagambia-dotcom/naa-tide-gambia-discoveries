@@ -32,7 +32,7 @@ function LanguageSelect({ compact = false }: { compact?: boolean }) {
 
 function VisitButton({ className = "", expanded, onClick }: { className?: string; expanded: boolean; onClick: () => void }) {
   return (
-    <Button variant="visit" aria-expanded={expanded} aria-controls="menu-visit" onClick={onClick} className={className}>
+    <Button variant="visit" aria-expanded={expanded} aria-controls="menu-visit" onClick={onClick} className={`visit-cue ${className ?? ""}`}>
       Visit The Gambia
     </Button>
   );

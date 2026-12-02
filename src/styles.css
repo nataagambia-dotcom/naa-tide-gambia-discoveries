@@ -1605,3 +1605,14 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .m0{--h:200}.m1{--h:350}.m2{--h:25}.m3{--h:40}.m4{--h:140}.m5{--h:160}.m6{--h:180}.m7{--h:270}.m8{--h:210}.m9{--h:15}.m10{--h:300}.m11{--h:0}
 .hap-result { margin-bottom: 1rem; font-size: .9rem; color: var(--muted-foreground); }
 .hap-note { margin-top: 2rem; font-size: .85rem; color: var(--muted-foreground); } .hap-note a { color: var(--brand-blue); text-decoration: underline; }
+
+/* Half-dome dropdown cue under every menu tab (user's reference). */
+.nav-tab::before, .visit-cue::before {
+  content: ""; position: absolute; left: 50%; bottom: 0; width: 14px; height: 7px;
+  transform: translateX(-50%); border-radius: 14px 14px 0 0;
+  background: currentColor; opacity: .55; transition: width .25s, height .25s, opacity .25s;
+}
+.nav-tab:hover::before, .visit-cue:hover::before { opacity: .9; width: 18px; height: 9px; }
+.nav-tab[aria-expanded="true"]::before, .visit-cue[aria-expanded="true"]::before { opacity: 1; width: 22px; height: 11px; }
+.visit-cue { position: relative; }
+.visit-cue::before { bottom: -12px; color: var(--brand-red); }
