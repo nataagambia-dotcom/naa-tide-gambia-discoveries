@@ -1495,9 +1495,9 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .dg-pin .dg-pin-ring { fill: transparent; }
 .dg-pin.is-active .dg-pin-ring, .dg-pin:focus-visible .dg-pin-ring { stroke: var(--brand-green); stroke-width: 5; }
 
-/* City hover: green, with the city's area shown */
-.dg-pin .dg-pin-area { fill: var(--brand-green); }
-.dg-pin.is-active .dg-pin-area, .dg-pin:focus-visible .dg-pin-area { opacity: .45; }
+/* Scaled circles show each town's approximate geographic spread; hover makes its area green. */
+.dg-pin .dg-pin-area { fill: var(--brand-sky, oklch(0.72 0.12 225)); opacity: .16; stroke: var(--card); stroke-width: 1; stroke-dasharray: 3 3; pointer-events: none; }
+.dg-pin.is-active .dg-pin-area, .dg-pin:focus-visible .dg-pin-area { fill: var(--brand-green); opacity: .45; }
 .dg-pin.is-active .dg-pin-dot, .dg-pin:focus-visible .dg-pin-dot { fill: var(--brand-green); }
 .dg-pin.is-active line { stroke: var(--brand-green); }
 .dg-pin-tag rect { fill: var(--brand-green); }

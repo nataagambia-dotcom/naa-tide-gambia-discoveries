@@ -24,7 +24,7 @@ export const discoverRegions = regions.map(region => {
   }
   const panel: Town = {
     slug: region.slug, name: region.name, region: region.tagline,
-    lat: 0, lng: 0, match: [], sites, story, photos: story.map(s => s.photo),
+    lat: 0, lng: 0, areaRadiusKm: 0, match: [], sites, story, photos: story.map(s => s.photo),
     experiences: [...new Map(towns.flatMap(t => t.experiences).map(e => [e.id, e])).values()],
     beyond: [...new Map(towns.flatMap(t => t.beyond).map(e => [e.item.id, e])).values()],
   };

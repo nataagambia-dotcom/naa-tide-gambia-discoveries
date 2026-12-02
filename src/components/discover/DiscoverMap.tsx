@@ -13,7 +13,10 @@ const bubbles: Record<string, [number, number]> = {
   soma: [535, 380], abuko: [190, 265], kafuta: [230, 490], kanilai: [355, 475], fatoto: [1000, 330], bansang: [760, 360], basse: [880, 400], serrekunda: [155, 335],
 };
 const R = 26;
-const pt = (t: Town): [number, number] => [(t.lng + 16.85) * 305 + 42, (13.88 - t.lat) * 305 + 120];
+const MAP_PIXELS_PER_DEGREE = 305;
+const KM_PER_DEGREE_LATITUDE = 111.32;
+const pt = (t: Town): [number, number] => [(t.lng + 16.85) * MAP_PIXELS_PER_DEGREE + 42, (13.88 - t.lat) * MAP_PIXELS_PER_DEGREE + 120];
+const areaRadius = (t: Town) => t.areaRadiusKm * MAP_PIXELS_PER_DEGREE / KM_PER_DEGREE_LATITUDE;
 const short = (n: string) => n.split(" & ")[0] ?? n;
 
 export function DiscoverMap({ towns }: { towns: Town[] }) {
@@ -48,6 +51,7 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
             return <g key={t.slug} className={`dg-pin ${hover === t.slug ? "is-active" : ""}`} role="link" tabIndex={0}
               aria-label={`Open ${t.name}`} {...on(t.slug)} onClick={() => open(t.slug)}
               onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(t.slug); } }}>
+              <circle cx={x} cy={y} r={areaRadius(t)} className="dg-pin-area" aria-hidden />
               <line x1={x} y1={y} x2={bx} y2={by} className="dg-pin-leader" />
               {photo ? <image href={photo.url} x={bx - R} y={by - R} width={R * 2} height={R * 2} preserveAspectRatio="xMidYMid slice" clipPath={`url(#dgc-${t.slug})`} /> : null}
               <circle cx={bx} cy={by} r={R} className="dg-pin-ring" />
@@ -59,7 +63,7 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
             </g>;
           })}
         </svg>
-        <div className="dg-map-credit"><a href={outlines.source} target="_blank" rel="noreferrer">{outlines.credit}</a> · City photos credited on each city page</div>
+        <div className="dg-map-credit"><a href={outlines.source} target="_blank" rel="noreferrer">{outlines.credit}</a> · City photos credited on each city page · Circles are approximate town-area guides</div>
       </div>
       <nav className="dg-city-list" aria-label="Towns and cities">
         <p className="dg-kicker">Towns & cities</p>

@@ -27,4 +27,10 @@ describe("Homepage region selection", () => {
     expect(discoverTowns.find(t => t.slug === "sanyang")?.sites.some(s => s.title === "Sanyang Beach")).toBe(true);
     expect(discoverTowns.find(t => t.slug === "niumi")?.sites.some(s => s.title === "Niumi National Park")).toBe(true);
   });
+  it("gives every mapped town a positive geographic area radius", () => {
+    expect(discoverTowns).toHaveLength(24);
+    for (const town of discoverTowns) expect(town.areaRadiusKm).toBeGreaterThan(0);
+    expect(discoverTowns.find(t => t.slug === "serrekunda")!.areaRadiusKm)
+      .toBeGreaterThan(discoverTowns.find(t => t.slug === "banjul")!.areaRadiusKm);
+  });
 });
