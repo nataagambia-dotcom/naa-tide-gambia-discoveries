@@ -2,7 +2,7 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
 import { tourismSites } from "@/lib/tourism";
 import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
-import { SiteHeader } from "@/components/SiteHeader";
+import { BanjulClock, SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
 import { HomeHappening } from "@/components/happening/HomeHappening";
@@ -61,6 +61,7 @@ function Index() {
           <div className="home-opening relative overflow-hidden">
             <RiverOpening video={{ url: riverVideo.url }} />
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
+            <div className="home-destination-clock"><BanjulClock /></div>
             <div className="home-opening-inner relative">
               <p className="home-kicker">Your Gateway to</p>
               <h1 className="home-title font-display text-primary-foreground">Discover <em>The Gambia</em></h1>

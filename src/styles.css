@@ -1606,20 +1606,23 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .hap-result { margin-bottom: 1rem; font-size: .9rem; color: var(--muted-foreground); }
 .hap-note { margin-top: 2rem; font-size: .85rem; color: var(--muted-foreground); } .hap-note a { color: var(--brand-blue); text-decoration: underline; }
 
-/* Half-dome dropdown cue under every menu tab (user's reference). */
-.nav-tab::before, .visit-cue::before {
-  content: ""; position: absolute; left: 50%; bottom: 0; width: 14px; height: 7px;
-  transform: translateX(-50%); border-radius: 14px 14px 0 0;
-  background: currentColor; opacity: .55; transition: width .25s, height .25s, opacity .25s;
-}
-.nav-tab:hover::before, .visit-cue:hover::before { opacity: .9; width: 18px; height: 9px; }
-.nav-tab[aria-expanded="true"]::before, .visit-cue[aria-expanded="true"]::before { opacity: 1; width: 22px; height: 11px; }
-.visit-cue { position: relative; }
-.visit-cue::before { bottom: -12px; color: var(--brand-red); }
-
-/* Single-colour premium header: one navy tone for every tab and cue. */
+/* Clean blue navigation with an independent destination mark. */
+:root { --header-action: oklch(0.46 0.18 258); --header-action-hover: oklch(0.39 0.16 258); --flag-red: oklch(0.54 0.22 27); --flag-blue: oklch(0.32 0.19 267); --flag-green: oklch(0.46 0.15 151); --flag-white: oklch(1 0 0); }
+.dark { --header-action: oklch(0.46 0.18 258); --header-action-hover: oklch(0.39 0.16 258); }
 .menu-trigger-left, .menu-trigger-right, .menu-trigger-visit { color: var(--brand-navy); }
-.nav-tab::after { background: var(--brand-navy); }
-.visit-cta { background: var(--brand-navy); border-color: var(--brand-navy); box-shadow: 0 6px 18px -6px color-mix(in oklab, var(--brand-navy) 55%, transparent); }
-.visit-cta:hover { box-shadow: 0 10px 24px -6px color-mix(in oklab, var(--brand-navy) 70%, transparent); }
-.visit-cue::before { color: var(--brand-navy); }
+.nav-tab::before, .nav-tab::after, .visit-cue::before { content: none; }
+.visit-cta { background: var(--header-action); border-color: var(--header-action); box-shadow: var(--shadow-elegant); border-radius: 6px; }
+.visit-cta:hover { background: var(--header-action-hover); transform: none; box-shadow: var(--shadow-elegant); }
+.header-utility { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px 32px 6px; }
+.header-utility-actions { display: flex; align-items: center; gap: 20px; }
+.header-socials { display: flex; align-items: center; gap: 16px; padding-left: 20px; border-left: 1px solid var(--border); }
+.header-socials a { display: grid; place-items: center; width: 24px; height: 30px; }
+.header-explore-mark { gap: 5px; padding: 0; height: 36px; font-size: 17px; font-weight: 700; color: var(--brand-navy); background: transparent; }
+.header-explore-mark strong { color: var(--header-action); }
+.header-explore-mark sup { align-self: flex-start; margin-top: 6px; font-size: 8px; }
+.header-gambia-flag { display: block; width: 24px; height: 16px; margin-left: 3px; background: linear-gradient(to bottom, var(--flag-red) 0 30%, var(--flag-white) 30% 35%, var(--flag-blue) 35% 65%, var(--flag-white) 65% 70%, var(--flag-green) 70% 100%); }
+.site-header .nav-tab { font-size: 13px; padding-inline: 10px; height: 56px; border-radius: 6px; }
+.site-header .nav-tab:hover, .site-header .nav-tab[aria-expanded="true"] { color: var(--header-action); }
+.home-destination-clock { position: absolute; z-index: 2; top: 30%; right: 32px; background: var(--header-action); color: var(--primary-foreground); padding: 10px 16px; border-radius: 6px; box-shadow: var(--shadow-elegant); font-size: 12px; font-weight: 600; }
+@media (max-width: 1279px) { .header-explore-mark { font-size: 13px; } .header-explore-mark sup { font-size: 7px; } .header-gambia-flag { width: 20px; height: 14px; } }
+@media (max-width: 640px) { .home-destination-clock { position: relative; top: auto; right: auto; width: max-content; margin: 14px 18px 0 auto; padding: 8px 12px; font-size: 11px; } .header-explore-mark { gap: 3px; font-size: 11px; } }

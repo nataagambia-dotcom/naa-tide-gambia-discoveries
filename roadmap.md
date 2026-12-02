@@ -1,4 +1,5 @@
 # Current homepage refinements
+- [x] Add the flag-and-GM Explore menu shortcut, blue Visit button, far-right social icons, and move Banjul time opposite Discover; remove under-tab cues.
 - [x] Add distinct ecotourism, sustainable tourism and regenerative travel pathways, keeping “Travel that gives back” attached to regenerative travel.
 - [x] Make the homepage scroller modestly faster and change its background while retaining Gambian flag colours.
 

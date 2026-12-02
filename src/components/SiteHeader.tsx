@@ -52,7 +52,7 @@ function DesktopTab({ tab, side, expanded, onClick }: { tab: NavTab; side: "left
   );
 }
 
-function BanjulClock() {
+export function BanjulClock() {
   const [time, setTime] = useState<string | null>(null);
   useEffect(() => {
     const fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Banjul", hour: "2-digit", minute: "2-digit" });
@@ -75,6 +75,7 @@ export function SiteHeader() {
     if (document.activeElement instanceof HTMLElement) triggerRef.current = document.activeElement;
     setActive(current => current === slug ? null : slug);
   };
+  const exploreMark = <Button variant="ghost" className="header-explore-mark" aria-label="Explore The Gambia" aria-expanded={active === "explore"} aria-controls="menu-explore" onClick={() => { setOpen(true); toggle("explore"); }}><span>Explore <strong>The Gambia</strong></span><sup>GM</sup><span className="header-gambia-flag" role="img" aria-label="Gambian flag" /><ChevronDown aria-hidden /></Button>;
   useEffect(() => {
     const outside = (event: PointerEvent) => {
       if (event.target instanceof Node && !headerRef.current?.contains(event.target)) { setActive(null); setOpen(false); }
@@ -88,33 +89,35 @@ export function SiteHeader() {
   }, []);
 
   return (
-    <header ref={headerRef} className="relative z-40 border-b border-border bg-card shadow-sm">
+    <header ref={headerRef} className="site-header relative z-40 border-b border-border bg-card shadow-sm">
       
       {/* Desktop */}
       <div className="hidden xl:block">
-        <div className="flex items-center justify-end gap-6 px-8 pt-3 pb-1 text-xs font-semibold text-brand-navy">
-          <BanjulClock />
-          <nav aria-label="Social media" className="flex items-center gap-3.5">
+        <div className="header-utility text-xs font-semibold text-brand-navy">
+          {exploreMark}
+          <div className="header-utility-actions">
+          <a href="#sign-in" className="flex items-center gap-1.5 hover:text-brand-blue"><User className="size-3.5" />Sign in</a>
+          <LanguageSelect />
+          <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="px-5 py-2.5 text-xs" />
+          <nav aria-label="Social media" className="header-socials">
             {socials.map((s) => (
               <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="transition-colors hover:text-brand-blue">
                 <svg viewBox="0 0 24 24" className="size-4" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2} strokeLinecap="round"><path d={s.d} /></svg>
               </a>
             ))}
           </nav>
-          <a href="#sign-in" className="flex items-center gap-1.5 hover:text-brand-blue"><User className="size-3.5" />Sign in</a>
-          <LanguageSelect />
-          <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="ml-2 px-5 py-2.5 text-xs" />
+          </div>
         </div>
 
         {/* Symmetric gutters keep the logo on the true viewport centre */}
-        <div className="relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-[clamp(192px,12.5vw,240px)] pb-3">
-          <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2 border-y border-brand-navy/20">
+        <div className="header-main relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-8 pb-3">
+          <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2">
             {leftTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
-          <Link to="/" aria-label="NaTAA Gambia home" className="-mt-10 px-4">
-            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[clamp(110px,10vw,170px)] mix-blend-multiply" />
+          <Link to="/" aria-label="NaTAA Gambia home" className="-mt-8 px-6">
+            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[130px] mix-blend-multiply" />
           </Link>
-          <nav aria-label="Primary right" className="flex items-center justify-evenly gap-2 border-y border-brand-navy/20">
+          <nav aria-label="Primary right" className="flex items-center justify-evenly gap-2">
             {rightTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="right" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
         </div>
@@ -123,7 +126,7 @@ export function SiteHeader() {
       {/* Mobile & tablet */}
       <div className="xl:hidden">
         <div className="grid grid-cols-[1fr_auto_1fr] items-start gap-2 px-3 pt-2">
-          <div className="justify-self-start pt-3 text-[11px] font-semibold text-brand-navy"><LanguageSelect compact /><div className="mt-1"><BanjulClock /></div></div>
+          <div className="justify-self-start pt-3 text-[11px] font-semibold text-brand-navy"><LanguageSelect compact /></div>
           <Link to="/" aria-label="NaTAA Gambia home">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[clamp(88px,22vw,120px)] mix-blend-multiply" />
           </Link>
@@ -133,6 +136,7 @@ export function SiteHeader() {
           <Button variant="ghost" onClick={() => { setOpen(o => !o); setActive(null); }} aria-expanded={open} aria-controls="mobile-menu" className="flex items-center gap-2 rounded-md px-2 py-2 text-sm font-bold text-brand-navy">
             {open ? <X className="size-5" /> : <Menu className="size-5" />} Menu
           </Button>
+          {exploreMark}
           <Button variant="ghost" size="icon" aria-label="Search" className="text-brand-navy"><Search /></Button>
         </div>
         {open && (
