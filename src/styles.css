@@ -1433,22 +1433,34 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .hg-card p { color: var(--muted-foreground); font-size: .9rem; flex: 1; }
 .hg-card .hw-more { color: var(--brand-green); }
 .hg .hw-credit { padding: 0 clamp(1.25rem, 4vw, 3rem); }
-.ht { position: relative; overflow: hidden; padding: 1.8rem 0; background: var(--brand-blue); color: var(--card); border-top: 5px solid var(--brand-red); border-bottom: 5px solid var(--brand-green); box-shadow: inset 0 2px var(--card), inset 0 -2px var(--card); }
+.ht { position: relative; overflow: hidden; padding: 2.1rem 0; background: var(--card); color: var(--brand-navy); }
+.ht::before, .ht::after { content: ""; position: absolute; left: 0; right: 0; height: 12px; z-index: 1; background: linear-gradient(to bottom, var(--brand-red) 0 29%, #fff 29% 35%, var(--brand-blue) 35% 65%, #fff 65% 71%, var(--brand-green) 71% 100%); }
+.ht::before { top: 0; } .ht::after { bottom: 0; }
 .ht-track { display: flex; width: max-content; animation: ht-scroll 150s linear infinite; }
 .ht:hover .ht-track, .ht:focus-within .ht-track, .ht.is-paused .ht-track { animation-play-state: paused; }
 .ht-group { display: flex; align-items: center; flex-shrink: 0; }
 .ht-word { display: inline-flex; align-items: center; gap: 2.5rem; padding: .5rem 2.5rem .5rem 0; font-size: 2rem; line-height: 1.3; white-space: nowrap; letter-spacing: 0; transition: color .4s, transform .4s; }
-.ht-word:hover, .ht-word:focus-visible { color: var(--card); transform: translateY(-3px); text-decoration: underline; text-underline-offset: 8px; }
-.ht-word:focus-visible { outline: 2px solid var(--card); outline-offset: -2px; }
+.ht-word:hover, .ht-word:focus-visible { transform: translateY(-3px); text-decoration: underline; text-underline-offset: 8px; }
+.ht-word:focus-visible { outline: 2px solid var(--brand-blue); outline-offset: 6px; border-radius: 4px; }
 .ht-brand, .ht-come, .ht-wear { font-family: var(--font-display); font-weight: 600; }
 .ht-invite, .ht-taste, .ht-belong { font-family: Georgia, serif; font-style: italic; }
 .ht-experience, .ht-coast { font-family: var(--font-sans); font-weight: 700; font-size: 1.65rem; }
-.ht-brand, .ht-taste, .ht-experience { color: color-mix(in oklab, var(--brand-red) 38%, var(--card)); }
-.ht-come, .ht-belong, .ht-coast { color: color-mix(in oklab, var(--brand-green) 32%, var(--card)); }
-.ht-divider { color: var(--card); opacity: .5; font-size: .7rem; font-style: normal; }
-.ht-control { position: absolute; right: .75rem; top: 50%; transform: translateY(-50%); background: var(--brand-blue); color: var(--card); border: 1px solid color-mix(in oklab, var(--card) 45%, transparent); border-radius: 50%; }
-.ht-control:hover { background: var(--brand-green); color: var(--card); }
-@media (max-width: 700px) { .ht { padding: 1.2rem 0; } .ht-word { font-size: 1.5rem; gap: 1.8rem; padding-right: 1.8rem; } .ht-experience, .ht-coast { font-size: 1.25rem; } }
+/* Gambian flag colours: red, blue, green */
+.ht-brand, .ht-taste, .ht-belong { color: var(--brand-red); }
+.ht-invite, .ht-wear { color: var(--brand-blue); }
+.ht-come, .ht-experience { color: var(--brand-green); }
+.ht-brand:hover, .ht-taste:hover, .ht-belong:hover { color: var(--brand-green); }
+.ht-invite:hover, .ht-wear:hover { color: var(--brand-red); }
+.ht-come:hover, .ht-experience:hover { color: var(--brand-blue); }
+.ht-coast { background: linear-gradient(90deg, var(--brand-red), var(--brand-blue) 50%, var(--brand-green)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ht-coast:hover, .ht-coast:focus-visible { filter: saturate(1.5); text-decoration-color: var(--brand-blue); }
+.ht-divider { opacity: .55; font-size: .7rem; font-style: normal; }
+.ht-word:nth-child(3n+1) .ht-divider { color: var(--brand-blue); }
+.ht-word:nth-child(3n+2) .ht-divider { color: var(--brand-green); }
+.ht-word:nth-child(3n) .ht-divider { color: var(--brand-red); }
+.ht-control { position: absolute; right: .75rem; top: 50%; transform: translateY(-50%); z-index: 2; background: var(--brand-blue); color: var(--card); border: 1px solid var(--brand-blue); border-radius: 50%; }
+.ht-control:hover { background: var(--brand-red); border-color: var(--brand-red); color: var(--card); }
+@media (max-width: 700px) { .ht { padding: 1.4rem 0; } .ht-word { font-size: 1.5rem; gap: 1.8rem; padding-right: 1.8rem; } .ht-experience, .ht-coast { font-size: 1.25rem; } }
 @media (prefers-reduced-motion: reduce) { .ht { overflow-x: auto; } .ht-track { animation: none; } .ht-group[aria-hidden="true"], .ht-control { display: none; } .ht-word { transition: none; } }
 @keyframes ht-scroll { to { transform: translateX(-50%); } }
 .hf { background: var(--brand-navy); color: var(--primary-foreground); }
