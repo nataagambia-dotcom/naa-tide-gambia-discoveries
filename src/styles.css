@@ -1475,3 +1475,12 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .dg-pin.is-active .dg-pin-name { opacity: 0; }
 .dg-pin.is-active .dg-pin-halo { fill: var(--brand-navy); opacity: .25; }
 .dg-pin.is-active .dg-pin-dot { fill: var(--brand-navy); }
+
+/* Reference-style city markers: sky-blue dot in a white ring; navy when active */
+.dg-pin .dg-pin-halo { fill: var(--card); opacity: .95; stroke: none; }
+.dg-pin .dg-pin-dot { fill: var(--brand-sky, oklch(0.72 0.12 225)); stroke: none; transition: fill .2s; }
+.dg-pin .dg-pin-area { fill: oklch(0.72 0.12 225); opacity: 0; transition: opacity .2s; }
+.dg-pin.is-active .dg-pin-halo, .dg-pin:focus-visible .dg-pin-halo { fill: var(--card); opacity: 1; }
+.dg-pin.is-active .dg-pin-dot, .dg-pin:focus-visible .dg-pin-dot { fill: var(--brand-navy); }
+.dg-pin.is-active .dg-pin-area, .dg-pin:focus-visible .dg-pin-area { opacity: .55; }
+.dg-pin.is-active line { stroke: var(--brand-navy); }

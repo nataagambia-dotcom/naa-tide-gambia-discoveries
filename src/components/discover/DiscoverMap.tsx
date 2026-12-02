@@ -49,8 +49,9 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
               aria-label={`Open ${t.name}`} {...on(t.slug)} onClick={() => open(t.slug)}
               onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(t.slug); } }}>
               <line x1={x} y1={y} x2={bx} y2={by} />
-              <circle cx={x} cy={y} r="9" className="dg-pin-halo" />
-              <circle cx={x} cy={y} r="3.5" className="dg-pin-dot" />
+              <circle cx={x} cy={y} r="22" className="dg-pin-area" />
+              <circle cx={x} cy={y} r="10" className="dg-pin-halo" />
+              <circle cx={x} cy={y} r="6" className="dg-pin-dot" />
               {photo ? <image href={photo.url} x={bx - R} y={by - R} width={R * 2} height={R * 2} preserveAspectRatio="xMidYMid slice" clipPath={`url(#dgc-${t.slug})`} /> : null}
               <circle cx={bx} cy={by} r={R} className="dg-pin-ring" />
               <text x={bx} y={by + R + 14} textAnchor="middle" className="dg-pin-name">{short(t.name)}</text>
