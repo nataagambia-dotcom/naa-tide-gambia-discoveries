@@ -134,7 +134,7 @@ function SitesList({ doneSet }: { doneSet: Set<string> }) {
       <div><Link to="/sites/$siteId" params={{ siteId: s.key }}>{s.title}</Link><small>{s.registryId ?? s.manuscriptId} · {s.region}</small></div>
       <ChallengeButton itemKey={s.key} kind="site" compact />
     </article>)}</div>
-    {shown < list.length && <SeeMore onMore={() => setShown(n => n + 24)} onAll={() => setShown(list.length)} remaining={list.length - shown} />}
+    {shown < list.length && <SeeMore onMore={() => setShown(n => n + 24)} onAll={() => setShown(list.length)} shown={shown} total={list.length} />}
     <p className="chl-credit">Photo credits appear on each place's page.</p>
   </section>;
 }
@@ -152,7 +152,7 @@ function ExpList({ doneSet }: { doneSet: Set<string> }) {
       <div><Link to="/experience/$id" params={{ id: expSlug(e.id) }}>{e.title}</Link><small>{e.id}</small></div>
       <ChallengeButton itemKey={expKey(e.id)} kind="experience" compact />
     </article>)}</div>
-    {shown < list.length && <SeeMore onMore={() => setShown(n => n + 24)} onAll={() => setShown(list.length)} remaining={list.length - shown} />}
+    {shown < list.length && <SeeMore onMore={() => setShown(n => n + 24)} onAll={() => setShown(list.length)} shown={shown} total={list.length} />}
     <p className="chl-credit">Photo credits appear on each experience page.</p>
   </section>;
 }
