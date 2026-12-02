@@ -1,0 +1,162 @@
+import { Link } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
+import { ArrowRight, CloudSun, FileCheck2, HelpCircle, Plane, Route as RouteIcon, User, Heart, Users, PartyPopper, UsersRound, Leaf } from "lucide-react";
+import experience from "@/data/experience.json";
+import logo from "@/assets/nataa-logo.png.asset.json";
+
+/* ---------- Welcome + Banjul weather + travel essentials ---------- */
+type Weather = { temp: number; code: number; wind: number };
+function describe(code: number) {
+  if (code === 0) return "Clear skies";
+  if (code <= 3) return "Partly cloudy";
+  if (code <= 48) return "Hazy";
+  if (code <= 67 || (code >= 80 && code <= 82)) return "Rain showers";
+  if (code >= 95) return "Thunderstorms";
+  return "Mild";
+}
+function BanjulWeather() {
+  const [w, setW] = useState<Weather | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=13.4549&longitude=-16.579&current=temperature_2m,weather_code,wind_speed_10m&timezone=GMT")
+      .then(r => r.json())
+      .then(d => setW({ temp: Math.round(d.current.temperature_2m), code: d.current.weather_code, wind: Math.round(d.current.wind_speed_10m) }))
+      .catch(() => setFailed(true));
+  }, []);
+  return <div className="hw-weather" aria-live="polite">
+    <CloudSun className="size-10" aria-hidden />
+    <div>
+      <small>Banjul weather · now</small>
+      {w ? <><strong>{w.temp}°C</strong><span>{describe(w.code)} · wind {w.wind} km/h</span></>
+        : <><strong>{failed ? "Warm & sunny" : "…"}</strong><span>{failed ? "Typically 24–32°C year-round" : "Loading live conditions"}</span></>}
+    </div>
+  </div>;
+}
+
+const essentials = [
+  { icon: FileCheck2, title: "Customs & Visas", text: "Entry requirements, what to declare and the etiquette that opens every door.", hash: "s2", img: "/things-to-do/guided-tours,-routes-and-excursions.jpg" },
+  { icon: Plane, title: "Getting Here", text: "Flights into Banjul International Airport, cruise calls and overland routes from Senegal.", hash: "s3", img: "/things-to-do/cruise-visitors-and-shore-excursions.jpg" },
+  { icon: RouteIcon, title: "Getting Around Gambia", text: "Taxis, ferries, guides and SIM cards — move between coast, river and village with ease.", hash: "s4", img: "/things-to-do/road-trips-and-scenic-routes.jpg" },
+  { icon: HelpCircle, title: "FAQ", text: "Currency, tipping, safety, health and the time zone — quick answers before you go.", hash: "s1", img: "/things-to-do/neighbourhood-and-town-walks.jpg" },
+];
+
+export function HomeWelcome() {
+  return <section id="welcome" className="hw">
+    <div className="hw-inner">
+      <div className="hw-intro">
+        <p className="hw-kicker">Welcome to The Gambia</p>
+        <h2 className="font-display">Discover The Gambia</h2>
+        <p className="hw-lead">Africa's smallest mainland country, with one of its biggest hearts and smiles. A ribbon of land along one of West Africa's great rivers.</p>
+        <p>Whether you are looking to experience our tourism products, explore our history and heritage, discover Gambian culture and identity, or experience living traditions, NaTAA brings the diversity of The Gambia's tourism assets together in one place. Find it all here.</p>
+        <p className="hw-slogan font-display">Come. Experience. Belong.</p>
+      </div>
+      <BanjulWeather />
+    </div>
+    <div className="hw-cards">
+      {essentials.map(({ icon: Icon, ...e }) => <Link key={e.title} to="/visit" hash={e.hash} className="hw-card">
+        <img src={e.img} alt="" loading="lazy" />
+        <div className="hw-card-body"><span className="hw-icon"><Icon aria-hidden /></span><h3 className="font-display">{e.title}</h3><p>{e.text}</p><span className="hw-more">Read more <ArrowRight className="size-4" /></span></div>
+      </Link>)}
+    </div>
+    <p className="hw-credit">Photos: Wikimedia Commons contributors, credited on each Things to Do page</p>
+  </section>;
+}
+
+/* ---------- Come · Taste · Wear · Experience · Belong ---------- */
+const story = [
+  { word: "Come", caption: "Nataa Gambia — Let's Go2 Gambia. An open-armed welcome on the Smiling Coast.", img: "/things-to-do/guided-tours,-routes-and-excursions.jpg" },
+  { word: "Taste", caption: "Benachin, domoda and fresh-grilled fish — eaten together, from one bowl.", img: "/things-to-do/local-dining-experiences.jpg" },
+  { word: "Wear", caption: "Bright Mandinka cloth, tailored for you in a Serrekunda workshop.", img: "/things-to-do/hands-on-local-experiences.jpg" },
+  { word: "Experience", caption: "Learn the sabar and djembe rhythms that power every celebration.", img: "/things-to-do/music,-performing-arts-and-live-shows.jpg" },
+  { word: "Belong", caption: "Sun, palms and the Atlantic — and the feeling you've come home.", img: "/things-to-do/beaches-and-coastal-leisure.jpg" },
+];
+export function HomeStory() {
+  const [active, setActive] = useState(0);
+  return <section className="hs" aria-labelledby="hs-title">
+    <div className="hs-head">
+      <p className="hw-kicker">Come and say Nataa Gambia</p>
+      <h2 id="hs-title" className="font-display">Nataa Gambia means <em>“Let's Go to The Gambia”</em></h2>
+      <p>Five words. One journey. This is what your days on the Smiling Coast will feel like.</p>
+    </div>
+    <div className="hs-strip">
+      {story.map((s, i) => <button key={s.word} type="button" className={`hs-panel ${active === i ? "is-active" : ""}`} onMouseEnter={() => setActive(i)} onFocus={() => setActive(i)} onClick={() => setActive(i)} aria-pressed={active === i}>
+        <img src={s.img} alt="" loading="lazy" />
+        <span className="hs-word font-display">{s.word}</span>
+        <span className="hs-caption">{s.caption}</span>
+      </button>)}
+    </div>
+    <p className="hw-credit">Photos: Wikimedia Commons contributors, credited on each Things to Do page</p>
+  </section>;
+}
+
+/* ---------- Get recommendations ---------- */
+const recs = [
+  { id: "solo", label: "Solo Traveller", icon: User, intro: "Freedom to wander, and a warm welcome everywhere you go.", picks: ["backpacking", "neighbourhood-and-town-walks", "birdwatching", "hands-on-local-experiences"] },
+  { id: "couple", label: "Couple", icon: Heart, intro: "Sunsets on the river, quiet lodges and candlelit beach dinners.", picks: ["romantic-escapes-and-getaways", "cruises-and-boat-trips", "wellness,-spa-and-relaxation", "local-dining-experiences"] },
+  { id: "family", label: "Family", icon: Users, intro: "Safe beaches, friendly wildlife and stories children remember.", picks: ["family-friendly-activities", "wildlife-watching", "beaches-and-coastal-leisure", "horse-riding-and-equestrian-activities"] },
+  { id: "friends", label: "Friends", icon: PartyPopper, intro: "Live music, water sports and road trips to tell stories about.", picks: ["nightlife-and-after-dark", "water-sports-and-marine-activities", "music,-performing-arts-and-live-shows", "road-trips-and-scenic-routes"] },
+  { id: "group", label: "Organised Group", icon: UsersRound, intro: "Guided heritage routes and shared experiences, organised for you.", picks: ["guided-tours,-routes-and-excursions", "spiritual-journey", "shopping,-markets-and-handicrafts", "mice-and-business"] },
+];
+const pretty = (s: string) => s.replace(/,/g, "").split("-").map(w => w === "and" ? "&" : w.charAt(0).toUpperCase() + w.slice(1)).join(" ").replace("Mice", "MICE");
+export function HomeRecommendations() {
+  const [tab, setTab] = useState("solo");
+  const r = recs.find(x => x.id === tab) ?? recs[0]!;
+  return <section className="hr" aria-labelledby="hr-title">
+    <p className="hw-kicker">Get recommendations</p>
+    <h2 id="hr-title" className="font-display">Who's coming to The Gambia?</h2>
+    <div className="hr-tabs" role="tablist">
+      {recs.map(({ icon: Icon, ...x }) => <button key={x.id} role="tab" aria-selected={tab === x.id} className={tab === x.id ? "is-active" : ""} onClick={() => setTab(x.id)}><Icon className="size-4" aria-hidden />{x.label}</button>)}
+    </div>
+    <p className="hr-intro">{r.intro}</p>
+    <div className="hr-grid" role="tabpanel">
+      {r.picks.map(p => <Link key={p} to="/things-to-do/$collection" params={{ collection: p }} className="hr-card">
+        <img src={`/things-to-do/${p}.jpg`} alt="" loading="lazy" /><span>{pretty(p)}</span>
+      </Link>)}
+    </div>
+    <Link to="/trip-planner" className="hr-cta">Build your trip <ArrowRight className="size-4" /></Link>
+  </section>;
+}
+
+/* ---------- Regenerative impact ---------- */
+export function HomeRegenerative() {
+  const items = experience.regenerative;
+  return <section className="hg" aria-labelledby="hg-title">
+    <div className="hg-head">
+      <p className="hw-kicker"><Leaf className="inline size-4" aria-hidden /> Travel that gives back</p>
+      <h2 id="hg-title" className="font-display">Your visit can make a difference</h2>
+      <p>Leave The Gambia better than you found it. Plant mangroves, cook with village women, learn from cultural custodians — and leave a footprint that helps long after you've gone.</p>
+    </div>
+    <div className="hg-scroll">
+      {items.map(c => <Link key={c.slug} to="/experience/regenerative/$category" params={{ category: c.slug }} className="hg-card">
+        <img src={c.photo.url} alt="" loading="lazy" />
+        <div><h3 className="font-display">{c.title}</h3><p>{c.tagline}</p><span className="hw-more">Get involved <ArrowRight className="size-4" /></span></div>
+      </Link>)}
+    </div>
+    <p className="hw-credit">Photos: Wikimedia Commons contributors (CC licences), credited on each regenerative page</p>
+  </section>;
+}
+
+/* ---------- Ticker + footer ---------- */
+export function HomeTicker() {
+  const words = Array.from({ length: 6 }, () => "#SmilingCoastOfAfrica");
+  return <div className="ht" aria-label="#SmilingCoastOfAfrica">
+    <div className="ht-track">{[...words, ...words].map((w, i) => <span key={i} className={`font-display ht-${i % 3}`}>{w}<b aria-hidden>✦</b></span>)}</div>
+  </div>;
+}
+
+export function HomeFooter() {
+  return <footer className="hf">
+    <div className="flag-band h-1.5" aria-hidden />
+    <div className="hf-inner">
+      <div className="hf-brand">
+        <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={96} height={96} loading="lazy" />
+        <p>Your Digital Gateway to Explore the Smiling Coast of Africa</p>
+      </div>
+      <nav className="hf-links" aria-label="Footer">
+        <Link to="/tourism-sites">Tourism Sites</Link><Link to="/things-to-do">Things to Do</Link><Link to="/experience">Experience</Link>
+        <Link to="/visit">Visit The Gambia</Link><Link to="/trip-planner">Trip Planner</Link><Link to="/challenge">NaTAA Challenge</Link>
+      </nav>
+      <p className="hf-copy"><span className="font-display">Come. Experience. Belong.</span><br />© {new Date().getFullYear()} NaTAA Gambia</p>
+    </div>
+  </footer>;
+}

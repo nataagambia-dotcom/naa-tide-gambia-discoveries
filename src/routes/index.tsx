@@ -1,10 +1,11 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
 import { tourismSites } from "@/lib/tourism";
-import { Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
+import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
+import { HomeWelcome, HomeStory, HomeRecommendations, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { RiverOpening } from "@/components/discover/RiverOpening";
 
 export const Route = createFileRoute("/")({
@@ -80,12 +81,16 @@ function Index() {
                 </Link>)}
               </div>
             </div>
-            <p className="home-welcome"><span className="font-display">Welcome.</span> Africa's smallest mainland country, with one of its biggest hearts and smiles.</p>
+            <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
           </div>
           <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA); others credited on each Things to Do page</figcaption>
         </figure>
 
+        <HomeWelcome />
+        <HomeStory />
         <DiscoverGambia />
+        <HomeRecommendations />
+        <HomeRegenerative />
 
         <section id="discover" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
           <div className="mb-12 max-w-2xl">
@@ -105,13 +110,8 @@ function Index() {
         </section>
       </main>
 
-      <footer className="bg-brand-navy text-primary-foreground">
-        <div className="flag-band h-1.5" aria-hidden />
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-8 text-sm sm:flex-row sm:px-8">
-          <p className="font-display text-lg">NaTAA Gambia <span className="italic text-gold-light">— Come. Experience. Belong.</span></p>
-          <p className="text-primary-foreground/70">© {new Date().getFullYear()} NaTAA Gambia</p>
-        </div>
-      </footer>
+      <HomeTicker />
+      <HomeFooter />
     </div>
   );
 }
