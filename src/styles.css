@@ -1616,3 +1616,10 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .nav-tab[aria-expanded="true"]::before, .visit-cue[aria-expanded="true"]::before { opacity: 1; width: 22px; height: 11px; }
 .visit-cue { position: relative; }
 .visit-cue::before { bottom: -12px; color: var(--brand-red); }
+
+/* Single-colour premium header: one navy tone for every tab and cue. */
+.menu-trigger-left, .menu-trigger-right, .menu-trigger-visit { color: var(--brand-navy); }
+.nav-tab::after { background: var(--brand-navy); }
+.visit-cta { background: var(--brand-navy); border-color: var(--brand-navy); box-shadow: 0 6px 18px -6px color-mix(in oklab, var(--brand-navy) 55%, transparent); }
+.visit-cta:hover { box-shadow: 0 10px 24px -6px color-mix(in oklab, var(--brand-navy) 70%, transparent); }
+.visit-cue::before { color: var(--brand-navy); }

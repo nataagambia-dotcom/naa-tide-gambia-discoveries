@@ -88,38 +88,35 @@ export function SiteHeader() {
   }, []);
 
   return (
-    <header ref={headerRef} className="relative z-40 border-b-4 border-brand-green bg-card">
-      <div className="flag-band h-3 xl:h-7" aria-hidden />
-
+    <header ref={headerRef} className="relative z-40 border-b border-border bg-card shadow-sm">
+      
       {/* Desktop */}
       <div className="hidden xl:block">
-        <div className="flex items-center justify-end gap-5 px-7 py-1.5 text-xs font-semibold text-brand-navy">
+        <div className="flex items-center justify-end gap-6 px-8 pt-3 pb-1 text-xs font-semibold text-brand-navy">
           <BanjulClock />
           <nav aria-label="Social media" className="flex items-center gap-3.5">
             {socials.map((s) => (
-              <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="transition-colors hover:text-brand-red">
+              <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="transition-colors hover:text-brand-blue">
                 <svg viewBox="0 0 24 24" className="size-4" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2} strokeLinecap="round"><path d={s.d} /></svg>
               </a>
             ))}
           </nav>
-          <a href="#sign-in" className="flex items-center gap-1.5 hover:text-brand-red"><User className="size-3.5" />Sign in</a>
+          <a href="#sign-in" className="flex items-center gap-1.5 hover:text-brand-blue"><User className="size-3.5" />Sign in</a>
           <LanguageSelect />
+          <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="ml-2 px-5 py-2.5 text-xs" />
         </div>
 
         {/* Symmetric gutters keep the logo on the true viewport centre */}
         <div className="relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-[clamp(192px,12.5vw,240px)] pb-3">
-          <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2 border-y-2 border-brand-blue">
+          <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2 border-y border-brand-navy/20">
             {leftTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
           <Link to="/" aria-label="NaTAA Gambia home" className="-mt-10 px-4">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[clamp(110px,10vw,170px)] mix-blend-multiply" />
           </Link>
-          <nav aria-label="Primary right" className="flex items-center justify-evenly gap-2 border-y-2 border-brand-green">
+          <nav aria-label="Primary right" className="flex items-center justify-evenly gap-2 border-y border-brand-navy/20">
             {rightTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="right" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
-          <div className="absolute right-[clamp(10px,1.2vw,24px)] top-[calc(50%-2.5rem)] -translate-y-1/2">
-            <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="px-4 py-3 text-xs" />
-          </div>
         </div>
       </div>
 

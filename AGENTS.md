@@ -33,7 +33,7 @@ use the editor.
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
 - All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; only section 01 links to the real directory, while unsupplied categories stay placeholders. Why: content is supplied section by section.
-- Desktop header: logo centred on the viewport via symmetric grid; Visit button sits absolutely in the right gutter so it never shifts the logo. Why: user's alignment requirement.
+- Desktop header: logo centred on the viewport via symmetric grid; Visit button sits in the top utility bar (right) so it never shifts the logo or crowds tabs; header uses one navy tone, no flag band. Why: user's alignment and single-colour requirement.
 - Every photo gets a visible credit line beneath it. Why: compulsory per user.
 - Tourism records use source-controlled JSON with manuscript IDs preserved; registry IDs come only from user-supplied corrections. Why: permanent identities must never be silently reassigned.
 - Directory filters live in validated URL search parameters and detail pages use shared dossier components. Why: searches and individual places stay shareable without duplicating 195 page implementations.
