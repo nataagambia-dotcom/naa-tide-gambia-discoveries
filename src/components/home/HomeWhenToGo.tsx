@@ -42,7 +42,7 @@ export function HomeWhenToGo() {
       </div>
       <div ref={track} className="mt-6 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-6 md:px-[max(1rem,calc((100vw-80rem)/2+1rem))]">
         {months.map((m, i) => {
-          const [hi, rain] = climate[i];
+          const [hi, rain] = climate[i] ?? [31, 0];
           const p = m.items[0]?.photo;
           const wet = rain > 50;
           return (
@@ -50,7 +50,7 @@ export function HomeWhenToGo() {
               style={{ borderTopColor: `var(${accents[i % 3]})` }}
               className={`group w-[85vw] max-w-sm shrink-0 snap-center overflow-hidden rounded-2xl border border-t-8 bg-card shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-xl ${i === active ? "ring-2 ring-primary" : ""}`}>
               <div className="relative aspect-[4/3] overflow-hidden">
-                {p && <img src={p.url} alt={m.items[0].title} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />}
+                {p && <img src={p.url} alt={m.items[0]?.title ?? m.name} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />}
                 <span className="absolute left-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-bold">{m.num} · {m.short}</span>
               </div>
               {p && <p className="px-4 pt-1 text-[10px] text-muted-foreground">Photo: {p.artist} · {p.license} · Wikimedia Commons</p>}
