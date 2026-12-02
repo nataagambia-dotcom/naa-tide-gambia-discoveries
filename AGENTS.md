@@ -61,3 +61,4 @@ use the editor.
 - Homepage Discover map: cities are the primary photo pins (spread bubbles with leader lines, green on hover) with a city list beside the map; regions are a secondary selector below; clicks open full pages at /discover/$slug. Why: user wants cities first and full profile pages, not pop-ups.
 - Gambia Beyond pages: Nearby Escapes map sits above the listings; destination link list and the five collection tabs sit at the bottom. Why: user's layout instruction.
 - NaTAA Challenge lives at /challenge (src/lib/challenge.ts, browser storage, keys = site keys or 'exp:<id>'); wording is past tense. Why: visitors record what they did; no backend yet.
+- What's Happening (home section + /whats-happening) derives from the 12-month calendar in src/data/experience.json via src/lib/happenings.ts; themes assigned by keyword, dates shown at month level. Why: one source for the calendar; exact dates not yet confirmed.

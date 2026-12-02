@@ -1525,3 +1525,59 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .dg-pin.is-active .dg-pin-dot, .dg-pin:focus-visible .dg-pin-dot { fill: var(--brand-green); }
 .dg-pin.is-active line { stroke: var(--brand-green); }
 .dg-pin-tag rect { fill: var(--brand-green); }
+
+/* What's Happening */
+.hap-home { max-width: 80rem; margin: 0 auto; padding: 4rem 1.25rem; }
+.hap-home-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.75rem; }
+.hap-home-head h2, .hap-browse h2, .hap-key h2 { font-size: clamp(1.9rem, 3.5vw, 2.8rem); color: var(--brand-navy); }
+.hap-link { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-blue); }
+.hap-link svg { width: 1.1rem; transition: transform .3s; } .hap-link:hover svg { transform: translateX(4px); }
+.hap-feature { display: grid; gap: 1.75rem; align-items: center; margin-bottom: 2rem; }
+@media (min-width: 900px) { .hap-feature { grid-template-columns: 1.7fr 1fr; } }
+.hap-feature .exp-figure img { aspect-ratio: 16/9; width: 100%; object-fit: cover; border-radius: 1rem; }
+.hap-feature-date { border-left: 4px solid var(--brand-red); padding-left: .9rem; margin-bottom: 1rem; }
+.hap-feature-date strong { display: block; font-size: 2.2rem; line-height: 1; color: var(--brand-navy); }
+.hap-feature-date span { font-size: .8rem; color: var(--muted-foreground); }
+.hap-feature-text h3 { font-size: 1.7rem; color: var(--brand-navy); }
+.hap-feature-text p { margin: .6rem 0 1.2rem; color: var(--muted-foreground); }
+.hap-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+@media (min-width: 1024px) { .hap-grid-4 { grid-template-columns: repeat(4, 1fr); } }
+.hap-card { background: var(--card); border: 1px solid var(--border); border-radius: 1rem; overflow: hidden; transition: transform .35s, box-shadow .35s; }
+.hap-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -20px color-mix(in oklab, var(--brand-navy) 45%, transparent); }
+.hap-card .exp-figure img { aspect-ratio: 4/3; width: 100%; object-fit: cover; }
+.hap-card-body { padding: 1rem 1.1rem 1.25rem; }
+.hap-date { border-left: 3px solid var(--brand-red); padding-left: .6rem; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--brand-red); }
+.hap-card h3 { margin-top: .6rem; font-size: 1.1rem; line-height: 1.3; color: var(--brand-navy); }
+.hap-place { margin-top: .35rem; font-size: .85rem; color: var(--muted-foreground); }
+.hap-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .7rem; }
+.hap-tags span { font-size: .68rem; padding: .2rem .55rem; border-radius: 999px; background: color-mix(in oklab, var(--brand-green) 12%, transparent); color: var(--brand-green); font-weight: 600; }
+.hap-hero { position: relative; min-height: 22rem; display: flex; align-items: end; overflow: hidden; background: var(--brand-navy); }
+.hap-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .45; }
+.hap-hero-inner { position: relative; max-width: 80rem; width: 100%; margin: 0 auto; padding: 3rem 1.25rem; color: var(--primary-foreground); }
+.hap-hero h1 { font-size: clamp(2.4rem, 5vw, 4rem); }
+.hap-hero p { max-width: 42rem; margin-top: .75rem; opacity: .92; }
+.hap-crumb { font-size: .8rem; opacity: .85; margin-bottom: .75rem; }
+.hap-key { max-width: 80rem; margin: 0 auto; padding: 4rem 1.25rem; display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 900px) { .hap-key { grid-template-columns: 1fr 1.4fr; } }
+.hap-key-name { margin: 1rem 0 .5rem; font-weight: 800; font-size: 1.15rem; color: var(--brand-navy); }
+.hap-key-text > p:not(.hap-key-name):not(.hap-date) { margin: .6rem 0 1.2rem; color: var(--muted-foreground); }
+.hap-key-media { position: relative; }
+.hap-key-media img { aspect-ratio: 16/10; width: 100%; object-fit: cover; border-radius: 1rem; }
+.hap-key-nav { position: absolute; right: 1rem; bottom: 2.5rem; display: flex; gap: .5rem; }
+.hap-key-nav button { width: 2.6rem; height: 2.6rem; border-radius: 999px; display: grid; place-items: center; background: var(--card); color: var(--brand-navy); box-shadow: 0 6px 16px -6px rgb(0 0 0 / .4); }
+.hap-key-nav button:last-child { background: var(--brand-navy); color: var(--primary-foreground); }
+.hap-browse { max-width: 80rem; margin: 0 auto; padding: 1rem 1.25rem 5rem; }
+.hap-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0; }
+.hap-chips button { padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--border); font-size: .85rem; font-weight: 600; color: var(--brand-navy); transition: all .25s; }
+.hap-chips button[aria-pressed="true"], .hap-chips button:hover { background: var(--brand-blue); border-color: var(--brand-blue); color: var(--primary-foreground); }
+.hap-cal { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.4rem, 1fr)); gap: .5rem; margin-bottom: 1.25rem; }
+.hap-cal button { border-radius: .8rem; padding: .6rem .3rem; display: flex; flex-direction: column; align-items: center; border: 2px solid transparent; transition: transform .25s, box-shadow .25s; color: var(--primary-foreground); }
+.hap-cal button strong { font-size: .95rem; letter-spacing: .05em; } .hap-cal button span { font-size: .72rem; opacity: .9; }
+.hap-cal button:hover:not(:disabled) { transform: translateY(-3px); }
+.hap-cal button[aria-pressed="true"] { border-color: var(--brand-navy); box-shadow: 0 0 0 3px var(--background), 0 0 0 5px var(--brand-red); }
+.hap-cal button:disabled { opacity: .3; }
+.hap-cal-all { background: var(--brand-navy); }
+.hap-cal-m { background: hsl(var(--h) 60% 40%); }
+.m0{--h:200}.m1{--h:350}.m2{--h:25}.m3{--h:40}.m4{--h:140}.m5{--h:160}.m6{--h:180}.m7{--h:270}.m8{--h:210}.m9{--h:15}.m10{--h:300}.m11{--h:0}
+.hap-result { margin-bottom: 1rem; font-size: .9rem; color: var(--muted-foreground); }
+.hap-note { margin-top: 2rem; font-size: .85rem; color: var(--muted-foreground); } .hap-note a { color: var(--brand-blue); text-decoration: underline; }

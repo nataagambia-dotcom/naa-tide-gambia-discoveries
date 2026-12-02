@@ -15,6 +15,7 @@ import { Route as MapRouteImport } from './routes/map'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as VisitRouteImport } from './routes/visit'
+import { Route as WhatsHappeningRouteImport } from './routes/whats-happening'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
@@ -70,6 +71,11 @@ const TripPlannerRoute = TripPlannerRouteImport.update({
 const VisitRoute = VisitRouteImport.update({
   id: '/visit',
   path: '/visit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhatsHappeningRoute = WhatsHappeningRouteImport.update({
+  id: '/whats-happening',
+  path: '/whats-happening',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BeyondIndexRoute = BeyondIndexRouteImport.update({
@@ -214,6 +220,7 @@ export interface FileRoutesByFullPath {
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
+  '/whats-happening': typeof WhatsHappeningRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -248,6 +255,7 @@ export interface FileRoutesByTo {
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
+  '/whats-happening': typeof WhatsHappeningRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -283,6 +291,7 @@ export interface FileRoutesById {
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
+  '/whats-happening': typeof WhatsHappeningRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -319,6 +328,7 @@ export interface FileRouteTypes {
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
+    | '/whats-happening'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -353,6 +363,7 @@ export interface FileRouteTypes {
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
+    | '/whats-happening'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -387,6 +398,7 @@ export interface FileRouteTypes {
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
+    | '/whats-happening'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -422,6 +434,7 @@ export interface RootRouteChildren {
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
   VisitRoute: typeof VisitRoute
+  WhatsHappeningRoute: typeof WhatsHappeningRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
@@ -492,6 +505,13 @@ declare module '@tanstack/react-router' {
       path: '/visit'
       fullPath: '/visit'
       preLoaderRoute: typeof VisitRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/whats-happening': {
+      id: '/whats-happening'
+      path: '/whats-happening'
+      fullPath: '/whats-happening'
+      preLoaderRoute: typeof WhatsHappeningRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/beyond/': {
@@ -686,6 +706,7 @@ const rootRouteChildren: RootRouteChildren = {
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,
   VisitRoute: VisitRoute,
+  WhatsHappeningRoute: WhatsHappeningRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
