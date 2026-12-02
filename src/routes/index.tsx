@@ -5,7 +5,7 @@ import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, Boo
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
-import { HomeWelcome, HomeStory, HomeRecommendations, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
+import { GambiaWeather, HomeWelcome, HomeStory, HomeRecommendations, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { RiverOpening } from "@/components/discover/RiverOpening";
 
 export const Route = createFileRoute("/")({
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/")({
 
 const stats = [
   { top: `${tourismSites.length} Sites`, label: "Verified", tone: "is-gold", to: "/tourism-sites", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG", alt: "Arch 22, Banjul" },
-  { top: "560+ Birds", label: "Species", tone: "is-green", to: "/things-to-do", img: "/things-to-do/birdwatching.jpg", alt: "Gambian bird" },
+  { top: "600+ Birds", label: "Species", tone: "is-green", to: "/things-to-do", img: "/things-to-do/birdwatching.jpg", alt: "Gambian bird" },
   { top: "130+", label: "Immersive Experiences", tone: "is-red", to: "/experience", img: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domoda.jpg", alt: "Domoda, Gambian food" },
   { top: "30+", label: "Living Culture", tone: "is-blue", to: "/culture-heritage", img: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kankurang_Masquerade_from_Gambia.jpg", alt: "Kankurang masquerade" },
 ] as const;
@@ -86,9 +86,10 @@ function Index() {
           <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA); others credited on each Things to Do page</figcaption>
         </figure>
 
-        <HomeWelcome />
+        <GambiaWeather />
         <HomeStory />
         <DiscoverGambia />
+        <HomeWelcome />
         <HomeRecommendations />
         <HomeRegenerative />
 

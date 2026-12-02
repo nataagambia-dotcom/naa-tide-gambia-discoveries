@@ -1,11 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { ArrowRight, CloudSun, FileCheck2, HelpCircle, Plane, Route as RouteIcon, User, Heart, Users, PartyPopper, UsersRound, Leaf } from "lucide-react";
+import { ArrowRight, CloudSun, Sun, Cloud, CloudRain, CloudLightning, FileCheck2, HelpCircle, Plane, Route as RouteIcon, User, Heart, Users, PartyPopper, UsersRound, Leaf } from "lucide-react";
 import experience from "@/data/experience.json";
 import logo from "@/assets/nataa-logo.png.asset.json";
 
 /* ---------- Welcome + Banjul weather + travel essentials ---------- */
-type Weather = { temp: number; code: number; wind: number };
+type Day = { date: string; max: number; min: number; code: number };
+type Forecast = { temp: number; code: number; days: Day[] };
 function describe(code: number) {
   if (code === 0) return "Clear skies";
   if (code <= 3) return "Partly cloudy";
@@ -14,23 +15,34 @@ function describe(code: number) {
   if (code >= 95) return "Thunderstorms";
   return "Mild";
 }
-function BanjulWeather() {
-  const [w, setW] = useState<Weather | null>(null);
+function WIcon({ code, className }: { code: number; className?: string }) {
+  const I = code === 0 ? Sun : code <= 3 ? CloudSun : code <= 48 ? Cloud : code >= 95 ? CloudLightning : code <= 82 ? CloudRain : Cloud;
+  return <I className={className} aria-hidden />;
+}
+export function GambiaWeather() {
+  const [f, setF] = useState<Forecast | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
-    fetch("https://api.open-meteo.com/v1/forecast?latitude=13.4549&longitude=-16.579&current=temperature_2m,weather_code,wind_speed_10m&timezone=GMT")
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=13.4549&longitude=-16.579&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&forecast_days=8&timezone=GMT")
       .then(r => r.json())
-      .then(d => setW({ temp: Math.round(d.current.temperature_2m), code: d.current.weather_code, wind: Math.round(d.current.wind_speed_10m) }))
+      .then(d => setF({ temp: Math.round(d.current.temperature_2m), code: d.current.weather_code,
+        days: (d.daily.time as string[]).slice(1, 8).map((t, i) => ({ date: t, code: d.daily.weather_code[i + 1], max: Math.round(d.daily.temperature_2m_max[i + 1]), min: Math.round(d.daily.temperature_2m_min[i + 1]) })) }))
       .catch(() => setFailed(true));
   }, []);
-  return <div className="hw-weather" aria-live="polite">
-    <CloudSun className="size-10" aria-hidden />
-    <div>
-      <small>Banjul weather · now</small>
-      {w ? <><strong>{w.temp}°C</strong><span>{describe(w.code)} · wind {w.wind} km/h</span></>
-        : <><strong>{failed ? "Warm & sunny" : "…"}</strong><span>{failed ? "Typically 24–32°C year-round" : "Loading live conditions"}</span></>}
+  return <section className="gw" aria-label="Gambia weather" aria-live="polite">
+    <div className="gw-now">
+      <p className="gw-place">Banjul<br /><span>Weather</span></p>
+      <WIcon code={f?.code ?? 1} className="gw-now-icon" />
+      <p className="gw-temp"><strong>{f ? `${f.temp}°C` : failed ? "24–32°C" : "…"}</strong><span>{f ? describe(f.code) : failed ? "Warm & sunny" : "Loading"}</span></p>
     </div>
-  </div>;
+    <ul className="gw-days">
+      {(f?.days ?? []).map(d => <li key={d.date}>
+        <span className="gw-day">{new Date(d.date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" })}</span>
+        <WIcon code={d.code} className="size-6" />
+        <span className="gw-range"><b>{d.max}°C</b> <i>{d.min}°C</i></span>
+      </li>)}
+    </ul>
+  </section>;
 }
 
 const essentials = [
@@ -50,7 +62,6 @@ export function HomeWelcome() {
         <p>Whether you are looking to experience our tourism products, explore our history and heritage, discover Gambian culture and identity, or experience living traditions, NaTAA brings the diversity of The Gambia's tourism assets together in one place. Find it all here.</p>
         <p className="hw-slogan font-display">Come. Experience. Belong.</p>
       </div>
-      <BanjulWeather />
     </div>
     <div className="hw-cards">
       {essentials.map(({ icon: Icon, ...e }) => <Link key={e.title} to="/visit" hash={e.hash} className="hw-card">
@@ -64,18 +75,18 @@ export function HomeWelcome() {
 
 /* ---------- Come · Taste · Wear · Experience · Belong ---------- */
 const story = [
-  { word: "Come", caption: "Nataa Gambia — Let's Go2 Gambia. An open-armed welcome on the Smiling Coast.", img: "/things-to-do/guided-tours,-routes-and-excursions.jpg" },
-  { word: "Taste", caption: "Benachin, domoda and fresh-grilled fish — eaten together, from one bowl.", img: "/things-to-do/local-dining-experiences.jpg" },
-  { word: "Wear", caption: "Bright Mandinka cloth, tailored for you in a Serrekunda workshop.", img: "/things-to-do/hands-on-local-experiences.jpg" },
-  { word: "Experience", caption: "Learn the sabar and djembe rhythms that power every celebration.", img: "/things-to-do/music,-performing-arts-and-live-shows.jpg" },
+  { word: "Come", caption: "An open-armed welcome on the Smiling Coast, where golden sunsets meet the Atlantic.", img: "/things-to-do/romantic-escapes-and-getaways.jpg" },
+  { word: "Taste", caption: "Benachin, domoda and fresh-grilled fish — eaten together, from one bowl.", img: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domoda.jpg" },
+  { word: "Wear", caption: "Bright Mandinka cloth, tailored for you in a Serrekunda workshop.", img: "/things-to-do/shopping,-markets-and-handicrafts.jpg" },
+  { word: "Experience", caption: "Meet the Kankurang and feel the sabar and djembe rhythms that power every celebration.", img: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kankurang_Masquerade_from_Gambia.jpg" },
   { word: "Belong", caption: "Sun, palms and the Atlantic — and the feeling you've come home.", img: "/things-to-do/beaches-and-coastal-leisure.jpg" },
 ];
 export function HomeStory() {
   const [active, setActive] = useState(0);
   return <section className="hs" aria-labelledby="hs-title">
     <div className="hs-head">
-      <p className="hw-kicker">Come and say Nataa Gambia</p>
-      <h2 id="hs-title" className="font-display">Nataa Gambia means <em>“Let's Go to The Gambia”</em></h2>
+      <h2 id="hs-title" className="hs-hello font-display">Come and say <em>Nataa Gambia</em></h2>
+      <p className="hs-means font-display">“Let's Go to The Gambia”</p>
       <p>Five words. One journey. This is what your days on the Smiling Coast will feel like.</p>
     </div>
     <div className="hs-strip">
@@ -85,7 +96,7 @@ export function HomeStory() {
         <span className="hs-caption">{s.caption}</span>
       </button>)}
     </div>
-    <p className="hw-credit">Photos: Wikimedia Commons contributors, credited on each Things to Do page</p>
+    <p className="hw-credit">Photos: Wikimedia Commons contributors — Domoda and Kankurang Masquerade (CC BY-SA); others credited on each Things to Do page</p>
   </section>;
 }
 

@@ -14,7 +14,7 @@ const bubbles: Record<string, [number, number]> = {
 };
 const R = 26;
 const pt = (t: Town): [number, number] => [(t.lng + 16.85) * 305 + 42, (13.88 - t.lat) * 305 + 120];
-const short = (n: string) => n.split(" & ")[0];
+const short = (n: string) => n.split(" & ")[0] ?? n;
 
 export function DiscoverMap({ towns }: { towns: Town[] }) {
   const navigate = useNavigate();
@@ -49,11 +49,15 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
               aria-label={`Open ${t.name}`} {...on(t.slug)} onClick={() => open(t.slug)}
               onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(t.slug); } }}>
               <line x1={x} y1={y} x2={bx} y2={by} />
-              <circle cx={x} cy={y} r="11" className="dg-pin-halo" />
+              <circle cx={x} cy={y} r="9" className="dg-pin-halo" />
               <circle cx={x} cy={y} r="3.5" className="dg-pin-dot" />
               {photo ? <image href={photo.url} x={bx - R} y={by - R} width={R * 2} height={R * 2} preserveAspectRatio="xMidYMid slice" clipPath={`url(#dgc-${t.slug})`} /> : null}
               <circle cx={bx} cy={by} r={R} className="dg-pin-ring" />
-              <text x={bx} y={by + R + 14} textAnchor="middle">{short(t.name)}</text>
+              <text x={bx} y={by + R + 14} textAnchor="middle" className="dg-pin-name">{short(t.name)}</text>
+              <g className="dg-pin-tag" aria-hidden>
+                <rect x={bx - short(t.name).length * 4.6 - 14} y={by + R + 1} width={short(t.name).length * 9.2 + 28} height={26} rx={3} />
+                <text x={bx} y={by + R + 19} textAnchor="middle">{short(t.name)}</text>
+              </g>
             </g>;
           })}
         </svg>
