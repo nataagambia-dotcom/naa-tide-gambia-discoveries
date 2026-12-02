@@ -18,7 +18,7 @@ const languages = ["English", "Français", "Deutsch", "Español", "العربي�
 
 function LanguageSelect({ compact = false }: { compact?: boolean }) {
   return (
-    <label className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-1 text-xs font-semibold text-brand-navy">
+    <label className={`header-language inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-1 text-xs font-semibold text-brand-navy ${compact ? "header-language-compact" : ""}`}>
       <Globe className="size-3.5 shrink-0" aria-hidden />
       <span className="sr-only">Language</span>
       <select defaultValue="English" className="cursor-pointer bg-transparent outline-hidden">
@@ -97,7 +97,6 @@ export function SiteHeader() {
           {exploreMark}
           <div className="header-utility-actions">
           <a href="#sign-in" className="flex items-center gap-1.5 hover:text-brand-blue"><User className="size-3.5" />Sign in</a>
-          <LanguageSelect />
           <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="px-5 py-2.5 text-xs" />
           <nav aria-label="Social media" className="header-socials">
             {socials.map((s) => (
@@ -106,6 +105,7 @@ export function SiteHeader() {
               </a>
             ))}
           </nav>
+          <LanguageSelect />
           </div>
         </div>
 
@@ -152,7 +152,7 @@ export function SiteHeader() {
             ))}
             <div className="mt-5 flex items-center justify-between">
               <a href="#sign-in" className="flex items-center gap-1.5 text-sm font-semibold text-brand-navy"><User className="size-4" />Sign in</a>
-              <div className="flex gap-3 text-brand-navy">
+              <div className="header-socials-mobile flex gap-3 text-brand-navy">
                 {socials.map((s) => (
                   <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}>
                     <svg viewBox="0 0 24 24" className="size-5" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2}><path d={s.d} /></svg>

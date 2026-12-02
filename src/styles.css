@@ -1613,10 +1613,23 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .nav-tab::before, .nav-tab::after, .visit-cue::before { content: none; }
 .visit-cta { background: var(--header-action); border-color: var(--header-action); box-shadow: var(--shadow-elegant); border-radius: 6px; }
 .visit-cta:hover { background: var(--header-action-hover); transform: none; box-shadow: var(--shadow-elegant); }
-.header-utility { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px 32px 6px; }
+.header-utility { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 12px 32px; background: var(--brand-navy); color: var(--primary-foreground); }
 .header-utility-actions { display: flex; align-items: center; gap: 20px; }
-.header-socials { display: flex; align-items: center; gap: 16px; padding-left: 20px; border-left: 1px solid var(--border); }
-.header-socials a { display: grid; place-items: center; width: 24px; height: 30px; }
+.header-socials { display: flex; align-items: center; gap: 24px; padding-left: 20px; border-left: 1px solid color-mix(in oklab, var(--primary-foreground) 25%, transparent); }
+.header-socials a { display: grid; place-items: center; width: 28px; height: 36px; color: var(--primary-foreground); transition: opacity 180ms; }
+.header-socials a:hover { color: var(--primary-foreground); opacity: .7; }
+.header-socials a svg { width: 22px; height: 22px; }
+.header-utility .header-explore-mark, .header-utility .header-explore-mark strong { color: var(--primary-foreground); }
+.header-utility .header-explore-mark:hover { background: transparent; opacity: .85; }
+.header-utility-actions > a:hover { color: var(--primary-foreground); opacity: .8; }
+.header-main { padding-top: 18px; }
+.header-main > a { margin-top: 0; }
+.header-language { min-height: 42px; padding: 8px 18px; background: var(--flag-red); color: var(--flag-white); border-color: var(--flag-red); font-size: 14px; }
+.header-language > svg { display: none; }
+.header-language select { max-width: 110px; }
+.header-language option { background: var(--card); color: var(--card-foreground); }
+.header-language-compact { min-height: 32px; padding: 5px 12px; font-size: 11px; }
+.header-socials-mobile { background: var(--brand-navy); color: var(--primary-foreground); padding: 12px; border-radius: 6px; }
 .header-explore-mark { gap: 5px; padding: 0; height: 36px; font-size: 17px; font-weight: 700; color: var(--brand-navy); background: transparent; }
 .header-explore-mark strong { color: var(--header-action); }
 .header-explore-mark sup { align-self: flex-start; margin-top: 6px; font-size: 8px; }
