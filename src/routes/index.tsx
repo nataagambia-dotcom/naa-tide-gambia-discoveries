@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
 import { HomeHappening } from "@/components/happening/HomeHappening";
-import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
+import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { RiverOpening } from "@/components/discover/RiverOpening";
 
 export const Route = createFileRoute("/")({
@@ -78,6 +78,7 @@ function Index() {
         <DiscoverGambia />
         <HomeEssentials />
         <HomeRecommendations />
+        <HomeResponsibleTravel />
         <HomeRegenerative />
         <HomeHappening />
 

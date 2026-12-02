@@ -139,14 +139,40 @@ export function HomeRecommendations() {
   </section>;
 }
 
+/* ---------- Ecotourism, sustainable tourism and regenerative travel ---------- */
+export function HomeResponsibleTravel() {
+  return <section className="hrt" aria-labelledby="hrt-title">
+    <div className="hrt-copy">
+      <p className="hw-kicker">Nature, care & positive impact</p>
+      <h2 id="hrt-title" className="font-display">Discover The Gambia <span>in a new light</span></h2>
+      <p className="hrt-intro">Choose the kind of difference you want your journey to make.</p>
+      <div className="hrt-links">
+        <Link to="/things-to-do/$collection" params={{ collection: "wildlife-watching" }}>
+          <span><strong>Ecotourism</strong><small>Activities that connect you to nature</small></span><ArrowRight aria-hidden />
+        </Link>
+        <Link to="/things-to-do/$collection" params={{ collection: "sustainable-travel" }}>
+          <span><strong>Sustainable Tourism</strong><small>Travel lightly and support local communities</small></span><ArrowRight aria-hidden />
+        </Link>
+        <a href="#regenerative-travel">
+          <span><strong>Regenerative Travel</strong><small>Travel that gives back — restore nature and strengthen livelihoods</small></span><ArrowRight aria-hidden />
+        </a>
+      </div>
+    </div>
+    <figure className="hrt-photo">
+      <img src={experience.regenerative[1]!.photo.url} alt="Gambian women harvesting oysters from the mangroves" loading="lazy" />
+      <figcaption>Gambian women oyster harvesters · Photo: Fajola / Wikimedia Commons (CC BY-SA 4.0)</figcaption>
+    </figure>
+  </section>;
+}
+
 /* ---------- Regenerative impact ---------- */
 export function HomeRegenerative() {
   const items = experience.regenerative;
-  return <section className="hg" aria-labelledby="hg-title">
+  return <section id="regenerative-travel" className="hg" aria-labelledby="hg-title">
     <div className="hg-head">
-      <p className="hw-kicker"><Leaf className="inline size-4" aria-hidden /> Travel that gives back</p>
+      <p className="hw-kicker"><Leaf className="inline size-4" aria-hidden /> Regenerative Travel · Travel that gives back</p>
       <h2 id="hg-title" className="font-display">Your visit can make a difference</h2>
-      <p>Leave The Gambia better than you found it. Plant mangroves, cook with village women, learn from cultural custodians — and leave a footprint that helps long after you've gone.</p>
+      <p>Go beyond reducing your impact. Leave The Gambia better than you found it — plant mangroves, cook with village women, learn from cultural custodians and help create lasting benefits for nature and communities.</p>
     </div>
     <div className="hg-scroll">
       {items.map(c => <Link key={c.slug} to="/experience/regenerative/$category" params={{ category: c.slug }} className="hg-card">
