@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
 import { HomeHappening } from "@/components/happening/HomeHappening";
+import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
 import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { RiverOpening } from "@/components/discover/RiverOpening";
 
@@ -80,6 +81,7 @@ function Index() {
         <HomeRecommendations />
         <HomeResponsibleTravel />
         <HomeRegenerative />
+        <HomeWhenToGo />
         <HomeHappening />
 
         <section id="discover" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
