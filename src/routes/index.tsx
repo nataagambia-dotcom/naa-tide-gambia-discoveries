@@ -5,7 +5,7 @@ import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, Boo
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
-import { GambiaWeather, HomeWelcome, HomeStory, HomeRecommendations, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
+import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { RiverOpening } from "@/components/discover/RiverOpening";
 
 export const Route = createFileRoute("/")({
@@ -29,16 +29,6 @@ const stats = [
   { top: "30+", label: "Living Culture", tone: "is-blue", to: "/culture-heritage", img: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kankurang_Masquerade_from_Gambia.jpg", alt: "Kankurang masquerade" },
 ] as const;
 
-const chips = [
-  { slug: "beaches-and-coastal-leisure", label: "Beaches" },
-  { slug: "birdwatching", label: "Birding" },
-  { slug: "cruises-and-boat-trips", label: "River trips" },
-  { slug: "wildlife-watching", label: "Wildlife" },
-  { slug: "shopping,-markets-and-handicrafts", label: "Markets" },
-  { slug: "local-dining-experiences", label: "Food" },
-  { slug: "music,-performing-arts-and-live-shows", label: "Music" },
-  { slug: "spiritual-journey", label: "Heritage" },
-];
 
 function HomeSearch() {
   const navigate = useNavigate();
@@ -75,21 +65,17 @@ function Index() {
               <div className="home-stats">
                 {stats.map(s => <Link key={s.top} to={s.to} className={`home-stat ${s.tone}`}><img src={s.img} alt={s.alt} loading="lazy" /><span><small>{s.top}</small><strong>{s.label}</strong></span></Link>)}
               </div>
-              <div className="home-chips" aria-label="Things to experience">
-                {chips.map(c => <Link key={c.slug} to="/things-to-do/$collection" params={{ collection: c.slug }} className="home-chip">
-                  <img src={`/things-to-do/${c.slug}.jpg`} alt="" loading="lazy" /><span>{c.label}</span>
-                </Link>)}
-              </div>
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
           </div>
-          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA); others credited on each Things to Do page</figcaption>
+          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA)</figcaption>
         </figure>
 
+        <HomeWelcome />
         <GambiaWeather />
         <HomeStory />
         <DiscoverGambia />
-        <HomeWelcome />
+        <HomeEssentials />
         <HomeRecommendations />
         <HomeRegenerative />
 

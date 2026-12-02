@@ -54,7 +54,7 @@ const essentials = [
 
 export function HomeWelcome() {
   return <section id="welcome" className="hw">
-    <div className="hw-inner">
+    <div className="hw-inner hw-inner-solo">
       <div className="hw-intro">
         <p className="hw-kicker">Welcome to The Gambia</p>
         <h2 className="font-display">Discover The Gambia</h2>
@@ -63,6 +63,11 @@ export function HomeWelcome() {
         <p className="hw-slogan font-display">Come. Experience. Belong.</p>
       </div>
     </div>
+  </section>;
+}
+
+export function HomeEssentials() {
+  return <section className="hw hw-essentials" aria-label="Travel essentials">
     <div className="hw-cards">
       {essentials.map(({ icon: Icon, ...e }) => <Link key={e.title} to="/visit" hash={e.hash} className="hw-card">
         <img src={e.img} alt="" loading="lazy" />
@@ -75,11 +80,11 @@ export function HomeWelcome() {
 
 /* ---------- Come · Taste · Wear · Experience · Belong ---------- */
 const story = [
-  { word: "Come", caption: "An open-armed welcome on the Smiling Coast, where golden sunsets meet the Atlantic.", img: "/things-to-do/romantic-escapes-and-getaways.jpg" },
-  { word: "Taste", caption: "Benachin, domoda and fresh-grilled fish — eaten together, from one bowl.", img: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domoda.jpg" },
-  { word: "Wear", caption: "Bright Mandinka cloth, tailored for you in a Serrekunda workshop.", img: "/things-to-do/shopping,-markets-and-handicrafts.jpg" },
-  { word: "Experience", caption: "Meet the Kankurang and feel the sabar and djembe rhythms that power every celebration.", img: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kankurang_Masquerade_from_Gambia.jpg" },
-  { word: "Belong", caption: "Sun, palms and the Atlantic — and the feeling you've come home.", img: "/things-to-do/beaches-and-coastal-leisure.jpg" },
+  { word: "Come", caption: "Pass beneath Arch 22 into Banjul — an open-armed welcome on the Smiling Coast.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG" },
+  { word: "Taste", caption: "Benachin, domoda and fresh-grilled fish — eaten together, from one bowl.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/JOLLOF_RICE_WITH_CHICKEN.jpg/1280px-JOLLOF_RICE_WITH_CHICKEN.jpg" },
+  { word: "Wear", caption: "Bold Gambian prints and tailored kaftans — colour you can carry home.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jaliba_Mamadou_in_the_Gambia.jpg/1280px-Jaliba_Mamadou_in_the_Gambia.jpg" },
+  { word: "Experience", caption: "Drums, chants and sand — watch Gambian wrestling come alive on the beach.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gambian_wrestlers_on_the_beach_%2811135266145%29.jpg/1280px-Gambian_wrestlers_on_the_beach_%2811135266145%29.jpg" },
+  { word: "Belong", caption: "Sun setting over the Atlantic — and the feeling you've come home.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sunset_on_the_beach_in_The_Gambia_%2823848454151%29.jpg/1280px-Sunset_on_the_beach_in_The_Gambia_%2823848454151%29.jpg" },
 ];
 export function HomeStory() {
   const [active, setActive] = useState(0);
@@ -96,7 +101,7 @@ export function HomeStory() {
         <span className="hs-caption">{s.caption}</span>
       </button>)}
     </div>
-    <p className="hw-credit">Photos: Wikimedia Commons contributors — Domoda and Kankurang Masquerade (CC BY-SA); others credited on each Things to Do page</p>
+    <p className="hw-credit">Photos via Wikimedia Commons: Arch 22 by Atamari (CC BY-SA 3.0) · Jollof rice by DromoTetteh (CC BY-SA 4.0) · Jaliba Mamadou by Nadielle (CC BY-SA 3.0) · Gambian wrestlers by Gisela Gerson Lohman-Braun (CC BY-SA 2.0) · Beach sunset by Tjeerd Wiersma (CC BY 2.0)</p>
   </section>;
 }
 
