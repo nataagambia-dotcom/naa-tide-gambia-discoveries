@@ -1495,9 +1495,10 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .dg-pin .dg-pin-ring { fill: transparent; }
 .dg-pin.is-active .dg-pin-ring, .dg-pin:focus-visible .dg-pin-ring { stroke: var(--brand-green); stroke-width: 5; }
 
-/* Scaled circles show each town's approximate geographic spread; hover makes its area green. */
-.dg-pin .dg-pin-area { fill: var(--brand-sky, oklch(0.72 0.12 225)); opacity: .16; stroke: var(--card); stroke-width: 1; stroke-dasharray: 3 3; pointer-events: none; }
-.dg-pin.is-active .dg-pin-area, .dg-pin:focus-visible .dg-pin-area { fill: var(--brand-green); opacity: .45; }
+/* Real settlement outlines: selected and hovered towns become conspicuous green map shapes. */
+.dg-pin .dg-pin-area { fill: var(--brand-green); opacity: 0; stroke: var(--card); stroke-width: 1.5; pointer-events: none; transition: opacity .2s; }
+.dg-pin.is-active .dg-pin-area, .dg-pin:focus-visible .dg-pin-area { fill: var(--brand-green); opacity: .78; }
+.dg-map-instruction { margin: 0; padding: .65rem 1rem 0; color: var(--brand-blue); font-size: 12px; font-weight: 650; }
 .dg-pin.is-active .dg-pin-dot, .dg-pin:focus-visible .dg-pin-dot { fill: var(--brand-green); }
 .dg-pin.is-active line { stroke: var(--brand-green); }
 .dg-pin-tag rect { fill: var(--brand-green); }

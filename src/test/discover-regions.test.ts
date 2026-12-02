@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { discoverRegions, townRegion } from "@/lib/discover-regions";
 import { discoverTowns } from "@/lib/discover";
 import { regions, regionSites } from "@/lib/regions";
+import cityOutlines from "@/data/discover-city-outlines.json";
 
 describe("Homepage region selection", () => {
   it("opens every place assigned to the selected region in register order", () => {
@@ -27,10 +28,9 @@ describe("Homepage region selection", () => {
     expect(discoverTowns.find(t => t.slug === "sanyang")?.sites.some(s => s.title === "Sanyang Beach")).toBe(true);
     expect(discoverTowns.find(t => t.slug === "niumi")?.sites.some(s => s.title === "Niumi National Park")).toBe(true);
   });
-  it("gives every mapped town a positive geographic area radius", () => {
-    expect(discoverTowns).toHaveLength(24);
-    for (const town of discoverTowns) expect(town.areaRadiusKm).toBeGreaterThan(0);
-    expect(discoverTowns.find(t => t.slug === "serrekunda")!.areaRadiusKm)
-      .toBeGreaterThan(discoverTowns.find(t => t.slug === "banjul")!.areaRadiusKm);
+  it("has a distinct settlement outline for every mapped town", () => {
+    expect(cityOutlines.cities.map(c => c.slug).sort()).toEqual(discoverTowns.map(t => t.slug).sort());
+    expect(new Set(cityOutlines.cities.map(c => c.path)).size).toBe(24);
+    for (const city of cityOutlines.cities) expect(city.path.length).toBeGreaterThan(100);
   });
 });
