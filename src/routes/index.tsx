@@ -4,7 +4,7 @@ import { tourismSites } from "@/lib/tourism";
 import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { BanjulClock, SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
-import riverVideo from "@/assets/home/river-gambia-sunrise.mp4.asset.json";
+import riverVideo from "@/assets/home/river-gambia-aerial.mp4.asset.json";
 import { HomeHappening } from "@/components/happening/HomeHappening";
 import { HomeMoreThanMap } from "@/components/home/HomeMoreThanMap";
 import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
@@ -61,10 +61,9 @@ function Index() {
           <div className="home-opening relative overflow-hidden">
             <RiverOpening video={{ url: riverVideo.url }} />
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
-            <div className="home-destination-clock"><BanjulClock /></div>
             <div className="home-opening-inner relative">
               <p className="home-kicker">Your Gateway to</p>
-              <h1 className="home-title font-display text-primary-foreground">Discover <em>The Gambia</em></h1>
+              <div className="home-title-row"><h1 className="home-title font-display text-primary-foreground">Discover <em>The Gambia</em></h1><div className="home-destination-clock"><BanjulClock /></div></div>
               <HomeSearch />
               <div className="home-stats">
                 {stats.map(s => <Link key={s.top} to={s.to} className={`home-stat ${s.tone}`}><img src={s.img} alt={s.alt} loading="lazy" /><span><small>{s.top}</small><strong>{s.label}</strong></span></Link>)}
@@ -72,7 +71,7 @@ function Index() {
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
           </div>
-          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: NaTAA Gambia (AI-generated scene of the River Gambia at sunrise) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA)</figcaption>
+          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: Aerial view of a river in The Gambia by K via Pexels (Pexels licence) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA)</figcaption>
         </figure>
 
         <HomeWelcome />

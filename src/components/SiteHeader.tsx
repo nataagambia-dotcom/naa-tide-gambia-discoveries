@@ -55,13 +55,18 @@ function DesktopTab({ tab, side, expanded, onClick }: { tab: NavTab; side: "left
 export function BanjulClock() {
   const [time, setTime] = useState<string | null>(null);
   useEffect(() => {
-    const fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Banjul", hour: "2-digit", minute: "2-digit" });
+    const fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Banjul", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
     const tick = () => setTime(fmt.format(new Date()));
     tick();
-    const id = window.setInterval(tick, 15000);
+    const id = window.setInterval(tick, 1000);
     return () => window.clearInterval(id);
   }, []);
-  return <span className="home-clock" aria-label="Current time in Banjul"><Clock className="size-3.5" />Banjul {time ?? "--:--"} GMT</span>;
+  const [h = 0, m = 0, sec = 0] = (time ?? "00:00:00").split(":").map(Number);
+  const hand = (deg: number, cls: string) => <span className={`clock-hand ${cls}`} style={{ transform: `translateX(-50%) rotate(${deg}deg)` }} />;
+  return <span className="home-clock" aria-label="Current time in Banjul">
+    <span className="clock-face" aria-hidden>{hand((h % 12) * 30 + m * 0.5, "is-h")}{hand(m * 6, "is-m")}{hand(sec * 6, "is-s")}</span>
+    <span className="clock-text"><small><Clock className="size-3" />Banjul · GMT</small><strong>{time ?? "--:--:--"}</strong></span>
+  </span>;
 }
 
 export function SiteHeader() {
@@ -75,7 +80,7 @@ export function SiteHeader() {
     if (document.activeElement instanceof HTMLElement) triggerRef.current = document.activeElement;
     setActive(current => current === slug ? null : slug);
   };
-  const exploreMark = <Button variant="ghost" className="header-explore-mark" aria-label="Explore The Gambia" aria-expanded={active === "explore"} aria-controls="menu-explore" onClick={() => { setOpen(true); toggle("explore"); }}><span>Explore <strong>The Gambia</strong></span><sup>GM</sup><span className="header-gambia-flag" role="img" aria-label="Gambian flag" /><ChevronDown aria-hidden /></Button>;
+  const exploreMark = <Button variant="ghost" className="header-explore-mark" aria-label="Explore The Gambia" aria-expanded={active === "explore"} aria-controls="menu-explore" onClick={() => { setOpen(true); toggle("explore"); }}><span>Explore <strong>The Gambia</strong></span><sup>GM</sup><span className="header-gambia-flag" role="img" aria-label="Gambian flag" /></Button>;
   useEffect(() => {
     const outside = (event: PointerEvent) => {
       if (event.target instanceof Node && !headerRef.current?.contains(event.target)) { setActive(null); setOpen(false); }
@@ -96,7 +101,6 @@ export function SiteHeader() {
         <div className="header-utility text-xs font-semibold text-brand-navy">
           {exploreMark}
           <div className="header-utility-actions">
-          <a href="#sign-in" className="flex items-center gap-1.5 hover:text-brand-blue"><User className="size-3.5" />Sign in</a>
           <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="px-5 py-2.5 text-xs" />
           <nav aria-label="Social media" className="header-socials">
             {socials.map((s) => (
@@ -106,6 +110,7 @@ export function SiteHeader() {
             ))}
           </nav>
           <LanguageSelect />
+          <a href="#sign-in" className="header-signin"><User aria-hidden />Sign in</a>
           </div>
         </div>
 
@@ -115,7 +120,7 @@ export function SiteHeader() {
             {leftTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
           <Link to="/" aria-label="NaTAA Gambia home" className="-mt-8 px-6">
-            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[130px] mix-blend-multiply" />
+            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[96px] mix-blend-multiply" />
           </Link>
           <nav aria-label="Primary right" className="flex items-center justify-evenly gap-2">
             {rightTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="right" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}

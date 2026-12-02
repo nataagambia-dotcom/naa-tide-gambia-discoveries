@@ -1100,7 +1100,7 @@ body { font-family: var(--font-sans); }
 .dg-region-intro { max-width: 760px; margin-bottom: 1rem; font-size: 1.1rem; line-height: 1.6; color: var(--brand-navy); }
 .home-page > header { background: var(--card); border-bottom-width: 0; }
 .home-page > header > .flag-band { height: 4px; }
-.home-opening-shade { background: linear-gradient(90deg, color-mix(in oklab, var(--brand-navy) 75%, transparent), transparent); }
+.home-opening-shade { background: linear-gradient(90deg, color-mix(in oklab, var(--brand-navy) 55%, transparent), transparent); }
 .home-opening-controls { position: absolute; right: 1.5rem; bottom: 1.5rem; display: flex; gap: .5rem; }
 .home-opening-controls button { background: color-mix(in oklab, var(--brand-navy) 75%, transparent); color: var(--primary-foreground); border: 1px solid var(--primary-foreground); }
 @media (max-width: 1000px) {
@@ -1639,3 +1639,43 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .home-destination-clock { position: absolute; z-index: 2; top: 30%; right: 32px; background: var(--header-action); color: var(--primary-foreground); padding: 10px 16px; border-radius: 6px; box-shadow: var(--shadow-elegant); font-size: 12px; font-weight: 600; }
 @media (max-width: 1279px) { .header-explore-mark { font-size: 13px; } .header-explore-mark sup { font-size: 7px; } .header-gambia-flag { width: 20px; height: 14px; } }
 @media (max-width: 640px) { .home-destination-clock { position: relative; top: auto; right: auto; width: max-content; margin: 14px 18px 0 auto; padding: 8px 12px; font-size: 11px; } .header-explore-mark { gap: 3px; font-size: 11px; } }
+
+/* Header refinements: compact white band, reference-style Explore mark, sign-in at far right */
+.header-main { padding-top: 6px; padding-bottom: 4px; }
+.header-main > a { margin-top: -6px; }
+.header-explore-mark { font-size: 22px; letter-spacing: -.01em; gap: 6px; }
+.header-explore-mark strong { color: oklch(0.72 0.19 25); font-weight: 700; }
+.header-explore-mark sup { font-size: 11px; margin-top: 0; font-weight: 800; }
+.header-gambia-flag { width: 30px; height: 20px; margin-left: 6px; border-radius: 2px; box-shadow: 0 0 0 1px rgb(255 255 255 / .35); }
+.header-signin { display: inline-flex; align-items: center; gap: 8px; padding-left: 20px; border-left: 1px solid color-mix(in oklab, var(--primary-foreground) 30%, transparent); font-size: 15px; font-weight: 600; color: var(--primary-foreground); }
+.header-signin svg { width: 20px; height: 20px; }
+.header-signin:hover { opacity: .8; }
+
+/* Big Banjul clock beside the Discover title */
+.home-title-row { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem); flex-wrap: wrap; }
+.home-destination-clock { position: static; top: auto; right: auto; padding: 12px 20px 12px 12px; border-radius: 999px; background: color-mix(in oklab, var(--brand-navy) 70%, transparent); backdrop-filter: blur(10px); border: 1px solid rgb(255 255 255 / .25); color: var(--primary-foreground); box-shadow: var(--shadow-elegant); }
+.home-clock { gap: 14px; }
+.clock-face { position: relative; width: 64px; height: 64px; flex-shrink: 0; border-radius: 999px; background: radial-gradient(circle, #fff 60%, oklch(0.95 0.02 240)); border: 3px solid oklch(0.85 0.13 85); box-shadow: inset 0 0 0 2px rgb(0 0 0 / .06); }
+.clock-face::after { content: ""; position: absolute; inset: 50% auto auto 50%; width: 7px; height: 7px; margin: -3.5px; border-radius: 999px; background: var(--flag-red); }
+.clock-hand { position: absolute; bottom: 50%; left: 50%; transform-origin: 50% 100%; border-radius: 2px; }
+.clock-hand.is-h { width: 4px; height: 17px; background: var(--brand-navy); }
+.clock-hand.is-m { width: 3px; height: 25px; background: var(--brand-navy); }
+.clock-hand.is-s { width: 1.5px; height: 27px; background: var(--flag-red); }
+.clock-text { display: flex; flex-direction: column; line-height: 1.1; }
+.clock-text small { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+.clock-text strong { font-size: 30px; font-weight: 700; letter-spacing: .02em; }
+@media (max-width: 640px) { .home-destination-clock { margin: 0; padding: 8px 14px 8px 8px; } .clock-face { width: 44px; height: 44px; } .clock-hand.is-h { height: 11px; } .clock-hand.is-m, .clock-hand.is-s { height: 17px; } .clock-text strong { font-size: 20px; } }
+
+/* Colourful stat chips */
+.home-stat { border: 0; padding: .5rem .9rem .5rem .5rem; color: #fff; box-shadow: 0 8px 24px -10px rgb(0 0 0 / .6); }
+.home-stat small { color: #fff !important; opacity: .95; }
+.home-stat img { width: 36px; height: 36px; border: 2px solid #fff; }
+.home-stat.is-gold { background: linear-gradient(135deg, oklch(0.72 0.15 75), oklch(0.6 0.16 50)); }
+.home-stat.is-green { background: linear-gradient(135deg, oklch(0.62 0.16 150), oklch(0.48 0.13 165)); }
+.home-stat.is-red { background: linear-gradient(135deg, oklch(0.62 0.21 25), oklch(0.5 0.19 15)); }
+.home-stat.is-blue { background: linear-gradient(135deg, oklch(0.58 0.17 250), oklch(0.42 0.15 265)); }
+.home-stat:hover { transform: translateY(-3px) scale(1.02); filter: brightness(1.08); }
+.header-utility .header-explore-mark strong { color: oklch(0.72 0.19 25); }
+.header-explore-mark sup { margin-left: -2px; }
+@media (min-width: 1024px) { .home-title-row { flex-wrap: nowrap; align-items: flex-end; } .home-title-row .home-destination-clock { margin-bottom: .6rem; } }
+.home-title-row .home-title { flex: none; } .home-title em { white-space: nowrap; }
