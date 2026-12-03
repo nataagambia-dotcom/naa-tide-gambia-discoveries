@@ -1853,3 +1853,79 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .site-header .header-main .header-explore-mark sup { position: relative; top: -.55em; margin: 0 0 0 -3px; font-size: 9px; line-height: 1; align-self: center; }
 .site-header .header-main .header-gambia-flag { width: 24px; height: 16px; margin-left: 4px; border-radius: 2px; box-shadow: 0 0 0 1px var(--border); }
 .category-label.category-label-unesco { --category-colour: oklch(0.45 0.13 250); letter-spacing: .12em; }
+
+/* Discover map: accurate zoomable towns on a quiet, pale base */
+.dg-atlas-layout { grid-template-columns: minmax(0, 1fr) 300px; gap: 1.25rem; align-items: stretch; margin-top: 1.5rem; }
+.dg-atlas { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.dg-leaflet-map { width: 100%; height: 610px; background: var(--secondary); z-index: 0; }
+.dg-leaflet-map .leaflet-tile-pane { filter: grayscale(1) sepia(.12) saturate(.55) brightness(1.08) contrast(.82); }
+.dg-leaflet-map .leaflet-control-zoom a { color: var(--brand-navy); background: var(--card); border-color: var(--border); }
+.dg-leaflet-map .leaflet-control-attribution { background: color-mix(in oklab, var(--card) 88%, transparent); color: var(--muted-foreground); }
+.dg-leaflet-map .leaflet-control-attribution a { color: var(--brand-blue); }
+.dg-map-loading { display: grid; place-items: center; color: var(--muted-foreground); font-size: .9rem; }
+.dg-leaflet-icon { background: transparent; border: 0; }
+.dg-town-photo-marker { display: block; width: 42px; height: 42px; border-radius: 999px; border: 3px solid var(--card); background: var(--brand-blue); transition: border-color .18s, transform .18s; }
+.dg-town-photo-marker img { display: block; width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+.dg-leaflet-icon.is-active .dg-town-photo-marker { border-color: var(--brand-green); transform: scale(1.18); }
+.dg-town-cluster-icon { border: 0; background: transparent; }
+.dg-town-cluster { display: grid; place-items: center; width: 36px; height: 36px; border: 3px solid var(--card); border-radius: 999px; background: var(--brand-blue); color: var(--primary-foreground); font-size: 12px; font-weight: 800; }
+.dg-town-cluster:hover { background: var(--brand-green); }
+.marker-cluster-small, .marker-cluster-medium, .marker-cluster-large { background: transparent; }
+.marker-cluster-small div, .marker-cluster-medium div, .marker-cluster-large div { background: transparent; }
+.dg-map-tooltip { border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--brand-navy); font-family: var(--font-sans); font-size: 12px; font-weight: 800; box-shadow: none; }
+.dg-map-tooltip::before { border-top-color: var(--card); }
+.dg-map-status { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .45rem 1rem; align-items: center; padding: .9rem 1rem; }
+.dg-map-status .dg-map-instruction { padding: 0; grid-column: 1 / -1; }
+.dg-active-place { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .55rem; margin: 0; color: var(--brand-navy); font-size: .82rem; }
+.dg-active-place svg { width: 16px; color: var(--brand-green); }
+.dg-active-place span { color: var(--muted-foreground); }
+.dg-outline-note { grid-column: 1 / -1; margin: 0; padding: .55rem .7rem; border-left: 3px solid var(--gold); background: var(--secondary); color: var(--brand-navy); font-size: .75rem; line-height: 1.5; }
+.dg-open-town { display: inline-flex; align-items: center; gap: .35rem; justify-self: end; border-radius: 6px; padding: .55rem .75rem; background: var(--brand-blue); color: var(--primary-foreground); font-size: .78rem; font-weight: 800; white-space: nowrap; }
+.dg-open-town:hover { background: var(--brand-green); }
+.dg-open-town svg { width: 15px; }
+.dg-map-credit { margin: 0; padding: .65rem 1rem; border-top: 1px solid var(--border); font-size: 10px; line-height: 1.5; }
+.dg-map-credit a { text-decoration: underline; text-underline-offset: 2px; }
+.dg-town-browser { min-width: 0; max-height: 756px; display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 12px; background: var(--card); overflow: hidden; }
+.dg-town-search { display: flex; align-items: center; gap: .55rem; margin: .75rem; padding: .65rem .75rem; border: 1px solid var(--border); border-radius: 8px; background: var(--secondary); color: var(--muted-foreground); }
+.dg-town-search svg { width: 16px; flex: 0 0 auto; }
+.dg-town-search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--foreground); font-size: .85rem; }
+.dg-town-count { margin: 0; padding: 0 .9rem .55rem; color: var(--muted-foreground); font-size: .7rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.dg-city-list { flex: 1; max-height: none; overflow-y: auto; padding: 0 .45rem .55rem; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+.dg-city { grid-template-columns: 38px minmax(0, 1fr) auto; gap: .55rem; padding: .45rem; border: 1px solid transparent; border-radius: 8px; }
+.dg-city img { width: 38px; height: 38px; }
+.dg-city strong { font-size: 12px; }
+.dg-city small { font-size: 10px; margin-top: 2px; }
+.dg-no-towns { padding: 1rem; color: var(--muted-foreground); font-size: .85rem; }
+.dg-town-intro { max-width: 46rem; margin: .8rem 0; color: var(--muted-foreground); font-size: 1rem; line-height: 1.7; }
+.dg-site-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: end; margin-top: 1.25rem; }
+.dg-theme-filters { display: flex; flex-wrap: wrap; gap: .45rem; }
+.dg-theme-filters button { display: inline-flex; align-items: center; gap: .45rem; min-height: 38px; padding: .5rem .7rem; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--brand-navy); font-size: .76rem; font-weight: 700; text-align: left; }
+.dg-theme-filters button span { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 4px; border-radius: 999px; background: var(--secondary); color: var(--muted-foreground); font-size: .66rem; }
+.dg-theme-filters button:hover { border-color: var(--brand-blue); }
+.dg-theme-filters button[aria-pressed="true"] { border-color: var(--brand-blue); background: var(--brand-blue); color: var(--primary-foreground); }
+.dg-theme-filters button[aria-pressed="true"] span { background: var(--card); color: var(--brand-blue); }
+.dg-tier-filter { display: grid; gap: .3rem; color: var(--brand-navy); font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.dg-tier-filter select { min-height: 38px; border: 1px solid var(--border); border-radius: 6px; padding: .45rem .6rem; background: var(--card); color: var(--foreground); font-size: .8rem; font-weight: 500; letter-spacing: 0; text-transform: none; }
+.dg-filter-results { margin: 1rem 0 0; color: var(--muted-foreground); font-size: .78rem; }
+.dg-empty-filter { margin-top: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--secondary); color: var(--muted-foreground); }
+@media (max-width: 1100px) {
+  .dg-atlas-layout { grid-template-columns: minmax(0, 1fr); }
+  .dg-leaflet-map { height: 560px; }
+  .dg-town-browser { max-height: none; }
+  .dg-city-list { grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; }
+}
+@media (max-width: 700px) {
+  .dg-leaflet-map { height: 460px; }
+  .dg-city-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dg-map-status { grid-template-columns: minmax(0, 1fr); }
+  .dg-open-town { justify-self: start; }
+  .dg-site-toolbar { grid-template-columns: minmax(0, 1fr); }
+  .dg-tier-filter { justify-self: start; }
+}
+@media (max-width: 480px) {
+  .dg-city-list { grid-template-columns: minmax(0, 1fr); }
+  .dg-city { grid-template-columns: 40px minmax(0, 1fr) auto; }
+  .dg-theme-filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: .35rem; }
+  .dg-theme-filters button { flex: 0 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) { .dg-town-photo-marker { transition: none; } .dg-leaflet-icon.is-active .dg-town-photo-marker { transform: none; } }

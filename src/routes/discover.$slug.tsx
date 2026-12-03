@@ -1,15 +1,28 @@
+import { useEffect } from "react";
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { discoverTowns } from "@/lib/discover";
 import { discoverRegions } from "@/lib/discover-regions";
 import { TownProfile } from "@/components/discover/TownProfile";
 
-const find = (slug: string) => discoverTowns.find(t => t.slug === slug) ?? discoverRegions.find(r => r.slug === slug)?.panel;
+const find = (slug: string) => discoverTowns.find(town => town.slug === slug) ?? discoverRegions.find(region => region.slug === slug)?.panel;
 
 export const Route = createFileRoute("/discover/$slug")({
   loader: ({ params }) => { if (!find(params.slug)) throw notFound(); return { slug: params.slug }; },
   head: ({ loaderData }) => {
-    const t = loaderData ? find(loaderData.slug) : undefined;
-    return { meta: t ? [{ title: `${t.name} — Discover The Gambia | NaTAA Gambia` }, { name: "description", content: `Tourism sites, photos and experiences in ${t.name}, The Gambia.` }] : [{ title: "Discover The Gambia" }, { name: "robots", content: "noindex" }] };
+    const town = loaderData ? find(loaderData.slug) : undefined;
+    if (!town) return { meta: [{ title: "Discover The Gambia | NaTAA Gambia" }, { name: "robots", content: "noindex" }] };
+    const title = `${town.name} — Discover The Gambia | NaTAA Gambia`;
+    const description = `Explore tourism sites, local experiences, photographs and practical discovery filters for ${town.name}, The Gambia.`;
+    const image = town.photos[0]?.url;
+    return { meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: image ? "summary_large_image" : "summary" },
+      ...(image ? [{ property: "og:image", content: image }, { name: "twitter:image", content: image }] : []),
+    ] };
   },
   component: Page,
   errorComponent: () => <p className="p-10">Something went wrong loading this place.</p>,
@@ -18,6 +31,7 @@ export const Route = createFileRoute("/discover/$slug")({
 
 function Page() {
   const { slug } = Route.useLoaderData();
+  useEffect(() => { window.scrollTo({ top: 0, behavior: "auto" }); }, [slug]);
   const town = find(slug)!;
   return <main className="mx-auto max-w-[1200px] px-0 sm:px-6 py-6"><TownProfile key={slug} town={town} /></main>;
 }

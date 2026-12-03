@@ -14,4 +14,15 @@ describe("tourism map", () => {
     expect(d).toBeGreaterThan(180);
     expect(d).toBeLessThan(210);
   });
+  it("places Pipeline Mosque in Kanifing, not Soma", () => {
+    const mosque = mapPlaces.find(place => place.site.key === "NATAA-ID-P019");
+    expect(mosque?.lat).toBeCloseTo(13.45741, 5);
+    expect(mosque?.lng).toBeCloseTo(-16.68517, 5);
+  });
+  it("places Kartong Beach at Kartong rather than the old Banjul-area pin", () => {
+    const beach = mapPlaces.find(place => place.site.key === "NATAA-ID-G039");
+    expect(beach?.lat).toBeCloseTo(13.0913053, 5);
+    expect(beach?.lng).toBeCloseTo(-16.7596892, 5);
+    expect(beach?.site.coords).toEqual([13.0913053, -16.7596892]);
+  });
 });

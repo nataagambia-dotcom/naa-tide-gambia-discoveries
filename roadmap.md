@@ -3,6 +3,12 @@
 - [x] Apply category labels across site, experience and editorial cards alongside existing classifications.
 - [x] Verify desktop and mobile presentation and card links.
 
+# Discover map accuracy and city profiles
+- [x] Separate combined towns and correct inaccurate town assignments and pins.
+- [x] Rebuild the city map with real positions, pale base colours and conspicuous green hover/selection outlines.
+- [x] Add clean city-specific filter tabs and verify town pages show only their own places and experiences.
+- [x] Run assignment regression tests and browser-check desktop and mobile map interactions.
+
 # Current homepage refinements
 - [x] Move Tourism News to the bottom, align cover text left in contrasting colours, and align top controls right while retaining the gold Visit button.
 - [x] Tourism News ticker, What's near me, 18 languages, header/hero/welcome refinements.

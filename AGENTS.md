@@ -50,10 +50,10 @@ use the editor.
 - Tourism map theme filter uses the 27 themes (src/data/themes.json, by slug), not manuscript theme tags. Why: user correction.
 - Trip planner page lives at /trip-planner; experiences are stored as 'ttd:<slug>' keys beside site keys in the same browser list. Why: one list for sites and experiences until Supabase is connected.
 - Gambia Beyond menu links isolate collections; manuscript introductions and stories render openly, with Nearby Escapes grouped by src/lib/nearby-escapes.ts and a client-only Leaflet map. Why: preserve readable copy and accurate destination grouping.
-- Homepage "Discover The Gambia" map: towns in src/lib/discover.ts; each site joins its nearest town and town photos reuse its sites' credited photos. Why: only towns/sites already in the system, no new photo sources.
+- Homepage "Discover The Gambia" towns in src/lib/discover.ts use explicit overrides for ambiguous identities, then named/local matching and nearby assignment; nationwide places stay out of town profiles. Town photos reuse their own sites' credited photos. Why: accurate local results without new photo sources.
 - Beyond item site links open an in-page SitePreviewDialog, not a navigation. Why: user wants visitors to stay on the page.
 - Site counts in UI read tourismSites.length, never a hard-coded number. Why: the registry keeps growing (201+).
-- Homepage Discover map: cities are the primary photo pins (spread bubbles with leader lines, green on hover) with a city list beside the map; regions are a secondary selector below; clicks open full pages at /discover/$slug. Why: user wants cities first and full profile pages, not pop-ups.
+- Homepage Discover map uses client-only Leaflet, OpenStreetMap tiles, clustered photo pins and sourced outlines in src/data/discover-geo.json; unavailable outlines stay empty with a town-centre note. Cities open full pages at /discover/$slug. Why: accurate, spacious, portable and SSR-safe.
 - Gambia Beyond pages: Nearby Escapes map sits above the listings; destination link list and the five collection tabs sit at the bottom. Why: user's layout instruction.
 - NaTAA Challenge lives at /challenge (src/lib/challenge.ts, browser storage, keys = site keys or 'exp:<id>'); wording is past tense. Why: visitors record what they did; no backend yet.
 - What's Happening reads experience.json months via src/lib/happenings.ts (keyword themes, month-level dates). Why: one calendar source.
