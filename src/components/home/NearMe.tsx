@@ -1,0 +1,73 @@
+import { useMemo, useState } from "react";
+import { Link } from "@tanstack/react-router";
+import { Car, Footprints, LocateFixed, MapPin, Navigation, Route as RouteIcon, X } from "lucide-react";
+import { mapPlaces, distanceKm } from "@/lib/tourism-map";
+import { towns } from "@/lib/discover";
+
+type Origin = { label: string; at: [number, number] };
+const ROAD_FACTOR = 1.3; // straight line to approximate road distance
+const fmtTime = (h: number) => h < 1 ? `${Math.max(1, Math.round(h * 60))} min` : `${Math.floor(h)} hr ${Math.round((h % 1) * 60)} min`;
+
+/** Estimates only: road km ≈ straight line × 1.3, driving 40 km/h, walking 5 km/h. */
+export function nearestPlaces(at: [number, number], limit = 12) {
+  return mapPlaces.map(p => {
+    const km = distanceKm(at, [p.lat, p.lng]) * ROAD_FACTOR;
+    return { ...p, km, drive: km / 40, walk: km / 5 };
+  }).sort((a, b) => a.km - b.km).slice(0, limit);
+}
+
+export function NearMe() {
+  const [open, setOpen] = useState(false);
+  const [origin, setOrigin] = useState<Origin | null>(null);
+  const [status, setStatus] = useState<string | null>(null);
+  const results = useMemo(() => origin ? nearestPlaces(origin.at) : [], [origin]);
+  const locate = () => {
+    if (!("geolocation" in navigator)) { setStatus("Location is not available on this device. Choose where you are instead."); return; }
+    setStatus("Finding your location…");
+    navigator.geolocation.getCurrentPosition(
+      pos => { setOrigin({ label: "Your current location", at: [pos.coords.latitude, pos.coords.longitude] }); setStatus(null); },
+      () => setStatus("We couldn't get your location. Allow location access or choose where you are."),
+      { enableHighAccuracy: true, timeout: 10000 });
+  };
+  return <>
+    <button type="button" className="near-me-btn" onClick={() => setOpen(true)}><LocateFixed aria-hidden />What's near me</button>
+    {open && <div className="near-me-overlay" role="dialog" aria-modal="true" aria-label="What's near me" onClick={e => { if (e.target === e.currentTarget) setOpen(false); }}>
+      <div className="near-me-panel">
+        <header className="near-me-head">
+          <div><p>NaTAA Gambia</p><h2 className="font-display">What's near me</h2></div>
+          <button type="button" aria-label="Close" onClick={() => setOpen(false)}><X /></button>
+        </header>
+        <div className="near-me-controls">
+          <button type="button" className="near-me-gps" onClick={locate}><Navigation aria-hidden />Use my current location</button>
+          <label className="near-me-pick"><MapPin aria-hidden /><span className="sr-only">Or choose where you are</span>
+            <select value="" onChange={e => { const t = towns.find(x => x.slug === e.target.value); if (t) { setOrigin({ label: t.name, at: [t.lat, t.lng] }); setStatus(null); } }}>
+              <option value="">Or choose where you are…</option>
+              {towns.map(t => <option key={t.slug} value={t.slug}>{t.name}</option>)}
+            </select>
+          </label>
+        </div>
+        {status && <p className="near-me-status" role="status">{status}</p>}
+        {origin && <>
+          <p className="near-me-from">Closest to <strong>{origin.label}</strong> · distances and times are estimates</p>
+          <ol className="near-me-list">
+            {results.map(r => <li key={r.site.key}>
+              <Link to="/sites/$siteId" params={{ siteId: r.site.key }} className="near-me-item" onClick={() => setOpen(false)}>
+                {r.site.photos[0] ? <img src={r.site.photos[0].url} alt={r.site.photos[0].alt} /> : <span className="near-me-noimg"><MapPin /></span>}
+                <span className="near-me-body">
+                  <strong>{r.site.title}</strong>
+                  <small>{r.site.manuscriptId} · {r.site.classification} · {r.site.locality}</small>
+                  <span className="near-me-metrics">
+                    <span><RouteIcon aria-hidden />{r.km < 1 ? `${Math.round(r.km * 1000)} m` : `${r.km.toFixed(1)} km`}</span>
+                    <span><Car aria-hidden />{fmtTime(r.drive)}</span>
+                    {r.km <= 5 && <span><Footprints aria-hidden />{fmtTime(r.walk)}</span>}
+                  </span>
+                </span>
+              </Link>
+              <a className="near-me-dir" href={`https://www.google.com/maps/dir/?api=1&origin=${origin.at[0]},${origin.at[1]}&destination=${r.lat},${r.lng}`} target="_blank" rel="noopener noreferrer">Directions</a>
+            </li>)}
+          </ol>
+        </>}
+      </div>
+    </div>}
+  </>;
+}

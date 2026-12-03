@@ -14,17 +14,20 @@ const socials = [
   { name: "Pinterest", href: "https://www.pinterest.com", d: "M12 0a12 12 0 0 0-4.37 23.17c-.1-.95-.2-2.4.04-3.44l1.4-5.97s-.35-.71-.35-1.78c0-1.67.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-1 4-.28 1.19.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.5 0-2.87-2.06-4.88-5-4.88-3.42 0-5.42 2.56-5.42 5.2 0 1.04.4 2.14.9 2.74.1.12.1.23.08.35l-.33 1.35c-.05.22-.18.27-.4.16-1.5-.69-2.43-2.88-2.43-4.64 0-3.78 2.74-7.26 7.92-7.26 4.16 0 7.39 2.97 7.39 6.93 0 4.13-2.6 7.46-6.23 7.46-1.22 0-2.36-.63-2.76-1.38l-.75 2.85c-.27 1.04-1 2.35-1.5 3.15A12 12 0 1 0 12 0Z" },
 ];
 
-const languages = ["English", "Français", "Deutsch", "Español", "العربية", "Wolof"];
+const languages = [
+  ["ENG", "English"], ["NL", "Nederlands (Dutch)"], ["DE", "Deutsch (German)"], ["SV", "Svenska (Swedish)"], ["NO", "Norsk (Norwegian)"], ["DA", "Dansk (Danish)"],
+  ["ES", "Español (Spanish)"], ["FR", "Français (French)"], ["IT", "Italiano (Italian)"], ["PT", "Português (Portuguese)"], ["FI", "Suomi (Finnish)"], ["TR", "Türkçe (Turkish)"],
+  ["RU", "Русский (Russian)"], ["AR", "العربية (Arabic)"], ["ZH", "中文 (Chinese)"], ["JA", "日本語 (Japanese)"], ["ID", "Bahasa Indonesia (Indonesian)"], ["CA", "Català (Catalan)"],
+] as const;
 
 function LanguageSelect({ compact = false }: { compact?: boolean }) {
+  const [code, setCode] = useState("ENG");
   return (
-    <label className={`header-language inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-1 text-xs font-semibold text-brand-navy ${compact ? "header-language-compact" : ""}`}>
-      <Globe className="size-3.5 shrink-0" aria-hidden />
+    <label className={`header-language relative inline-flex items-center gap-1 ${compact ? "header-language-compact" : ""}`}>
+      <span aria-hidden>{code}</span><ChevronDown className="size-3" aria-hidden />
       <span className="sr-only">Language</span>
-      <select defaultValue="English" className="cursor-pointer bg-transparent outline-hidden">
-        {languages.map((l) => (
-          <option key={l} value={l}>{compact ? l.slice(0, 2).toUpperCase() : l}</option>
-        ))}
+      <select value={code} onChange={e => setCode(e.target.value)} className="absolute inset-0 cursor-pointer opacity-0">
+        {languages.map(([c, name]) => <option key={c} value={c}>{name}</option>)}
       </select>
     </label>
   );
@@ -99,13 +102,12 @@ export function SiteHeader() {
       {/* Desktop */}
       <div className="hidden xl:block">
         <div className="header-utility text-xs font-semibold text-brand-navy">
-          {exploreMark}
           <div className="header-utility-actions">
           <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="px-5 py-2.5 text-xs" />
           <nav aria-label="Social media" className="header-socials">
             {socials.map((s) => (
               <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="transition-colors hover:text-brand-blue">
-                <svg viewBox="0 0 24 24" className="size-4" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2} strokeLinecap="round"><path d={s.d} /></svg>
+                <svg viewBox="0 0 24 24" className="size-3.5" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2} strokeLinecap="round"><path d={s.d} /></svg>
               </a>
             ))}
           </nav>
@@ -117,7 +119,7 @@ export function SiteHeader() {
         {/* Symmetric gutters keep the logo on the true viewport centre */}
         <div className="header-main relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-8 pb-3">
           <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2">
-            {leftTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
+            {leftTabs.map((t) => t.slug === "explore" ? <div key={t.slug}>{exploreMark}</div> : <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
           <Link to="/" aria-label="NaTAA Gambia home" className="-mt-8 px-6">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[96px] mix-blend-multiply" />

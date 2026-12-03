@@ -1,4 +1,7 @@
 # Current homepage refinements
+- [x] Tourism News ticker, What's near me, 18 languages, header/hero/welcome refinements.
+- [ ] Real Ministry of Tourism / GTBoard news items (waiting on user content).
+- [ ] Translating site text into the 18 languages (selector only for now).
 - [x] Add the flag-and-GM Explore menu shortcut, blue Visit button, far-right social icons, and move Banjul time opposite Discover; remove under-tab cues.
 - [x] Add distinct ecotourism, sustainable tourism and regenerative travel pathways, keeping “Travel that gives back” attached to regenerative travel.
 - [x] Make the homepage scroller modestly faster and change its background while retaining Gambian flag colours.

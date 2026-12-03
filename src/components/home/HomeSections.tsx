@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowRight, CloudSun, Sun, Cloud, CloudRain, CloudLightning, FileCheck2, HelpCircle, Plane, Route as RouteIcon, User, Heart, Users, PartyPopper, UsersRound, Leaf, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { BanjulClock } from "@/components/SiteHeader";
 import experience from "@/data/experience.json";
 import logo from "@/assets/nataa-logo.png.asset.json";
 
@@ -57,7 +58,7 @@ export function HomeWelcome() {
   return <section id="welcome" className="hw">
     <div className="hw-inner hw-inner-solo">
       <div className="hw-intro">
-        <p className="hw-kicker">Welcome to The Gambia</p>
+        <div className="hw-welcome-row"><p className="hw-kicker">Welcome to the Smiling Coast of Africa</p><div className="hw-clock"><BanjulClock /></div></div>
         <h2 className="font-display">Discover The Gambia</h2>
         <p className="hw-lead">Africa's smallest mainland country, with one of its biggest hearts and smiles. A ribbon of land along one of West Africa's great rivers.</p>
         <p>Whether you are looking to experience our tourism products, explore our history and heritage, discover Gambian culture and identity, or experience living traditions, NaTAA brings the diversity of The Gambia's tourism assets together in one place. Find it all here.</p>

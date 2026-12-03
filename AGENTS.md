@@ -52,7 +52,6 @@ use the editor.
 - Gambia Beyond (tab 05) data lives in src/data/beyond.json (5 collections as ordered blocks + items, text verbatim from the user file), photos hotlinked from Wikimedia Commons with credit; working-register IDs in the file are hidden and items link to sites by name only. Why: permanent manuscript IDs must not be contradicted.
 - Gambia Beyond menu links isolate collections; manuscript introductions and stories render openly, with Nearby Escapes grouped by src/lib/nearby-escapes.ts and a client-only Leaflet map. Why: preserve readable copy and accurate destination grouping.
 
-- Beyond CDN photos keep original licensed URLs as fallbacks. Why: independent hosting.
 - Homepage "Discover The Gambia" map: towns in src/lib/discover.ts; each site joins its nearest town and town photos reuse its sites' credited photos. Why: only towns/sites already in the system, no new photo sources.
 - Stories of The Gambia (tab 06) data lives in src/data/stories.json (7 sections, sub-collections, filter tabs verbatim from the user file); section photos reuse credited site photos; stories themselves are pending. Why: user's Stories file gives structure, not articles.
 - Beyond item site links open an in-page SitePreviewDialog, not a navigation. Why: user wants visitors to stay on the page.
@@ -62,3 +61,5 @@ use the editor.
 - Gambia Beyond pages: Nearby Escapes map sits above the listings; destination link list and the five collection tabs sit at the bottom. Why: user's layout instruction.
 - NaTAA Challenge lives at /challenge (src/lib/challenge.ts, browser storage, keys = site keys or 'exp:<id>'); wording is past tense. Why: visitors record what they did; no backend yet.
 - What's Happening reads experience.json months via src/lib/happenings.ts (keyword themes, month-level dates). Why: one calendar source.
+- Near-me (NearMe.tsx): road km ≈ line×1.3, 40 km/h drive, 5 km/h walk. Why: keyless, no routing service.
+- News ticker items: src/data/tourism-news.json. Why: editable until a backend exists.

@@ -1,14 +1,15 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
-import { tourismSites } from "@/lib/tourism";
 import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
-import { BanjulClock, SiteHeader } from "@/components/SiteHeader";
+import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import riverVideo from "@/assets/home/river-gambia-aerial.mp4.asset.json";
 import { HomeHappening } from "@/components/happening/HomeHappening";
 import { HomeMoreThanMap } from "@/components/home/HomeMoreThanMap";
 import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
 import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
+import { NearMe } from "@/components/home/NearMe";
+import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
 import { RiverOpening } from "@/components/discover/RiverOpening";
 
 export const Route = createFileRoute("/")({
@@ -26,7 +27,7 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { top: `${tourismSites.length} Sites`, label: "Verified", tone: "is-gold", to: "/tourism-sites", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG", alt: "Arch 22, Banjul" },
+  { top: "200+ Sites", label: "Verified", tone: "is-gold", to: "/tourism-sites", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG", alt: "Arch 22, Banjul" },
   { top: "600+ Birds", label: "Species", tone: "is-green", to: "/things-to-do", img: "/things-to-do/birdwatching.jpg", alt: "Gambian bird" },
   { top: "130+", label: "Immersive Experiences", tone: "is-red", to: "/experience", img: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domoda.jpg", alt: "Domoda, Gambian food" },
   { top: "30+", label: "Living Culture", tone: "is-blue", to: "/culture-heritage", img: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kankurang_Masquerade_from_Gambia.jpg", alt: "Kankurang masquerade" },
@@ -56,15 +57,16 @@ function Index() {
   return (
     <div className="home-page min-h-screen bg-card">
       <SiteHeader />
+      <HomeNewsTicker />
       <main>
         <figure className="relative">
           <div className="home-opening relative overflow-hidden">
             <RiverOpening video={{ url: riverVideo.url }} />
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="home-opening-inner relative">
-              <p className="home-kicker">Your Gateway to</p>
-              <div className="home-title-row"><h1 className="home-title font-display text-primary-foreground">Discover <em>The Gambia</em></h1><div className="home-destination-clock"><BanjulClock /></div></div>
+              <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
               <HomeSearch />
+              <NearMe />
               <div className="home-stats">
                 {stats.map(s => <Link key={s.top} to={s.to} className={`home-stat ${s.tone}`}><img src={s.img} alt={s.alt} loading="lazy" /><span><small>{s.top}</small><strong>{s.label}</strong></span></Link>)}
               </div>
