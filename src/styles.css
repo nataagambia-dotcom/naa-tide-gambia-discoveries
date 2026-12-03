@@ -2040,7 +2040,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .dg-title { color: var(--dest-navy); }
 .gx-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 1.25rem; align-items: stretch; }
 .gx-map-card { min-width: 0; display: flex; flex-direction: column; border-radius: 24px; background: var(--dest-sand); border: 1px solid color-mix(in oklab, var(--dest-navy) 12%, transparent); padding: 1rem 1rem .75rem; }
-.gx-map-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; }
+.gx-map-head { position: relative; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; }
 .gx-map-head p { color: var(--dest-ink); font-size: .9rem; }
 .gx-map-head p strong { font-family: var(--font-display); font-size: 1.7rem; color: var(--dest-navy); margin-right: .3rem; }
 .gx-view-toggle { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--card); border: 1px solid color-mix(in oklab, var(--dest-navy) 15%, transparent); }
@@ -2070,7 +2070,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .gx-badge.is-below .gx-badge-name { margin: 0 0 6px; }
 .gx-badge-pin { width: 0; height: 0; border-left: 7px solid transparent; border-right: 7px solid transparent; border-top: 9px solid var(--dest-green); }
 .gx-badge.is-below .gx-badge-pin { border-top: 0; border-bottom: 9px solid var(--dest-green); }
-.gx-focus { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; gap: .85rem; margin-top: .75rem; padding: .7rem .9rem; border-radius: 16px; background: var(--dest-navy); color: var(--dest-on-navy); min-height: 76px; }
+.gx-focus { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; align-items: center; gap: .85rem; margin-top: .75rem; padding: .7rem .9rem; border-radius: 16px; background: var(--dest-navy); color: var(--dest-on-navy); height: 84px; overflow: hidden; }
 .gx-focus-photo { width: 56px; height: 56px; border-radius: 999px; overflow: hidden; border: 3px solid var(--dest-green); background: var(--dest-navy-soft); }
 .gx-focus-photo img { width: 100%; height: 100%; object-fit: cover; }
 .gx-focus small { display: block; font-size: .66rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--dest-gold); }
@@ -2107,9 +2107,10 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
   .gx-list { max-height: 420px; }
 }
 @media (max-width: 640px) {
-  .gx-focus { grid-template-columns: 48px minmax(0, 1fr); }
   .gx-focus-photo { width: 48px; height: 48px; }
-  .gx-open { grid-column: 1 / -1; justify-self: start; }
+  .gx-focus { grid-template-columns: 48px minmax(0, 1fr) auto; gap: .6rem; padding: .6rem .7rem; }
+  .gx-open-name { display: none; }
+  .gx-focus-hint { font-size: .78rem; }
   .gx-badge-photo { width: 56px; height: 56px; border-width: 3px; }
   .gx-pill-text { font-size: 15px; }
 }
