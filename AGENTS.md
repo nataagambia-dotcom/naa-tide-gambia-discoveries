@@ -62,4 +62,4 @@ use the editor.
 
 - Halal Travel gateway lives at /halal-travel (own page, linked as the 8th Visit The Gambia menu group, index 7 in MenuPanel). Why: user asked for it under Visit The Gambia; /visit is a leaf page.
 - Retire in The Gambia ("Gambia for Life") lives at /retire-in-the-gambia, 9th Visit menu group (index 8); photos reuse credited town heroes. Why: user content for long stays.
-- Halal Gastronomy lives at /halal-gastronomy, linked from the Food & Gastronomy theme page; reuses ht-* page styles and AI-labelled photos in src/assets/halal. Why: user asked for it under Gastronomy.
+- Halal Gastronomy: /halal-gastronomy, linked from the Food theme page. Why: user asked.
