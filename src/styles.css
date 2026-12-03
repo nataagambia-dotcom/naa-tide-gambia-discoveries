@@ -1770,3 +1770,6 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .hw-clock .clock-text small { opacity: .7; }
 .hw-clock .clock-text strong { font-size: 26px; }
 .home-opening-inner > .near-me-overlay { max-width: none; }
+
+/* ---------- Header: symmetric breathing room around the centred logo ---------- */
+.header-main > a { padding-inline: clamp(28px, 4vw, 64px); }
