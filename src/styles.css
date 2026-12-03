@@ -2239,3 +2239,4 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .rt-list { display: grid; gap: 8px; margin-top: 10px; } .rt-list li { padding-left: 26px; position: relative; line-height: 1.6; } .rt-list li::before { content: ""; position: absolute; left: 4px; top: .55em; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
 .rt-places { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; } .rt-places h3 { font-family: Georgia, serif; font-size: 1.4rem; color: var(--ht-ink); margin: 6px 0; } .rt-places p { line-height: 1.6; }
 .rt-gap { margin-top: 18px; display: inline-flex; }
+@media (min-width: 1100px) { .rt-places.hg-dishes { grid-template-columns: repeat(4, minmax(0,1fr)); } }

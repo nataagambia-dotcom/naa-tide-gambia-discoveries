@@ -56,7 +56,7 @@ function RetirePage() {
       </section>
 
       <nav className="ht-nav" aria-label="Retirement chapters">
-        {[["why", "Why retire here"], ["winter", "Escape the winter"], ["live", "Where to live"], ["cost", "Cost of living"], ["invest", "Retire & invest"], ["health", "Healthcare"], ["move", "Residency"], ["stories", "Stories"], ["faq", "FAQ"]].map(([id, l]) => <a key={id} href={`#${id}`}>{l}</a>)}
+        {[["why", "Why retire here"], ["winter", "Escape the winter"], ["live", "Where to live"], ["cost", "Cost of living"], ["nomads", "Nomads & couples"], ["invest", "Retire & invest"], ["health", "Healthcare"], ["move", "Residency"], ["stories", "Stories"], ["faq", "FAQ"]].map(([id, l]) => <a key={id} href={`#${id}`}>{l}</a>)}
       </nav>
 
       <section id="intro" className="ht-why">
@@ -66,7 +66,7 @@ function RetirePage() {
         <p className="ht-why-intro">Imagine waking up to the sound of the Atlantic Ocean, spending your mornings beneath tropical sunshine, exploring colourful local markets and becoming part of a community where hospitality is a way of life. With its warm climate, English-speaking environment, rich cultural heritage, coastal landscapes and welcoming communities, The Gambia offers an appealing alternative for those considering retirement abroad.</p>
         <p className="ht-why-intro">Whether you are looking for a permanent home, a seasonal escape from colder winters or an extended stay to explore a different way of life, discover what the Smiling Coast could offer your next chapter.</p>
         <h3 className="rt-sub">Who this is for</h3>
-        <ol>{["Retirees looking for a peaceful, affordable, sunny home", "Diaspora Gambians returning or investing", "Long-stay visitors and remote workers", "People seeking a slower, warmer way of life"].map((w, i) => <li key={w}><span>{String(i + 1).padStart(2, "0")}</span>{w}</li>)}</ol>
+        <ol>{["Retirees looking for a peaceful, affordable, sunny home", "Diaspora Gambians returning or investing", "Long-stay visitors, digital nomads and remote workers", "Young couples looking for affordable housing", "People seeking a slower, warmer way of life"].map((w, i) => <li key={w}><span>{String(i + 1).padStart(2, "0")}</span>{w}</li>)}</ol>
         <div className="ht-plan-grid rt-pillars">{pillars.map(p => <a key={p.id} href={`#${p.id}`}><h3>{p.t}</h3><p>{p.d}</p><b>{p.c} →</b></a>)}</div>
       </section>
 
@@ -106,6 +106,16 @@ function RetirePage() {
           <p>Affordable property, renting and everyday living — compared to Europe and North America — are among the reasons many choose The Gambia. Practical, regularly updated information will cover accommodation, groceries, local transport, utilities, healthcare, domestic services, internet connectivity and leisure activities.</p>
           <aside className="ht-tip"><strong>Coming soon</strong>An interactive retirement budget calculator to estimate your monthly expenses.</aside>
         </div>
+      </section>
+
+      <section id="nomads" className="ht-why">
+        <p className="ht-eyebrow">Digital Nomads &amp; Young Couples</p>
+        <h2>Work, live and start out on the Smiling Coast</h2>
+        <p className="ht-why-intro"><strong>Digital nomads are welcome.</strong> Bring your laptop, swap winter for sunshine and work from a country where the beach is never far away — then spend your evenings by the Atlantic or exploring local markets and music.</p>
+        <p className="ht-why-intro"><strong>Young couples looking for affordable housing</strong> will find that in The Gambia you are rarely more than about 10 minutes from a beach, from almost every corner of the coast. Buying property is relatively affordable compared to many other destinations, whether close to the beach or in the quieter inland areas.</p>
+        <p className="ht-why-intro">NaTAA Gambia can connect you with reliable housing and real estate agencies offering tailored services — from long-term rentals to finding your first home.</p>
+        <aside className="ht-tip"><strong>Good to know</strong>Property purchases and long stays are subject to Gambian regulations. Always carry out independent checks before signing.</aside>
+        <Link to="/top-picks" className="ht-cta rt-gap">Find housing &amp; local services <ArrowRight /></Link>
       </section>
 
       <section id="invest" className="ht-chapter ht-flip">
