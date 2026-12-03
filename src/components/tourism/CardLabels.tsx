@@ -18,7 +18,13 @@ const categoryTones: [RegExp, number][] = [
   [/adventure|escap|tour|walk/i, 12],
 ];
 
+// World Heritage components (Kunta Kinteh Island & Related Sites; Senegambian Stone Circles).
+const unescoKeys = new Set(["NATAA-ID-D001", "NATAA-ID-D002", "NATAA-ID-D003", "NATAA-ID-P003", "NATAA-ID-P030", "NATAA-ID-P031",
+  "NATAA-ID-P032", "NATAA-ID-P036", "NATAA-ID-P042", "NATAA-ID-P043", "NATAA-ID-P044", "NATAA-ID-P046"]);
+export const isUnescoSite = (site?: TourismSite) => !!site && unescoKeys.has(site.key);
+
 export function CategoryLabel({ label, site }: { label?: string; site?: TourismSite }) {
+  if (isUnescoSite(site)) return <span className="category-label category-label-unesco">UNESCO</span>;
   const matched = allThemes.find(theme => theme.categories.some(category => category.siteKeys.includes(site?.key ?? "")));
   const title = label || matched?.name || site?.themes[0] || "Explore The Gambia";
   const exact = allThemes.find(theme => theme.name.toLowerCase() === title.toLowerCase());

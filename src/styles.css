@@ -1838,3 +1838,16 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .theme-hero-text h1 { font-family: var(--font-sans); font-weight: 600; font-size: 44px; line-height: 1.2; letter-spacing: 0; }
 .theme-category-head h2 { font-family: var(--font-sans); font-weight: 600; font-size: 22px; line-height: 1.4; }
 @media (max-width: 600px) { .theme-hero-text h1 { font-size: 30px; } }
+
+/* Header alignment refinement: one baseline, even spacing, logo clear of tabs */
+.site-header .header-main { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); column-gap: 0; align-items: center; padding: 10px clamp(20px, 2.5vw, 40px) 10px; }
+.site-header .header-main > nav { display: flex; align-items: center; justify-content: space-between; gap: clamp(8px, 1.4vw, 24px); min-width: 0; }
+.site-header .header-main > nav[aria-label="Primary left"] { padding-right: clamp(20px, 2.5vw, 40px); }
+.site-header .header-main > nav[aria-label="Primary right"] { padding-left: clamp(20px, 2.5vw, 40px); }
+.site-header .header-main > a { margin: 0; padding-inline: 0; display: flex; align-items: center; justify-content: center; }
+.site-header .header-main > a img { width: 88px; }
+.site-header .header-main .nav-tab, .site-header .header-main .header-explore-mark { height: 44px; font-size: clamp(13px, 1vw, 15px); font-weight: 700; letter-spacing: 0; white-space: nowrap; padding-inline: 4px; line-height: 1; display: inline-flex; align-items: center; gap: 6px; }
+.site-header .header-main .nav-tab svg { width: 14px; height: 14px; opacity: .7; }
+.site-header .header-main .header-explore-mark sup { position: relative; top: -.55em; margin: 0 0 0 -3px; font-size: 9px; line-height: 1; align-self: center; }
+.site-header .header-main .header-gambia-flag { width: 24px; height: 16px; margin-left: 4px; border-radius: 2px; box-shadow: 0 0 0 1px var(--border); }
+.category-label.category-label-unesco { --category-colour: oklch(0.45 0.13 250); letter-spacing: .12em; }
