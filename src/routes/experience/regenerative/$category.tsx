@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -24,7 +25,7 @@ function RegenPage() {
       <section className="ttd-lead"><h2>Why it matters</h2><p>{r.intro}</p></section>
       <h2 className="ttd-h2">Ways to take part</h2>
       <div className="exp-acts">{r.activities.map(a => <article key={a.title} className="exp-act">
-        <ExpFigure photo={a.photo} alt={a.title} />
+        <div className="labelled-media"><ExpFigure photo={a.photo} alt={a.title} /><CardLabels label={r.title} /></div>
         <div><h3>{a.title}</h3><p>{a.text}</p>
           <p className="exp-hosts"><strong>Local hosts:</strong> {a.hosts}</p>
           <p className="exp-avail"><strong>Availability:</strong> {a.availability}</p></div>

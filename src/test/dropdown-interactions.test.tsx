@@ -28,6 +28,7 @@ describe("Photo dropdown interactions", () => {
         const destinations: Record<string, string> = {
           "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do/beaches-and-coastal-leisure",
           experience: "/experience/traditional/a", beyond: "/beyond/hidden-gems",
+          stories: "/stories/historians-chair", visit: "/visit",
         };
         expect(category.getAttribute("href")).toBe(destinations[tab.slug]);
       } else {

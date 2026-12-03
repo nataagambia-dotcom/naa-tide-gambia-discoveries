@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -35,7 +36,7 @@ function TtdCollectionPage() {
       </div>
       <h2 className="ttd-h2">Experiences & visitor guides</h2>
       <div className="ttd-guides">{shown.map(g => <Link key={g} to="/things-to-do/$collection/$guide" params={{ collection: c.slug, guide: guideSlug(g) }} className="ttd-guide">
-        <img src={c.image} alt="" loading="lazy" width={400} height={260} />
+        <div className="labelled-media"><img src={c.image} alt="" loading="lazy" width={400} height={260} /><CardLabels label={topic || c.title} /></div>
         <div><strong>{g}</strong><span>Read the guide <ArrowRight /></span></div>
       </Link>)}</div>
       <h2 className="ttd-h2">More to explore</h2>

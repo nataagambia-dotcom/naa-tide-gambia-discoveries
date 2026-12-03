@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -24,7 +25,7 @@ function TtdLanding() {
     {ttdSections.map(s => <section key={s.slug} className="ttd-section">
       <h2>{s.label}</h2><p>{s.sub}</p>
       <div className="ttd-thumbs">{ttdCollections.filter(c => c.section === s.slug).map(c => <figure key={c.slug} className="ttd-thumb">
-        <Link to="/things-to-do/$collection" params={{ collection: c.slug }} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={600} height={600} /><strong>{c.title}</strong></Link>
+        <Link to="/things-to-do/$collection" params={{ collection: c.slug }} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={600} height={600} /><CardLabels label={c.title} /><strong>{c.title}</strong></Link>
         <figcaption>{ttdCredit(c)}</figcaption>
       </figure>)}</div>
     </section>)}

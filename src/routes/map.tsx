@@ -5,6 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { TourismMap } from "@/components/tourism/TourismMap";
 import { regions } from "@/lib/tourism";
 import { distanceKm, filterPlaces, mapPlaces, mapThemes, mapTypes } from "@/lib/tourism-map";
+import { CardLabels } from "@/components/tourism/CardLabels";
 
 const str = (v: unknown) => (typeof v === "string" && v ? v : undefined);
 type MapSearch = { q?: string | undefined; tier?: string | undefined; region?: string | undefined; type?: string | undefined; theme?: string | undefined; site?: string | undefined };
@@ -75,7 +76,7 @@ function MapPage() {
         <TourismMap places={places} selected={search.site} me={me} onSelect={key => set({ site: key })} />
         {chosen && <div className="tmap-card" data-tier={chosen.site.classification.toLowerCase()}>
           <button type="button" className="tmap-card-close" aria-label="Close" onClick={() => set({ site: undefined })}><X /></button>
-          {chosen.site.photos[0] && <figure><img src={chosen.site.photos[0].url} alt={chosen.site.photos[0].alt} /><figcaption>{chosen.site.photos[0].credit}</figcaption></figure>}
+          {chosen.site.photos[0] && <figure className="labelled-media"><img src={chosen.site.photos[0].url} alt={chosen.site.photos[0].alt} /><figcaption>{chosen.site.photos[0].credit}</figcaption><CardLabels site={chosen.site} /></figure>}
           <p className="tmap-card-tier">{chosen.site.classification} · {chosen.site.registryId ?? chosen.site.manuscriptId}</p>
           <h2>{chosen.site.title}</h2>
           <p className="tmap-card-loc"><MapPin aria-hidden="true" />{chosen.site.locality} · {chosen.type}</p>

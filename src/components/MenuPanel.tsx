@@ -14,6 +14,7 @@ import { expCollections, regenerative } from "@/lib/experience";
 import { storyMenuTarget } from "@/lib/stories";
 import { beyondCollections, beyondCover, beyondMenuTarget } from "@/lib/beyond";
 import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
+import { CardLabels } from "@/components/tourism/CardLabels";
 
 export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -30,7 +31,7 @@ export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }
       {tab.slug === "things-to-do" ? <div className="ttd-menu-sections">{ttdSections.map(sec => <div key={sec.slug} className="ttd-menu-section">
         <div className="ttd-menu-head"><h3>{sec.label}</h3><p>{sec.sub}</p></div>
         <div className="ttd-menu-grid">{ttdCollections.filter(c => c.section === sec.slug).map(c => <figure key={c.slug} className="ttd-thumb">
-          <Link to="/things-to-do/$collection" params={{ collection: c.slug }} onClick={onClose} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={400} height={300} /><strong>{c.title}</strong></Link>
+          <Link to="/things-to-do/$collection" params={{ collection: c.slug }} onClick={onClose} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={400} height={300} /><CardLabels label={c.title} /><strong>{c.title}</strong></Link>
           <figcaption title={ttdCredit(c)}>{ttdCredit(c)}</figcaption>
         </figure>)}</div>
       </div>)}</div> : tab.slug === "beyond" ? <div className="by-menu-grid">{beyondCollections.map((c, index) => {

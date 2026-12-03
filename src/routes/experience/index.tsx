@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -29,7 +30,7 @@ function ExperienceLanding() {
       <h2>Experience living Gambian culture</h2>
       <p className="exp-sub">{traditional.length} experiences across nine collections. Choose a collection, then an experience for its story, four chapters and photos.</p>
       <div className="exp-tiles">{expCollections.map(c => <Link key={c.code} to="/experience/traditional/$collection" params={{ collection: c.code.toLowerCase() }} className="exp-tile">
-        <ExpFigure photo={collectionCover(c.code)} alt={c.name} />
+        <div className="labelled-media"><ExpFigure photo={collectionCover(c.code)} alt={c.name} /><CardLabels label={c.name} /></div>
         <div><span>Collection {c.code} · {c.count} experiences</span><strong>{c.name}</strong></div>
       </Link>)}</div>
     </section>
@@ -39,7 +40,7 @@ function ExperienceLanding() {
       <h2>Discover The Gambia. Be part of its positive future.</h2>
       <p className="exp-sub">Restore nature, support local livelihoods and help keep living heritage alive.</p>
       <div className="exp-tiles">{regenerative.map(r => <Link key={r.id} to="/experience/regenerative/$category" params={{ category: r.slug }} className="exp-tile">
-        <ExpFigure photo={r.photo} alt={r.title} />
+        <div className="labelled-media"><ExpFigure photo={r.photo} alt={r.title} /><CardLabels label="Regenerative Tourism" /></div>
         <div><span>{r.number.padStart(2, "0")} · {r.activities.length} ways to take part</span><strong>{r.title}</strong><em>{r.tagline}</em></div>
       </Link>)}</div>
     </section>

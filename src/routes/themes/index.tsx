@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { allThemes, foodCount, themeLook, themeSiteCount } from "@/lib/themes";
 
 export const Route = createFileRoute("/themes/")({
@@ -26,8 +27,8 @@ function ThemesLanding() {
       const count = theme.slug === "food-gastronomy" ? foodCount : themeSiteCount(theme);
       return <article key={theme.slug} className="theme-card" style={{ "--theme": color } as React.CSSProperties}>
         <Link to="/themes/$theme" params={{ theme: theme.slug }} className="theme-card-link" aria-label={`Explore ${theme.name}`}>
-          <figure>{theme.photo && <img src={theme.photo.url} alt={theme.photo.alt} loading="lazy" width={900} height={600} />}<span className="theme-icon"><Icon aria-hidden="true" /></span><span className="theme-num">{String(theme.num).padStart(2, "0")}</span></figure>
-          <div className="theme-card-body"><h2>{theme.name}</h2><p>{theme.intro}</p><span className="theme-count">{count > 0 ? `${count} ${theme.slug === "food-gastronomy" ? "foods & places" : "places"}` : "Experiences coming soon"}<ArrowRight /></span></div>
+          <figure>{theme.photo && <img src={theme.photo.url} alt={theme.photo.alt} loading="lazy" width={900} height={600} />}<CardLabels label={theme.name} /></figure>
+          <div className="theme-card-body"><div className="theme-card-heading"><span className="theme-icon"><Icon strokeWidth={1.6} aria-hidden="true" /></span><h2>{theme.name}</h2></div><p>{theme.intro}</p><span className="theme-count">{count > 0 ? `${count} ${theme.slug === "food-gastronomy" ? "foods & places" : "places"}` : "Experiences coming soon"}<ArrowRight /></span></div>
         </Link>
         <p className="theme-credit">{theme.photo?.credit ?? "Photo coming soon"}</p>
       </article>;

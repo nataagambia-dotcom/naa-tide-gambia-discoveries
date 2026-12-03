@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, BadgeCheck, Building2, Compass, Flame, MapPin, Search, Sparkles, Star, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -60,17 +61,17 @@ function TopPicks() {
     <div className="results-heading"><p role="status"><strong>{total}</strong> {section === "neighbourhoods" ? "areas" : section === "partners" ? "partners" : "listings"}</p>{(s.q || s.cat) && <Button variant="ghost" onClick={() => set({ section })}><X />Clear filters</Button>}</div>
 
     {section === "neighbourhoods" && <div className="tp-grid">{areaList.slice(0, shown).map(a => <Link key={a.slug} to="/top-picks/area/$area" params={{ area: a.slug }} className="tp-card tp-card--area">
-      <TpGallery photos={a.photos} title={a.name} />
+      <div className="labelled-media"><TpGallery photos={a.photos} title={a.name} /><CardLabels label="Neighbourhoods & Towns" /></div>
       <div className="tp-card-body"><p className="tp-meta"><MapPin aria-hidden="true" />{a.town}</p><h3>{a.name}</h3><p className="tp-tag">{a.tag}</p><p className="tp-desc">{a.description}</p><span className="tp-go">Explore the area<ArrowRight /></span></div>
     </Link>)}</div>}
 
     {section === "partners" && <div className="tp-grid">{partnerList.map(p => <Link key={p.id} to="/top-picks/$id" params={{ id: p.id }} className="tp-card tp-card--partner">
-      <TpGallery photos={p.photos} title={p.name} />
+      <div className="labelled-media"><TpGallery photos={p.photos} title={p.name} /><CardLabels label={p.subcategory} /></div>
       <div className="tp-card-body"><span className="tp-partner-badge"><BadgeCheck aria-hidden="true" />{p.status}</span><p className="tp-meta">{p.subcategory} · {p.town} · {p.id}</p><h3>{p.name}</h3><p className="tp-desc">{p.description}</p><span className="tp-go">View partner profile<ArrowRight /></span></div>
     </Link>)}</div>}
 
     {(section === "featured" || section === "new" || section === "essentials") && <div className="tp-grid">{list.slice(0, shown).map(l => <Link key={l.id} to="/top-picks/$id" params={{ id: l.id }} className="tp-card">
-      <TpGallery photos={l.photos.length ? l.photos : l.areaPhotos} title={l.name} {...(!l.photos.length && l.areaPhotos.length ? { note: `Area photo · ${l.town}` } : {})} />
+      <div className="labelled-media"><TpGallery photos={l.photos.length ? l.photos : l.areaPhotos} title={l.name} {...(!l.photos.length && l.areaPhotos.length ? { note: `Area photo · ${l.town}` } : {})} /><CardLabels label={l.category} /></div>
       <div className="tp-card-body">
         <div className="tp-badges"><span className="tp-cat">{l.category}</span>{l.hotspot && <span className="tp-hot"><Flame aria-hidden="true" />Local hotspot</span>}{section === "new" && <span className="tp-new">New</span>}</div>
         <p className="tp-meta"><MapPin aria-hidden="true" />{l.town} · {l.id}</p><h3>{l.name}</h3><p className="tp-desc">{l.description}</p><span className="tp-go">View photos & visitor information<ArrowRight /></span>

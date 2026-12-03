@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -27,7 +28,7 @@ function CollectionPage() {
     {subs.map(s => <section key={s.name} id={s.code || undefined} className="exp-subsection">
       {s.name && <h2 className="ttd-h2">{s.code} · {s.name}</h2>}
       <div className="exp-cards">{s.items.map(e => <Link key={e.id} to="/experience/$id" params={{ id: expSlug(e.id) }} className="exp-card">
-        <ExpFigure photo={e.photo} alt={e.title} />
+        <div className="labelled-media"><ExpFigure photo={e.photo} alt={e.title} /><CardLabels label={s.name || c.name} /></div>
         <div><span className="exp-id">{e.id}</span><strong>{e.title}</strong><em>{e.subtitle}</em></div>
       </Link>)}</div>
     </section>)}

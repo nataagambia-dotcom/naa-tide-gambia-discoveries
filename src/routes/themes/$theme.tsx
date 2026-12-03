@@ -1,10 +1,10 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { useState } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SeeMore } from "@/components/SeeMore";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
-import { ClassificationBadge } from "@/components/tourism/ClassificationBadge";
 import { allThemes, categorySites, findTheme, foodGuide, themeLook, type ThemeCategory, type ThemePhoto } from "@/lib/themes";
 
 export const Route = createFileRoute("/themes/$theme")({
@@ -30,7 +30,7 @@ function CategoryBlock({ category, id }: { category: ThemeCategory; id: string }
   return <section id={id} className="theme-category">
     <div className="theme-category-head"><h2>{category.name}</h2><span>{sites.length} places</span></div>
     <div className="theme-site-grid">{shown.map(site => <Link key={site.key} to="/sites/$siteId" params={{ siteId: site.key }} className="theme-site">
-      <div className="theme-site-media"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><ClassificationBadge classification={site.classification} /></div>
+      <div className="theme-site-media"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><CardLabels label={category.name} site={site} /></div>
       <strong>{site.title}</strong><small>{site.locality ?? site.region}</small>
     </Link>)}</div>
     {sites.length > 8 && !all && <SeeMore shown={shown.length} total={sites.length} onMore={() => setAll(true)} />}
@@ -44,7 +44,7 @@ function FoodGuide() {
       <div className="theme-category-head"><h2>{section.title}</h2><span>{section.items.length} foods</span></div>
       <p className="theme-category-intro">{section.intro}</p>
       <div className="food-grid">{section.items.map(item => <article key={`${section.id}-${item.id}`} className="food-card">
-        <figure>{item.photo && <img src={item.photo.url} alt={item.photo.alt} loading="lazy" width={900} height={600} />}<Credit photo={item.photo} /></figure>
+        <figure>{item.photo && <img src={item.photo.url} alt={item.photo.alt} loading="lazy" width={900} height={600} />}<Credit photo={item.photo} /><CardLabels label={section.title} /></figure>
         <div className="food-body"><p className="food-id">{item.id}</p><h3>{item.title}</h3><p>{item.description}</p>
           {item.details.map(d => <div key={d.label} className="food-detail"><h4>{d.label}</h4><p>{d.text}</p></div>)}
         </div>

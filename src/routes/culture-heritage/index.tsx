@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Landmark } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -50,7 +51,7 @@ function CultureLanding() {
               <article className="site-card culture-card" key={collection.slug}>
                 <Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} className="site-card-media" aria-label={`Explore ${collection.name}`}>
                   <HeritagePhoto photo={photo} title={collection.name} creditLinked={false} />
-                  <span className="culture-card-number">{String(collection.displayOrder).padStart(2, "0")} · Culture &amp; Heritage</span>
+                  <CardLabels label={collection.name} />
                 </Link>
                 <div className="site-card-content">
                   <h2><Link to="/culture-heritage/$collection" params={{ collection: collection.slug }}>{collection.name}</Link></h2>

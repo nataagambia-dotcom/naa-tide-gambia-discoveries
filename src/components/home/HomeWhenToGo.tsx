@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight, Sun, CloudRain, Thermometer } from "lucide-react";
 import { months } from "@/lib/experience";
+import { CardLabels } from "@/components/tourism/CardLabels";
 
 // Approximate Banjul climate averages (°C high / mm rain).
 const climate = [
@@ -51,7 +52,7 @@ export function HomeWhenToGo() {
               className={`group w-[85vw] max-w-sm shrink-0 snap-center overflow-hidden rounded-2xl border border-t-8 bg-card shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-xl ${i === active ? "ring-2 ring-primary" : ""}`}>
               <div className="relative aspect-[4/3] overflow-hidden">
                 {p && <img src={p.url} alt={m.items[0]?.title ?? m.name} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />}
-                <span className="absolute left-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-bold">{m.num} · {m.short}</span>
+                <CardLabels label={m.theme.replace(/^Theme:\s*/, "")} />
               </div>
               {p && <p className="px-4 pt-1 text-[10px] text-muted-foreground">Photo: {p.artist} · {p.license} · Wikimedia Commons</p>}
               <div className="p-5">

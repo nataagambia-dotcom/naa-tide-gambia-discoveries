@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Car, Footprints, LocateFixed, MapPin, Navigation, Route as RouteIcon, X } from "lucide-react";
 import { mapPlaces, distanceKm } from "@/lib/tourism-map";
 import { towns } from "@/lib/discover";
+import { CardLabels } from "@/components/tourism/CardLabels";
 
 type Origin = { label: string; at: [number, number] };
 const ROAD_FACTOR = 1.3; // straight line to approximate road distance
@@ -54,6 +55,7 @@ export function NearMe() {
               <Link to="/sites/$siteId" params={{ siteId: r.site.key }} className="near-me-item" onClick={() => setOpen(false)}>
                 {r.site.photos[0] ? <img src={r.site.photos[0].url} alt={r.site.photos[0].alt} /> : <span className="near-me-noimg"><MapPin /></span>}
                 <span className="near-me-body">
+                  <CardLabels site={r.site} />
                   <strong>{r.site.title}</strong>
                   <small>{r.site.manuscriptId} · {r.site.classification} · {r.site.locality}</small>
                   <span className="near-me-metrics">

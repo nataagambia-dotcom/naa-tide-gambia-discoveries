@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, CalendarDays, LayoutGrid } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { months } from "@/lib/experience";
+import { CardLabels } from "@/components/tourism/CardLabels";
 
 export const Route = createFileRoute("/experience/smiling-coast")({
   head: () => ({ meta: [
@@ -57,7 +58,7 @@ function MonthCard({ m, color }: { m: (typeof months)[number]; color: string }) 
     </header>
     <p className="sc-month-summary">{m.summary}</p>
     <div className="sc-photos">{m.items.map(it => <button type="button" key={it.title} className="sc-photo">
-      <ExpFigure photo={it.photo} alt={it.title} />
+      <div className="labelled-media"><ExpFigure photo={it.photo} alt={it.title} /><CardLabels label={m.theme.replace(/^Theme:\s*/, "")} /></div>
       <strong>{it.title}</strong><span>{it.place}</span>
     </button>)}</div>
   </section>;

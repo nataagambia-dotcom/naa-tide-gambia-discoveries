@@ -6,6 +6,7 @@ import { RibbonCard } from "@/components/tourism/RibbonCard";
 import { townThemes, type Town } from "@/lib/discover";
 import { mapPlaces } from "@/lib/tourism-map";
 import { anchorId } from "@/lib/beyond";
+import { CategoryLabel } from "@/components/tourism/CardLabels";
 
 const typeOf = new Map(mapPlaces.map(p => [p.site.key, p.type]));
 
@@ -44,7 +45,7 @@ export function TownProfile({ town }: { town: Town }) {
       <div className="dg-grid">{sites.map(s => <RibbonCard key={s.key} site={s} type={typeOf.get(s.key) ?? ""} />)}</div>
       {sites.length === 0 && <p className="text-muted-foreground">No sites match these filters.</p>}
     </> : <ul className="dg-exp">
-      {town.experiences.map(e => <li key={e.id}><Link to="/experience/$id" params={{ id: e.id }}><Sparkles aria-hidden /><b>{e.title}</b><span>{e.subtitle}</span></Link></li>)}
+      {town.experiences.map(e => <li key={e.id}><Link to="/experience/$id" params={{ id: e.id }}><Sparkles aria-hidden /><CategoryLabel label="Living Culture" /><b>{e.title}</b><span>{e.subtitle}</span></Link></li>)}
       {town.beyond.map(({ item, collection }) => <li key={item.id}><Link to="/beyond/$collection" params={{ collection }} hash={anchorId(item.title)}><Compass aria-hidden /><b>{item.title}</b><span>Gambia Beyond</span></Link></li>)}
       {town.experiences.length + town.beyond.length === 0 && <li className="text-muted-foreground">Experiences for this town are coming soon.</li>}
     </ul>}

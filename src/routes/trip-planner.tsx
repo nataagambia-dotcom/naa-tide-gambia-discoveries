@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { toggleTrip, useTripPlanner } from "@/lib/trip-planner";
 import { findSite } from "@/lib/tourism";
 import { findTtd } from "@/lib/things-to-do";
+import { CardLabels } from "@/components/tourism/CardLabels";
 
 export const Route = createFileRoute("/trip-planner")({
   head: () => ({ meta: [
@@ -59,11 +60,11 @@ function TripPlannerPage() {
     <h2 className="ttd-h2">Your chosen sites & experiences ({stops.length})</h2>
     {stops.length === 0 ? <div className="trip-perk"><Compass /><h3>Nothing marked yet</h3><p>Start with the <Link to="/tourism-sites" className="underline">{tourismSites.length} tourism sites</Link> or <Link to="/things-to-do" className="underline">Things to Do & See</Link>.</p></div>
       : <>
-        <div className="trip-list">{stops.map((s, i) => <div key={s.key} className="trip-item">
+        <div className="trip-list">{stops.map((s, i) => { const site = s.to === "site" ? findSite(s.slug) : undefined; return <div key={s.key} className="trip-item">
           {s.image ? <img src={s.image} alt={s.title} loading="lazy" width={88} height={66} /> : <div />}
-          <div className="min-w-0">{s.to === "site" ? <Link to="/sites/$siteId" params={{ siteId: s.slug }}><strong>{i + 1}. {s.title}</strong></Link> : <Link to="/things-to-do/$collection" params={{ collection: s.slug }}><strong>{i + 1}. {s.title}</strong></Link>}<span>{s.sub}</span></div>
+          <div className="min-w-0"><div className="inline-card-labels"><CardLabels {...(site ? { site } : { label: s.title })} /></div>{s.to === "site" ? <Link to="/sites/$siteId" params={{ siteId: s.slug }}><strong>{i + 1}. {s.title}</strong></Link> : <Link to="/things-to-do/$collection" params={{ collection: s.slug }}><strong>{i + 1}. {s.title}</strong></Link>}<span>{s.sub}</span></div>
           <Button variant="ghost" size="icon" aria-label={`Remove ${s.title}`} onClick={() => toggleTrip(s.key)}><Trash2 /></Button>
-        </div>)}</div>
+        </div>; })}</div>
         <div className="trip-actions">
           <Button type="button" variant="outline" onClick={locate}><Navigation />Turn on my GPS</Button>
           {routeUrl && <Button asChild><a href={routeUrl} target="_blank" rel="noreferrer"><MapPinned />Open my route on the map</a></Button>}

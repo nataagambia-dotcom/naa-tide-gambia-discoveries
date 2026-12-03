@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { BanjulClock } from "@/components/SiteHeader";
 import experience from "@/data/experience.json";
 import logo from "@/assets/nataa-logo.png.asset.json";
+import { CardLabels } from "@/components/tourism/CardLabels";
 
 /* ---------- Welcome + Banjul weather + travel essentials ---------- */
 type Day = { date: string; max: number; min: number; code: number };
@@ -77,7 +78,7 @@ export function HomeEssentials() {
     </div>
     <div className="hw-cards">
       {essentials.map(({ icon: Icon, ...e }) => <Link key={e.title} to="/visit" hash={e.hash} className="hw-card">
-        <img src={e.img} alt="" loading="lazy" />
+        <div className="labelled-media"><img src={e.img} alt="" loading="lazy" /><CardLabels label={e.title} /></div>
         <div className="hw-card-body"><span className="hw-icon"><Icon aria-hidden /></span><h3 className="font-display">{e.title}</h3><p>{e.text}</p><span className="hw-more">Read more <ArrowRight className="size-4" /></span></div>
       </Link>)}
     </div>
@@ -133,7 +134,7 @@ export function HomeRecommendations() {
     <p className="hr-intro">{r.intro}</p>
     <div className="hr-grid" role="tabpanel">
       {r.picks.map(p => <Link key={p} to="/things-to-do/$collection" params={{ collection: p }} className="hr-card">
-        <img src={`/things-to-do/${p}.jpg`} alt="" loading="lazy" /><span>{pretty(p)}</span>
+        <img src={`/things-to-do/${p}.jpg`} alt="" loading="lazy" /><CardLabels label={pretty(p)} /><span>{pretty(p)}</span>
       </Link>)}
     </div>
     <Link to="/trip-planner" className="hr-cta">Build your trip <ArrowRight className="size-4" /></Link>
@@ -177,7 +178,7 @@ export function HomeRegenerative() {
     </div>
     <div className="hg-scroll">
       {items.map(c => <Link key={c.slug} to="/experience/regenerative/$category" params={{ category: c.slug }} className="hg-card">
-        <img src={c.photo.url} alt="" loading="lazy" />
+        <div className="labelled-media"><img src={c.photo.url} alt="" loading="lazy" /><CardLabels label="Regenerative Travel" /></div>
         <div><h3 className="font-display">{c.title}</h3><p>{c.tagline}</p><span className="hw-more">Get involved <ArrowRight className="size-4" /></span></div>
       </Link>)}
     </div>

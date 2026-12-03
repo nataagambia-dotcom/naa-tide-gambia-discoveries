@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link, notFound, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, Search, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -93,7 +94,7 @@ function CollectionPage() {
             <article className="site-card culture-card" key={record.entryId}>
               <Link to="/heritage/$entryId" params={{ entryId: record.entryId }} className="site-card-media" aria-label={`Discover ${record.title}`}>
                 <HeritagePhoto photo={record.photos[0]} title={record.title} creditLinked={false} />
-                <span className="culture-card-number">{record.entryId}</span>
+                <CardLabels label={collection.name} />
               </Link>
               <div className="site-card-content">
                 <p className="site-category">{record.reference || collection.name}</p>

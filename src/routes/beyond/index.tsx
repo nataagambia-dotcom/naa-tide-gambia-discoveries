@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -24,7 +25,7 @@ function BeyondIndex() {
     <main className="tourism-main">
       <div className="by-collections">{beyondCollections.map((c, i) => { const p = beyondCover(c); return <article key={c.slug} className={`by-col by-tone-${i}`}>
         <Link to="/beyond/$collection" params={{ collection: c.slug }} className="by-col-link">
-          <div className="by-col-photo">{p && <img src={p.url} alt={p.alt || c.title} loading={i < 2 ? "eager" : "lazy"} width={800} height={600} onError={event => { if (p.originalUrl && event.currentTarget.src !== p.originalUrl) event.currentTarget.src = p.originalUrl; }} />}<span>{String(i + 1).padStart(2, "0")}</span></div>
+          <div className="by-col-photo">{p && <img src={p.url} alt={p.alt || c.title} loading={i < 2 ? "eager" : "lazy"} width={800} height={600} onError={event => { if (p.originalUrl && event.currentTarget.src !== p.originalUrl) event.currentTarget.src = p.originalUrl; }} />}<CardLabels label={c.title} /></div>
           <div className="by-col-body"><h2>{c.title}</h2><em>{c.subtitle}</em><p>{c.line}</p><strong>{c.items.length} to discover <ArrowRight /></strong></div>
         </Link>
         {p && <small className="by-credit"><a href={p.source} target="_blank" rel="noopener noreferrer">{p.credit}</a></small>}

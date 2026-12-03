@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, MapPin } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { RibbonCard } from "@/components/tourism/RibbonCard";
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { siteType } from "@/lib/classification";
 import { nationalSites, regions, regionCover, regionSites, regionsHeadline, regionsLede, riverNote } from "@/lib/regions";
 
@@ -28,7 +29,7 @@ function RegionsLanding() {
       const sites = regionSites(r);
       const photo = regionCover(r);
       return <Link key={r.slug} to="/regions/$region" params={{ region: r.slug }} className="region-panel" data-region={r.slug}>
-        {photo && <figure><img src={photo.url} alt={photo.alt} loading="lazy" /><figcaption>{photo.credit}</figcaption></figure>}
+        {photo && <figure className="labelled-media"><img src={photo.url} alt={photo.alt} loading="lazy" /><figcaption>{photo.credit}</figcaption><CardLabels label={r.name} /></figure>}
         <div className="region-panel-body">
           <p className="region-num">{r.number}</p>
           <h2>{r.name}</h2>

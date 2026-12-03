@@ -1,3 +1,4 @@
+import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link, notFound, ClientOnly, useLocation } from "@tanstack/react-router";
 import { lazy, Suspense, useMemo, useState } from "react";
 import { ArrowLeft, Clock, MapPin, Navigation, ExternalLink } from "lucide-react";
@@ -46,7 +47,7 @@ function ItemCard({ it, n }: { it: BeyondItem; n: number }) {
   const destinationHref = escapeMapLink(it.id);
   const mapHref = destinationHref ?? (it.coords ? `https://www.google.com/maps/search/?api=1&query=${it.coords[0]},${it.coords[1]}` : undefined);
   return <article id={it.id} className="by-item">
-    {it.photos[0] && <div className="by-item-media"><Photo p={it.photos[0]} eager={n < 2} />{site && <ClassificationBadge classification={site.classification} />}</div>}
+    {it.photos[0] && <div className="by-item-media"><Photo p={it.photos[0]} eager={n < 2} /><CardLabels label={it.label || "Gambia Beyond"} {...(site ? { site } : {})} /></div>}
     <div className="by-item-body">
       <p className="by-label">{it.label}</p>
       <h3>{it.title}</h3>
