@@ -15,7 +15,7 @@ export function TownProfile({ town }: { town: Town }) {
   const themes = useMemo(() => townThemes(town), [town]);
   const [theme, setTheme] = useState("");
   const [tier, setTier] = useState("");
-  const [tab, setTab] = useState<"sites" | "experiences">("sites");
+  const [tab, setTab] = useState<"sites" | "experiences">(town.sites.length === 0 ? "experiences" : "sites");
   const keys = themes.find(item => item.slug === theme)?.keys;
   const sites = town.sites.filter(site => (!keys || keys.has(site.key)) && (!tier || site.classification === tier));
   const experienceCount = town.experiences.length + town.beyond.length;
@@ -50,7 +50,7 @@ export function TownProfile({ town }: { town: Town }) {
       </div>
       <p className="dg-filter-results" role="status">Showing {sites.length} of {town.sites.length} places</p>
       <div className="dg-grid">{sites.map(site => <RibbonCard key={site.key} site={site} type={typeOf.get(site.key) ?? ""} />)}</div>
-      {sites.length === 0 && <p className="dg-empty-filter">No places match these filters. Choose another theme or clear the classification filter.</p>}
+      {sites.length === 0 && <p className="dg-empty-filter">{town.sites.length === 0 ? `No registered tourism sites in ${town.name} yet — see its experiences and stories.` : "No places match these filters. Choose another theme or clear the classification filter."}</p>}
     </> : <ul className="dg-exp">
       {town.experiences.map(experience => <li key={experience.id}><Link to="/experience/$id" params={{ id: experience.id }}><Sparkles aria-hidden /><CategoryLabel label="Living Culture" /><b>{experience.title}</b><span>{experience.subtitle}</span></Link></li>)}
       {town.beyond.map(({ item, collection }) => <li key={item.id}><Link to="/beyond/$collection" params={{ collection }} hash={anchorId(item.title)}><Compass aria-hidden /><b>{item.title}</b><span>Gambia Beyond</span></Link></li>)}
