@@ -114,6 +114,7 @@ export const visitTab: NavTab = {
     { title: "Digital Visitor Pass", image: digitalPass, items: ["All-Access National Pass", "Pass Options", "Sites & Experiences", "Shared Community Benefit", "One QR Code Nationwide"] },
     { title: "NaTAA Gambia Challenge", image: historicFort, items: ["Visit Sites & Experiences", "Taste Gambian Food", "Earn Explorer Levels", "Upload Photos & Track Progress", "Share Your Challenge Cards"] },
     { title: "Halal Travel", image: halalTravel.url, items: ["Your Gateway for Halal Travel", "Friday in The Gambia", "Eat Halal, Eat Gambian", "Ramadan & Eid", "Plan a Faith-Friendly Trip"] },
+    { title: "Retire in The Gambia", image: "/discover/fajara.jpg", items: ["Why Retire in The Gambia?", "Where to Live", "Retire & Invest", "Healthcare & Wellbeing", "Residency & Immigration"] },
   ],
 };
 

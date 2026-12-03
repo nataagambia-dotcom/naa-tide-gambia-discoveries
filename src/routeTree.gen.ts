@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
 import { Route as MapRouteImport } from './routes/map'
+import { Route as RetireInTheGambiaRouteImport } from './routes/retire-in-the-gambia'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as VisitRouteImport } from './routes/visit'
@@ -62,6 +63,11 @@ const HalalTravelRoute = HalalTravelRouteImport.update({
 const MapRoute = MapRouteImport.update({
   id: '/map',
   path: '/map',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RetireInTheGambiaRoute = RetireInTheGambiaRouteImport.update({
+  id: '/retire-in-the-gambia',
+  path: '/retire-in-the-gambia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TourismSitesRoute = TourismSitesRouteImport.update({
@@ -224,6 +230,7 @@ export interface FileRoutesByFullPath {
   '/challenge': typeof ChallengeRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
+  '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
@@ -260,6 +267,7 @@ export interface FileRoutesByTo {
   '/challenge': typeof ChallengeRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
+  '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
@@ -297,6 +305,7 @@ export interface FileRoutesById {
   '/challenge': typeof ChallengeRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
+  '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
@@ -335,6 +344,7 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/halal-travel'
     | '/map'
+    | '/retire-in-the-gambia'
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
@@ -371,6 +381,7 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/halal-travel'
     | '/map'
+    | '/retire-in-the-gambia'
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
@@ -407,6 +418,7 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/halal-travel'
     | '/map'
+    | '/retire-in-the-gambia'
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
@@ -444,6 +456,7 @@ export interface RootRouteChildren {
   ChallengeRoute: typeof ChallengeRoute
   HalalTravelRoute: typeof HalalTravelRoute
   MapRoute: typeof MapRoute
+  RetireInTheGambiaRoute: typeof RetireInTheGambiaRoute
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
   VisitRoute: typeof VisitRoute
@@ -504,6 +517,13 @@ declare module '@tanstack/react-router' {
       path: '/map'
       fullPath: '/map'
       preLoaderRoute: typeof MapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/retire-in-the-gambia': {
+      id: '/retire-in-the-gambia'
+      path: '/retire-in-the-gambia'
+      fullPath: '/retire-in-the-gambia'
+      preLoaderRoute: typeof RetireInTheGambiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tourism-sites': {
@@ -724,6 +744,7 @@ const rootRouteChildren: RootRouteChildren = {
   ChallengeRoute: ChallengeRoute,
   HalalTravelRoute: HalalTravelRoute,
   MapRoute: MapRoute,
+  RetireInTheGambiaRoute: RetireInTheGambiaRoute,
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,
   VisitRoute: VisitRoute,
