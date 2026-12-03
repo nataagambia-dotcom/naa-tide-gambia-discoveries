@@ -34,6 +34,7 @@ function TtdCollectionPage() {
         <Link to="." search={{}} className={!topic ? "ttd-filter active" : "ttd-filter"}>All</Link>
         {c.topics.map(t => <Link key={t} to="." search={{ topic: t }} className={topic === t ? "ttd-filter active" : "ttd-filter"}>{t}</Link>)}
       </div>
+      {c.slug === "dine" && <div className="diet-filters"><span>Dietary filters</span><Link to="/halal-gastronomy" className="ttd-filter">Halal</Link><Link to="/plant-based-gastronomy" className="ttd-filter">Vegan &amp; Plant-Based</Link></div>}
       <h2 className="ttd-h2">Experiences & visitor guides</h2>
       <div className="ttd-guides">{shown.map(g => <Link key={g} to="/things-to-do/$collection/$guide" params={{ collection: c.slug, guide: guideSlug(g) }} className="ttd-guide">
         <div className="labelled-media"><img src={c.image} alt="" loading="lazy" width={400} height={260} /><CardLabels label={topic || c.title} /></div>

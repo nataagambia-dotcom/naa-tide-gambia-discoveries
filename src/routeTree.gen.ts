@@ -14,6 +14,7 @@ import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
 import { Route as MapRouteImport } from './routes/map'
+import { Route as PlantBasedGastronomyRouteImport } from './routes/plant-based-gastronomy'
 import { Route as RetireInTheGambiaRouteImport } from './routes/retire-in-the-gambia'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
@@ -69,6 +70,11 @@ const HalalTravelRoute = HalalTravelRouteImport.update({
 const MapRoute = MapRouteImport.update({
   id: '/map',
   path: '/map',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlantBasedGastronomyRoute = PlantBasedGastronomyRouteImport.update({
+  id: '/plant-based-gastronomy',
+  path: '/plant-based-gastronomy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RetireInTheGambiaRoute = RetireInTheGambiaRouteImport.update({
@@ -237,6 +243,7 @@ export interface FileRoutesByFullPath {
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
+  '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
@@ -275,6 +282,7 @@ export interface FileRoutesByTo {
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
+  '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
@@ -314,6 +322,7 @@ export interface FileRoutesById {
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
+  '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
@@ -354,6 +363,7 @@ export interface FileRouteTypes {
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/map'
+    | '/plant-based-gastronomy'
     | '/retire-in-the-gambia'
     | '/tourism-sites'
     | '/trip-planner'
@@ -392,6 +402,7 @@ export interface FileRouteTypes {
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/map'
+    | '/plant-based-gastronomy'
     | '/retire-in-the-gambia'
     | '/tourism-sites'
     | '/trip-planner'
@@ -430,6 +441,7 @@ export interface FileRouteTypes {
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/map'
+    | '/plant-based-gastronomy'
     | '/retire-in-the-gambia'
     | '/tourism-sites'
     | '/trip-planner'
@@ -469,6 +481,7 @@ export interface RootRouteChildren {
   HalalGastronomyRoute: typeof HalalGastronomyRoute
   HalalTravelRoute: typeof HalalTravelRoute
   MapRoute: typeof MapRoute
+  PlantBasedGastronomyRoute: typeof PlantBasedGastronomyRoute
   RetireInTheGambiaRoute: typeof RetireInTheGambiaRoute
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
@@ -537,6 +550,13 @@ declare module '@tanstack/react-router' {
       path: '/map'
       fullPath: '/map'
       preLoaderRoute: typeof MapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/plant-based-gastronomy': {
+      id: '/plant-based-gastronomy'
+      path: '/plant-based-gastronomy'
+      fullPath: '/plant-based-gastronomy'
+      preLoaderRoute: typeof PlantBasedGastronomyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/retire-in-the-gambia': {
@@ -765,6 +785,7 @@ const rootRouteChildren: RootRouteChildren = {
   HalalGastronomyRoute: HalalGastronomyRoute,
   HalalTravelRoute: HalalTravelRoute,
   MapRoute: MapRoute,
+  PlantBasedGastronomyRoute: PlantBasedGastronomyRoute,
   RetireInTheGambiaRoute: RetireInTheGambiaRoute,
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,

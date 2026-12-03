@@ -39,7 +39,7 @@ function CategoryBlock({ category, id }: { category: ThemeCategory; id: string }
 
 function FoodGuide() {
   return <>
-    <Link to="/halal-gastronomy" className="theme-next">Halal Gastronomy: <strong>Eat Halal, Eat Gambian</strong><ArrowRight /></Link>
+    <div className="diet-filters"><span>Dietary filters</span><Link to="/halal-gastronomy" className="ttd-filter">Halal</Link><Link to="/plant-based-gastronomy" className="ttd-filter">Vegan &amp; Plant-Based</Link></div>
     <nav className="theme-jump" aria-label="Food sections">{foodGuide.sections.map(s => <a key={s.id} href={`#food-${s.id}`}>{s.title} ({s.items.length})</a>)}<a href="#food-culture">Eating together</a></nav>
     {foodGuide.sections.map(section => <section key={section.id} id={`food-${section.id}`} className="theme-category">
       <div className="theme-category-head"><h2>{section.title}</h2><span>{section.items.length} foods</span></div>
