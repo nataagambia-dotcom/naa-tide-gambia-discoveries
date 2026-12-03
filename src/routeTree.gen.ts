@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ChallengeRouteImport } from './routes/challenge'
+import { Route as HalalTravelRouteImport } from './routes/halal-travel'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
@@ -51,6 +52,11 @@ const IndexRoute = IndexRouteImport.update({
 const ChallengeRoute = ChallengeRouteImport.update({
   id: '/challenge',
   path: '/challenge',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HalalTravelRoute = HalalTravelRouteImport.update({
+  id: '/halal-travel',
+  path: '/halal-travel',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MapRoute = MapRouteImport.update({
@@ -216,6 +222,7 @@ const TopPicksAreaAreaRoute = TopPicksAreaAreaRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/challenge': typeof ChallengeRoute
+  '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
@@ -251,6 +258,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/challenge': typeof ChallengeRoute
+  '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
@@ -287,6 +295,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/challenge': typeof ChallengeRoute
+  '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
@@ -324,6 +333,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/challenge'
+    | '/halal-travel'
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
@@ -359,6 +369,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/challenge'
+    | '/halal-travel'
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
@@ -394,6 +405,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/challenge'
+    | '/halal-travel'
     | '/map'
     | '/tourism-sites'
     | '/trip-planner'
@@ -430,6 +442,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ChallengeRoute: typeof ChallengeRoute
+  HalalTravelRoute: typeof HalalTravelRoute
   MapRoute: typeof MapRoute
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
@@ -477,6 +490,13 @@ declare module '@tanstack/react-router' {
       path: '/challenge'
       fullPath: '/challenge'
       preLoaderRoute: typeof ChallengeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/halal-travel': {
+      id: '/halal-travel'
+      path: '/halal-travel'
+      fullPath: '/halal-travel'
+      preLoaderRoute: typeof HalalTravelRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/map': {
@@ -702,6 +722,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ChallengeRoute: ChallengeRoute,
+  HalalTravelRoute: HalalTravelRoute,
   MapRoute: MapRoute,
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,

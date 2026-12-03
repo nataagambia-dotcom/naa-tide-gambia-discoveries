@@ -1,3 +1,4 @@
+import halalTravel from "@/assets/halal/friday_family.jpg.asset.json";
 import historicFort from "@/assets/menu/historic-fort.jpg";
 import birdThemes from "@/assets/menu/bird-themes.jpg";
 import goldClassification from "@/assets/menu/gold-classification.jpg";
@@ -112,6 +113,7 @@ export const visitTab: NavTab = {
     { title: "Plan Your Trip", image: boatTour, items: ["My Trip Planner", "Suggested Tours", "Custom Itineraries", "Regional Routes", "Multi-day Journeys", "Interactive Recommendations"] },
     { title: "Digital Visitor Pass", image: digitalPass, items: ["All-Access National Pass", "Pass Options", "Sites & Experiences", "Shared Community Benefit", "One QR Code Nationwide"] },
     { title: "NaTAA Gambia Challenge", image: historicFort, items: ["Visit Sites & Experiences", "Taste Gambian Food", "Earn Explorer Levels", "Upload Photos & Track Progress", "Share Your Challenge Cards"] },
+    { title: "Halal Travel", image: halalTravel.url, items: ["Your Gateway for Halal Travel", "Friday in The Gambia", "Eat Halal, Eat Gambian", "Ramadan & Eid", "Plan a Faith-Friendly Trip"] },
   ],
 };
 

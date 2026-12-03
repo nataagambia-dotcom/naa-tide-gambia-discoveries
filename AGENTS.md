@@ -59,3 +59,5 @@ use the editor.
 - What's Happening reads experience.json months via src/lib/happenings.ts (keyword themes, month-level dates). Why: one calendar source.
 - Near-me (NearMe.tsx): road km ≈ line×1.3, 40 km/h drive, 5 km/h walk. Why: keyless, no routing service.
 - News ticker items: src/data/tourism-news.json. Why: editable until a backend exists.
+
+- Halal Travel gateway lives at /halal-travel (own page, linked as the 8th Visit The Gambia menu group, index 7 in MenuPanel). Why: user asked for it under Visit The Gambia; /visit is a leaf page.
