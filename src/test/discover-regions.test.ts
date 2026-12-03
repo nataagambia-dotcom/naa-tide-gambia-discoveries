@@ -24,6 +24,12 @@ describe("Discover towns and regions", () => {
     expect(townRegion("mansa-konko")).toBe("lower-river");
   });
 
+  it("shows every mapped town and city, including Kanilai and Essau", () => {
+    expect(discoverTowns.map(item => item.slug).sort()).toEqual(towns.map(item => item.slug).sort());
+    expect(town("kanilai")?.beyond.some(entry => entry.item.id === "kanilai")).toBe(true);
+    expect(town("essau")?.sites.some(site => site.key === "NATAA-ID-P074")).toBe(true);
+  });
+
   it("keeps previously combined towns separate", () => {
     expect(town("brufut")?.name).toBe("Brufut");
     expect(town("tanji")?.name).toBe("Tanji");

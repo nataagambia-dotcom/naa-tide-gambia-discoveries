@@ -67,6 +67,11 @@ const siteTownOverrides: Record<string, string | null> = {
   "NATAA-ID-P074": "niumi", // The kingdom spans Essau, Berending and the wider Niumi district.
 };
 
+/** Places that genuinely span several towns, also listed in these extra town profiles. */
+const siteAlsoIn: Record<string, string[]> = {
+  "NATAA-ID-P074": ["essau", "berending"], // Kingdom of Niumi — locality "Essau & Berending, Niumi".
+};
+
 function nearest(lat: number, lng: number, max = 35) {
   let best: string | undefined;
   let distance = max;
@@ -96,10 +101,12 @@ for (const site of tourismSites) {
   const point = mappedSites.get(site.key);
   const slug = override ?? locationTown?.slug ?? (point ? nearest(point.lat, point.lng) : undefined);
   if (slug) bySlug.get(slug)?.sites.push(site);
+  for (const extra of siteAlsoIn[site.key] ?? []) if (extra !== slug) bySlug.get(extra)?.sites.push(site);
 }
 for (const collection of beyondCollections) for (const item of collection.items) {
   const coords = (item as BeyondItem & { coords?: [number, number] }).coords;
-  const slug = coords ? nearest(coords[0], coords[1], 25) : undefined;
+  // Without coordinates, fall back to a town named in the story title (e.g. "Kanilai — …").
+  const slug = coords ? nearest(coords[0], coords[1], 25) : towns.find(town => town.match.some(name => includesPlace(item.title, name)))?.slug;
   if (slug) bySlug.get(slug)?.beyond.push({ item, collection: collection.slug });
 }
 for (const experience of traditional) {
