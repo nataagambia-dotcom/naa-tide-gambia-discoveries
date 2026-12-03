@@ -3,8 +3,11 @@ import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { discoverTowns } from "@/lib/discover";
 import { discoverRegions } from "@/lib/discover-regions";
 import { TownProfile } from "@/components/discover/TownProfile";
+import { townHero } from "@/lib/town-media";
 
 const regionIntro = (slug: string) => { const region = discoverRegions.find(item => item.slug === slug); return region ? { lead: region.tagline, body: region.intro } : undefined; };
+/** Region pages borrow the hero photo of their first listed town that has one. */
+const regionHero = (slug: string) => discoverRegions.find(item => item.slug === slug)?.towns.map(town => townHero(town.slug)).find(Boolean);
 const find = (slug: string) => discoverTowns.find(town => town.slug === slug) ?? discoverRegions.find(region => region.slug === slug)?.panel;
 
 export const Route = createFileRoute("/discover/$slug")({
@@ -35,5 +38,6 @@ function Page() {
   useEffect(() => { window.scrollTo({ top: 0, behavior: "auto" }); }, [slug]);
   const town = find(slug)!;
   const intro = regionIntro(slug);
-  return <main><TownProfile key={slug} town={town} {...(intro ? { intro } : {})} /></main>;
+  const hero = regionHero(slug);
+  return <main><TownProfile key={slug} town={town} {...(intro ? { intro } : {})} {...(hero ? { hero } : {})} /></main>;
 }

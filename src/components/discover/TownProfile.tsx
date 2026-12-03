@@ -8,7 +8,7 @@ import { townFilters, townItems, type Town } from "@/lib/discover";
 import { mapPlaces } from "@/lib/tourism-map";
 import { anchorId } from "@/lib/beyond";
 import { photoCredit } from "@/lib/experience";
-import { townHero, townIntro, type TownIntro } from "@/lib/town-media";
+import { townHero, townIntro, type TownHero, type TownIntro } from "@/lib/town-media";
 
 const typeOf = new Map(mapPlaces.map(place => [place.site.key, place.type]));
 const BATCH = 8;
@@ -17,8 +17,8 @@ type Highlight = { key: string; kicker: string; title: string; text: string; pho
 const excerpt = (text: string, max = 320) => text.length > max ? `${text.slice(0, text.lastIndexOf(" ", max))}…` : text;
 
 /** Full-page destination guide: split hero, introduction, highlights and filterable adventures. */
-export function TownProfile({ town, intro: introOverride }: { town: Town; intro?: TownIntro }) {
-  const hero = townHero(town.slug);
+export function TownProfile({ town, intro: introOverride, hero: heroOverride }: { town: Town; intro?: TownIntro; hero?: TownHero }) {
+  const hero = townHero(town.slug) ?? heroOverride;
   const heroPhoto = hero ? { url: hero.src, alt: hero.alt, credit: hero.credit, source: hero.source } : town.photos[0] ? { url: town.photos[0].url, alt: town.photos[0].alt, credit: town.photos[0].credit, source: town.photos[0].source } : undefined;
   const intro = introOverride ?? townIntro(town.slug);
 

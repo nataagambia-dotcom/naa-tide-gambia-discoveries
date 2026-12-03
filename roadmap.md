@@ -3,7 +3,7 @@
 - [x] Side A–Z list with town photos; clicking locates the town on the map, second click opens its page.
 - [x] City pages: navy/photo split hero, unique intro, "Must-Sees | City Highlights", "More Adventures Await" with only non-empty filters.
 - [x] Good hero photo for every town (real credited photos; 8 towns use labelled AI illustrations until real photos are supplied).
-- [ ] Decide whether the darker navy-and-gold scheme extends beyond the map and city pages (waiting on user answer).
+- [x] Navy-and-gold scheme applies to the map and city pages only (user confirmed).
 - [ ] Replace the 8 AI town illustrations (Niumi, Marakissa, Kafuta, Tumani Tenda, Kanilai, Kerewan, Berending, Soma) with real photos when supplied.
 
 # Theme and card refinement
