@@ -54,7 +54,6 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
           </Suspense>
         </ClientOnly>
         <div className="dg-map-status" aria-live="polite">
-          <p className="dg-map-instruction">Hover over a photo pin to preview its area in green. Select once to focus, then open the full town profile.</p>
           {activeTown && <p className="dg-active-place"><MapPin aria-hidden /><strong>{activeTown.name}</strong><span>{activeTown.sites.length} places in and around this destination</span></p>}
           {selectedTown && !selectedOutline?.geometry && <p className="dg-outline-note">Town-centre position shown. A settlement outline for {selectedTown.name} is not yet available in the sourced OpenStreetMap data.</p>}
           {selectedTown && <Link to="/discover/$slug" params={{ slug: selectedTown.slug }} className="dg-open-town">Open {selectedTown.name}<ArrowUpRight aria-hidden /></Link>}
