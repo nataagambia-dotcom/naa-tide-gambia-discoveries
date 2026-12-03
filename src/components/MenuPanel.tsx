@@ -16,10 +16,10 @@ import { beyondCollections, beyondCover, beyondMenuTarget } from "@/lib/beyond";
 import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
 import { CardLabels } from "@/components/tourism/CardLabels";
 
-export function MenuPanel({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
+export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; onClose: () => void; idPrefix?: string }) {
   const [selected, setSelected] = useState<string | null>(null);
   return (
-    <section id={`menu-${tab.slug}`} aria-label={`${tab.label} categories`} className={`photo-menu photo-menu--${tab.slug}`}>
+    <section id={`${idPrefix}${tab.slug}`} aria-label={`${tab.label} categories`} className={`photo-menu photo-menu--${tab.slug}`}>
       <div className="photo-menu-heading">
         <div>
           <p className="menu-eyebrow">NaTAA Gambia</p>

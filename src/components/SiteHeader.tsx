@@ -83,7 +83,7 @@ export function SiteHeader() {
     if (document.activeElement instanceof HTMLElement) triggerRef.current = document.activeElement;
     setActive(current => current === slug ? null : slug);
   };
-  const exploreMark = <Button variant="ghost" className="header-explore-mark" aria-label="Explore The Gambia" aria-expanded={active === "explore"} aria-controls="menu-explore" onClick={() => { setOpen(true); toggle("explore"); }}><span>Explore <strong>The Gambia</strong></span><sup>GM</sup><span className="header-gambia-flag" role="img" aria-label="Gambian flag" /></Button>;
+  const exploreMark = (mobile = false) => <Button variant="ghost" className="header-explore-mark" aria-label="Explore The Gambia" aria-expanded={active === "explore"} aria-controls="menu-explore" onClick={() => { if (mobile) setOpen(true); toggle("explore"); }}><span>Explore <strong>The Gambia</strong></span><sup>GM</sup><span className="header-gambia-flag" role="img" aria-label="Gambian flag" /><ChevronDown aria-hidden /></Button>;
   useEffect(() => {
     const outside = (event: PointerEvent) => {
       if (event.target instanceof Node && !headerRef.current?.contains(event.target)) { setActive(null); setOpen(false); }
@@ -119,7 +119,7 @@ export function SiteHeader() {
         {/* Symmetric gutters keep the logo on the true viewport centre */}
         <div className="header-main relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-8 pb-3">
           <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2">
-            {leftTabs.map((t) => t.slug === "explore" ? <div key={t.slug}>{exploreMark}</div> : <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
+            {leftTabs.map((t) => t.slug === "explore" ? <div key={t.slug}>{exploreMark()}</div> : <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
           <Link to="/" aria-label="NaTAA Gambia home" className="-mt-8 px-6">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[96px] mix-blend-multiply" />
@@ -150,18 +150,18 @@ export function SiteHeader() {
           <Button variant="ghost" onClick={() => { setOpen(o => !o); setActive(null); }} aria-expanded={open} aria-controls="mobile-menu" className="flex items-center gap-2 rounded-md px-2 py-2 text-sm font-bold text-brand-navy">
             {open ? <X className="size-5" /> : <Menu className="size-5" />} Menu
           </Button>
-          {exploreMark}
+          {exploreMark(true)}
           <Button variant="ghost" size="icon" aria-label="Search" className="text-brand-navy"><Search /></Button>
         </div>
         {open && (
           <nav id="mobile-menu" aria-label="Mobile" className="mobile-photo-navigation">
             {allTabs.map((t, i) => (
               <div key={t.slug} className="border-b border-border">
-                <Button variant="navigation" aria-expanded={active === t.slug} aria-controls={`menu-${t.slug}`} onClick={() => toggle(t.slug)} className={`mobile-menu-trigger ${i < 3 ? "menu-trigger-left" : i === 6 ? "menu-trigger-visit" : "menu-trigger-right"}`}>
+                <Button variant="navigation" aria-expanded={active === t.slug} aria-controls={`menu-mobile-${t.slug}`} onClick={() => toggle(t.slug)} className={`mobile-menu-trigger ${i < 3 ? "menu-trigger-left" : i === 6 ? "menu-trigger-visit" : "menu-trigger-right"}`}>
                   {t.label}
                   <ChevronDown aria-hidden />
                 </Button>
-                {active === t.slug && <MenuPanel key={t.slug} tab={t} onClose={close} />}
+                {active === t.slug && <MenuPanel key={t.slug} tab={t} onClose={close} idPrefix="menu-mobile-" />}
               </div>
             ))}
           </nav>

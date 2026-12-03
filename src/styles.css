@@ -1741,6 +1741,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .header-utility-mobile .header-language { color: var(--primary-foreground); background: transparent; }
 @media (max-width: 480px) {
   .site-header .xl\:hidden .header-explore-mark { font-size: 13px; gap: 4px; padding: 0 4px; }
+  .site-header .xl\:hidden .header-explore-mark svg { width: 12px; height: 12px; opacity: .7; }
   .site-header .xl\:hidden .header-explore-mark sup { font-size: 9px; }
   .site-header .xl\:hidden .header-gambia-flag { width: 22px; height: 15px; margin-left: 2px; }
 }
@@ -1845,9 +1846,10 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .site-header .header-main > nav[aria-label="Primary left"] { padding-right: clamp(20px, 2.5vw, 40px); }
 .site-header .header-main > nav[aria-label="Primary right"] { padding-left: clamp(20px, 2.5vw, 40px); }
 .site-header .header-main > a { margin: 0; padding-inline: 0; display: flex; align-items: center; justify-content: center; }
-.site-header .header-main > a img { width: 88px; }
+.site-header .header-main > a img { width: 112px; }
 .site-header .header-main .nav-tab, .site-header .header-main .header-explore-mark { height: 44px; font-size: clamp(13px, 1vw, 15px); font-weight: 700; letter-spacing: 0; white-space: nowrap; padding-inline: 4px; line-height: 1; display: inline-flex; align-items: center; gap: 6px; }
 .site-header .header-main .nav-tab svg { width: 14px; height: 14px; opacity: .7; }
+.site-header .header-main .header-explore-mark svg { width: 14px; height: 14px; opacity: .7; }
 .site-header .header-main .header-explore-mark sup { position: relative; top: -.55em; margin: 0 0 0 -3px; font-size: 9px; line-height: 1; align-self: center; }
 .site-header .header-main .header-gambia-flag { width: 24px; height: 16px; margin-left: 4px; border-radius: 2px; box-shadow: 0 0 0 1px var(--border); }
 .category-label.category-label-unesco { --category-colour: oklch(0.45 0.13 250); letter-spacing: .12em; }
