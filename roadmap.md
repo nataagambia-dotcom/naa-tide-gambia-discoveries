@@ -1,4 +1,5 @@
 # Current homepage refinements
+- [x] Move Tourism News to the bottom, align cover text left in contrasting colours, and align top controls right while retaining the gold Visit button.
 - [x] Tourism News ticker, What's near me, 18 languages, header/hero/welcome refinements.
 - [ ] Real Ministry of Tourism / GTBoard news items (waiting on user content).
 - [ ] Translating site text into the 18 languages (selector only for now).

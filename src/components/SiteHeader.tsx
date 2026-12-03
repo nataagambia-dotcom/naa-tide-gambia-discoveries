@@ -132,8 +132,15 @@ export function SiteHeader() {
 
       {/* Mobile & tablet */}
       <div className="xl:hidden">
+        <div className="header-utility header-utility-mobile">
+          <nav aria-label="Social media" className="header-socials">
+            {socials.map(s => <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}><svg viewBox="0 0 24 24" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2} strokeLinecap="round"><path d={s.d} /></svg></a>)}
+          </nav>
+          <LanguageSelect compact />
+          <a href="#sign-in" className="header-signin"><User aria-hidden />Sign in</a>
+        </div>
         <div className="grid grid-cols-[1fr_auto_1fr] items-start gap-2 px-3 pt-2">
-          <div className="justify-self-start pt-3 text-[11px] font-semibold text-brand-navy"><LanguageSelect compact /></div>
+          <div />
           <Link to="/" aria-label="NaTAA Gambia home">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[clamp(88px,22vw,120px)] mix-blend-multiply" />
           </Link>
@@ -157,16 +164,6 @@ export function SiteHeader() {
                 {active === t.slug && <MenuPanel key={t.slug} tab={t} onClose={close} />}
               </div>
             ))}
-            <div className="mt-5 flex items-center justify-between">
-              <a href="#sign-in" className="flex items-center gap-1.5 text-sm font-semibold text-brand-navy"><User className="size-4" />Sign in</a>
-              <div className="header-socials-mobile flex gap-3 text-brand-navy">
-                {socials.map((s) => (
-                  <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}>
-                    <svg viewBox="0 0 24 24" className="size-5" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2}><path d={s.d} /></svg>
-                  </a>
-                ))}
-              </div>
-            </div>
           </nav>
         )}
       </div>

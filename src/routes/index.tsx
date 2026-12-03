@@ -57,7 +57,6 @@ function Index() {
   return (
     <div className="home-page min-h-screen bg-card">
       <SiteHeader />
-      <HomeNewsTicker />
       <main>
         <figure className="relative">
           <div className="home-opening relative overflow-hidden">
@@ -106,6 +105,7 @@ function Index() {
         </section>
       </main>
 
+      <HomeNewsTicker />
       <HomeTicker />
       <HomeFooter />
     </div>
