@@ -4,6 +4,7 @@ import { discoverTowns } from "@/lib/discover";
 import { discoverRegions } from "@/lib/discover-regions";
 import { TownProfile } from "@/components/discover/TownProfile";
 
+const regionIntro = (slug: string) => { const region = discoverRegions.find(item => item.slug === slug); return region ? { lead: region.tagline, body: region.intro } : undefined; };
 const find = (slug: string) => discoverTowns.find(town => town.slug === slug) ?? discoverRegions.find(region => region.slug === slug)?.panel;
 
 export const Route = createFileRoute("/discover/$slug")({
@@ -33,5 +34,6 @@ function Page() {
   const { slug } = Route.useLoaderData();
   useEffect(() => { window.scrollTo({ top: 0, behavior: "auto" }); }, [slug]);
   const town = find(slug)!;
-  return <main className="mx-auto max-w-[1200px] px-0 sm:px-6 py-6"><TownProfile key={slug} town={town} /></main>;
+  const intro = regionIntro(slug);
+  return <main><TownProfile key={slug} town={town} {...(intro ? { intro } : {})} /></main>;
 }

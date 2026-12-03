@@ -1,33 +1,43 @@
 import { useMemo, useState } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
-import { ArrowUpRight, MapPin, Search } from "lucide-react";
+import { ArrowUpRight, Search, Maximize2, Minimize2 } from "lucide-react";
 import outlines from "@/data/discover-outlines.json";
 import geography from "@/data/discover-geo.json";
 import { discoverRegions } from "@/lib/discover-regions";
 import type { Town } from "@/lib/discover";
-import { GambiaAtlas } from "./GambiaAtlas";
+import { townHero } from "@/lib/town-media";
+import { GambiaAtlas, inView, type AtlasView } from "./GambiaAtlas";
+
+const photoOf = (town: Town) => townHero(town.slug)?.src ?? town.photos[0]?.url;
+const total = (town: Town) => town.sites.length + town.experiences.length + town.beyond.length;
 
 export function DiscoverMap({ towns }: { towns: Town[] }) {
   const navigate = useNavigate();
   const [hover, setHover] = useState<string | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const [region, setRegion] = useState<string | null>(null);
+  const [view, setView] = useState<AtlasView>("country");
   const [query, setQuery] = useState("");
   const active = region ? null : hover ?? selected;
-  const focusTown = towns.find(town => town.slug === active);
-  const visibleTowns = useMemo(() => {
+  const focus = towns.find(town => town.slug === (active ?? selected));
+  const list = useMemo(() => {
     const q = query.trim().toLocaleLowerCase();
-    const list = [...towns].sort((a, b) => a.name.localeCompare(b.name));
-    return q ? list.filter(town => `${town.name} ${town.region}`.toLocaleLowerCase().includes(q)) : list;
+    const sorted = [...towns].sort((a, b) => a.name.localeCompare(b.name));
+    return q ? sorted.filter(town => `${town.name} ${town.region}`.toLocaleLowerCase().includes(q)) : sorted;
   }, [query, towns]);
 
   const choose = (slug: string) => {
-    if (selected === slug) navigate({ to: "/discover/$slug", params: { slug } });
-    else { setSelected(slug); setRegion(null); }
+    const town = towns.find(item => item.slug === slug);
+    if (!town) return;
+    if (selected === slug) { navigate({ to: "/discover/$slug", params: { slug } }); return; }
+    setSelected(slug); setRegion(null);
+    // Busy coastal towns are shown in the close-up; everything else on the whole-country view.
+    if (view === "country" && inView(town, "coast")) setView("coast");
+    else if (view === "coast" && !inView(town, "coast")) setView("country");
   };
   const hoverTown = (slug: string | null) => { setHover(slug); if (slug) setRegion(null); };
-  const hoverRegion = (slug: string | null) => { setRegion(slug); if (slug) setHover(null); };
-  const mapProps = { towns, active, region, onHover: hoverTown, onChoose: choose };
+  const hoverRegion = (slug: string | null) => { setRegion(slug); if (slug) { setHover(null); setView("country"); } };
+  const hasOutline = focus ? Boolean(geography.towns.find(item => item.slug === focus.slug)?.geometry) : false;
 
   return <>
     <div className="dg-region-second">
@@ -44,59 +54,51 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
       </div>
     </div>
 
-    <div className="ga-card">
-      <div className="ga-card-head">
-        <p className="ga-count"><strong>{towns.length}</strong> towns &amp; cities, all on the map</p>
-        <p className="ga-hint"><span className="ga-legend-dot" aria-hidden />Hover or tap a name to see its area in green · tap again to open</p>
+    <div className="gx-layout">
+      <div className="gx-map-card">
+        <div className="gx-map-head">
+          <p><strong>{towns.length}</strong> towns &amp; cities</p>
+          <div className="gx-view-toggle" role="group" aria-label="Map view">
+            <button type="button" aria-pressed={view === "country"} onClick={() => setView("country")}><Minimize2 aria-hidden />Whole country</button>
+            <button type="button" aria-pressed={view === "coast"} onClick={() => setView("coast")}><Maximize2 aria-hidden />Coast close-up</button>
+          </div>
+        </div>
+        <GambiaAtlas view={view} towns={towns} active={active} region={region} onHover={hoverTown} onChoose={choose} />
+        <div className="gx-focus" aria-live="polite">
+          {focus ? <>
+            <span className="gx-focus-photo">{photoOf(focus) && <img src={photoOf(focus)} alt="" loading="lazy" />}</span>
+            <span className="min-w-0">
+              <small>{focus.region}</small>
+              <strong>{focus.name}</strong>
+              <em>{focus.sites.length} {focus.sites.length === 1 ? "place" : "places"}{focus.experiences.length + focus.beyond.length > 0 && ` · ${focus.experiences.length + focus.beyond.length} experiences & stories`}{!hasOutline && " · town centre shown"}</em>
+            </span>
+            <Link to="/discover/$slug" params={{ slug: focus.slug }} className="gx-open">Open {focus.name}<ArrowUpRight aria-hidden /></Link>
+          </> : <p className="gx-focus-hint"><span className="gx-legend" aria-hidden />Choose a town from the list or the map — it lights up green with its photo. Tap again to open its guide.</p>}
+        </div>
+        <p className="gx-credit"><a href={geography.source} target="_blank" rel="noreferrer">{geography.credit}</a></p>
       </div>
-      <div className="ga-scroll"><GambiaAtlas variant="country" {...mapProps} /></div>
 
-      <div className="ga-lower">
-        <figure className="ga-coast">
-          <figcaption><span>Enlarged</span>Greater Banjul &amp; the Atlantic Coast</figcaption>
-          <div className="ga-scroll"><GambiaAtlas variant="coast" {...mapProps} /></div>
-        </figure>
-        <Spotlight town={focusTown ?? towns.find(town => town.slug === "banjul")} featured={!focusTown} />
-      </div>
-      <p className="ga-credit">
-        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">Map data © OpenStreetMap contributors</a> · <a href={outlines.source} target="_blank" rel="noreferrer">{outlines.credit}</a>
-      </p>
-    </div>
-
-    <div className="ga-index">
-      <div className="ga-index-head">
-        <h3>Every destination, A–Z</h3>
-        <label className="ga-search"><Search aria-hidden /><span className="sr-only">Find a town or city</span><input value={query} onChange={event => setQuery(event.target.value)} placeholder="Find a town or city…" /></label>
-      </div>
-      <nav className="ga-chips" aria-label="Towns and cities">
-        {visibleTowns.map(town => <Link key={town.slug} to="/discover/$slug" params={{ slug: town.slug }} className={`ga-chip ${active === town.slug ? "is-active" : ""}`}
-          onMouseEnter={() => hoverTown(town.slug)} onFocus={() => hoverTown(town.slug)} onMouseLeave={() => hoverTown(null)} onBlur={() => hoverTown(null)}>
-          {town.name}<small>{town.sites.length + town.experiences.length + town.beyond.length}</small>
-        </Link>)}
-      </nav>
-      {visibleTowns.length === 0 && <p className="ga-empty">No town matches “{query}”.</p>}
+      <aside className="gx-list" aria-label="Every town and city">
+        <label className="gx-search"><Search aria-hidden /><span className="sr-only">Find a town or city</span>
+          <input value={query} onChange={event => setQuery(event.target.value)} placeholder="Find a town or city…" /></label>
+        <p className="gx-list-count">{list.length} destinations · A–Z</p>
+        <ul>
+          {list.map(town => {
+            const on = active === town.slug || selected === town.slug;
+            const photo = photoOf(town);
+            return <li key={town.slug}>
+              <button type="button" className={`gx-item ${on ? "is-active" : ""}`} aria-pressed={selected === town.slug}
+                onMouseEnter={() => hoverTown(town.slug)} onMouseLeave={() => hoverTown(null)} onFocus={() => hoverTown(town.slug)} onBlur={() => hoverTown(null)}
+                onClick={() => choose(town.slug)}>
+                <span className="gx-item-photo">{photo && <img src={photo} alt="" loading="lazy" />}</span>
+                <span className="min-w-0"><strong>{town.name}</strong><small>{town.region}</small></span>
+                <span className="gx-item-count">{total(town)}</span>
+              </button>
+            </li>;
+          })}
+        </ul>
+        {list.length === 0 && <p className="gx-empty">No town matches “{query}”.</p>}
+      </aside>
     </div>
   </>;
-}
-
-function Spotlight({ town, featured }: { town: Town | undefined; featured: boolean }) {
-  if (!town) return <aside className="ga-spotlight is-empty" aria-live="polite">
-    <MapPin aria-hidden />
-    <h3>Choose a town or city</h3>
-    <p>Hover over any name on the maps to light up the area it covers. Tap once to keep it highlighted, and tap again to open its full guide.</p>
-  </aside>;
-  const photo = town.photos[0];
-  const hasOutline = Boolean(geography.towns.find(item => item.slug === town.slug)?.geometry);
-  return <aside className="ga-spotlight" aria-live="polite">
-    {photo && <figure>
-      <img src={photo.url} alt={photo.alt} loading="lazy" referrerPolicy="no-referrer" />
-      <figcaption>Photo: <a href={photo.source} target="_blank" rel="noreferrer">{photo.credit}</a></figcaption>
-    </figure>}
-    <p className="ga-spot-region">{featured ? "Featured · the capital" : town.region}</p>
-    <h3>{town.name}</h3>
-    <p className="ga-spot-stats">{town.sites.length} {town.sites.length === 1 ? "place" : "places"}{town.experiences.length > 0 && ` · ${town.experiences.length} experience${town.experiences.length === 1 ? "" : "s"}`}{town.beyond.length > 0 && ` · ${town.beyond.length} ${town.beyond.length === 1 ? "story" : "stories"}`}</p>
-    {town.sites.length > 0 && <ul>{town.sites.slice(0, 3).map(site => <li key={site.key}>{site.title}</li>)}</ul>}
-    {!hasOutline && <p className="ga-spot-note">Town-centre position shown; a mapped outline for {town.name} is not yet available.</p>}
-    <Link to="/discover/$slug" params={{ slug: town.slug }} className="ga-open">Open {town.name}<ArrowUpRight aria-hidden /></Link>
-  </aside>;
 }

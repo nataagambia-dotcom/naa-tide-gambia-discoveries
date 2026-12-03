@@ -138,3 +138,25 @@ export function townThemes(town: Town) {
 }
 
 export const discoverSiteCount = tourismSites.length;
+
+export type TownItem =
+  | { kind: "site"; key: string; site: TourismSite }
+  | { kind: "experience"; key: string; experience: TraditionalExp }
+  | { kind: "beyond"; key: string; entry: Town["beyond"][number] };
+
+/** Everything a town page lists under "More Adventures Await": places, then experiences, then Beyond stories. */
+export function townItems(town: Town): TownItem[] {
+  return [
+    ...town.sites.map(site => ({ kind: "site" as const, key: site.key, site })),
+    ...town.experiences.map(experience => ({ kind: "experience" as const, key: experience.id, experience })),
+    ...town.beyond.map(entry => ({ kind: "beyond" as const, key: entry.item.id, entry })),
+  ];
+}
+
+/** Filter tabs for a town page, built only from what the town actually has; a tab is never empty. */
+export function townFilters(town: Town) {
+  const filters = townThemes(town).map(theme => ({ id: theme.slug, name: theme.name, keys: theme.keys }));
+  if (town.experiences.length) filters.push({ id: "living-culture", name: "Living Culture", keys: new Set(town.experiences.map(item => item.id)) });
+  if (town.beyond.length) filters.push({ id: "gambia-beyond", name: "Gambia Beyond", keys: new Set(town.beyond.map(entry => entry.item.id)) });
+  return filters.filter(filter => filter.keys.size > 0);
+}

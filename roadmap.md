@@ -1,3 +1,11 @@
+# Discover map & city pages (Visit France style)
+- [x] Clean single Gambia silhouette with every town as a dot, coast close-up toggle, green locating highlight and floating town photo badge.
+- [x] Side A–Z list with town photos; clicking locates the town on the map, second click opens its page.
+- [x] City pages: navy/photo split hero, unique intro, "Must-Sees | City Highlights", "More Adventures Await" with only non-empty filters.
+- [x] Good hero photo for every town (real credited photos; 8 towns use labelled AI illustrations until real photos are supplied).
+- [ ] Decide whether the darker navy-and-gold scheme extends beyond the map and city pages (waiting on user answer).
+- [ ] Replace the 8 AI town illustrations (Niumi, Marakissa, Kafuta, Tumani Tenda, Kanilai, Kerewan, Berending, Soma) with real photos when supplied.
+
 # Theme and card refinement
 - [x] Refine all 27 theme colours, card shapes, typography and static icons first.
 - [x] Apply category labels across site, experience and editorial cards alongside existing classifications.
