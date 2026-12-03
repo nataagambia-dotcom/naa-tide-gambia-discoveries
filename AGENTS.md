@@ -42,7 +42,7 @@ use the editor.
 - Long lists use "Show more / Show all" (page param = batches shown), never page-by-page Previous/Next. Why: user finds paging through pages tedious.
 - Themes (27) live in src/data/themes.json linking sites by key; the Food & Gastronomy theme renders src/data/food-guide.json. Why: user's themes guide and separate food research belong together.
 - Theme accents use semantic travel-theme CSS tokens; CardLabels shares visual category aliases and tier pairing without changing source tags or classifications. Why: discovery cards stay consistent without altering registry identities or filters.
-- Classification pages (src/lib/classification.ts) order sites by the user's master list and show a tier-coloured ribbon across the top of each card. Why: user's classification guide rule.
+- Classification pages (src/lib/classification.ts) order sites by the user's master list and use shared CardLabels corner positioning. Why: classification and theme stay separated consistently across cards.
 - Regions (6) live in src/data/regions.json listing site keys in the user's region-guide order; River Gambia is nationwide, and guide IDs never override manuscript IDs. Why: the region guide numbers differ from permanent IDs.
 - Top Picks & Hotspots data lives in src/data/top-picks.json (listings, areas, partners) from the user's research file; partner photos are real files in public/partners, and listings without their own photo show a labelled "Area photo" of their town. Why: portability and honest photo use.
 - Tourism map pins live in src/data/map-points.json (keyed by permanent site key, from the user's map file) and render with Leaflet + OpenStreetMap tiles, imported client-side only. Why: keyless, portable, SSR-safe.

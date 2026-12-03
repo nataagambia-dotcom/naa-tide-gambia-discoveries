@@ -9,6 +9,8 @@ export const Route = createFileRoute("/visit")({
     { name: "description", content: visit.intro },
     { property: "og:title", content: "Visit The Gambia — NaTAA Gambia" },
     { property: "og:description", content: visit.intro },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: VisitPage,
 });

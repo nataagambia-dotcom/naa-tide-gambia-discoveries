@@ -26,6 +26,8 @@ export const Route = createFileRoute("/challenge")({
     { name: "description", content: "Record the places you visited and the Gambian food and culture you experienced. Earn XP, levels and badges on your Explorer Passport." },
     { property: "og:title", content: "NaTAA Gambia Challenge" },
     { property: "og:description", content: "I tried domoda. I visited Kunta Kinteh Island. Collect your Gambian memories." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: ChallengePage,
 });

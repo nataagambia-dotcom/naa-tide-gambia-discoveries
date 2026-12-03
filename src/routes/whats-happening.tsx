@@ -21,6 +21,8 @@ export const Route = createFileRoute("/whats-happening")({
     { name: "description", content: "Festivals, culture, music, food, wildlife and river experiences across The Gambia, month by month, with a themed calendar." },
     { property: "og:title", content: "What's Happening in The Gambia | NaTAA Gambia" },
     { property: "og:description", content: "Festivals and experiences across The Gambia from January to December." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: WhatsHappening,
 });

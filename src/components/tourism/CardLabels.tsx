@@ -35,7 +35,8 @@ export function CategoryLabel({ label, site }: { label?: string; site?: TourismS
 }
 
 export function CardLabels({ label, site }: { label?: string; site?: TourismSite }) {
-  return <div className="card-labels"><CategoryLabel {...(label ? { label } : {})} {...(site ? { site } : {})} />
+  return <div className="card-labels">
     {site && <ClassificationBadge classification={site.classification} />}
+    <CategoryLabel {...(label ? { label } : {})} {...(site ? { site } : {})} />
   </div>;
 }

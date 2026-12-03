@@ -466,12 +466,13 @@ body { font-family: var(--font-sans); }
 .theme-count { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: auto; padding-top: 13px; border-top: 1px solid var(--border); font-size: 12px; font-weight: 600; color: var(--theme); }
 .theme-count svg { width: 17px; height: 17px; flex: none; }
 .labelled-media, .food-card > figure, .st-card > figure { position: relative; min-width: 0; }
-.card-labels { position: absolute; inset: 12px 12px auto; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; z-index: 2; pointer-events: none; }
+.card-labels { position: absolute; inset: 12px 12px auto; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; column-gap: 14px; z-index: 2; pointer-events: none; }
 .card-labels .category-label { position: static; display: inline-flex; max-width: 100%; margin: 0; padding: 6px 10px; border-radius: 4px; background: var(--category-colour); color: var(--category-label-foreground); font-family: var(--font-sans); font-size: 11px; font-weight: 600; line-height: 1.4; letter-spacing: 0; text-transform: none; text-shadow: none; overflow-wrap: anywhere; }
-.card-labels .registry-badge { position: static; flex: none; padding: 5px 9px; font-size: 10px; line-height: 1.4; box-shadow: none; border-radius: 4px; }
+.card-labels .registry-badge { position: static; grid-column: 1; grid-row: 1; justify-self: start; padding: 6px 9px; font-size: 10px; line-height: 1.4; box-shadow: var(--shadow-elegant); border-radius: 4px; white-space: nowrap; }
 .card-labels .registry-badge > span { position: static; font-family: var(--font-sans); color: inherit; font-size: inherit; margin: 0; text-shadow: none; }
 .card-labels .registry-badge svg { width: 14px; height: 14px; flex: none; }
-.site-card-media > .card-labels { right: 34px; }
+.site-card-media > .card-labels { right: 12px; }
+.site-card-media .pass-dot { top: auto; bottom: 36px; }
 .exp-tile > .labelled-media, .exp-card > .labelled-media, .exp-act > .labelled-media, .ttd-guide > .labelled-media { padding: 0; display: block; }
 .ttd-thumb a { position: relative; }
 .theme-icon, .theme-icon svg, .card-labels, .card-labels svg { animation: none; transition: none; transform: none; }
@@ -1830,7 +1831,8 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .card-labels .category-label, .category-label { position: static; inset: auto; display: inline-flex; max-width: 100%; margin: 0; padding: 6px 10px; border-radius: 4px; background: var(--category-colour); color: var(--category-label-foreground); font-family: var(--font-sans); font-size: 11px; font-weight: 600; line-height: 1.4; letter-spacing: 0; text-transform: none; text-shadow: none; overflow-wrap: anywhere; }
 .by-col-photo .category-label { position: static; }
 .exp-tile > .labelled-media, .exp-card > .labelled-media, .exp-act > .labelled-media, .ttd-guide > .labelled-media, .hg-card > .labelled-media { padding: 0; display: block; }
-.exp-tile .card-labels, .exp-card .card-labels, .exp-act .card-labels, .ttd-guide .card-labels, .hg-card .card-labels { display: flex; padding: 0; }
+.exp-tile .card-labels, .exp-card .card-labels, .exp-act .card-labels, .ttd-guide .card-labels, .hg-card .card-labels { display: grid; padding: 0; }
+.card-labels .category-label { grid-column: 2; grid-row: 1; justify-self: end; text-align: right; text-wrap: pretty; box-shadow: var(--shadow-elegant); }
 .ribbon-card, .exp-card, .exp-tile, .exp-act, .ttd-guide, .by-col, .st-card, .hap-card, .hg-card { border-radius: 8px; }
 .ribbon-card:hover, .exp-card:hover, .exp-tile:hover, .ttd-guide:hover, .st-card:hover, .hap-card:hover { transform: none; }
 .sc-photo:hover, .sc-photo:focus-visible, .sc-photo:active { animation: none; transform: none; }

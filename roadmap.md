@@ -7,6 +7,7 @@
 - [ ] Replace the 8 AI town illustrations (Niumi, Marakissa, Kafuta, Tumani Tenda, Kanilai, Kerewan, Berending, Soma) with real photos when supplied.
 
 # Theme and card refinement
+- [x] Separate classification labels at the top left from theme labels at the top right across cards, including classification listings.
 - [x] Refine all 27 theme colours, card shapes, typography and static icons first.
 - [x] Apply category labels across site, experience and editorial cards alongside existing classifications.
 - [x] Verify desktop and mobile presentation and card links.
