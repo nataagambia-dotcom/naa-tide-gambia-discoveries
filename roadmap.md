@@ -52,3 +52,8 @@
 - [x] Culture dropdown items link to their real collection.
 - [ ] Subject photographs for the 94 records the archive has none for (user archive or permissioned shoots).
 - [ ] Topic pathway review per record and per-record visitor details (user supplies).
+
+# Dietary dining pages
+- [x] Add supplied vegan dining guide with credited AI illustrations.
+- [x] Link Halal and Vegan choices from Gastronomy and Dine.
+- [ ] Verify restaurant menu claims with venues (awaiting confirmation).

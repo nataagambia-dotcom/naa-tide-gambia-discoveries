@@ -16,6 +16,8 @@ export const Route = createFileRoute("/halal-gastronomy")({
     { name: "description", content: "Let your taste buds discover a new destination without leaving your dietary values behind — benachin, domoda, yassa, grilled Atlantic fish, wonjo and baobab." },
     { property: "og:title", content: "Eat Halal, Eat Gambian — NaTAA Gambia" },
     { property: "og:description", content: "Halal gastronomy on the Smiling Coast of Africa." },
+    { property: "og:type", content: "article" },
+    { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: HalalFoodPage,
 });

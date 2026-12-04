@@ -16,6 +16,8 @@ export const Route = createFileRoute("/plant-based-gastronomy")({
     { name: "description", content: "Ancestral supergrains, vibrant tropical produce and dedicated plant-based kitchens — a paradise for vegetarian and vegan travellers in The Gambia." },
     { property: "og:title", content: "Vegetarian, Vegan & Plant-Based Gastronomy — NaTAA Gambia" },
     { property: "og:description", content: "Gambian culinary traditions naturally rooted in the earth." },
+    { property: "og:type", content: "article" },
+    { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: VeganPage,
 });
@@ -69,7 +71,7 @@ function VeganPage() {
 
       <section id="where" className="ht-why">
         <p className="ht-eyebrow">B · Where Travelers Can Dine &amp; Acquire Plant-Based Meals</p>
-        <h2>Plant-based kitchens across the coast</h2>
+        <h2>Plant-based kitchens across the coast</h2><p className="ht-why-intro">From NaTAA’s supplied dining research. Confirm current menus and vegan preparation directly with each venue. The illustrations show dining styles, not these individual restaurants.</p>
       </section>
       {groups.map((g, i) => <section key={g.title} className={i % 2 ? "ht-chapter ht-flip" : "ht-chapter"}>
         <Photo img={g.img} alt={g.alt} />
@@ -88,7 +90,7 @@ function VeganPage() {
         <p className="ht-eyebrow">Vegan &amp; Vegetarian Traveler Tips</p>
         <h2>Order like a local</h2>
         <p><strong>Ordering Pro-Tip:</strong> When ordering traditional dishes at local eateries, simply request "Vegetable-only" or "No fish / No meat" (In Wolof: "Amul yapp, amul jjen").</p>
-        <p><strong>Halal &amp; Dairy-Free:</strong> Gambian local dishes are naturally halal and almost exclusively dairy-free, relying on peanut and vegetable oil.</p>
+        <p><strong>Confirm ingredients:</strong> Many dishes use peanut or vegetable oil, but ask about fish, meat stock, dairy, eggs and shared utensils. Vegetarian does not always mean vegan, and halal sourcing should be confirmed separately.</p>
         <div className="rt-gap vg-actions">
           <Link to="/map" className="ht-cta">Explore the Tourism Map <ArrowRight /></Link>
           <Link to="/halal-gastronomy" className="ht-cta">Halal Gastronomy <ArrowRight /></Link>
