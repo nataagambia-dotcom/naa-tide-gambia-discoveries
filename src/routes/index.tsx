@@ -1,6 +1,6 @@
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
-import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
+import { ChevronDown, Compass, Sparkles } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import { HomeHappening } from "@/components/happening/HomeHappening";
@@ -13,6 +13,7 @@ import { ExploreOpening } from "@/components/home/ExploreOpening";
 import { HomeSignatureHeritage } from "@/components/home/HomeSignatureHeritage";
 import { Button } from "@/components/ui/button";
 import { ImageCredits } from "@/components/ImageCredits";
+import { HomeExperienceCollage } from "@/components/home/HomeExperienceCollage";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -44,16 +45,6 @@ function HomeSearch() {
     <button type="submit">Search</button>
   </form>;
 }
-
-const pillars = [
-  { icon: Compass, title: "Explore The Gambia", text: "Sites, regions, themes and the tourism map." },
-  { icon: Landmark, title: "Culture and Heritage", text: "Eleven ways into Gambian heritage." },
-  { icon: Sparkles, title: "Things to Do", text: "From the Atlantic coast to the River Gambia." },
-  { icon: HeartHandshake, title: "Experience The Gambia", text: "Traditional, regenerative and Smiling Coast journeys." },
-  { icon: Mountain, title: "Gambia Beyond", text: "Hidden gems, green season and nearby escapes." },
-  { icon: BookOpen, title: "Stories of The Gambia", text: "Legends, folktales, archives and news." },
-  { icon: Plane, title: "Visit The Gambia", text: "Plan your trip — practical travel essentials." },
-];
 
 function Index() {
   return (
@@ -100,22 +91,7 @@ function Index() {
         <HomeWhenToGo />
         <HomeHappening />
 
-        <section id="discover" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-24">
-          <div className="mb-12 max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-brand-red">Seven ways in</p>
-            <h2 className="mt-3 font-display text-3xl text-brand-navy sm:text-4xl">Your gateway to The Gambia</h2>
-            <div className="mt-4 h-0.5 w-20 bg-gold" />
-          </div>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {pillars.map(({ icon: Icon, title, text }, i) => (
-              <a key={title} href="#" className={`group rounded-xl border border-border bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-elegant ${i === 6 ? "border-brand-red/40" : ""}`}>
-                <Icon className={`size-8 ${i < 3 ? "text-brand-blue" : i < 6 ? "text-brand-green" : "text-brand-red"}`} />
-                <h3 className="mt-4 font-display text-lg text-brand-navy">{title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{text}</p>
-              </a>
-            ))}
-          </div>
-        </section>
+        <HomeExperienceCollage />
       </main>
 
       <ImageCredits entries={stats.map(s => ({ label: s.alt, source: s.source, credit: "Original photograph and licence details at source" }))} />

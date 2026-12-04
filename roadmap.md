@@ -1,3 +1,11 @@
+# Colourful year & experience highlights
+- [x] Make navigation dropdown labels darker, heavier and more pronounced.
+- [x] Restyle the twelve-month homepage calendar without changing its information, month chooser or links.
+- [x] Upgrade Arch 22 and selected homepage imagery; keep acknowledgements accurate.
+- [x] Replace Seven ways in with a clickable Experience the Smiling Coast photo collage.
+- [x] Redesign upcoming events with cinematic photography while retaining the Through the year title.
+- [x] Verify desktop/mobile layouts, calendar controls and collage/event links.
+
 # Homepage & Stories refinement
 - [x] Move Echoes of the Past into Voices & Legends and remove the duplicate History & the River Gambia menu column.
 - [x] Remove repeated homepage/planner photo labels, retaining accessible image acknowledgements.
