@@ -75,6 +75,7 @@ function ThemePage() {
     <main className="tourism-main">
       <p className="directory-copy">{theme.description}</p>
       {theme.slug === "food-gastronomy" ? <FoodGuide /> : null}
+      {theme.slug === "religious-spiritual-travel" ? <div className="diet-filters"><span>Spiritual journeys</span><Link to="/christian-heritage" className="ttd-filter">Christian Heritage &amp; Churches</Link><Link to="/halal-travel" className="ttd-filter">Halal Travel</Link></div> : null}
       {filled.length > 0 && <nav className="theme-jump" aria-label="Categories">{filled.map(c => <a key={c.code} href={`#cat-${c.code}`}>{c.name}</a>)}</nav>}
       {filled.map(c => <CategoryBlock key={c.code} category={c} id={`cat-${c.code}`} />)}
       {soon.length > 0 && <section className="theme-category"><h2 className="theme-soon-title">More in this theme — coming soon</h2><div className="theme-soon">{soon.map(c => <span key={c.code}>{c.name}</span>)}</div></section>}

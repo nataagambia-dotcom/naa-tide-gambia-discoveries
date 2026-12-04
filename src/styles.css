@@ -2248,3 +2248,30 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .vg-actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
 .diet-filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 18px 0; }
 .diet-filters > span { font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
+
+/* Christian Heritage page */
+.ch-catholic { --ch: oklch(0.45 0.13 25); } .ch-anglican { --ch: oklch(0.42 0.12 290); } .ch-methodist { --ch: oklch(0.42 0.1 240); } .ch-evangelical { --ch: oklch(0.45 0.1 160); }
+.ch-pillars { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin-top: 28px; }
+.ch-pillars article { padding: 22px; border-radius: 18px; background: oklch(0.97 0.01 90); border: 1px solid oklch(0.9 0.02 90); }
+.ch-pillars span { font: 600 0.8rem/1 ui-monospace, monospace; color: oklch(0.6 0.12 80); }
+.ch-pillars h3 { margin: 10px 0 6px; font-weight: 600; font-size: 1.05rem; color: var(--ht-ink); }
+.ch-pillars p { font-size: .95rem; color: oklch(0.4 0.02 258); }
+.ch-denoms { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0; }
+.ch-denoms a { padding: 8px 16px; border-radius: 999px; border: 2px solid var(--ch); color: var(--ch); font-weight: 600; }
+.ch-denoms a:hover { background: var(--ch); color: white; }
+.ch-group { margin-top: 44px; padding-top: 24px; border-top: 4px solid var(--ch); scroll-margin-top: 90px; }
+.ch-group header h3 { font-family: Georgia, serif; font-size: 1.8rem; color: var(--ch); }
+.ch-group header p { max-width: 70ch; }
+.ch-body { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; color: var(--ch, oklch(0.6 0.12 80)); }
+.ch-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); margin-top: 20px; }
+.ch-card { background: white; border-radius: 22px; padding: 12px; box-shadow: 0 16px 36px -26px oklch(0 0 0 / .45); border: 1px solid oklch(0.92 0.01 258); }
+.ch-card > div { padding: 12px 8px 6px; }
+.ch-card h4 { font-family: Georgia, serif; font-size: 1.2rem; color: var(--ht-ink); }
+.ch-id { display: inline-block; font-size: .72rem; font-weight: 700; padding: 3px 9px; border-radius: 6px; background: var(--ch); color: white; margin-bottom: 6px; }
+.ch-place { display: flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ch); margin: 4px 0 8px; } .ch-place svg { width: 16px; height: 16px; }
+.ch-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-weight: 600; color: var(--ch); } .ch-link svg { width: 16px; height: 16px; }
+.ch-more { margin-top: 18px; } .ch-more a { color: var(--ht-emerald); font-weight: 600; text-decoration: underline; }
+.ch-trails { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 24px; }
+.ch-trails article { padding: 24px; border-radius: 20px; background: var(--ht-ink); color: oklch(0.96 0.01 90); }
+.ch-trails h3 { font-family: Georgia, serif; font-size: 1.3rem; margin: 8px 0; }
+.ch-trails .ch-body { color: oklch(0.8 0.13 85); }

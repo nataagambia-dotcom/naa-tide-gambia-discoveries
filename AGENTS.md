@@ -57,9 +57,11 @@ use the editor.
 - Gambia Beyond pages: Nearby Escapes map sits above the listings; destination link list and the five collection tabs sit at the bottom. Why: user's layout instruction.
 - NaTAA Challenge lives at /challenge (src/lib/challenge.ts, browser storage, keys = site keys or 'exp:<id>'); wording is past tense. Why: visitors record what they did; no backend yet.
 - What's Happening reads experience.json months via src/lib/happenings.ts (keyword themes, month-level dates). Why: one calendar source.
-- Near-me (NearMe.tsx): road km ≈ line×1.3, 40 km/h drive, 5 km/h walk. Why: keyless, no routing service.
+- Near-me: road km ≈ line×1.3, 40 km/h drive, 5 km/h walk. Why: keyless.
 - News ticker items: src/data/tourism-news.json. Why: editable until a backend exists.
 
 - Halal Travel gateway lives at /halal-travel (own page, linked as the 8th Visit The Gambia menu group, index 7 in MenuPanel). Why: user asked for it under Visit The Gambia; /visit is a leaf page.
 - Retire in The Gambia ("Gambia for Life") lives at /retire-in-the-gambia, 9th Visit menu group (index 8); photos reuse credited town heroes. Why: user content for long stays.
 - Food theme and Dine link to /halal-gastronomy and /plant-based-gastronomy. Why: dietary discovery.
+
+- Christian Heritage page: /christian-heritage, Visit menu index 9. Why: user request.

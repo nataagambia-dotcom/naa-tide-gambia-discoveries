@@ -115,6 +115,7 @@ export const visitTab: NavTab = {
     { title: "NaTAA Gambia Challenge", image: historicFort, items: ["Visit Sites & Experiences", "Taste Gambian Food", "Earn Explorer Levels", "Upload Photos & Track Progress", "Share Your Challenge Cards"] },
     { title: "Halal Travel", image: halalTravel.url, items: ["Your Gateway for Halal Travel", "Friday in The Gambia", "Eat Halal, Eat Gambian", "Ramadan & Eid", "Plan a Faith-Friendly Trip"] },
     { title: "Retire in The Gambia", image: "/discover/fajara.jpg", items: ["Why Retire in The Gambia?", "Where to Live", "Retire & Invest", "Healthcare & Wellbeing", "Residency & Immigration"] },
+    { title: "Christian Heritage & Faith", image: "/discover/banjul.jpg", items: ["Faiths Side by Side", "Ways to Explore", "Churches by Denomination", "Faith & Heritage Trails", "Arrange a Faith Encounter"] },
   ],
 };
 
