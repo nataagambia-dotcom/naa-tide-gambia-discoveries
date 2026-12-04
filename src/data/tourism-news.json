@@ -1,8 +1,8 @@
 [
-  { "source": "NaTAA Gambia", "text": "Explore 200+ verified tourism sites and attractions across all six regions of The Gambia", "to": "/tourism-sites" },
-  { "source": "New entry", "text": "The Big Silk Cotton Tree at Kachikally, Bakau, joins the registry as Platinum site NATAA ID-P073", "to": "/tourism-sites" },
-  { "source": "New entry", "text": "Kingdom of Niumi (P074) and Fort Louvel (P075) added to the NaTAA tourism registry", "to": "/tourism-sites" },
-  { "source": "What's Happening", "text": "The Smiling Coast calendar is live: festivals, culture and seasonal experiences month by month", "to": "/whats-happening" },
-  { "source": "Tourism Map", "text": "New interactive tourism map with directions to every site and attraction", "to": "/map" },
-  { "source": "Gambia Tourism News", "text": "Updates from the Ministry of Tourism, the Gambia Tourism Board and the tourism industry will appear here", "to": "/stories" }
+  { "source": "Travel Guide", "text": "Planning your first trip to The Gambia: seasons, getting around and where to start", "to": "/travel-news" },
+  { "source": "Heritage", "text": "Tracing roots: a visitor's guide to Kunta Kinteh Island, Albreda and Juffureh", "to": "/travel-news" },
+  { "source": "Nature", "text": "Birding season is here: where to see The Gambia's 600+ species", "to": "/travel-news" },
+  { "source": "Food & Culture", "text": "Gambian dishes you must try on your visit", "to": "/travel-news" },
+  { "source": "What's Happening", "text": "The Smiling Coast calendar: festivals and seasonal experiences month by month", "to": "/whats-happening" },
+  { "source": "NaTAA Registry", "text": "New sites keep joining the NaTAA tourism registry — explore every verified place", "to": "/tourism-sites" }
 ]

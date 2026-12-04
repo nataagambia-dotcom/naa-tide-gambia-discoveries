@@ -3,11 +3,11 @@ import { Link } from "@tanstack/react-router";
 import { Pause, Play } from "lucide-react";
 import news from "@/data/tourism-news.json";
 
-/** Gambia Tourism News ticker. Items live in src/data/tourism-news.json (NaTAA, Ministry of Tourism, GTBoard, industry). */
+/** Gambia Travel News ticker. Items live in src/data/tourism-news.json (NaTAA, Ministry of Tourism, GTBoard, industry). */
 export function HomeNewsTicker() {
   const [paused, setPaused] = useState(false);
-  return <section className={`gtn ${paused ? "is-paused" : ""}`} aria-label="Gambia Tourism News">
-    <Link to="/stories" className="gtn-label">Gambia Tourism News</Link>
+  return <section className={`gtn ${paused ? "is-paused" : ""}`} aria-label="Gambia Travel News">
+    <Link to="/travel-news" className="gtn-label">Gambia Travel News</Link>
     <div className="gtn-viewport">
       <div className="gtn-track">
         {[0, 1].map(copy => <div className="gtn-group" key={copy} aria-hidden={copy === 1 ? true : undefined}>

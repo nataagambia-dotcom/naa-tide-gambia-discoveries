@@ -67,3 +67,4 @@ use the editor.
 - Food theme and Dine link to /halal-gastronomy and /plant-based-gastronomy. Why: dietary discovery.
 
 - Christian Heritage page: /christian-heritage, Visit menu index 9. Why: user request.
+- Gambia Travel News articles live in src/data/travel-news.json (pages /travel-news); the home ticker sits above the home news cards. Why: one editable source until a backend exists.

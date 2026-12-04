@@ -48,6 +48,8 @@ import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index
 import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/$collection'
 import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
 import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
+import { Route as TravelNewsIndexRouteImport } from './routes/travel-news/index'
+import { Route as TravelNewsSlugRouteImport } from './routes/travel-news/$slug'
 import { Route as ExperienceRegenerativeCategoryRouteImport } from './routes/experience/regenerative/$category'
 import { Route as ExperienceTraditionalCollectionRouteImport } from './routes/experience/traditional/$collection'
 import { Route as ThingsToDoCollectionGuideRouteImport } from './routes/things-to-do/$collection_.$guide'
@@ -249,6 +251,16 @@ const TopPicksIdRoute = TopPicksIdRouteImport.update({
   path: '/top-picks/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TravelNewsIndexRoute = TravelNewsIndexRouteImport.update({
+  id: '/travel-news/',
+  path: '/travel-news/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TravelNewsSlugRoute = TravelNewsSlugRouteImport.update({
+  id: '/travel-news/$slug',
+  path: '/travel-news/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ExperienceRegenerativeCategoryRoute =
   ExperienceRegenerativeCategoryRouteImport.update({
     id: '/experience/regenerative/$category',
@@ -304,6 +316,7 @@ export interface FileRoutesByFullPath {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
+  '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/beyond/': typeof BeyondIndexRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
@@ -313,6 +326,7 @@ export interface FileRoutesByFullPath {
   '/themes/': typeof ThemesIndexRoute
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
+  '/travel-news/': typeof TravelNewsIndexRoute
   '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
@@ -349,6 +363,7 @@ export interface FileRoutesByTo {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
+  '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/beyond': typeof BeyondIndexRoute
   '/classification': typeof ClassificationIndexRoute
   '/culture-heritage': typeof CultureHeritageIndexRoute
@@ -358,6 +373,7 @@ export interface FileRoutesByTo {
   '/themes': typeof ThemesIndexRoute
   '/things-to-do': typeof ThingsToDoIndexRoute
   '/top-picks': typeof TopPicksIndexRoute
+  '/travel-news': typeof TravelNewsIndexRoute
   '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
@@ -395,6 +411,7 @@ export interface FileRoutesById {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
+  '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/beyond/': typeof BeyondIndexRoute
   '/classification/': typeof ClassificationIndexRoute
   '/culture-heritage/': typeof CultureHeritageIndexRoute
@@ -404,6 +421,7 @@ export interface FileRoutesById {
   '/themes/': typeof ThemesIndexRoute
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
+  '/travel-news/': typeof TravelNewsIndexRoute
   '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection_/$guide': typeof ThingsToDoCollectionGuideRoute
@@ -442,6 +460,7 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
+    | '/travel-news/$slug'
     | '/beyond/'
     | '/classification/'
     | '/culture-heritage/'
@@ -451,6 +470,7 @@ export interface FileRouteTypes {
     | '/themes/'
     | '/things-to-do/'
     | '/top-picks/'
+    | '/travel-news/'
     | '/experience/regenerative/$category'
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
@@ -487,6 +507,7 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
+    | '/travel-news/$slug'
     | '/beyond'
     | '/classification'
     | '/culture-heritage'
@@ -496,6 +517,7 @@ export interface FileRouteTypes {
     | '/themes'
     | '/things-to-do'
     | '/top-picks'
+    | '/travel-news'
     | '/experience/regenerative/$category'
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
@@ -532,6 +554,7 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/top-picks/$id'
+    | '/travel-news/$slug'
     | '/beyond/'
     | '/classification/'
     | '/culture-heritage/'
@@ -541,6 +564,7 @@ export interface FileRouteTypes {
     | '/themes/'
     | '/things-to-do/'
     | '/top-picks/'
+    | '/travel-news/'
     | '/experience/regenerative/$category'
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection_/$guide'
@@ -578,6 +602,7 @@ export interface RootRouteChildren {
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
+  TravelNewsSlugRoute: typeof TravelNewsSlugRoute
   BeyondIndexRoute: typeof BeyondIndexRoute
   ClassificationIndexRoute: typeof ClassificationIndexRoute
   CultureHeritageIndexRoute: typeof CultureHeritageIndexRoute
@@ -587,6 +612,7 @@ export interface RootRouteChildren {
   ThemesIndexRoute: typeof ThemesIndexRoute
   ThingsToDoIndexRoute: typeof ThingsToDoIndexRoute
   TopPicksIndexRoute: typeof TopPicksIndexRoute
+  TravelNewsIndexRoute: typeof TravelNewsIndexRoute
   ExperienceRegenerativeCategoryRoute: typeof ExperienceRegenerativeCategoryRoute
   ExperienceTraditionalCollectionRoute: typeof ExperienceTraditionalCollectionRoute
   ThingsToDoCollectionGuideRoute: typeof ThingsToDoCollectionGuideRoute
@@ -868,6 +894,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TopPicksIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/travel-news/': {
+      id: '/travel-news/'
+      path: '/travel-news'
+      fullPath: '/travel-news/'
+      preLoaderRoute: typeof TravelNewsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/travel-news/$slug': {
+      id: '/travel-news/$slug'
+      path: '/travel-news/$slug'
+      fullPath: '/travel-news/$slug'
+      preLoaderRoute: typeof TravelNewsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/experience/regenerative/$category': {
       id: '/experience/regenerative/$category'
       path: '/experience/regenerative/$category'
@@ -930,6 +970,7 @@ const rootRouteChildren: RootRouteChildren = {
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   TopPicksIdRoute: TopPicksIdRoute,
+  TravelNewsSlugRoute: TravelNewsSlugRoute,
   BeyondIndexRoute: BeyondIndexRoute,
   ClassificationIndexRoute: ClassificationIndexRoute,
   CultureHeritageIndexRoute: CultureHeritageIndexRoute,
@@ -939,6 +980,7 @@ const rootRouteChildren: RootRouteChildren = {
   ThemesIndexRoute: ThemesIndexRoute,
   ThingsToDoIndexRoute: ThingsToDoIndexRoute,
   TopPicksIndexRoute: TopPicksIndexRoute,
+  TravelNewsIndexRoute: TravelNewsIndexRoute,
   ExperienceRegenerativeCategoryRoute: ExperienceRegenerativeCategoryRoute,
   ExperienceTraditionalCollectionRoute: ExperienceTraditionalCollectionRoute,
   ThingsToDoCollectionGuideRoute: ThingsToDoCollectionGuideRoute,

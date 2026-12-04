@@ -1,11 +1,12 @@
 import { useRef, useState } from "react";
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, CalendarDays, ChevronLeft, ChevronRight, MapPin, Sparkles } from "lucide-react";
+import { ArrowRight, Download, Share2, CalendarDays, ChevronLeft, ChevronRight, MapPin, Sparkles } from "lucide-react";
 import { HappeningCard } from "./HappeningCard";
 import { upcomingFrom } from "@/lib/happenings";
 import { months, photoCredit } from "@/lib/experience";
 import { homeMonthVisuals } from "@/lib/home-visuals";
+import { downloadEventCard, shareEventCard, type ShareEvent } from "@/lib/event-share-card";
 
 export function HomeHappening() {
   const nowMonth = new Date().getUTCMonth();
@@ -21,6 +22,9 @@ export function HomeHappening() {
   const visual = feature ? homeMonthVisuals[feature.monthIndex] : undefined;
   const track = useRef<HTMLDivElement>(null);
   const scroll = (dir: number) => track.current?.scrollBy({ left: dir * track.current.clientWidth * 0.8, behavior: "smooth" });
+
+  const featureCard: ShareEvent | undefined = feature && { title: feature.title, when: `${feature.monthName} · ${feature.season}`, place: feature.place, label: "Next upcoming event", photoUrl: visual?.url ?? feature.photo?.url };
+  const stop = (fn: () => unknown) => (e: React.MouseEvent) => { e.preventDefault(); e.stopPropagation(); void Promise.resolve(fn()).catch(() => {}); };
 
   return (
     <section className="hap-home" aria-labelledby="home-happening-title">
@@ -49,6 +53,10 @@ export function HomeHappening() {
             <strong>{feature.title}</strong>
             <span className="hap-spot-place"><MapPin size={14} />{feature.place}</span>
             <span className="hap-spot-cta"><Sparkles size={15} />Celebrate with us <ArrowRight size={15} /></span>
+            {featureCard && <span className="hap-share">
+              <button type="button" onClick={stop(() => downloadEventCard(featureCard))}><Download size={15} />Download</button>
+              <button type="button" onClick={stop(() => shareEventCard(featureCard))}><Share2 size={15} />Share</button>
+            </span>}
           </span>
         </Link>
       )}
@@ -60,6 +68,7 @@ export function HomeHappening() {
             <p className="hap-hl-title">{cur.title}</p>
             <p className="hap-hl-date">{cur.monthName} · {cur.place}</p>
             <Link to="/whats-happening" search={{ theme: undefined, month: cur.monthIndex + 1, page: undefined }} className="hap-hl-more">View More</Link>
+            <button type="button" className="hap-hl-share" onClick={() => void downloadEventCard({ title: cur.title, when: cur.monthName, place: cur.place, label: "Highlight event", photoUrl: cur.photo?.url }).catch(() => {})}><Download size={15} />Download</button>
           </div>
           <div className="hap-hl-stage">
             {n > 1 && <button type="button" className="hap-hl-card side left" aria-label={`Show ${at(-1)!.title}`} onClick={() => setActive((active - 1 + n) % n)}><ExpFigure photo={at(-1)!.photo} alt="" className="hap-figure" /></button>}

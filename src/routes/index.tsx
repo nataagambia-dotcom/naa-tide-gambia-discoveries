@@ -8,7 +8,7 @@ import { HomeMoreThanMap } from "@/components/home/HomeMoreThanMap";
 import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
 import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { NearMe } from "@/components/home/NearMe";
-import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
+import { HomeTravelNews } from "@/components/home/HomeTravelNews";
 import { ExploreOpening } from "@/components/home/ExploreOpening";
 import { HomeSignatureHeritage } from "@/components/home/HomeSignatureHeritage";
 import { Button } from "@/components/ui/button";
@@ -92,10 +92,10 @@ function Index() {
         <HomeHappening />
 
         <HomeExperienceCollage />
+        <HomeTravelNews />
       </main>
 
       <ImageCredits entries={stats.map(s => ({ label: s.alt, source: s.source, credit: "Original photograph and licence details at source" }))} />
-      <HomeNewsTicker />
       <HomeTicker />
       <HomeFooter />
     </div>
