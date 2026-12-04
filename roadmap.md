@@ -1,3 +1,7 @@
+# Explore navigation update
+- [x] Add Wonders of The Gambia before Top Picks & Hotspots, with a gateway to the existing signature collections.
+- [x] Verify menu order and destinations on desktop and mobile.
+
 # Ancient stones & living giants
 - [x] Build The Land of Ancient Stone Circles and Guardians of Time from the supplied editorial text.
 - [x] Add credited Gambian photographs, honest collection-image labels and interactive place-search maps.

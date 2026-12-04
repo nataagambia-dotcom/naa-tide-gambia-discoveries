@@ -23,6 +23,7 @@ import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as VisitRouteImport } from './routes/visit'
 import { Route as WhatsHappeningRouteImport } from './routes/whats-happening'
+import { Route as WondersOfTheGambiaRouteImport } from './routes/wonders-of-the-gambia'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
@@ -118,6 +119,11 @@ const VisitRoute = VisitRouteImport.update({
 const WhatsHappeningRoute = WhatsHappeningRouteImport.update({
   id: '/whats-happening',
   path: '/whats-happening',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WondersOfTheGambiaRoute = WondersOfTheGambiaRouteImport.update({
+  id: '/wonders-of-the-gambia',
+  path: '/wonders-of-the-gambia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BeyondIndexRoute = BeyondIndexRouteImport.update({
@@ -270,6 +276,7 @@ export interface FileRoutesByFullPath {
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
+  '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -312,6 +319,7 @@ export interface FileRoutesByTo {
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
+  '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -355,6 +363,7 @@ export interface FileRoutesById {
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
+  '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
@@ -399,6 +408,7 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/visit'
     | '/whats-happening'
+    | '/wonders-of-the-gambia'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -441,6 +451,7 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/visit'
     | '/whats-happening'
+    | '/wonders-of-the-gambia'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -483,6 +494,7 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/visit'
     | '/whats-happening'
+    | '/wonders-of-the-gambia'
     | '/beyond/$collection'
     | '/classification/$tier'
     | '/culture-heritage/$collection'
@@ -526,6 +538,7 @@ export interface RootRouteChildren {
   TripPlannerRoute: typeof TripPlannerRoute
   VisitRoute: typeof VisitRoute
   WhatsHappeningRoute: typeof WhatsHappeningRoute
+  WondersOfTheGambiaRoute: typeof WondersOfTheGambiaRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
@@ -652,6 +665,13 @@ declare module '@tanstack/react-router' {
       path: '/whats-happening'
       fullPath: '/whats-happening'
       preLoaderRoute: typeof WhatsHappeningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/wonders-of-the-gambia': {
+      id: '/wonders-of-the-gambia'
+      path: '/wonders-of-the-gambia'
+      fullPath: '/wonders-of-the-gambia'
+      preLoaderRoute: typeof WondersOfTheGambiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/beyond/': {
@@ -854,6 +874,7 @@ const rootRouteChildren: RootRouteChildren = {
   TripPlannerRoute: TripPlannerRoute,
   VisitRoute: VisitRoute,
   WhatsHappeningRoute: WhatsHappeningRoute,
+  WondersOfTheGambiaRoute: WondersOfTheGambiaRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,

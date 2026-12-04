@@ -15,7 +15,7 @@ import { storyMenuTarget } from "@/lib/stories";
 import { beyondCollections, beyondCover, beyondMenuTarget } from "@/lib/beyond";
 import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
 import { CardLabels } from "@/components/tourism/CardLabels";
-import { signaturePathByMenuItem } from "@/lib/signature-heritage";
+import { signatureCollection, signaturePhoto, signaturePathByMenuItem } from "@/lib/signature-heritage";
 
 export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; onClose: () => void; idPrefix?: string }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -49,25 +49,25 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
       })}</div> : <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
-            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && index === 0 && <small className="block text-gold">{tourismSites.length} places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
+            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && group.section === "sites" && <small className="block text-gold">{tourismSites.length} places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
             <figure>
               {(() => {
-                const dest = tab.slug === "explore" && index === 4 ? "/map" as const : tab.slug === "explore" && index === 5 ? "/top-picks" : tab.slug === "explore" && index === 3 ? "/regions" : tab.slug === "explore" && index === 2 ? "/classification" : tab.slug === "explore" && index === 1 ? "/themes" : tab.slug === "explore" && index === 0 ? "/tourism-sites" : tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : tab.slug === "visit" && index === 6 ? "/challenge" : tab.slug === "visit" && index === 7 ? "/halal-travel" : tab.slug === "visit" && index === 8 ? "/retire-in-the-gambia" : tab.slug === "visit" && index === 9 ? "/christian-heritage" : tab.slug === "visit" ? "/visit" : tab.slug === "experience" && index === 2 ? "/experience/smiling-coast" : tab.slug === "experience" ? "/experience" : tab.slug === "beyond" ? "/beyond" : tab.slug === "stories" ? "/stories" : null;
-                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{tab.slug === "explore" && index === 4 ? "See all places on the map" : tab.slug === "explore" && index === 5 ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && index === 3 ? "Explore all 6 regions" : tab.slug === "explore" && index === 2 ? "Diamond · Platinum · Gold" : tab.slug === "explore" && index === 1 ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? `Discover all ${tourismSites.length} places` : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" && index === 4 ? "Open your Trip Planner" : tab.slug === "visit" && index === 6 ? "Start your Explorer Passport" : tab.slug === "visit" && index === 7 ? "Your gateway for halal travel" : tab.slug === "visit" && index === 8 ? "Gambia for Life" : tab.slug === "visit" ? "Plan & prepare your visit" : tab.slug === "experience" || tab.slug === "beyond" || tab.slug === "stories" ? "Explore this journey" : `Discover all ${heritageCount} records`}</span>}</>;
+                const dest = group.to ?? ( tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : tab.slug === "visit" && index === 6 ? "/challenge" : tab.slug === "visit" && index === 7 ? "/halal-travel" : tab.slug === "visit" && index === 8 ? "/retire-in-the-gambia" : tab.slug === "visit" && index === 9 ? "/christian-heritage" : tab.slug === "visit" ? "/visit" : tab.slug === "experience" && index === 2 ? "/experience/smiling-coast" : tab.slug === "experience" ? "/experience" : tab.slug === "beyond" ? "/beyond" : tab.slug === "stories" ? "/stories" : null);
+                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{group.cta ?? (tab.slug === "explore" && group.section === "map" ? "See all places on the map" : tab.slug === "explore" && group.section === "top-picks" ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && group.section === "regions" ? "Explore all 6 regions" : tab.slug === "explore" && group.section === "classification" ? "Diamond · Platinum · Gold" : tab.slug === "explore" && group.section === "themes" ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? `Discover all ${tourismSites.length} places` : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" && index === 4 ? "Open your Trip Planner" : tab.slug === "visit" && index === 6 ? "Start your Explorer Passport" : tab.slug === "visit" && index === 7 ? "Your gateway for halal travel" : tab.slug === "visit" && index === 8 ? "Gambia for Life" : tab.slug === "visit" ? "Plan & prepare your visit" : tab.slug === "experience" || tab.slug === "beyond" || tab.slug === "stories" ? "Explore this journey" : `Discover all ${heritageCount} records`)}</span>}</>;
                 return dest
                   ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
                   : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
               })()}
-              <figcaption>Photo: AI-generated placeholder</figcaption>
+              <figcaption>{group.section === "wonders" ? signaturePhoto(signatureCollection("stone-circles").heroPhoto).credit : "Photo: AI-generated placeholder"}</figcaption>
             </figure>
             <ul className={tab.slug === "culture-heritage" ? "menu-category-list menu-icon-list" : "menu-category-list"}>
               {group.items.map(item => {
                 const signaturePath = signaturePathByMenuItem(item);
                 const collection = tab.slug === "culture-heritage" ? collectionByName(item) : undefined;
-                const theme = tab.slug === "explore" && index === 1 ? themeByName(item) : undefined;
-                const tierSlug = tab.slug === "explore" && index === 2 ? (["gold", "platinum", "diamond"] as const).find(t => item.toLowerCase().startsWith(t)) : undefined;
-                const region = tab.slug === "explore" && index === 3 ? regionByMenuItem(item) : undefined;
-                const tp = tab.slug === "explore" && index === 5 ? sectionByMenuItem(item) : undefined;
+                const theme = tab.slug === "explore" && group.section === "themes" ? themeByName(item) : undefined;
+                const tierSlug = tab.slug === "explore" && group.section === "classification" ? (["gold", "platinum", "diamond"] as const).find(t => item.toLowerCase().startsWith(t)) : undefined;
+                const region = tab.slug === "explore" && group.section === "regions" ? regionByMenuItem(item) : undefined;
+                const tp = tab.slug === "explore" && group.section === "top-picks" ? sectionByMenuItem(item) : undefined;
                 const ttd = tab.slug === "things-to-do" ? ttdByTitle(item) : undefined;
                 if (signaturePath) return <li key={item}><Button asChild variant="category"><Link to={signaturePath} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (tab.slug === "experience") {
@@ -111,7 +111,7 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
                 if (item === "My Trip Planner") {
                   return <li key={item}><Button asChild variant="category"><Link to="/trip-planner" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
-                if (tab.slug === "explore" && index === 4) {
+                if (tab.slug === "explore" && group.section === "map") {
                   return <li key={item}><Button asChild variant="category"><Link to="/map" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
                 if (tp) {
