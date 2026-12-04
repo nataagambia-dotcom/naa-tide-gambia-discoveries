@@ -27,10 +27,10 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { top: "200+ Sites", label: "Verified", tone: "is-gold", to: "/tourism-sites", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG", alt: "Arch 22, Banjul" },
-  { top: "600+ Birds", label: "Species", tone: "is-green", to: "/things-to-do", img: "/things-to-do/birdwatching.jpg", alt: "Gambian bird" },
-  { top: "130+", label: "Immersive Experiences", tone: "is-red", to: "/experience", img: "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domoda.jpg", alt: "Domoda, Gambian food" },
-  { top: "30+", label: "Living Culture", tone: "is-blue", to: "/culture-heritage", img: "https://upload.wikimedia.org/wikipedia/commons/3/38/Kankurang_Masquerade_from_Gambia.jpg", alt: "Kankurang masquerade" },
+  { value: "200+", label: "Tourism sites", tone: "heritage", to: "/tourism-sites" },
+  { value: "600+", label: "Bird species", tone: "nature", to: "/things-to-do" },
+  { value: "130+", label: "Immersive experiences", tone: "experience", to: "/experience" },
+  { value: "30+", label: "Living cultures", tone: "culture", to: "/culture-heritage" },
 ] as const;
 
 
@@ -64,9 +64,12 @@ function Index() {
               <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
               <HomeSearch />
               <NearMe />
-              <div className="home-stats">
-                {stats.map(s => <Link key={s.top} to={s.to} className={`home-stat ${s.tone}`}><img src={s.img} alt={s.alt} loading="lazy" /><span><small>{s.top}</small><strong>{s.label}</strong></span></Link>)}
-              </div>
+              <section className="nation-highlights" aria-label="Highlights of The Gambia">
+                <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
+                <div className="nation-highlights-row">
+                  {stats.map(s => <Link key={s.value} to={s.to} className="nation-highlight" data-tone={s.tone}><strong>{s.value}</strong><span>{s.label}</span></Link>)}
+                </div>
+              </section>
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
         </ExploreOpening>
