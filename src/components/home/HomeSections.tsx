@@ -238,7 +238,6 @@ export function HomeFooter() {
           <figcaption>Gambia Tourism Board</figcaption>
         </figure>
       </div>
-      <p className="hf-collab-note">Official institutional logos from ncac.gm and visitthegambia.com</p>
     </div>
   </footer>;
 }
