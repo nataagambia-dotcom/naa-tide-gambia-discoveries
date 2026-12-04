@@ -1,3 +1,8 @@
+# Wonders gateway refinement
+- [x] Add the supplied photographic introduction and River Gambia first, retaining its Diamond identity.
+- [x] Add the river’s six heritage and tourism highlights and make the language selector colourless.
+- [x] Verify collection links and desktop/mobile layout.
+
 # Explore navigation update
 - [x] Add Wonders of The Gambia before Top Picks & Hotspots, with a gateway to the existing signature collections.
 - [x] Verify menu order and destinations on desktop and mobile.

@@ -1,2 +1,2 @@
 - Explore menu groups carry explicit section IDs and route targets; MenuPanel reads those instead of their positions. Why: inserting a sub-tab must not redirect neighbouring groups.
-- Wonders gateway reuses signatureCollections and their credited photos. Why: collections grow from one source without duplicating inventories.
+- Wonders gateway order lives in wonders.ts and reuses signature collections and the river’s existing site key. Why: ordered discovery must preserve growing inventories and permanent identities.
