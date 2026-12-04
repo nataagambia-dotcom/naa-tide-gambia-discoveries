@@ -6,8 +6,12 @@ import table from "@/assets/halal/halal_table.jpg.asset.json";
 import mosque from "@/assets/halal/mosque_prayer.jpg.asset.json";
 import iftar from "@/assets/halal/river_sunset_iftar.jpg.asset.json";
 import stay from "@/assets/halal/couple_stay.jpg.asset.json";
+import community from "@/assets/halal/halal_community.jpg.asset.json";
+import tailor from "@/assets/halal/halal_tailor.jpg.asset.json";
+import family from "@/assets/halal/halal_family.jpg.asset.json";
+import wellness from "@/assets/halal/halal_wellness.jpg.asset.json";
 
-const intro = "Imagine waking to the gentle call to prayer, spending your afternoon beside the Atlantic Ocean and sharing a freshly prepared Gambian meal. In The Gambia, a predominantly Muslim nation, faith is woven into the everyday. Come for the sunshine, stay for the warmth of the people, and discover a West African holiday that leaves room for what matters to you.";
+const intro = "What if your next holiday could bring you closer to your faith while taking you somewhere extraordinary? Discover a country where the call to prayer is part of the landscape, halal dining is rooted in everyday culture, modest dressing feels natural and hospitality comes from the heart. With its predominantly Muslim population, golden Atlantic beaches, rich Islamic traditions and welcoming communities, The Gambia offers a beautiful setting for a Muslim-friendly escape in West Africa.";
 const credit = "AI-generated editorial illustration supplied by NaTAA Gambia; not a documentary photograph.";
 
 export const Route = createFileRoute("/halal-travel")({
@@ -24,26 +28,42 @@ const why = ["Halal gastronomy", "Mosques & prayer facilities", "Muslim-friendly
 
 type Chapter = { id: string; nav: string; img?: { url: string }; alt: string; eyebrow: string; title: string; body: string[]; tip: string };
 const chapters: Chapter[] = [
-  { id: "friday", nav: "Friday culture", img: friday, alt: "Family in festive West African clothing walking to Friday prayer", eyebrow: "When faith meets fashion", title: "A Friday worth travelling for", body: [
-    "On Friday, the streets take on a different character. Freshly pressed grand boubous, embroidered kaftans and beautifully coordinated headwraps bring colour to the day as worshippers make their way to Jumu’ah. In The Gambia, dressing well for Friday is a cherished expression of respect, faith and personal style.",
-    "Make Friday part of your holiday. Visit a local tailor earlier in the week, choose your fabric and commission an outfit of your own. Ask your host about a nearby mosque and its congregational prayer time. Afterwards, enjoy lunch and the unhurried pleasure of exchanging greetings."],
-    tip: "Arrange tailoring several days ahead. Ask before photographing worshippers; prayer is not a performance." },
-  { id: "dining", nav: "Halal dining", img: table, alt: "Gambian rice with grilled chicken and dates", eyebrow: "A table full of welcome", title: "Eat halal. Eat Gambian.", body: [
-    "There is no better introduction to Gambian hospitality than a shared meal. Discover benachin, the richly seasoned one-pot rice dish; domoda, with its comforting groundnut sauce; and supakanja, a hearty okra stew. Fresh grilled fish, wonjo (hibiscus drink) and baobab juice bring their own flavours to the table.",
-    "Explore local Muslim-run eateries, ask about the catch of the day and discover the pleasure of eating together. Traditional dishes can be prepared with halal ingredients, but preparation varies."],
-    tip: "Ask about meat sourcing, cooking alcohol, stock and shared utensils. A Muslim-owned restaurant is not necessarily formally halal-certified." },
-  { id: "prayer", nav: "Prayer", img: mosque, alt: "Mosque with green dome under a blue sky", eyebrow: "Prayer along the way", title: "Make room for what matters", body: [
-    "The call to prayer is a familiar sound across much of The Gambia. Community mosques offer a connection to everyday Muslim life, whether you are staying near the coast or travelling inland. A holiday can follow your own rhythm, with time for worship between discoveries.",
-    "Ask your accommodation host to identify the nearest mosque, confirm Jumu’ah arrangements and help you establish the qibla. For excursions, discuss prayer stops with your driver before departure."],
-    tip: "Bring a lightweight prayer mat. Check local prayer times and women’s prayer and ablution facilities in advance." },
-  { id: "stay", nav: "Where to stay", img: stay, alt: "Smiling Muslim couple beside a historic fort", eyebrow: "A holiday that respects your values", title: "Stay your way", body: [
-    "Imagine breakfast with your family, a quiet afternoon by the ocean and the freedom to retire to your own space. Choose a stay that suits your preferences, from self-catering apartments and guesthouses to villas and coastal resorts.",
-    "For couples and families seeking greater privacy, ask about exclusive-use outdoor areas and pools, screening from neighbouring properties and staff access. Self-catering can offer more control over meals."],
-    tip: "Confirm halal meals, alcohol-free room arrangements, prayer mats, qibla and privacy directly before booking. No property is certified by this guide." },
-  { id: "ramadan", nav: "Ramadan", img: iftar, alt: "Sunset over the river with colourful pirogues", eyebrow: "From quiet mornings to shared evenings", title: "A journey in the month of Ramadan", body: [
-    "Ramadan offers a distinctive way to experience The Gambia. The rhythm of fasting, worship and family life shapes the day. At sunset, dates, water and a nourishing meal mark the breaking of the fast; evening prayers bring communities together.",
-    "If invited to share iftar, accept the opportunity to learn about local traditions. Arrange suhoor and iftar with your host, schedule demanding activities during cooler hours and allow time for Tarawih prayers."],
-    tip: "Confirm restaurant hours and meal arrangements before travelling. Respect fasting residents and check local moon-sighting announcements." },
+  { id: "faith", nav: "Faith & hospitality", img: community, alt: "Neighbours greeting each other outside a community mosque", eyebrow: "A nation of faith and hospitality", title: "Islam lives in everyday life", body: [
+    "In The Gambia, Islam is not something you discover only inside a mosque. It is reflected in the greetings exchanged on the streets, the generosity of a shared meal, the rhythm of daily prayers and the warmth with which strangers are welcomed.",
+    "With more than 90% of the population following Islam, Muslim visitors can find a familiar cultural environment while discovering the extraordinary diversity of West Africa. The country's traditions of coexistence between Muslim and Christian communities add another dimension to its welcoming character."],
+    tip: "A simple “Salaam aleikum” opens doors and conversations everywhere you go." },
+  { id: "dining", nav: "Halal dining", img: table, alt: "Gambian rice with grilled chicken and dates", eyebrow: "Eat halal, eat Gambian", title: "Let your taste buds discover a new destination", body: [
+    "Let your taste buds discover a new destination without leaving your dietary values behind. From freshly grilled Atlantic fish and delicious benachin to rich domoda, chicken yassa, traditional millet dishes and refreshing wonjo and baobab drinks, Gambian cuisine offers an abundance of flavours for Muslim travellers.",
+    "Halal eating is deeply familiar within local communities. Explore traditional restaurants, enjoy freshly prepared seafood or experience authentic home cooking with a Gambian family."],
+    tip: "International restaurants and hotel kitchens may operate differently, so confirm halal meat sourcing and preparation when dining." },
+  { id: "friday", nav: "Friday", img: friday, alt: "Family in festive West African clothing walking to Friday prayer", eyebrow: "When faith meets elegance", title: "Friday in The Gambia", body: [
+    "There is something particularly beautiful about Fridays in The Gambia. As the time for Jumu'ah approaches, magnificent boubous, embroidered kaftans, elegant prayer caps and colourful traditional fabrics bring a distinctive beauty to the streets.",
+    "Mosques welcome congregations, greetings become moments of connection, and the day offers visitors an opportunity to experience the spiritual and cultural rhythm of Gambian life."],
+    tip: "Make Friday part of your holiday. Join congregational prayers, discover traditional tailoring and experience a side of The Gambia that goes far beyond its beaches." },
+  { id: "prayer", nav: "Prayer", img: mosque, alt: "Mosque with green dome under a blue sky", eyebrow: "Your journey does not have to interrupt your worship", title: "Pray with ease. Explore with peace of mind.", body: [
+    "With mosques found throughout towns, neighbourhoods and rural communities, Muslim travellers can organise their adventures around their daily prayers.",
+    "Whether exploring the capital, travelling inland or enjoying a coastal escape, ask your local host or guide about nearby mosques, ablution facilities and Friday prayer arrangements."],
+    tip: "Carry a lightweight prayer mat and confirm access to clean water and suitable washroom facilities during longer excursions." },
+  { id: "stay", nav: "Where to stay", img: stay, alt: "Smiling Muslim couple beside a historic fort", eyebrow: "Muslim-friendly hotels & private escapes", title: "Wake up to the sound of the Atlantic", body: [
+    "Wake up to the sound of the Atlantic, enjoy breakfast beneath the palm trees and retreat to a space where you can relax in comfort. From beachfront accommodation to private villas, self-catering apartments and peaceful riverside lodges, The Gambia offers different ways to personalise your Muslim-friendly holiday.",
+    "A holiday designed around your preferences begins with choosing the right place to stay."],
+    tip: "Enquire about halal meals, prayer mats, Qibla direction, alcohol-free arrangements, private swimming facilities and Ramadan meal services." },
+  { id: "dress", nav: "Dress like a local", img: tailor, alt: "Woman being fitted for an embroidered kaftan in a tailor's workshop", eyebrow: "Take home something more meaningful than a souvenir", title: "Dress like a local", body: [
+    "Discover the elegance of West African modest fashion, from beautifully embroidered grand boubous and kaftans to colourful fabrics, flowing dresses and sophisticated headwraps.",
+    "Visit local fabric merchants, meet skilled Gambian tailors and commission a traditional outfit made especially for you. Wear it to Friday prayers, a family gathering or simply as a beautiful reminder of your journey."],
+    tip: "Order a few days ahead so your tailor has time for a fitting." },
+  { id: "family", nav: "Family holidays", img: family, alt: "Muslim family walking on a golden Gambian beach", eyebrow: "Your Muslim-friendly family holiday", title: "Let your family reconnect", body: [
+    "Let the children discover nature, let your family reconnect, and give yourself the freedom to enjoy a holiday shaped around your values. Explore golden beaches, peaceful waterways, wildlife, traditional villages and colourful markets.",
+    "Choose private excursions, family-oriented accommodation and activities that suit your preferences. For couples and families seeking additional privacy, exclusive-use villas, private boat excursions and personalised travel arrangements can make the experience even more rewarding."],
+    tip: "Ask for private boat trips and exclusive-use villas when booking." },
+  { id: "wellness", nav: "Wellness", img: wellness, alt: "Quiet reflection on a riverside veranda at dawn", eyebrow: "Reconnect. Relax. Rejuvenate.", title: "Discover relaxation on your own terms", body: [
+    "Sometimes the most rewarding journey is the one that restores your sense of balance.",
+    "Enjoy peaceful coastal walks, fresh tropical fruits, quiet riverside retreats and moments of spiritual reflection."],
+    tip: "Enquire about private wellness treatments and same-gender therapists where these are important to you." },
+  { id: "ramadan", nav: "Ramadan & Eid", img: iftar, alt: "Sunset over the river with colourful pirogues", eyebrow: "Its most meaningful moments", title: "Experience Ramadan, Koriteh and Tobaski", body: [
+    "Discover the spiritual atmosphere of Ramadan, the generosity of shared iftar meals, the joy of Koriteh and the traditions of Tobaski. Beautiful clothing, family reunions, communal prayers and acts of generosity transform these occasions into unforgettable expressions of faith and belonging.",
+    "For Muslim travellers seeking cultural immersion, these celebrations offer an extraordinary opportunity to experience Gambian hospitality."],
+    tip: "Dates follow local moon sighting. Arrange suhoor, iftar and transport with your host ahead of time." },
 ];
 
 const plans = [
@@ -80,13 +100,13 @@ function HalalPage() {
       </section>
 
       <nav className="ht-nav" aria-label="Halal travel chapters">
-        {[...chapters.map(c => [c.id, c.nav]), ["eid", "Eid"], ["plan", "Plan your trip"]].map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}
+        {[...chapters.map(c => [c.id, c.nav]), ["plan", "Plan your trip"]].map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}
       </nav>
 
       <section id="why" className="ht-why">
         <p className="ht-eyebrow">A nation of faith and hospitality</p>
         <h2>Why choose The Gambia for your halal holiday?</h2>
-        <p className="ht-why-intro">With more than 90% of the population following Islam, Muslim visitors find a familiar cultural environment — reflected in the greetings exchanged on the streets, the generosity of a shared meal and the rhythm of daily prayers — while discovering the extraordinary diversity of West Africa.</p>
+        <p className="ht-why-intro">Eight reasons Muslim travellers feel at home on the Smiling Coast.</p>
         <ol>{why.map((w, i) => <li key={w}><span>{String(i + 1).padStart(2, "0")}</span>{w}</li>)}</ol>
       </section>
 
@@ -100,22 +120,18 @@ function HalalPage() {
         </div>
       </section>)}
 
-      <section id="eid" className="ht-eid">
-        <div className="ht-eid-mark"><span>Koriteh</span><span>&amp; Tobaski</span><em>Faith, family and generosity.</em></div>
-        <div>
-          <p className="ht-eyebrow">Two occasions to remember</p>
-          <h2>Celebrate Koriteh and Tobaski</h2>
-          <p>Koriteh (Eid al-Fitr) marks the end of Ramadan, while Tobaski (Eid al-Adha) celebrates devotion and sacrifice. New clothes, congregational prayers, family visits, generous meals and greetings make these occasions especially meaningful.</p>
-          <p>If your holiday coincides with Eid, arrange your outfit in advance and ask your host about appropriate ways to join the celebrations. A family invitation can offer a personal introduction to Gambian hospitality.</p>
-          <aside className="ht-tip"><strong>Good to know</strong>Dates depend on local lunar observations. Arrange transport and meals ahead; private family celebrations require an invitation.</aside>
-        </div>
+      <section className="ht-heritage">
+        <p className="ht-eyebrow">Faith and discovery</p>
+        <h2>Follow the footsteps of Islamic heritage</h2>
+        <p>Discover a spiritual heritage shaped by generations of Islamic scholars, religious teachers, traders and communities. Explore mosques, learn about traditional Qur'anic education and discover historic settlements where Islamic scholarship has been passed down through generations.</p>
+        <p>Through arranged encounters with imams, scholars and local custodians, your holiday can become a meaningful journey of learning, reflection and spiritual connection.</p>
       </section>
 
       <section className="ht-heritage">
-        <p className="ht-eyebrow">Faith and discovery</p>
-        <h2>Discover a living Islamic heritage</h2>
-        <p>Beyond daily prayers, The Gambia’s Islamic heritage lives in its communities, Qur’anic learning, family traditions and generations of religious scholarship. Ask a knowledgeable local guide to arrange a respectful introduction to a mosque or religious learning community. Conversations with an imam or scholar can offer insight into West African Islamic traditions, subject to their availability and consent.</p>
-        <p>Dress modestly, remove shoes where required and seek permission before entering prayer areas or taking photographs. Worship and learning take priority over sightseeing.</p>
+        <p className="ht-eyebrow">Your trusted travel companion</p>
+        <h2>Plan a journey that understands your faith, your family and your preferences</h2>
+        <p>NaTAA Gambia can help you discover the country's tourism experiences while making informed choices about halal dining, prayer stops, accommodation and faith-conscious excursions.</p>
+        <p>Arrange your requirements with your accommodation provider or local guide before travelling, so you can spend less time worrying about logistics and more time enjoying your holiday.</p>
       </section>
 
       <section id="plan" className="ht-plan">
@@ -133,9 +149,10 @@ function HalalPage() {
       </section>
 
       <section className="ht-close">
-        <h2>Come as a traveller. Feel at home.</h2>
-        <p>Let the beauty of The Gambia, the generosity of its people and the familiarity of faith make your next holiday a journey to remember.</p>
-        <em>NaTAA Gambia — Come. Experience. Belong.</em>
+        <h2>Come for the holiday. Stay for the feeling of belonging.</h2>
+        <p>Discover a destination where your faith can travel with you, where every greeting carries warmth and where the beauty of West Africa meets the familiarity of Muslim hospitality.</p>
+        <p>Your next halal adventure begins in The Gambia.</p>
+        <em>Come. Taste. Wear. Experience. Belong.</em>
         <p className="ht-note">Editorial benchmarks: Visit Malaysia, Japan National Tourism Organization and Singapore Muslim Visitor Guide informed the structure, not claims about Gambian facilities. Images are generated illustrations, to be replaced with licensed authentic photographs. Provider facilities and local arrangements have not been independently audited.</p>
       </section>
     </main></div>;
