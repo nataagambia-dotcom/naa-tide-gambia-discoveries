@@ -11,6 +11,30 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* A quiet, session-only travel companion at the screen edge. */
+.nataa-assistant { position: fixed; right: 16px; bottom: 20px; z-index: 50; }
+.nataa-assistant-launcher { height: 44px; border-radius: 8px; padding: 6px 12px; background: var(--brand-navy); color: var(--primary-foreground); box-shadow: var(--shadow-elegant); font-size: 11px; }
+.nataa-assistant-launcher img { background: var(--card); border-radius: 50%; object-fit: contain; }
+.nataa-assistant-panel { width: min(390px, calc(100vw - 32px)); height: min(600px, calc(100dvh - 40px)); display: flex; flex-direction: column; background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: 8px; box-shadow: var(--shadow-elegant); overflow: hidden; }
+.nataa-assistant-panel[hidden], .nataa-assistant-launcher[hidden] { display: none; }
+.nataa-assistant-head { display: flex; align-items: center; gap: 8px; padding: 14px 10px; background: var(--brand-navy); color: var(--primary-foreground); }
+.nataa-assistant-head > img { object-fit: contain; background: var(--card); border-radius: 50%; flex-shrink: 0; }
+.nataa-assistant-head > div { flex: 1; min-width: 0; }
+.nataa-assistant-head h2 { font-size: 12px; font-weight: 700; }
+.nataa-assistant-head p { margin-top: 3px; font-size: 9px; }
+.nataa-assistant-head button:hover { background: var(--brand-blue); }
+.nataa-assistant .assistant-user-message { background: var(--brand-navy); color: var(--primary-foreground); }
+.assistant-answer { font-size: 13px; line-height: 1.7; }
+.assistant-answer a { color: var(--brand-blue); text-decoration: underline; overflow-wrap: anywhere; }
+.assistant-suggestions { display: grid; gap: 8px; }
+.assistant-suggestions button { height: auto; min-height: 38px; white-space: normal; text-align: left; justify-content: flex-start; font-size: 11px; }
+.assistant-error { color: var(--destructive); font-size: 12px; line-height: 1.6; }
+.nataa-assistant-compose { padding: 12px; border-top: 1px solid var(--border); }
+.nataa-assistant-compose textarea { min-height: 70px; font-size: 13px; }
+.assistant-session-note { font-size: 9px; color: var(--muted-foreground); }
+.assistant-loading { padding: 16px; background: var(--card); color: var(--foreground); border-radius: 8px; font-size: 12px; }
+@media (max-width: 440px) { .nataa-assistant-launcher span { display: none; } .nataa-assistant-launcher { width: 44px; padding: 6px; } }
+
 /*
  * Design system definition.
  *

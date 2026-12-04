@@ -1,0 +1,44 @@
+import { lazy, Suspense, useRef, useState } from "react";
+import { Button } from "@/components/ui/button";
+
+const AssistantPanel = lazy(() => import("./AssistantPanel"));
+
+export function AssistantWidget() {
+  const [open, setOpen] = useState(false);
+  const [loaded, setLoaded] = useState(false);
+  const launcher = useRef<HTMLButtonElement>(null);
+  const close = () => {
+    setOpen(false);
+    launcher.current?.focus();
+  };
+  return (
+    <div className="nataa-assistant">
+      {loaded && (
+        <Suspense
+          fallback={
+            <div className="assistant-loading" role="status">
+              Opening NaTAA…
+            </div>
+          }
+        >
+          <AssistantPanel open={open} onClose={close} />
+        </Suspense>
+      )}
+      <Button
+        ref={launcher}
+        className="nataa-assistant-launcher"
+        aria-label="Open NaTAA Virtual Assistant"
+        aria-expanded={open}
+        title="NaTAA Virtual Assistant"
+        hidden={open}
+        onClick={() => {
+          setLoaded(true);
+          setOpen(true);
+        }}
+      >
+        <img src="/favicon.png" alt="" width={28} height={28} />
+        <span>NaTAA Assistant</span>
+      </Button>
+    </div>
+  );
+}

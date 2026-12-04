@@ -1,0 +1,3 @@
+- Mount the assistant at the shared root and lazy-load the panel; keep conversation state in memory only. Why: navigation preserves a visit without saving chat history.
+- Model calls and catalogue grounding stay server-side; the browser consumes native SSE through the message adapter. Why: private credentials must not enter client bundles.
+- Do not show WhatsApp continuation or claim human handover until durable inbound processing and team routing are connected and verified. Why: a contact link is not automated continuity.
