@@ -27,10 +27,10 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { value: "200+", label: "Tourism sites", tone: "heritage", to: "/tourism-sites" },
-  { value: "600+", label: "Bird species", tone: "nature", to: "/things-to-do" },
-  { value: "130+", label: "Immersive experiences", tone: "experience", to: "/experience" },
-  { value: "30+", label: "Living cultures", tone: "culture", to: "/culture-heritage" },
+  { value: "200+", label: "Tourism sites", tone: "heritage", to: "/tourism-sites", photo: "/things-to-do/neighbourhood-and-town-walks.jpg", alt: "Banjul market", source: "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg" },
+  { value: "130+", label: "Immersive experiences", tone: "experience", to: "/experience", photo: "/things-to-do/water-sports-and-marine-activities.jpg", alt: "Boat excursion in The Gambia", source: "https://commons.wikimedia.org/wiki/File:Boat_for_sportfishing_Gambia.jpg" },
+  { value: "30+", label: "Living cultures", tone: "culture", to: "/culture-heritage", photo: "/things-to-do/music,-performing-arts-and-live-shows.jpg", alt: "Gambian musician Jaliba Mamadou", source: "https://commons.wikimedia.org/wiki/File:Jaliba_Mamadou_in_the_Gambia.jpg" },
+  { value: "600+", label: "Bird species", tone: "nature", to: "/things-to-do", photo: "/things-to-do/birdwatching.jpg", alt: "Yellow-billed shrike", source: "https://commons.wikimedia.org/wiki/File:Yellow-billed_shrike_%28Corvinella_corvina_corvina%29.jpg" },
 ] as const;
 
 
@@ -67,7 +67,13 @@ function Index() {
               <section className="nation-highlights" aria-label="Highlights of The Gambia">
                 <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
                 <div className="nation-highlights-row">
-                  {stats.map(s => <Link key={s.value} to={s.to} className="nation-highlight" data-tone={s.tone}><strong>{s.value}</strong><span>{s.label}</span></Link>)}
+                  {stats.map(s => <figure key={s.value} className="nation-highlight" data-tone={s.tone}>
+                    <Link to={s.to} className="nation-highlight-link">
+                      <img src={s.photo} alt={s.alt} width={38} height={38} />
+                      <strong>{s.value}</strong><span>{s.label}</span>
+                    </Link>
+                    <figcaption><a href={s.source} target="_blank" rel="noreferrer">Photo: Wikimedia Commons</a></figcaption>
+                  </figure>)}
                 </div>
               </section>
             </div>
