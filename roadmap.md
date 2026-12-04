@@ -1,7 +1,7 @@
 # NaTAA assistant & cover layout
 - [x] Keep compact photo highlights left-aligned beneath the search box, within its width; move What's near me below the welcome.
-- [ ] Build and verify a discreet side-screen assistant with fresh, unsaved conversations.
-- [ ] Add automated WhatsApp continuity and visitor-requested human handover (blocked by WhatsApp Business setup and the user's own connected data service).
+- [x] Build and verify a discreet side-screen assistant with fresh, unsaved conversations, real travel answers and follow-up context.
+- [ ] Add automated WhatsApp continuity and visitor-requested human handover (NaTAA Business number is verified; linking was declined this turn; also requires the user's own connected data service and a team inbox).
 
 # Wonders gateway refinement
 - [x] Add the supplied photographic introduction and River Gambia first, retaining its Diamond identity.
