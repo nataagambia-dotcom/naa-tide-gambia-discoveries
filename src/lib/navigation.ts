@@ -20,7 +20,6 @@ import smilingWelcome from "@/assets/menu/smiling-welcome.jpg";
 import hiddenGems from "@/assets/menu/hidden-gems.jpg";
 import unchartedVillage from "@/assets/menu/uncharted-village.jpg";
 import darkHistory from "@/assets/menu/dark-history.jpg";
-import riverSunset from "@/assets/river-gambia-sunset.jpg";
 import travelEssentials from "@/assets/menu/travel-essentials.jpg";
 import airTravel from "@/assets/menu/air-travel.jpg";
 import localTaxi from "@/assets/menu/local-taxi.jpg";
@@ -98,8 +97,7 @@ export const rightTabs: NavTab[] = [
     label: "Stories of The Gambia", slug: "stories", intro,
     tagline: "The people, memories and traditions that shaped a nation.",
     groups: [
-      { title: "Voices & Legends", image: rootsElder, items: ["The Historian's Chair", "Hall of Gambian Legends & Icons"] },
-      { title: "History & the River Gambia", image: riverSunset, items: ["Echoes of the Past", "The River That Named a Nation"] },
+      { title: "Voices & Legends", image: rootsElder, items: ["The Historian's Chair", "Hall of Gambian Legends & Icons", "Echoes of the Past"] },
       { title: "Tales & Archives", image: musicPeople, items: ["Gambian Folktales", "Gambian Proverbs", "Gambia History & Archive Gallery"] },
       { title: "Gambia Tourism News", image: tourismMap, items: ["Gambia Tourism News"] },
     ],

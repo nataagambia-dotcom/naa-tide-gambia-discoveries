@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## NaTAA project rules
+- Homepage and smart-planner image acknowledgements use shared ImageCredits disclosures instead of repeated captions. Why: keep licensed source links accessible without crowding discovery controls.
 - Smart personalised journeys live at /let-us-choose with a pure catalogue-based engine in src/lib/smart-planner.ts; estimates stay separate from verified site facts. Why: adjustable timing stays testable and permanent tourism identities remain unchanged.
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.

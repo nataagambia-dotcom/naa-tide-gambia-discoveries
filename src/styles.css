@@ -11,6 +11,20 @@
 
 @custom-variant dark (&:is(.dark *));
 
+.image-acknowledgements { margin: 24px auto; padding: 12px 24px; max-width: 1100px; color: var(--muted-foreground); font-size: 10px; }
+.image-acknowledgements summary { cursor: pointer; width: fit-content; }
+.image-acknowledgements ul { display: grid; gap: 12px; padding-top: 14px; }
+.image-acknowledgements li { display: flex; flex-wrap: wrap; gap: 8px; }
+.image-acknowledgements a { text-decoration: underline; }
+.home-recommendations-cta { margin-top: 16px; max-width: 100%; background: var(--gold-light); color: var(--brand-navy); font-size: 11px; }
+.home-recommendations-cta:hover { background: var(--gold); color: var(--primary-foreground); }
+@media (max-height: 650px) {
+  .home-page .home-opening-inner { justify-content: flex-start; padding-top: 18px; }
+  .home-page .home-title { font-size: 30px; }
+  .home-page .home-search { margin-top: 12px; }
+  .home-page .home-recommendations-cta { margin-top: 12px; }
+}
+
 /* Personal travel planning: open editorial layout, photographed choices. */
 .sp-page { background: var(--background); color: var(--foreground); }
 .sp-cover { position: relative; height: 340px; overflow: hidden; }
@@ -363,7 +377,7 @@ body { font-family: var(--font-sans); }
   .photo-menu-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
   .photo-menu--explore .photo-menu-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .photo-menu--beyond .photo-menu-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-  .photo-menu--stories .photo-menu-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .photo-menu--stories .photo-menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .photo-menu--experience .photo-menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .photo-menu--visit .photo-menu-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .photo-menu--explore .menu-photo-control, .photo-menu--beyond .menu-photo-control { aspect-ratio: 4 / 5; }

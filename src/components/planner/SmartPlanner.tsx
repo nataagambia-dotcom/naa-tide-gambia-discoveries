@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
+import { ImageCredits } from "@/components/ImageCredits";
 import { allThemes, themeLook } from "@/lib/themes";
 import { towns } from "@/lib/discover";
 import collections from "@/data/things-to-do.json";
@@ -216,11 +217,6 @@ export function SmartPlanner() {
             <p>Your time. Your interests. Your Gambia.</p>
           </div>
         </section>
-        <p className="sp-credit">
-          <a href={cover?.source} target="_blank" rel="noreferrer">
-            Photo: Wikimedia Commons · River Gambia boat journey
-          </a>
-        </p>
         <div className="sp-main">
           <nav className="sp-progress" aria-label="Planner stages">
             {labels.map((label, i) => (
@@ -265,11 +261,6 @@ export function SmartPlanner() {
                             <ArrowRight />
                           </span>
                         </Button>
-                        <figcaption className="sp-credit">
-                          <a href={photo?.source} target="_blank" rel="noreferrer">
-                            Photo: Wikimedia Commons · {photo?.title}
-                          </a>
-                        </figcaption>
                       </figure>
                     ) : (
                       choice(value, key ? p[key] === value : false, () => select(value))
@@ -537,15 +528,7 @@ export function SmartPlanner() {
                           <article className="sp-stop">
                             <figure>
                               {photo && <img src={photo.url} alt={photo.alt} loading="lazy" />}
-                              <figcaption className="sp-credit">
-                                {photo ? (
-                                  <a href={photo.source} target="_blank" rel="noreferrer">
-                                    {photo.credit}
-                                  </a>
-                                ) : (
-                                  "Individual photo not available"
-                                )}
-                              </figcaption>
+                              {!photo && <figcaption className="sp-credit">Individual photo not available</figcaption>}
                             </figure>
                             <div className="sp-stop-copy">
                               <p className="sp-arrival">
@@ -654,6 +637,10 @@ export function SmartPlanner() {
               {notice}
             </p>
           )}
+          <ImageCredits entries={[
+            ...collections.filter(c => photoSlugs.includes(c.slug)).map(c => ({ label: c.title, source: c.source, credit: "Original photograph and licence details at source" })),
+            ...stops.flatMap(s => s.site.photos.slice(0, 1).map(photo => ({ label: s.site.title, source: photo.source, credit: photo.credit, licenseUrl: photo.licenseUrl }))),
+          ]} />
           <p className="sp-signoff font-display">Come. Experience. Belong.</p>
         </div>
       </main>

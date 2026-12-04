@@ -1,3 +1,8 @@
+# Homepage & Stories refinement
+- [x] Move Echoes of the Past into Voices & Legends and remove the duplicate History & the River Gambia menu column.
+- [x] Remove repeated homepage/planner photo labels, retaining accessible image acknowledgements.
+- [x] Verify prominent Get recommendations and desktop/mobile Stories menu links.
+
 # Smart Travel Planner
 - [x] Build the uploaded seven-stage planner with credited Gambia photos and the full existing theme catalogue.
 - [x] Generate editable timed itineraries from existing sites; test timing and verify adjustment, saved places, download and mobile layout.

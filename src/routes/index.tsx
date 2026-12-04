@@ -11,6 +11,8 @@ import { NearMe } from "@/components/home/NearMe";
 import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
 import { ExploreOpening } from "@/components/home/ExploreOpening";
 import { HomeSignatureHeritage } from "@/components/home/HomeSignatureHeritage";
+import { Button } from "@/components/ui/button";
+import { ImageCredits } from "@/components/ImageCredits";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -72,10 +74,10 @@ function Index() {
                       <img src={s.photo} alt={s.alt} width={38} height={38} />
                       <strong>{s.value}</strong><span>{s.label}</span>
                     </Link>
-                    <figcaption><a href={s.source} target="_blank" rel="noreferrer">Photo: Wikimedia Commons</a></figcaption>
                   </figure>)}
                 </div>
               </section>
+              <Button asChild className="home-recommendations-cta"><Link to="/let-us-choose"><Sparkles />Get recommendations</Link></Button>
               </div>
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
@@ -86,12 +88,12 @@ function Index() {
           <div><Compass aria-hidden /><h2>Explore nearby</h2></div>
           <NearMe />
         </section>
+        <HomeRecommendations />
         <GambiaWeather />
         <HomeStory />
         <HomeSignatureHeritage />
         <DiscoverGambia />
         <HomeEssentials />
-        <HomeRecommendations />
         <HomeResponsibleTravel />
         <HomeRegenerative />
         <HomeMoreThanMap />
@@ -116,6 +118,7 @@ function Index() {
         </section>
       </main>
 
+      <ImageCredits entries={stats.map(s => ({ label: s.alt, source: s.source, credit: "Original photograph and licence details at source" }))} />
       <HomeNewsTicker />
       <HomeTicker />
       <HomeFooter />
