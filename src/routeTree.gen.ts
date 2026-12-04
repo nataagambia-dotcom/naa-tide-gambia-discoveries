@@ -16,6 +16,7 @@ import { Route as ChristianHeritageRouteImport } from './routes/christian-herita
 import { Route as GuardiansOfTimeRouteImport } from './routes/guardians-of-time'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
+import { Route as LetUsChooseRouteImport } from './routes/let-us-choose'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as PlantBasedGastronomyRouteImport } from './routes/plant-based-gastronomy'
 import { Route as RetireInTheGambiaRouteImport } from './routes/retire-in-the-gambia'
@@ -85,6 +86,11 @@ const HalalGastronomyRoute = HalalGastronomyRouteImport.update({
 const HalalTravelRoute = HalalTravelRouteImport.update({
   id: '/halal-travel',
   path: '/halal-travel',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LetUsChooseRoute = LetUsChooseRouteImport.update({
+  id: '/let-us-choose',
+  path: '/let-us-choose',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MapRoute = MapRouteImport.update({
@@ -275,6 +281,7 @@ export interface FileRoutesByFullPath {
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
+  '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -319,6 +326,7 @@ export interface FileRoutesByTo {
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
+  '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -364,6 +372,7 @@ export interface FileRoutesById {
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
+  '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -410,6 +419,7 @@ export interface FileRouteTypes {
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
+    | '/let-us-choose'
     | '/map'
     | '/plant-based-gastronomy'
     | '/retire-in-the-gambia'
@@ -454,6 +464,7 @@ export interface FileRouteTypes {
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
+    | '/let-us-choose'
     | '/map'
     | '/plant-based-gastronomy'
     | '/retire-in-the-gambia'
@@ -498,6 +509,7 @@ export interface FileRouteTypes {
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
+    | '/let-us-choose'
     | '/map'
     | '/plant-based-gastronomy'
     | '/retire-in-the-gambia'
@@ -543,6 +555,7 @@ export interface RootRouteChildren {
   GuardiansOfTimeRoute: typeof GuardiansOfTimeRoute
   HalalGastronomyRoute: typeof HalalGastronomyRoute
   HalalTravelRoute: typeof HalalTravelRoute
+  LetUsChooseRoute: typeof LetUsChooseRoute
   MapRoute: typeof MapRoute
   PlantBasedGastronomyRoute: typeof PlantBasedGastronomyRoute
   RetireInTheGambiaRoute: typeof RetireInTheGambiaRoute
@@ -629,6 +642,13 @@ declare module '@tanstack/react-router' {
       path: '/halal-travel'
       fullPath: '/halal-travel'
       preLoaderRoute: typeof HalalTravelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/let-us-choose': {
+      id: '/let-us-choose'
+      path: '/let-us-choose'
+      fullPath: '/let-us-choose'
+      preLoaderRoute: typeof LetUsChooseRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/map': {
@@ -887,6 +907,7 @@ const rootRouteChildren: RootRouteChildren = {
   GuardiansOfTimeRoute: GuardiansOfTimeRoute,
   HalalGastronomyRoute: HalalGastronomyRoute,
   HalalTravelRoute: HalalTravelRoute,
+  LetUsChooseRoute: LetUsChooseRoute,
   MapRoute: MapRoute,
   PlantBasedGastronomyRoute: PlantBasedGastronomyRoute,
   RetireInTheGambiaRoute: RetireInTheGambiaRoute,

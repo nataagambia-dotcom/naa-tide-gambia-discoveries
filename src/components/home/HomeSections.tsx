@@ -124,7 +124,8 @@ const recs = [
 const pretty = (s: string) => s.replace(/,/g, "").split("-").map(w => w === "and" ? "&" : w.charAt(0).toUpperCase() + w.slice(1)).join(" ").replace("Mice", "MICE");
 export function HomeRecommendations() {
   const [tab, setTab] = useState("solo");
-  const r = recs.find(x => x.id === tab) ?? recs[0]!;
+  const r = recs.find(x => x.id === tab) ?? recs[0];
+  if (!r) return null;
   return <section className="hr" aria-labelledby="hr-title">
     <p className="hw-kicker">Get recommendations</p>
     <h2 id="hr-title" className="font-display">Who's coming to The Gambia?</h2>
@@ -137,7 +138,7 @@ export function HomeRecommendations() {
         <img src={`/things-to-do/${p}.jpg`} alt="" loading="lazy" /><CardLabels label={pretty(p)} /><span>{pretty(p)}</span>
       </Link>)}
     </div>
-    <Link to="/trip-planner" className="hr-cta">Build your trip <ArrowRight className="size-4" /></Link>
+    <Button asChild className="hr-cta"><Link to="/let-us-choose">Let Us Choose For You <ArrowRight className="size-4" /></Link></Button>
   </section>;
 }
 

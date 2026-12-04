@@ -1,3 +1,7 @@
+# Smart Travel Planner
+- [x] Build the uploaded seven-stage planner with credited Gambia photos and the full existing theme catalogue.
+- [x] Generate editable timed itineraries from existing sites; test timing and verify adjustment, saved places, download and mobile layout.
+
 # NaTAA assistant & cover layout
 - [x] Keep compact photo highlights left-aligned beneath the search box, within its width; move What's near me below the welcome.
 - [x] Build and verify a discreet side-screen assistant with fresh, unsaved conversations, real travel answers and follow-up context.

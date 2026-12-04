@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## NaTAA project rules
+- Smart personalised journeys live at /let-us-choose with a pure catalogue-based engine in src/lib/smart-planner.ts; estimates stay separate from verified site facts. Why: adjustable timing stays testable and permanent tourism identities remain unchanged.
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
 - All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; only section 01 links to the real directory, while unsupplied categories stay placeholders. Why: content is supplied section by section.
