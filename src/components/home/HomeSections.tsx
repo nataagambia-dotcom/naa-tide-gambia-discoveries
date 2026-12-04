@@ -230,12 +230,12 @@ export function HomeFooter() {
       <p className="hf-collab-label">In Collaboration With</p>
       <div className="hf-collab-logos">
         <figure className="hf-logo">
-          <img src="/partners/ncac.png" alt="National Centre for Arts and Culture" width={120} height={118} loading="lazy" />
-          <figcaption>National Centre for Arts &amp; Culture</figcaption>
-        </figure>
-        <figure className="hf-logo">
           <img src="/partners/gambia-tourism-board.png" alt="Gambia Tourism Board" width={150} height={96} loading="lazy" />
           <figcaption>Gambia Tourism Board</figcaption>
+        </figure>
+        <figure className="hf-logo">
+          <img src="/partners/ncac.png" alt="National Centre for Arts and Culture" width={120} height={118} loading="lazy" />
+          <figcaption>National Centre for Arts &amp; Culture</figcaption>
         </figure>
       </div>
     </div>
