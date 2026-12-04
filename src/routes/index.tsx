@@ -11,6 +11,7 @@ import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendati
 import { NearMe } from "@/components/home/NearMe";
 import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
 import { RiverOpening } from "@/components/discover/RiverOpening";
+import { HomeSignatureHeritage } from "@/components/home/HomeSignatureHeritage";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -78,6 +79,7 @@ function Index() {
         <HomeWelcome />
         <GambiaWeather />
         <HomeStory />
+        <HomeSignatureHeritage />
         <DiscoverGambia />
         <HomeEssentials />
         <HomeRecommendations />

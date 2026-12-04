@@ -15,6 +15,7 @@ import { storyMenuTarget } from "@/lib/stories";
 import { beyondCollections, beyondCover, beyondMenuTarget } from "@/lib/beyond";
 import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
 import { CardLabels } from "@/components/tourism/CardLabels";
+import { signaturePathByMenuItem } from "@/lib/signature-heritage";
 
 export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; onClose: () => void; idPrefix?: string }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -61,12 +62,14 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
             </figure>
             <ul className={tab.slug === "culture-heritage" ? "menu-category-list menu-icon-list" : "menu-category-list"}>
               {group.items.map(item => {
+                const signaturePath = signaturePathByMenuItem(item);
                 const collection = tab.slug === "culture-heritage" ? collectionByName(item) : undefined;
                 const theme = tab.slug === "explore" && index === 1 ? themeByName(item) : undefined;
                 const tierSlug = tab.slug === "explore" && index === 2 ? (["gold", "platinum", "diamond"] as const).find(t => item.toLowerCase().startsWith(t)) : undefined;
                 const region = tab.slug === "explore" && index === 3 ? regionByMenuItem(item) : undefined;
                 const tp = tab.slug === "explore" && index === 5 ? sectionByMenuItem(item) : undefined;
                 const ttd = tab.slug === "things-to-do" ? ttdByTitle(item) : undefined;
+                if (signaturePath) return <li key={item}><Button asChild variant="category"><Link to={signaturePath} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (tab.slug === "experience") {
                   const pos = group.items.indexOf(item);
                   const code = index === 0 ? expCollections[pos]?.code : undefined;

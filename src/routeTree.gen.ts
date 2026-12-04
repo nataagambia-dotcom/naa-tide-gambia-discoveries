@@ -10,8 +10,10 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AncientStoneCirclesRouteImport } from './routes/ancient-stone-circles'
 import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
+import { Route as GuardiansOfTimeRouteImport } from './routes/guardians-of-time'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
 import { Route as MapRouteImport } from './routes/map'
@@ -53,6 +55,11 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AncientStoneCirclesRoute = AncientStoneCirclesRouteImport.update({
+  id: '/ancient-stone-circles',
+  path: '/ancient-stone-circles',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ChallengeRoute = ChallengeRouteImport.update({
   id: '/challenge',
   path: '/challenge',
@@ -61,6 +68,11 @@ const ChallengeRoute = ChallengeRouteImport.update({
 const ChristianHeritageRoute = ChristianHeritageRouteImport.update({
   id: '/christian-heritage',
   path: '/christian-heritage',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuardiansOfTimeRoute = GuardiansOfTimeRouteImport.update({
+  id: '/guardians-of-time',
+  path: '/guardians-of-time',
   getParentRoute: () => rootRouteImport,
 } as any)
 const HalalGastronomyRoute = HalalGastronomyRouteImport.update({
@@ -245,8 +257,10 @@ const TopPicksAreaAreaRoute = TopPicksAreaAreaRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
+  '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
@@ -285,8 +299,10 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
+  '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
@@ -326,8 +342,10 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
+  '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/map': typeof MapRoute
@@ -368,8 +386,10 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/ancient-stone-circles'
     | '/challenge'
     | '/christian-heritage'
+    | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/map'
@@ -408,8 +428,10 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/ancient-stone-circles'
     | '/challenge'
     | '/christian-heritage'
+    | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/map'
@@ -448,8 +470,10 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/ancient-stone-circles'
     | '/challenge'
     | '/christian-heritage'
+    | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/map'
@@ -489,8 +513,10 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AncientStoneCirclesRoute: typeof AncientStoneCirclesRoute
   ChallengeRoute: typeof ChallengeRoute
   ChristianHeritageRoute: typeof ChristianHeritageRoute
+  GuardiansOfTimeRoute: typeof GuardiansOfTimeRoute
   HalalGastronomyRoute: typeof HalalGastronomyRoute
   HalalTravelRoute: typeof HalalTravelRoute
   MapRoute: typeof MapRoute
@@ -537,6 +563,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ancient-stone-circles': {
+      id: '/ancient-stone-circles'
+      path: '/ancient-stone-circles'
+      fullPath: '/ancient-stone-circles'
+      preLoaderRoute: typeof AncientStoneCirclesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/challenge': {
       id: '/challenge'
       path: '/challenge'
@@ -549,6 +582,13 @@ declare module '@tanstack/react-router' {
       path: '/christian-heritage'
       fullPath: '/christian-heritage'
       preLoaderRoute: typeof ChristianHeritageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guardians-of-time': {
+      id: '/guardians-of-time'
+      path: '/guardians-of-time'
+      fullPath: '/guardians-of-time'
+      preLoaderRoute: typeof GuardiansOfTimeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/halal-gastronomy': {
@@ -801,8 +841,10 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AncientStoneCirclesRoute: AncientStoneCirclesRoute,
   ChallengeRoute: ChallengeRoute,
   ChristianHeritageRoute: ChristianHeritageRoute,
+  GuardiansOfTimeRoute: GuardiansOfTimeRoute,
   HalalGastronomyRoute: HalalGastronomyRoute,
   HalalTravelRoute: HalalTravelRoute,
   MapRoute: MapRoute,

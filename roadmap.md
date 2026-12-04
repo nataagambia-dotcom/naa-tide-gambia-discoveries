@@ -1,3 +1,10 @@
+# Ancient stones & living giants
+- [x] Build The Land of Ancient Stone Circles and Guardians of Time from the supplied editorial text.
+- [x] Add credited Gambian photographs, honest collection-image labels and interactive place-search maps.
+- [x] Link both collections from their menus and feature them prominently on the homepage.
+- [x] Add integrity tests and verify desktop/mobile pages and navigation.
+- [ ] Add more inventory entries, individual tree portraits and verified coordinates as the user supplies them.
+
 # Discover map & city pages (Visit France style)
 - [x] Clean single Gambia silhouette with every town as a dot, coast close-up toggle, green locating highlight and floating town photo badge.
 - [x] Side A–Z list with town photos; clicking locates the town on the map, second click opens its page.

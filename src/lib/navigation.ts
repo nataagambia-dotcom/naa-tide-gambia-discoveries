@@ -39,7 +39,7 @@ export const leftTabs: NavTab[] = [
     label: "Explore The Gambia", slug: "explore", intro,
     tagline: "Every Corner Holds a Story. Every Journey Begins with Discovery.",
     groups: [
-      { title: "Tourism Sites & Places", image: historicFort, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places"] },
+      { title: "Tourism Sites & Places", image: historicFort, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places", "Guardians of Time — Majestic Baobabs"] },
       { title: "Browse by Themes", image: birdThemes, items: ["Heritage & Culture", "Nature & Wildlife", "Birding", "Beaches & Coast", "Food & Gastronomy"] },
       { title: "NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
       { title: "Explore by Region", image: riverAerial, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
@@ -53,7 +53,7 @@ export const leftTabs: NavTab[] = [
     groups: [
       { title: "Living Culture", image: musicPeople, items: ["Peoples & Languages", "Intangible Cultural Heritage", "Cultural Practices & Ways of Life", "Music, Dance & Oral Traditions"] },
       { title: "Arts & Cuisine", image: craftsMarket, items: ["Traditional Arts & Handicrafts", "Culinary Heritage"] },
-      { title: "Monuments & Sacred Sites", image: stoneCircles, items: ["National Monuments & Historic Sites", "UNESCO World Heritage Sites", "Sacred Sites & Spiritual Heritage"] },
+      { title: "Monuments & Sacred Sites", image: stoneCircles, items: ["National Monuments & Historic Sites", "UNESCO World Heritage Sites", "Sacred Sites & Spiritual Heritage", "The Land of Ancient Stone Circles"] },
       { title: "Roots & Identity", image: rootsElder, items: ["Roots, Genealogy & Ancestral Connections", "National Identity & Symbols"] },
     ],
   },

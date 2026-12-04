@@ -1,0 +1,420 @@
+{
+  "photos": {
+    "wassuHero": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Groepen_stenen_die_een_patroon_vormen_Wassu_Gambia.jpg/1280px-Groepen_stenen_die_een_patroon_vormen_Wassu_Gambia.jpg",
+      "alt": "Laterite pillars forming a stone circle at Wassu, The Gambia",
+      "credit": "Photo: Peter van der Sluijs / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Groepen_stenen_die_een_patroon_vormen_Wassu_Gambia.jpg"
+    },
+    "wassuStones": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Megalitski_kameni_krugovi_u_Gambiji.jpg/1280px-Megalitski_kameni_krugovi_u_Gambiji.jpg",
+      "alt": "Standing and fallen laterite stones at Wassu, The Gambia",
+      "credit": "Photo: August Dominus / Wikimedia Commons (CC0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Megalitski_kameni_krugovi_u_Gambiji.jpg"
+    },
+    "wassuTree": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Boom_met_een_cirkel_van_zware_stenen_Wassu_monument_Gambia.jpg/1280px-Boom_met_een_cirkel_van_zware_stenen_Wassu_monument_Gambia.jpg",
+      "alt": "Stone circle beneath a tree at Wassu, The Gambia",
+      "credit": "Photo: Peter van der Sluijs / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Boom_met_een_cirkel_van_zware_stenen_Wassu_monument_Gambia.jpg"
+    },
+    "wassuMuseum": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Wassu_006_%2846581289472%29.jpg",
+      "alt": "Stone circle and landscape at Wassu, The Gambia",
+      "credit": "Photo: John Crane / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Wassu_006_(46581289472).jpg"
+    },
+    "kerbatch": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kerr_Batch_stone_circle2.jpg/1280px-Kerr_Batch_stone_circle2.jpg",
+      "alt": "Kerr Batch stone circle in The Gambia",
+      "credit": "Photo: Ikiwaner / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Kerr_Batch_stone_circle2.jpg"
+    },
+    "kerbatchDetail": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kerr_Batch_stone_circle3.jpg/1280px-Kerr_Batch_stone_circle3.jpg",
+      "alt": "Laterite pillars and trees at Kerr Batch, The Gambia",
+      "credit": "Photo: Ikiwaner / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Kerr_Batch_stone_circle3.jpg"
+    },
+    "baobabHero": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Baobab_Tree_...Gambia_%2833084662282%29.jpg/1280px-Baobab_Tree_...Gambia_%2833084662282%29.jpg",
+      "alt": "A broad-canopied baobab tree in The Gambia beneath a blue sky",
+      "credit": "Photo: peterichman / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Baobab_Tree_...Gambia_(33084662282).jpg"
+    },
+    "baobabRoots": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/20130530-DSC_8784_%288928168952%29.jpg/1280px-20130530-DSC_8784_%288928168952%29.jpg",
+      "alt": "A large baobab with a broad trunk and exposed roots in The Gambia",
+      "credit": "Photo: jbdodane / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:20130530-DSC_8784_(8928168952).jpg"
+    },
+    "baobabBranches": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Adansonia_digitata_0004.jpg/1280px-Adansonia_digitata_0004.jpg",
+      "alt": "The sculptural branches and trunk of a Gambian baobab",
+      "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_0004.jpg"
+    },
+    "baobabPath": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Adansonia_digitata_2005-09-11c.jpg/1280px-Adansonia_digitata_2005-09-11c.jpg",
+      "alt": "A road passing a large baobab in The Gambia",
+      "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_2005-09-11c.jpg"
+    },
+    "baobabSun": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Adansonia_digitata_2005-09-11a.jpg/1280px-Adansonia_digitata_2005-09-11a.jpg",
+      "alt": "Sunlight filtering through the branches of a baobab in The Gambia",
+      "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_2005-09-11a.jpg"
+    },
+    "baobabFarafenni": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Baobab%2C_Farafenni_Gambia_%284076150428%29.jpg/1280px-Baobab%2C_Farafenni_Gambia_%284076150428%29.jpg",
+      "alt": "A mature baobab standing in Farafenni, The Gambia",
+      "credit": "Photo: Mishimoto / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Baobab,_Farafenni_Gambia_(4076150428).jpg"
+    },
+    "baobabFruit": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Baobab_fruit.jpg/1280px-Baobab_fruit.jpg",
+      "alt": "Velvety baobab fruit hanging from a branch in The Gambia",
+      "credit": "Photo: Ikiwaner / Wikimedia Commons (CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Baobab_fruit.jpg"
+    },
+    "baobabCommunity": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Gambia02AbukoLaminLodge043_%285400648354%29.jpg/1280px-Gambia02AbukoLaminLodge043_%285400648354%29.jpg",
+      "alt": "A baobab beside a community road in the Abuko and Lamin area, The Gambia",
+      "credit": "Photo: tjabeljan / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Gambia02AbukoLaminLodge043_(5400648354).jpg"
+    },
+    "baobabLodge": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gambia02AbukoLaminLodge053_%285400654062%29.jpg/1280px-Gambia02AbukoLaminLodge053_%285400654062%29.jpg",
+      "alt": "A baobab rising above a lodge in the Lamin area, The Gambia",
+      "credit": "Photo: tjabeljan / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Gambia02AbukoLaminLodge053_(5400654062).jpg"
+    }
+  },
+  "collections": {
+    "stone-circles": {
+      "slug": "stone-circles",
+      "path": "/ancient-stone-circles",
+      "theme": "stone",
+      "menuLabel": "The Land of Ancient Stone Circles",
+      "eyebrow": "Ancient Heritage · NaTAA Signature Collection",
+      "title": "The Land of Ancient Stone Circles",
+      "subtitle": "The Megalithic Wonders of The Gambia",
+      "tagline": "Ancient mysteries. Extraordinary craftsmanship. A civilisation that left its story in stone.",
+      "heroPhoto": "wassuHero",
+      "opening": {
+        "id": "mystery",
+        "nav": "The mystery",
+        "eyebrow": "An extraordinary journey into Africa's ancient past",
+        "title": "The Mystery Behind the Stones",
+        "paragraphs": [
+          "Long before modern borders were drawn, ancient communities along the River Gambia carved enormous stones, raised them into circles and created one of West Africa's most remarkable archaeological landscapes.",
+          "Standing silently through centuries, these magnificent monuments bear witness to the ingenuity, spiritual beliefs and cultural sophistication of the people who once inhabited this land. Their origins, construction and significance continue to fascinate archaeologists, historians and curious travellers from around the world.",
+          "Who built them? How were these enormous stones carved, transported and erected? What secrets lie beneath them?",
+          "The answers take us on an extraordinary journey into Africa's ancient past."
+        ]
+      },
+      "preItems": [
+        {
+          "id": "builders",
+          "nav": "Who built them?",
+          "eyebrow": "A wider Senegambian story",
+          "title": "Who Built the Stone Circles?",
+          "photo": "wassuStones",
+          "paragraphs": [
+            "The circles belong to a much wider megalithic landscape shared by The Gambia and Senegal. UNESCO's inscription brings together Wassu and Kerbatch in The Gambia with Sine Ngayène and Wanar in Senegal: four groups containing 93 circles and numerous associated tumuli.",
+            "Archaeological material from excavated sites has been dated between the third century BCE and the sixteenth century CE. The carefully shaped laterite pillars and their associated burial mounds reveal a sacred landscape that developed over more than 1,500 years — evidence of a prosperous, enduring and highly organised society.",
+            "Many questions remain. That is part of their power: every circle invites both scientific inquiry and a respectful encounter with the communities who safeguard these places today."
+          ]
+        }
+      ],
+      "itemsId": "discover",
+      "itemsEyebrow": "Follow the Stones. Discover the Stories.",
+      "itemsTitle": "Discover The Gambia's Stone Circles",
+      "itemsIntro": [
+        "Embark on a journey through time as you explore The Gambia's ancient stone circles, discover their geographical locations, uncover their historical significance and experience the communities and landscapes that surround them.",
+        "From internationally recognised monuments to hidden archaeological treasures, every stone circle offers another opportunity to connect with the country's extraordinary past."
+      ],
+      "itemsNote": "This is a growing inventory. Additional locations will be published with confirmed names, original photographs, geographical coordinates, historical information and visitor access details.",
+      "items": [
+        {
+          "id": "wassu",
+          "title": "Wassu Stone Circles",
+          "location": "Central River Region · UNESCO World Heritage",
+          "label": "UNESCO World Heritage",
+          "description": "Discover eleven circles of red-brown laterite pillars near Kuntaur, arranged with associated frontal stones. Wassu is one of four complexes inscribed by UNESCO in 2006.",
+          "photo": "wassuHero",
+          "siteKey": "NATAA-ID-D002",
+          "mapQuery": "Wassu Stone Circles, Central River Region, The Gambia"
+        },
+        {
+          "id": "kerbatch",
+          "title": "Kerbatch Stone Circles",
+          "location": "Central River Region · UNESCO World Heritage",
+          "label": "UNESCO World Heritage",
+          "description": "Kerbatch, also written Kerr Batch, contains nine circles, including a double circle, and a distinctive bifid or V-shaped laterite pillar.",
+          "photo": "kerbatch",
+          "siteKey": "NATAA-ID-D003",
+          "mapQuery": "Kerr Batch Stone Circles, Central River Region, The Gambia"
+        },
+        {
+          "id": "quarry",
+          "title": "Wassu Megalithic Quarry",
+          "location": "Wassu area · Central River Region",
+          "label": "Megalithic Trail",
+          "description": "Discover where the ancient stones were carved.",
+          "photo": "wassuTree",
+          "beyondId": "wassu-megalithic-quarry-trail",
+          "mapQuery": "Wassu Megalithic Quarry, Wassu, The Gambia"
+        },
+        {
+          "id": "hidden",
+          "title": "Hidden Megalithic Wonders",
+          "location": "Across The Gambia's interior",
+          "label": "Beyond the familiar",
+          "description": "Explore beyond the famous landmarks. Lesser-known circles and archaeological landscapes will join this collection as their records and locations are verified.",
+          "photo": "kerbatchDetail",
+          "directorySearch": "Stone Circles"
+        }
+      ],
+      "postItems": [
+        {
+          "id": "beyond",
+          "nav": "Beyond the landmarks",
+          "eyebrow": "An archaeological landscape still being documented",
+          "title": "Beyond Wassu and Kerbatch",
+          "photo": "kerbatchDetail",
+          "paragraphs": [
+            "While the internationally celebrated UNESCO World Heritage sites of Wassu and Kerbatch remain the best-known examples, The Gambia's megalithic heritage extends far beyond these remarkable landmarks.",
+            "Scattered across the country's interior are numerous lesser-known stone circles, burial monuments and archaeological landscapes, each contributing another chapter to this extraordinary story.",
+            "Some stand in open countryside, others near villages and agricultural landscapes, quietly preserving memories of societies that flourished centuries ago.",
+            "NaTAA Gambia invites you to venture beyond the familiar, discover these remarkable places and explore a dimension of Gambian heritage that remains largely unknown to many travellers."
+          ]
+        }
+      ],
+      "map": {
+        "id": "map",
+        "nav": "Interactive map",
+        "eyebrow": "Follow the Megalithic Trail",
+        "title": "Interactive Stone Circles Map",
+        "intro": "Choose a place to explore its location and open a Google Maps search for your journey.",
+        "note": "These are place-name map searches, not surveyed coordinates. Confirm the exact archaeological site and visitor access with a local custodian or guide before travelling."
+      },
+      "trail": {
+        "id": "trail",
+        "nav": "Plan the trail",
+        "eyebrow": "A journey through deep time",
+        "title": "Follow the Megalithic Trail",
+        "intro": "Begin with context, encounter the monuments, then explore the wider landscape with local guidance. This is a suggested independent itinerary, not a confirmed tour.",
+        "steps": [
+          { "title": "Begin at Wassu", "text": "Use the museum and interpretation to understand the laterite pillars, burial evidence and wider Senegambian tradition." },
+          { "title": "Encounter the circles", "text": "Walk respectfully with a local guide, observe the arrangement of the stones and leave every object undisturbed." },
+          { "title": "Explore beyond", "text": "Ask about the quarry story and lesser-known sites. Add newly confirmed discoveries to your journey as this collection grows." }
+        ]
+      },
+      "preservation": {
+        "id": "preserve",
+        "nav": "Protect the legacy",
+        "eyebrow": "Preserving an Ancient Legacy",
+        "title": "The stones belong to everyone’s future.",
+        "paragraphs": [
+          "These monuments have survived for centuries. Their continued preservation depends on careful stewardship, community knowledge and visitors who understand that an archaeological site is not an ordinary photo backdrop."
+        ],
+        "points": [
+          "Do not climb, move, carve or lean against the stones.",
+          "Leave pottery fragments and every other object exactly where you find them.",
+          "Follow marked paths and the instructions of site custodians.",
+          "Support local interpretation and share accurate information about the sites."
+        ]
+      },
+      "closing": "The stones are still standing. Their stories are waiting to be discovered.",
+      "sources": [
+        { "name": "UNESCO World Heritage Centre · Stone Circles of Senegambia", "url": "https://whc.unesco.org/en/list/1226/" },
+        { "name": "UNESCO nomination and evaluation documents · No. 1226", "url": "https://whc.unesco.org/document/152099" },
+        { "name": "Wikimedia Commons · Wassu stone circles collection", "url": "https://commons.wikimedia.org/wiki/Category:Wassu_stone_circles" },
+        { "name": "Wikimedia Commons · Kerr Batch stone circles collection", "url": "https://commons.wikimedia.org/wiki/Category:Kerr_Batch_stone_circles" }
+      ]
+    },
+    "guardians": {
+      "slug": "guardians",
+      "path": "/guardians-of-time",
+      "theme": "tree",
+      "menuLabel": "Guardians of Time — Majestic Baobabs",
+      "eyebrow": "Living Heritage · NaTAA Signature Collection",
+      "title": "Guardians of Time",
+      "subtitle": "Discover the Majestic Baobabs of The Gambia",
+      "tagline": "Living giants. Silent witnesses. Timeless stories.",
+      "heroPhoto": "baobabHero",
+      "opening": {
+        "id": "living-landmarks",
+        "nav": "Living landmarks",
+        "eyebrow": "Nature, memory and community",
+        "title": "More Than Trees",
+        "paragraphs": [
+          "If trees could speak, what stories would they tell?",
+          "Standing majestically across The Gambia, with their enormous trunks, magnificent branches and commanding presence, baobabs are among the country's most extraordinary natural treasures.",
+          "Through changing seasons and passing generations, these remarkable trees have stood as silent witnesses to the lives of the communities around them. Beneath their branches, friendships have been formed, stories have been shared, traditions have been preserved and generations have found shelter from the African sun.",
+          "They are more than trees. They are living landmarks, guardians of memories and enduring symbols of Africa's natural and cultural identity."
+        ]
+      },
+      "preItems": [],
+      "itemsId": "giants",
+      "itemsEyebrow": "Extraordinary trees. Remarkable places. Stories worth discovering.",
+      "itemsTitle": "Meet the Giants",
+      "itemsIntro": [],
+      "itemsNote": "This is a growing collection. Until original portraits arrive, the cards use credited photographs of Gambian baobabs as collection imagery; they do not claim to depict the named tree. Species, dimensions and precise locations will be verified before being added.",
+      "items": [
+        {
+          "id": "elephant-tree",
+          "title": "The Elephant Tree",
+          "location": "Lamin Daranka · West Coast Region",
+          "label": "Living Heritage",
+          "description": "A giant among giants, locally described as one of The Gambia's largest trees.",
+          "photo": "baobabRoots",
+          "siteKey": "NATAA-ID-P072",
+          "mapQuery": "The Elephant Tree, Daranka, Lamin, The Gambia"
+        },
+        {
+          "id": "latrikunda",
+          "title": "Latrikunda Baobab Tree",
+          "location": "Kanifing Municipality",
+          "label": "Urban Giant",
+          "description": "A remarkable natural landmark hidden within everyday urban life.",
+          "photo": "baobabCommunity",
+          "mapQuery": "Latrikunda Baobab Tree, Kanifing, The Gambia"
+        },
+        {
+          "id": "st-thereses",
+          "title": "St. Therese's Baobab Tree",
+          "location": "St. Therese's Primary School",
+          "label": "Generations & Learning",
+          "description": "A living landmark connecting nature, education and generations of childhood memories.",
+          "photo": "baobabBranches",
+          "mapQuery": "St Therese's Primary School, Kanifing, The Gambia"
+        },
+        {
+          "id": "bundung",
+          "title": "Bundung Baobab Tree",
+          "location": "Kanifing Municipality",
+          "label": "Community Landmark",
+          "description": "Discover one of the remarkable natural giants standing within a Gambian community.",
+          "photo": "baobabSun",
+          "mapQuery": "Bundung Baobab Tree, Bundung, The Gambia"
+        },
+        {
+          "id": "monkey-park",
+          "title": "Monkey Park Baobab Tree",
+          "location": "Bijilo Forest Park · West Coast Region",
+          "label": "Forest Heritage",
+          "description": "Encounter monumental natural heritage within a protected forest landscape.",
+          "photo": "baobabPath",
+          "siteKey": "NATAA-ID-G019",
+          "mapQuery": "Bijilo Forest Park, The Gambia"
+        },
+        {
+          "id": "bakau",
+          "title": "Bakau Baobab Tree",
+          "location": "Kanifing Municipality",
+          "label": "Coastal Community",
+          "description": "A magnificent living landmark within one of The Gambia's historic coastal communities.",
+          "photo": "baobabFarafenni",
+          "mapQuery": "Bakau Baobab Tree, Bakau, The Gambia"
+        }
+      ],
+      "postItems": [
+        {
+          "id": "tree-of-life",
+          "nav": "The Tree of Life",
+          "eyebrow": "A symbol rooted in everyday life",
+          "title": "The Tree of Life",
+          "photo": "baobabFruit",
+          "paragraphs": [
+            "Few trees capture the imagination quite like the African baobab.",
+            "Often celebrated as the Tree of Life, the baobab has long provided food, shade and valuable resources to communities across Africa. Its distinctive silhouette has become one of the continent's most recognisable natural symbols.",
+            "In The Gambia, the baobab is also part of everyday life. Its fruit is transformed into refreshing drinks, its shade offers a natural gathering place and its presence connects people with the landscapes they call home.",
+            "To discover the baobab is to discover something deeply rooted in African life."
+          ]
+        },
+        {
+          "id": "hidden-in-plain-sight",
+          "nav": "Hidden in plain sight",
+          "eyebrow": "Look up. Look around.",
+          "title": "Giants Hidden in Plain Sight",
+          "photo": "baobabPath",
+          "paragraphs": [
+            "You do not always have to venture deep into the wilderness to encounter one of nature's greatest wonders.",
+            "Some of The Gambia's most remarkable trees stand in the heart of bustling neighbourhoods, within school grounds, beside historic settlements and along familiar roads. Others rise above protected forests and peaceful rural landscapes.",
+            "From the extraordinary Elephant Tree of Lamin Daranka to the magnificent trees of Latrikunda, Bundung, Bakau and beyond, these natural giants offer visitors a different way to discover The Gambia.",
+            "Often overlooked in conventional tourism itineraries, they deserve to be recognised, celebrated and experienced in their own right."
+          ]
+        },
+        {
+          "id": "stories",
+          "nav": "Every tree has a story",
+          "eyebrow": "Living witnesses to generations",
+          "title": "Every Tree Has a Story",
+          "photo": "baobabSun",
+          "paragraphs": [
+            "No two giants are exactly alike.",
+            "Each has its own shape, character, surroundings and relationship with the community that has grown around it.",
+            "Some are associated with local legends, others with childhood memories, community traditions or historical events. Their stories are as fascinating as their extraordinary appearance.",
+            "Stand beneath their branches. Marvel at their size. Listen to the stories of those who know them best.",
+            "Through Guardians of Time, NaTAA Gambia invites you to discover these remarkable living landmarks, appreciate their beauty and help preserve their legacy for generations to come."
+          ]
+        },
+        {
+          "id": "sacred-trees",
+          "nav": "Sacred trees & legends",
+          "eyebrow": "Listen before you document",
+          "title": "Sacred Trees and Local Legends",
+          "photo": "baobabBranches",
+          "paragraphs": [
+            "A tree may be a meeting place, a memorial, a sacred presence or a landmark known by a name passed down through generations. Those meanings belong first to the communities who live with them.",
+            "Ask before photographing people or ceremonies, follow local guidance and never treat a sacred place as a prop. NaTAA will record local legends and cultural associations with community custodians rather than guess at them."
+          ]
+        }
+      ],
+      "map": {
+        "id": "map",
+        "nav": "Interactive map",
+        "eyebrow": "Find nature's giants",
+        "title": "Interactive Baobab Map",
+        "intro": "Choose a named tree or its host place to begin a map search and plan your visit.",
+        "note": "These are place-name map searches, not surveyed positions of individual trees. School, community and forest access must be confirmed locally; the exact tree location may differ from the map result."
+      },
+      "trail": {
+        "id": "trail",
+        "nav": "Baobab heritage trail",
+        "eyebrow": "A different way to explore",
+        "title": "Follow the Baobab Heritage Trail",
+        "intro": "Build your own route around living landmarks and the communities that know them best. These are travel-planning ideas, not confirmed tours.",
+        "steps": [
+          { "title": "Choose a community", "text": "Begin with one town or neighbourhood and ask residents or a verified guide to introduce its notable trees." },
+          { "title": "Meet the living landmark", "text": "Observe the trunk, branches and surrounding landscape. Listen for the memories and traditions connected with the tree." },
+          { "title": "Help the collection grow", "text": "Share a well-documented photograph and local story with NaTAA, without publishing sensitive locations or unverified claims." }
+        ]
+      },
+      "preservation": {
+        "id": "protect",
+        "nav": "Protect the giants",
+        "eyebrow": "Protecting Our Living Giants",
+        "title": "Let their stories continue.",
+        "paragraphs": [
+          "A living monument needs living care. Responsible visitors can help protect the trunk, roots, surrounding soil and the community relationships that give each tree its meaning."
+        ],
+        "points": [
+          "Never carve names, attach signs or light fires near a tree.",
+          "Avoid compacting or disturbing soil around exposed roots.",
+          "Ask permission before entering school grounds, private property or sacred spaces.",
+          "Take only photographs and leave branches, fruit and bark undisturbed unless a custodian permits otherwise."
+        ]
+      },
+      "closing": "Come face to face with nature's giants. Discover the stories rooted beneath their branches.",
+      "sources": [
+        { "name": "Access Gambia · Baobab Trees in Gambia", "url": "https://www.accessgambia.com/information/baobab-trees.html" },
+        { "name": "My Gambia · Drink of the month: Baobab juice", "url": "https://www.my-gambia.com/mymagazine/drink-of-the-month-baobab-juice/" },
+        { "name": "Wikimedia Commons · Adansonia digitata in the Gambia", "url": "https://commons.wikimedia.org/wiki/Category:Adansonia_digitata_in_the_Gambia" }
+      ]
+    }
+  }
+}
