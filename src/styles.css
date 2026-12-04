@@ -16,8 +16,8 @@
 .image-acknowledgements ul { display: grid; gap: 12px; padding-top: 14px; }
 .image-acknowledgements li { display: flex; flex-wrap: wrap; gap: 8px; }
 .image-acknowledgements a { text-decoration: underline; }
-.home-recommendations-cta { margin-top: 16px; max-width: 100%; background: var(--gold-light); color: var(--brand-navy); font-size: 11px; }
-.home-recommendations-cta:hover { background: var(--gold); color: var(--primary-foreground); }
+.home-recommendations-cta { margin-top: 0; margin-bottom: .85rem; max-width: 100%; background: var(--cover-cta-green); color: var(--primary-foreground); font-size: 11px; font-weight: 700; letter-spacing: .04em; box-shadow: 0 6px 18px -6px rgb(0 0 0 / .5); }
+.home-recommendations-cta:hover { background: var(--cover-cta-green-hover); color: var(--primary-foreground); }
 @media (max-height: 650px) {
   .home-page .home-opening-inner { justify-content: flex-start; padding-top: 18px; }
   .home-page .home-title { font-size: 30px; }
@@ -1228,7 +1228,7 @@ body { font-family: var(--font-sans); }
 .dg-town-directory { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem 1rem; min-width: 0; }
 .dg-town-option { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .4rem; height: auto; min-height: 44px; padding: .5rem; text-align: left; white-space: normal; color: var(--brand-blue); font-size: 12px; border-radius: 4px; }
 .dg-town-option.is-active { color: var(--brand-green); background: color-mix(in oklab, var(--brand-green) 9%, var(--card)); }
-.home-opening { height: min(760px, 84svh); min-height: 540px; }
+.home-opening { height: min(920px, 96svh); min-height: 560px; }
 .home-opening-inner { height: 100%; width: 100%; max-width: 1600px; margin: 0 auto; padding: 1.5rem clamp(1.25rem, 4vw, 4rem); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
 .home-opening-inner > * { max-width: 520px; }
 .home-kicker { color: oklch(0.85 0.13 85); font-size: .78rem; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; text-shadow: 0 2px 6px rgb(0 0 0 / .5); }
@@ -1870,7 +1870,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 }
 
 /* ---------- Hero: compact, left-aligned, one-line faded stats ---------- */
-:root { --cover-title: var(--brand-yellow); --cover-kicker: oklch(0.88 0.08 165); }
+:root { --cover-title: var(--brand-yellow); --cover-kicker: oklch(0.88 0.08 165); --cover-cta-green: oklch(0.3 0.085 152); --cover-cta-green-hover: oklch(0.38 0.1 152); }
 .home-opening-inner { align-items: flex-start; }
 .home-opening-inner > * { max-width: 560px; }
 .home-title { font-size: 3.9rem; color: var(--cover-title); text-align: left; font-weight: 600; letter-spacing: 0; }
