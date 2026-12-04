@@ -62,8 +62,8 @@ function Index() {
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="home-opening-inner relative">
               <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
+              <div className="home-discovery-tools">
               <HomeSearch />
-              <NearMe />
               <section className="nation-highlights" aria-label="Highlights of The Gambia">
                 <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
                 <div className="nation-highlights-row">
@@ -76,11 +76,16 @@ function Index() {
                   </figure>)}
                 </div>
               </section>
+              </div>
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
         </ExploreOpening>
 
         <HomeWelcome />
+        <section className="home-nearby" aria-label="Explore nearby">
+          <div><Compass aria-hidden /><h2>Explore nearby</h2></div>
+          <NearMe />
+        </section>
         <GambiaWeather />
         <HomeStory />
         <HomeSignatureHeritage />

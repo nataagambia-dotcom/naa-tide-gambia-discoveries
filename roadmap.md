@@ -1,3 +1,8 @@
+# NaTAA assistant & cover layout
+- [x] Keep compact photo highlights left-aligned beneath the search box, within its width; move What's near me below the welcome.
+- [ ] Build a discreet side-screen assistant (waiting for conversation shape and history choices).
+- [ ] Add optional WhatsApp continuation (waiting for team-versus-automated choice and the NaTAA WhatsApp destination).
+
 # Wonders gateway refinement
 - [x] Add the supplied photographic introduction and River Gambia first, retaining its Diamond identity.
 - [x] Add the river’s six heritage and tourism highlights and make the language selector colourless.
