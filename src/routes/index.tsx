@@ -3,14 +3,13 @@ import { useState } from "react";
 import { ChevronDown, Compass, Landmark, Sparkles, HeartHandshake, Mountain, BookOpen, Plane } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
-import riverVideo from "@/assets/home/river-gambia-aerial.mp4.asset.json";
 import { HomeHappening } from "@/components/happening/HomeHappening";
 import { HomeMoreThanMap } from "@/components/home/HomeMoreThanMap";
 import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
 import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
 import { NearMe } from "@/components/home/NearMe";
 import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
-import { RiverOpening } from "@/components/discover/RiverOpening";
+import { ExploreOpening } from "@/components/home/ExploreOpening";
 import { HomeSignatureHeritage } from "@/components/home/HomeSignatureHeritage";
 
 export const Route = createFileRoute("/")({
@@ -59,9 +58,7 @@ function Index() {
     <div className="home-page min-h-screen bg-card">
       <SiteHeader />
       <main>
-        <figure className="relative">
-          <div className="home-opening relative overflow-hidden">
-            <RiverOpening video={{ url: riverVideo.url }} />
+        <ExploreOpening>
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="home-opening-inner relative">
               <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
@@ -72,9 +69,7 @@ function Index() {
               </div>
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
-          </div>
-          <figcaption className="px-5 py-1.5 text-right text-[11px] text-muted-foreground">Video: Aerial view of a river in The Gambia by K via Pexels (Pexels licence) · Small photos: Arch 22 by Atamari, Domoda and Kankurang via Wikimedia Commons (CC BY-SA)</figcaption>
-        </figure>
+        </ExploreOpening>
 
         <HomeWelcome />
         <GambiaWeather />
