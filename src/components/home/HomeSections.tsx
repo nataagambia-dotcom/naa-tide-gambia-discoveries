@@ -217,13 +217,28 @@ export function HomeFooter() {
     <div className="hf-inner">
       <div className="hf-brand">
         <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={96} height={96} loading="lazy" />
-        <p>Your Digital Gateway to Explore the Smiling Coast of Africa</p>
+        <p>Your Digital Gateway to Explore The Smiling Coast of Africa</p>
+        <p className="hf-about">NaTAA Gambia is an independent tourism platform dedicated to documenting, classifying and showcasing The Gambia&apos;s tourism assets, cultural heritage, stories and experiences to a global audience.</p>
       </div>
       <nav className="hf-links" aria-label="Footer">
         <Link to="/tourism-sites">Tourism Sites</Link><Link to="/things-to-do">Things to Do</Link><Link to="/experience">Experience</Link>
         <Link to="/visit">Visit The Gambia</Link><Link to="/trip-planner">Trip Planner</Link><Link to="/challenge">NaTAA Challenge</Link>
       </nav>
       <p className="hf-copy"><span className="font-display">Come. Experience. Belong.</span><br />© {new Date().getFullYear()} NaTAA Gambia</p>
+    </div>
+    <div className="hf-collab">
+      <p className="hf-collab-label">In Collaboration With</p>
+      <div className="hf-collab-logos">
+        <figure className="hf-logo">
+          <img src="/partners/ncac.png" alt="National Centre for Arts and Culture" width={120} height={118} loading="lazy" />
+          <figcaption>National Centre for Arts &amp; Culture</figcaption>
+        </figure>
+        <figure className="hf-logo">
+          <img src="/partners/gambia-tourism-board.png" alt="Gambia Tourism Board" width={150} height={96} loading="lazy" />
+          <figcaption>Gambia Tourism Board</figcaption>
+        </figure>
+      </div>
+      <p className="hf-collab-note">Official institutional logos from ncac.gm and visitthegambia.com</p>
     </div>
   </footer>;
 }

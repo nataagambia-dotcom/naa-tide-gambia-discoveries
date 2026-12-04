@@ -1547,6 +1547,14 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .hf-links { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem 1.5rem; font-size: .9rem; }
 .hf-links a { opacity: .85; } .hf-links a:hover { opacity: 1; color: var(--gold-light); }
 .hf-copy { font-size: .8rem; opacity: .75; text-align: right; } .hf-copy span { font-size: 1rem; }
+.hf-about { margin-top: .7rem; max-width: 46ch; font-size: .88rem; line-height: 1.6; color: var(--primary-foreground); opacity: .8; }
+.hf-collab { max-width: 1280px; margin: 0 auto; padding: 1.75rem clamp(1.25rem, 4vw, 3rem) 2.5rem; border-top: 1px solid color-mix(in oklab, var(--primary-foreground) 16%, transparent); }
+.hf-collab-label { font-family: var(--font-display); text-transform: uppercase; letter-spacing: .18em; font-size: .74rem; color: var(--gold-light); }
+.hf-collab-logos { display: flex; flex-wrap: wrap; gap: 1rem 1.25rem; margin-top: .9rem; }
+.hf-logo { display: flex; align-items: center; gap: .75rem; padding: .55rem .9rem; background: var(--card); border-radius: .8rem; }
+.hf-logo img { height: 54px; width: auto; object-fit: contain; }
+.hf-logo figcaption { font-size: .78rem; font-weight: 600; color: var(--brand-navy); max-width: 15ch; line-height: 1.25; }
+.hf-collab-note { margin-top: .7rem; font-size: .68rem; opacity: .55; }
 
 /* Gambia 7-day weather band */
 .gw { display: flex; align-items: stretch; background: var(--brand-red); color: var(--primary-foreground); overflow-x: auto; }
