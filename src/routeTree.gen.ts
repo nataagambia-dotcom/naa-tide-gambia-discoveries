@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AncientStoneCirclesRouteImport } from './routes/ancient-stone-circles'
 import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as GuardiansOfTimeRouteImport } from './routes/guardians-of-time'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
@@ -73,6 +74,11 @@ const ChallengeRoute = ChallengeRouteImport.update({
 const ChristianHeritageRoute = ChristianHeritageRouteImport.update({
   id: '/christian-heritage',
   path: '/christian-heritage',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GuardiansOfTimeRoute = GuardiansOfTimeRouteImport.update({
@@ -290,6 +296,7 @@ export interface FileRoutesByFullPath {
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
+  '/contact': typeof ContactRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -337,6 +344,7 @@ export interface FileRoutesByTo {
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
+  '/contact': typeof ContactRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -385,6 +393,7 @@ export interface FileRoutesById {
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
+  '/contact': typeof ContactRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -434,6 +443,7 @@ export interface FileRouteTypes {
     | '/ancient-stone-circles'
     | '/challenge'
     | '/christian-heritage'
+    | '/contact'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -481,6 +491,7 @@ export interface FileRouteTypes {
     | '/ancient-stone-circles'
     | '/challenge'
     | '/christian-heritage'
+    | '/contact'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -528,6 +539,7 @@ export interface FileRouteTypes {
     | '/ancient-stone-circles'
     | '/challenge'
     | '/christian-heritage'
+    | '/contact'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -576,6 +588,7 @@ export interface RootRouteChildren {
   AncientStoneCirclesRoute: typeof AncientStoneCirclesRoute
   ChallengeRoute: typeof ChallengeRoute
   ChristianHeritageRoute: typeof ChristianHeritageRoute
+  ContactRoute: typeof ContactRoute
   GuardiansOfTimeRoute: typeof GuardiansOfTimeRoute
   HalalGastronomyRoute: typeof HalalGastronomyRoute
   HalalTravelRoute: typeof HalalTravelRoute
@@ -647,6 +660,13 @@ declare module '@tanstack/react-router' {
       path: '/christian-heritage'
       fullPath: '/christian-heritage'
       preLoaderRoute: typeof ChristianHeritageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/guardians-of-time': {
@@ -944,6 +964,7 @@ const rootRouteChildren: RootRouteChildren = {
   AncientStoneCirclesRoute: AncientStoneCirclesRoute,
   ChallengeRoute: ChallengeRoute,
   ChristianHeritageRoute: ChristianHeritageRoute,
+  ContactRoute: ContactRoute,
   GuardiansOfTimeRoute: GuardiansOfTimeRoute,
   HalalGastronomyRoute: HalalGastronomyRoute,
   HalalTravelRoute: HalalTravelRoute,

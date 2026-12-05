@@ -11,8 +11,10 @@ import {
   MapPin,
   Music2,
   Newspaper,
+  MessageCircle,
   Youtube,
 } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import logo from "@/assets/nataa-logo.png.asset.json";
 import { NATAA_INSTAGRAM, NATAA_INSTAGRAM_HANDLE, openNataaAssistant } from "@/lib/nataa-contact";
 
@@ -89,10 +91,11 @@ export function HomeFooter() {
             height={100}
             loading="lazy"
           />
-          <p>Your digital gateway to The Smiling Coast of Africa.</p>
+          <p>Your Digital Gateway to Explore The Smiling Coast of Africa</p>
           <p className="hf-about">
-            NaTAA Gambia documents and showcases tourism places, cultural heritage, stories and
-            experiences for visitors and communities.
+            NaTAA Gambia is an independent digital tourism registry dedicated to documenting,
+            classifying, and showcasing The Gambia’s rich tapestry of heritage sites, landmarks,
+            and authentic experiences to a global audience.
           </p>
           <strong>Come. Experience. Belong.</strong>
           <div className="hf-socials" aria-label="NaTAA social media">
@@ -124,6 +127,8 @@ export function HomeFooter() {
 
         <div className="hf-contact">
           <h3>Get in touch</h3>
+          <p className="hf-business-invite">Have a tourism business or experience to share? Contact us about joining NaTAA.</p>
+          <Button asChild variant="outline" className="hf-business-contact"><Link to="/contact"><MessageCircle aria-hidden="true" />Contact NaTAA Gambia<ArrowRight aria-hidden="true" /></Link></Button>
           <p>
             <MapPin aria-hidden="true" />
             <span>
