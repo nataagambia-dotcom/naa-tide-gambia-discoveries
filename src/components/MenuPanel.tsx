@@ -2,7 +2,7 @@ import { sectionByMenuItem } from "@/lib/top-picks";
 import { tourismSites } from "@/lib/tourism";
 import { regionByMenuItem } from "@/lib/regions";
 import { useState } from "react";
-import { ArrowUpRight, Check, X, Languages, Sparkles, Users, Music, Palette, UtensilsCrossed, Landmark, Globe2, Flame, Sprout, Flag, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Check, X, Languages, Sparkles, Users, Music, Palette, UtensilsCrossed, Landmark, Globe2, Flame, Sprout, Flag, ListOrdered, type LucideIcon } from "lucide-react";
 
 const cultureIcons: Record<string, LucideIcon> = { peoples: Languages, intangible: Sparkles, practices: Users, music: Music, craft: Palette, food: UtensilsCrossed, monuments: Landmark, unesco: Globe2, sacred: Flame, roots: Sprout, symbols: Flag };
 import { Button } from "@/components/ui/button";
@@ -69,6 +69,8 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
                 const region = tab.slug === "explore" && group.section === "regions" ? regionByMenuItem(item) : undefined;
                 const tp = tab.slug === "explore" && group.section === "top-picks" ? sectionByMenuItem(item) : undefined;
                 const ttd = tab.slug === "things-to-do" ? ttdByTitle(item) : undefined;
+                if (item === "The Roofs of The Gambia") return <li key={item}><Button asChild variant="category"><Link to="/wonders/roofs-of-the-gambia" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                if (item === "Where Nature Knows No Borders") return <li key={item}><Button asChild variant="category"><Link to="/sites/$siteId" params={{ siteId: "NATAA-ID-D015" }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (signaturePath) return <li key={item}><Button asChild variant="category"><Link to={signaturePath} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (tab.slug === "experience") {
                   const pos = group.items.indexOf(item);
@@ -121,7 +123,7 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
                   return <li key={item}><Button asChild variant="category"><Link to="/regions/$region" params={{ region: region.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
                 if (tab.slug === "explore" && group.section === "classification" && item === "Full Numbered List") {
-                  return <li key={item}><Button asChild variant="category"><Link to="/classification/list" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                  return <li key={item} className="menu-category-feature"><Button asChild variant="category"><Link to="/classification/list" onClick={onClose}><span><ListOrdered aria-hidden="true" />{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
                 if (tierSlug) {
                   return <li key={item}><Button asChild variant="category"><Link to="/classification/$tier" params={{ tier: tierSlug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;

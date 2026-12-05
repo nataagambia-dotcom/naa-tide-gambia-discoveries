@@ -163,7 +163,8 @@
     "NATAA-ID-P046",
     "NATAA-ID-G081",
     "NATAA-ID-G082",
-    "NATAA-ID-P074"
+    "NATAA-ID-P074",
+    "NATAA-ID-D015"
    ]
   },
   {
@@ -259,7 +260,12 @@
     "NATAA-ID-G109",
     "NATAA-ID-P070",
     "NATAA-ID-P071",
-    "NATAA-ID-G110"
+    "NATAA-ID-G110",
+    "NATAA-ID-D016",
+    "NATAA-ID-G114",
+    "NATAA-ID-G115",
+    "NATAA-ID-G116",
+    "NATAA-ID-G117"
    ],
    "cover": "NATAA-ID-G106"
   }

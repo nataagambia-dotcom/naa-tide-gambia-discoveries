@@ -3,6 +3,8 @@ import { findSite } from "@/lib/tourism";
 import townHeroes from "@/data/town-heroes.json";
 
 export const riverWonderSite = findSite("NATAA-ID-D014");
+export const niumiWonderSite = findSite("NATAA-ID-D015");
+export const roofWonderSite = findSite("NATAA-ID-D016");
 const riverPhoto = townHeroes.janjanbureh;
 export const wondersHeroPhoto = {
   url: riverPhoto.src,
@@ -29,6 +31,22 @@ export const wonders = [
     label: collection.theme === "tree" ? "Nature & Wildlife" : "Heritage & Culture",
     theme: collection.theme, path: collection.path,
   })),
+  {
+    id: "niumi-biosphere", title: "Where Nature Knows No Borders",
+    subtitle: "Discover the Niumi Biosphere Reserve.",
+    description: "Explore The Gambia’s first UNESCO Biosphere Reserve, where mangroves, wildlife, heritage and living communities meet across borders.",
+    photo: niumiWonderSite?.photos[0] ?? wondersHeroPhoto,
+    label: "Biosphere Reserve", theme: "river",
+    siteKey: "NATAA-ID-D015", path: "/sites/$siteId" as const,
+  },
+  {
+    id: "roofs", title: "The Roofs of The Gambia",
+    subtitle: "Low hills. Big skies. Extraordinary stories.",
+    description: "Meet Sare Firasu and the eastern hills, and discover how modern surveying changed our understanding of a remarkably low-lying nation.",
+    photo: roofWonderSite?.photos[0] ?? wondersHeroPhoto,
+    label: "Hills & Geographical Landmarks", theme: "hill",
+    path: "/wonders/roofs-of-the-gambia" as const,
+  },
 ];
 
 export const riverSignificance = [

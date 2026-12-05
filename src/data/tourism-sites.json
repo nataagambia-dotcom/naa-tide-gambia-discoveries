@@ -13283,5 +13283,436 @@
   ],
   "hours": null,
   "passIncluded": false
+ },
+ {
+  "number": 202,
+  "title": "Niumi Biosphere Reserve",
+  "manuscriptId": "NATAA ID-D015",
+  "registryId": "NATAA ID-D015",
+  "key": "NATAA-ID-D015",
+  "classification": "Diamond",
+  "region": "North Bank Region",
+  "location": "Northern bank of the River Gambia, adjoining Senegal’s Delta de Saloum",
+  "locality": "Niumi · North Bank Region",
+  "categoryLabel": "Biosphere Reserve",
+  "themes": [
+   "Nature & Wildlife",
+   "Birding",
+   "Rivers & Wetlands",
+   "Beaches & Coast",
+   "Heritage & Culture",
+   "Village & Community",
+   "Rural Tourism",
+   "Educational Tourism",
+   "Sustainable Tourism",
+   "Adventure & Outdoor"
+  ],
+  "description": "Discover The Gambia’s first UNESCO-designated Biosphere Reserve, recognised in 2024. Niumi encompasses approximately 193,665 hectares of coastal and riverine mangroves, savannah woodlands, tropical forests, wetlands and marine environments. Adjoining Senegal’s Delta de Saloum, it is a living landscape where biodiversity, cultural heritage, fishing, agriculture and traditional livelihoods remain closely connected. This is an extensive reserve with many communities and attractions, not a single visitor entrance.",
+  "storyTitle": "Where Nature Knows No Borders — Discover the Niumi Biosphere Reserve",
+  "story": "Nature recognises no national boundaries. Rivers flow, birds migrate and ecosystems flourish across borders drawn by people. In Niumi, that interconnected world becomes beautifully apparent: the Atlantic Ocean, the River Gambia and the Delta de Saloum form a shared landscape of nature, memory and community life. Come for the wildlife and stay for a deeper understanding of how conservation and livelihoods can share a common future.",
+  "visitorNote": "Allow one to three days for the wider reserve. Guided mangrove, birdwatching, heritage and community visits are recommended. Admission, accessibility and arrangements vary by individual attraction and community.",
+  "directions": "From Banjul, cross the River Gambia to Barra and continue through the North Bank Region towards your selected destination within the reserve. Access arrangements depend on the particular community, protected area or heritage site being visited.",
+  "sources": [
+   "UNESCO (2024) · UNESCO designates 11 new biosphere reserves · Institutional announcement",
+   "UNESCO Man and the Biosphere Programme · World Network of Biosphere Reserves"
+  ],
+  "website": [
+   "https://www.unesco.org/en/articles/unesco-designates-11-new-biosphere-reserves-1"
+  ],
+  "furtherReading": [
+   "UNESCO (2024) · UNESCO designates 11 new biosphere reserves · Institutional announcement · https://www.unesco.org/en/articles/unesco-designates-11-new-biosphere-reserves-1",
+   "UNESCO Man and the Biosphere Programme · World Network of Biosphere Reserves · Institutional directory · https://www.unesco.org/en/mab/list"
+  ],
+  "reviewRequired": false,
+  "photos": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/ISS023-E-38961_-_View_of_The_Gambia.jpg/1280px-ISS023-E-38961_-_View_of_The_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Satellite view of The Gambia; representative regional context for Niumi Biosphere Reserve",
+    "credit": "Regional context image · Photo: Earth Science and Remote Sensing Unit, Lyndon B. Johnson Spa / Wikimedia Commons (Public domain)",
+    "source": "https://commons.wikimedia.org/wiki/File:ISS023-E-38961_-_View_of_The_Gambia.jpg",
+    "licenseUrl": ""
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Mangrove waterways in The Gambia; representative Niumi landscape",
+    "credit": "Representative Niumi landscape · Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Gambia_110_from_KG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Wetland landscape in The Gambia; representative Niumi habitat",
+    "credit": "Representative wetland habitat · Photo: uploader Atamari has eMail-contact with the photograph „KG“ / Wikimedia Commons (CC BY-SA 2.5)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_110_from_KG.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+   }
+  ],
+  "mapQuery": "Niumi Biosphere Reserve, The Gambia",
+  "coords": [
+   13.5016,
+   -16.1282
+  ],
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 203,
+  "title": "Sare Firasu Hill",
+  "manuscriptId": "NATAA ID-D016",
+  "registryId": "NATAA ID-D016",
+  "key": "NATAA-ID-D016",
+  "classification": "Diamond",
+  "region": "Upper River Region",
+  "location": "Sare Firasu area, near Fass Bojang, along the Gambia–Senegal frontier",
+  "locality": "Sare Firasu · Upper River Region",
+  "categoryLabel": "Hill · National Highpoint",
+  "themes": [
+   "Adventure & Outdoor",
+   "Nature & Wildlife",
+   "Educational Tourism",
+   "Rural Tourism",
+   "Sustainable Tourism"
+  ],
+  "description": "Discover the roof of The Gambia. Sare Firasu Hill rises to 50.905 metres above sea level and was identified as the country’s highest measured natural point through a ground survey conducted on 18 December 2021 and peer-reviewed research published in 2025. Its distinction lies not in a dramatic mountain summit, but in the quiet geographical importance of gently elevated agricultural terrain near Fass Bojang. For geographical enthusiasts, students and adventurous travellers, it offers the rare opportunity to stand at the highest measured point of an entire country.",
+  "storyTitle": "The Roof of The Gambia — Discovering the Nation’s Highest Point",
+  "story": "Not every national summit rises above the clouds. In December 2021, a geographical expedition travelled into eastern Gambia to answer a surprisingly difficult question: where exactly is the country’s highest point? Precision surveying led researchers not to a towering mountain, but to quiet countryside near Sare Firasu, transforming a longstanding geographical uncertainty into a documented national landmark.",
+  "visitorNote": "Allow 1–2 hours excluding travel. A knowledgeable local guide is recommended. The terrain is rural and agricultural; obtain permission before entering cultivated land. No established admission or dedicated visitor facilities are confirmed.",
+  "directions": "Travel towards the eastern Upper River Region and arrange onward access to the Sare Firasu area near Fass Bojang with a knowledgeable local guide. The surveyed point lies close to the international frontier; use authorised routes and observe all border requirements.",
+  "sources": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "website": [
+   "https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "furtherReading": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "reviewRequired": false,
+  "photos": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Gently elevated rural countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gambia_LowerRiverDivision_Countryside_January2019.jpg/1280px-Gambia_LowerRiverDivision_Countryside_January2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "River-country countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wmtribe2015 / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_LowerRiverDivision_Countryside_January2019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Rural river landscape in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": null,
+  "coords": [
+   13.221566,
+   -14.159756
+  ],
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 204,
+  "title": "Sare Doulde Hill",
+  "manuscriptId": "NATAA ID-G114",
+  "registryId": "NATAA ID-G114",
+  "key": "NATAA-ID-G114",
+  "classification": "Gold",
+  "region": "Upper River Region",
+  "location": "Sare Doulde area, eastern Gambia",
+  "locality": "Sare Doulde · Upper River Region",
+  "categoryLabel": "Hill · Geographical Landmark",
+  "themes": [
+   "Nature & Wildlife",
+   "Adventure & Outdoor",
+   "Educational Tourism",
+   "Rural Tourism"
+  ],
+  "description": "Sare Doulde forms part of a distinctive collection of elevated landscapes investigated during the scientific search for The Gambia’s highest natural point. Open fields, rural pathways and gently undulating terrain reveal the agricultural character of the Upper River Region. Rather than a conventional mountain climb, this is a place for educational exploration, countryside discovery and an appreciation of unusual natural landmarks.",
+  "storyTitle": "Beyond the Familiar Landscapes",
+  "story": "During the December 2021 expedition, researchers surveying Sare Doulde encountered local farmers returning from their work. An international scientific investigation became an opportunity for a cultural encounter, connecting geographical exploration with the everyday rhythms of rural Gambian life.",
+  "visitorNote": "Allow 45–90 minutes. Arrange the final approach with local residents or a knowledgeable guide. Obtain permission before entering cultivated fields and remain on authorised routes near the international frontier.",
+  "directions": "Travel towards the Sare Doulde area in the Upper River Region. A local guide should assist with identifying the surveyed area and arranging an appropriate access route. The precise survey reference is not published as a confirmed coordinate.",
+  "sources": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "website": [
+   "https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "furtherReading": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Gently elevated rural countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gambia_LowerRiverDivision_Countryside_January2019.jpg/1280px-Gambia_LowerRiverDivision_Countryside_January2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "River-country countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wmtribe2015 / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_LowerRiverDivision_Countryside_January2019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Rural river landscape in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Sare Doulde, Upper River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 205,
+  "title": "Sare Bala Hill",
+  "manuscriptId": "NATAA ID-G115",
+  "registryId": "NATAA ID-G115",
+  "key": "NATAA-ID-G115",
+  "classification": "Gold",
+  "region": "Upper River Region",
+  "location": "Sare Bala area, northeastern Gambian frontier",
+  "locality": "Sare Bala · Upper River Region",
+  "categoryLabel": "Hill · Geographical Landmark",
+  "themes": [
+   "Nature & Wildlife",
+   "Adventure & Outdoor",
+   "Educational Tourism",
+   "Rural Tourism"
+  ],
+  "description": "Sare Bala is one of the lesser-known geographical landmarks investigated during the modern search for The Gambia’s highest natural elevations. Its gently elevated terrain and open countryside offer an outdoor setting in which students and curious travellers can explore landforms, geographical measurement and the relationship between natural features and scientific evidence.",
+  "storyTitle": "When Nature Challenges the Map",
+  "story": "At Sare Bala, termite mounds rising above the surrounding terrain prompted an unusual question: should temporary structures created by insects count towards a nation’s highest natural elevation? The researchers distinguished those biological structures from the underlying terrain, showing how small details can influence geographical research.",
+  "visitorNote": "Allow 45–90 minutes. Arrange the final approach with local residents or a knowledgeable guide. Obtain permission before entering cultivated fields and remain on authorised routes near the international frontier.",
+  "directions": "Travel towards the Sare Bala area in the Upper River Region. A local guide should assist with identifying the surveyed area and arranging an appropriate access route. The precise survey reference is not published as a confirmed coordinate.",
+  "sources": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "website": [
+   "https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "furtherReading": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Gently elevated rural countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gambia_LowerRiverDivision_Countryside_January2019.jpg/1280px-Gambia_LowerRiverDivision_Countryside_January2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "River-country countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wmtribe2015 / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_LowerRiverDivision_Countryside_January2019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Rural river landscape in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Sare Bala, Upper River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 206,
+  "title": "Sare Bissou Hill",
+  "manuscriptId": "NATAA ID-G116",
+  "registryId": "NATAA ID-G116",
+  "key": "NATAA-ID-G116",
+  "classification": "Gold",
+  "region": "Upper River Region",
+  "location": "Sare Bissou area, eastern Gambia",
+  "locality": "Sare Bissou · Upper River Region",
+  "categoryLabel": "Hill · Geographical Landmark",
+  "themes": [
+   "Nature & Wildlife",
+   "Adventure & Outdoor",
+   "Educational Tourism",
+   "Rural Tourism"
+  ],
+  "description": "Sare Bissou brings together geographical interest and the agricultural landscapes of eastern Gambia. Gently rising countryside, cultivated fields and open land reflect generations of farming in the Upper River Region. Its significance lies in the combination of scientific investigation, rural discovery and the communities who depend on this living landscape.",
+  "storyTitle": "Where Geography Meets Everyday Life",
+  "story": "While conducting measurements at Sare Bissou in December 2021, visiting researchers met a local farmer who shared insights into agricultural life and seasonal cultivation. The story of scientific discovery is also a story of rural Gambian hospitality.",
+  "visitorNote": "Allow 45–90 minutes. Arrange the final approach with local residents or a knowledgeable guide. Obtain permission before entering cultivated fields and remain on authorised routes near the international frontier.",
+  "directions": "Travel towards the Sare Bissou area in the Upper River Region. A local guide should assist with identifying the surveyed area and arranging an appropriate access route. The precise survey reference is not published as a confirmed coordinate.",
+  "sources": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "website": [
+   "https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "furtherReading": [
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Gently elevated rural countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gambia_LowerRiverDivision_Countryside_January2019.jpg/1280px-Gambia_LowerRiverDivision_Countryside_January2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "River-country countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wmtribe2015 / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_LowerRiverDivision_Countryside_January2019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Rural river landscape in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Sare Bissou, Upper River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 207,
+  "title": "Red Rock",
+  "manuscriptId": "NATAA ID-G117",
+  "registryId": "NATAA ID-G117",
+  "key": "NATAA-ID-G117",
+  "classification": "Gold",
+  "region": "Upper River Region",
+  "location": "Reported at Nyakoi Madina, Wuli West",
+  "locality": "Nyakoi Madina · Wuli West",
+  "categoryLabel": "Rocky Hillside · Historical Landscape",
+  "themes": [
+   "Nature & Wildlife",
+   "Heritage & Culture",
+   "Adventure & Outdoor",
+   "Educational Tourism",
+   "Village & Community",
+   "Rural Tourism"
+  ],
+  "description": "Red Rock is one of The Gambia’s most intriguing geographical mysteries. For decades, geographical references used the name for a reported 53-metre high point, yet its precise identity and location remained elusive. A 2021 search and subsequent reporting by Gambian journalist Foday Manneh in December 2022 documented a reddish rocky hillside near Nyakoi Madina and a survey pillar inscribed GP34 — 1969. Modern research identifies Sare Firasu Hill as the highest measured natural point; Red Rock’s historical identity remains an open question rather than a confirmed summit.",
+  "storyTitle": "The Mystery of Red Rock — In Search of The Gambia’s Elusive Highest Point",
+  "story": "Some places are celebrated for what we know; others captivate us because of what remains unknown. At Nyakoi Madina, a historical survey marker, rocky views and community memories bring together geography, oral history and an enduring question. Local accounts belong to cultural memory and should not be treated as independently established explanations of historical events.",
+  "visitorNote": "Allow 1–2 hours. A local guide is strongly recommended. The suspected landscape has rural pathways and rocky terrain. No dedicated visitor facilities or established admission arrangements are confirmed.",
+  "directions": "Travel to Nyakoi Madina in Wuli West, Upper River Region. Consult community representatives or knowledgeable local guides to identify the hillside described in the journalistic investigation. No exact summit coordinate is published because the identification remains unconfirmed.",
+  "sources": [
+   "Manneh, F. (2022) · The Saga of Red Rock: Discovering The Tallest Hill In The Gambia? · The Alkamba Times · Newspaper investigation · https://alkambatimes.com/the-saga-of-red-rock-discovering-the-tallest-hill-in-the-gambia/",
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "website": [
+   "https://alkambatimes.com/the-saga-of-red-rock-discovering-the-tallest-hill-in-the-gambia/"
+  ],
+  "furtherReading": [
+   "Manneh, F. (2022) · The Saga of Red Rock: Discovering The Tallest Hill In The Gambia? · The Alkamba Times · Newspaper investigation · https://alkambatimes.com/the-saga-of-red-rock-discovering-the-tallest-hill-in-the-gambia/",
+   "Gilbertson, E. & Gilbertson, M. (2025) · Determination of new national highpoints of five African and Asian countries · Progress in Physical Geography: Earth and Environment · https://doi.org/10.1177/03091333251401102",
+   "Gilbertson, E. (2022, updated 2026) · The Gambia Highpoint · Country Highpoints · Expedition report · https://www.countryhighpoints.com/gambia-highpoint/"
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Gently elevated rural countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Gambia_LowerRiverDivision_Countryside_January2019.jpg/1280px-Gambia_LowerRiverDivision_Countryside_January2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "River-country countryside in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wmtribe2015 / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_LowerRiverDivision_Countryside_January2019.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Rural river landscape in The Gambia; representative landscape, not an exact hill portrait",
+    "credit": "Representative Gambian landscape · Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Nyakoi Madina, Wuli West, Upper River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
  }
 ]

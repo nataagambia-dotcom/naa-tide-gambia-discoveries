@@ -3,7 +3,13 @@ import { riverWonderSite, wonders } from "@/lib/wonders";
 
 describe("Wonders of The Gambia", () => {
   it("places River Gambia before stone circles and baobabs", () => {
-    expect(wonders.map(wonder => wonder.id)).toEqual(["river", "stone-circles", "guardians"]);
+    expect(wonders.map(wonder => wonder.id)).toEqual(["river", "stone-circles", "guardians", "niumi-biosphere", "roofs"]);
+  });
+  it("adds the roofs as a dedicated collection without changing existing identities", () => {
+    const roofs = wonders.find(wonder => wonder.id === "roofs");
+    expect(roofs?.path).toBe("/wonders/roofs-of-the-gambia");
+    expect(wonders.find(wonder => wonder.id === "niumi-biosphere")?.siteKey).toBe("NATAA-ID-D015");
+    expect(riverWonderSite?.key).toBe("NATAA-ID-D014");
   });
   it("links the river to its unchanged Diamond identity", () => {
     const river = wonders[0];

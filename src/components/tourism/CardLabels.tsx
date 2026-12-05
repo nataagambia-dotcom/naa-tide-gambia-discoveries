@@ -26,7 +26,7 @@ export const isUnescoSite = (site?: TourismSite) => !!site && unescoKeys.has(sit
 export function CategoryLabel({ label, site }: { label?: string; site?: TourismSite }) {
   if (isUnescoSite(site)) return <span className="category-label category-label-unesco">UNESCO</span>;
   const matched = allThemes.find(theme => theme.categories.some(category => category.siteKeys.includes(site?.key ?? "")));
-  const title = label || matched?.name || site?.themes[0] || "Explore The Gambia";
+  const title = label || site?.categoryLabel || matched?.name || site?.themes[0] || "Explore The Gambia";
   const exact = allThemes.find(theme => theme.name.toLowerCase() === title.toLowerCase());
   const tone = exact?.num ?? categoryTones.find(([pattern]) => pattern.test(title))?.[1]
     ?? (Array.from(title).reduce((sum, character) => sum + character.charCodeAt(0), 0) % 27 + 1);

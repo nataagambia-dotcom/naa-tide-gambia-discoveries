@@ -983,5 +983,15 @@
   "type": "Monument / historic structure",
   "lat": 13.4549,
   "lng": -16.579
+ },
+ "NATAA-ID-D015": {
+  "type": "Biosphere reserve / natural heritage landscape",
+  "lat": 13.5016,
+  "lng": -16.1282
+ },
+ "NATAA-ID-D016": {
+  "type": "Hill / national highpoint",
+  "lat": 13.221566,
+  "lng": -14.159756
  }
 }

@@ -46,7 +46,7 @@ export const leftTabs: NavTab[] = [
       { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets", "Full Numbered List"] },
       { section: "regions", to: "/regions", title: "Explore by Region", image: riverAerial, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
       { section: "map", to: "/map", title: "Tourism Map", image: tourismMap, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
-      { section: "wonders", to: "/wonders-of-the-gambia", cta: "Ancient stones. Living giants.", title: "Wonders of The Gambia", image: signaturePhoto(signatureCollection("stone-circles").heroPhoto).url, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs"] },
+      { section: "wonders", to: "/wonders-of-the-gambia", cta: "Ancient stones. Living giants.", title: "Wonders of The Gambia", image: signaturePhoto(signatureCollection("stone-circles").heroPhoto).url, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs", "Where Nature Knows No Borders", "The Roofs of The Gambia"] },
       { section: "top-picks", to: "/top-picks", title: "Top Picks & Hotspots", image: restaurantSunset, items: ["Neighbourhoods & Towns", "Featured Places & Local Hotspots", "Newly Added Services", "Visitor Essentials", "NaTAA Tourism Partners"] },
     ],
   },

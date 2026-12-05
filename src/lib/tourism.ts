@@ -1,7 +1,7 @@
 import records from "@/data/tourism-sites.json";
 
 export type SitePhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
-export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean };
+export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string };
 export const tourismSites: TourismSite[] = records as TourismSite[];
 export const regions = [...new Set(tourismSites.map(site => site.region))];
 export const themes = [...new Set(tourismSites.flatMap(site => site.themes))].sort();
@@ -26,6 +26,28 @@ export function filterSites(filters: SiteFilters) {
     (!filters.theme || site.themes.includes(filters.theme)));
 }
 export function findSite(key: string) { return tourismSites.find(site => site.key === key); }
+
+export type RegistryIdentity = Pick<TourismSite, "title" | "number" | "key" | "registryId" | "manuscriptId">;
+/** Permanent public IDs, internal keys and continuous numbers must remain unique; missing IDs are explicitly flagged. */
+export function findRegistryIssues(sites: RegistryIdentity[]) {
+  const issues: string[] = [];
+  const checkUnique = (label Somerset: string, valueFor: (site: RegistryIdentity) => string | number | null | undefined) => {
+    const seen = new Map<string | number, string>();
+    for (const site of sites) {
+      const value = valueFor(site);
+      if (value == null || value === "") continue;
+      const previous = seen.get(value);
+      if (previous) issues.push(`Duplicate ${label} ${value}: ${previous} and ${site.title}`);
+      else seen.set(value, site.title);
+    }
+  };
+  for (const site of sites) if (!site.registryId && !site.manuscriptId) issues.push(`Permanent NaTAA ID needed: ${site.title}`);
+  checkUnique("permanent NaTAA ID", site => site.registryId);
+  checkUnique("internal key", site => site.key);
+  checkUnique("continuous number", site => site.number);
+  return issues;
+}
+export const registryIssues = findRegistryIssues(tourismSites);
 export const hubs = ["Kololi / Senegambia strip", "Banjul city centre", "Banjul International Airport", "Kotu", "Janjanbureh"];
 export function mapsUrl(site: TourismSite, origin?: string) {
   const destination = site.mapQuery ?? `${site.title}, ${site.location}`;

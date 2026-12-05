@@ -39,7 +39,7 @@ function NumberedList() {
         <Link to="/sites/$siteId" params={{ siteId: s.key }}>
           <span className="numbered-no">{s.number}</span>
           <span className="numbered-main"><strong>{s.title}</strong><small>{s.location}</small></span>
-          <span className="numbered-id">{s.registryId ?? s.manuscriptId}</span>
+          <span className="numbered-id">{s.registryId ?? s.manuscriptId ?? "NaTAA ID needed — flagged"}</span>
           {s.classification && <span className="numbered-tier" data-tier={String(s.classification).toLowerCase()}>{s.classification}</span>}
         </Link>
       </li>)}

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Gem } from "lucide-react";
+import { ArrowLeft, ArrowRight, Gem, ListOrdered } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { classificationNote, tiers, tierSites } from "@/lib/classification";
 
@@ -21,7 +21,7 @@ function ClassificationLanding() {
       <p className="section-number">03 / Explore The Gambia</p>
       <div className="directory-title-row"><div><h1>Explore by Classification</h1><p className="directory-lede">Three ways to discover The Gambia.</p></div></div>
       <p className="directory-copy">{classificationNote}</p>
-      <Link to="/classification/list" className="tier-go">See the full numbered list — search by number or NaTAA ID<ArrowRight /></Link>
+      <Link to="/classification/list" className="numbered-list-cta"><span className="numbered-list-cta-icon"><ListOrdered aria-hidden="true" /></span><span><strong>Full Numbered List</strong><small>Every place in continuous order · Search by number, NaTAA ID or name</small></span><ArrowRight aria-hidden="true" /></Link>
     </div>
     <div className="tier-panels">{tiers.map(tier => {
       const sites = tierSites(tier);
