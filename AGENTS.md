@@ -69,3 +69,4 @@ use the editor.
 - Christian Heritage page: /christian-heritage, Visit menu index 9. Why: user request.
 - Gambia Travel News articles live in src/data/travel-news.json (pages /travel-news); the home ticker sits above the home news cards. Why: one editable source until a backend exists.
 - Tourism-business enquiries live at /contact, linked from the footer; keep fields and sending disabled until an owner-chosen delivery destination is connected and verified. Why: no enquiry should appear sent without reaching the owner.
+- Ecotourism, Sustainable Tourism and Regenerative Travel pages (/ecotourism, /sustainable-tourism, /regenerative-travel) share content in src/lib/responsible-travel.ts; the eco top-ten references sites by permanent key. Why: one source for homepage cards and pages without altering registry identities.

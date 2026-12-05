@@ -14,13 +14,16 @@ import { Route as AncientStoneCirclesRouteImport } from './routes/ancient-stone-
 import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as EcotourismRouteImport } from './routes/ecotourism'
 import { Route as GuardiansOfTimeRouteImport } from './routes/guardians-of-time'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
 import { Route as LetUsChooseRouteImport } from './routes/let-us-choose'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as PlantBasedGastronomyRouteImport } from './routes/plant-based-gastronomy'
+import { Route as RegenerativeTravelRouteImport } from './routes/regenerative-travel'
 import { Route as RetireInTheGambiaRouteImport } from './routes/retire-in-the-gambia'
+import { Route as SustainableTourismRouteImport } from './routes/sustainable-tourism'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as VisitRouteImport } from './routes/visit'
@@ -81,6 +84,11 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EcotourismRoute = EcotourismRouteImport.update({
+  id: '/ecotourism',
+  path: '/ecotourism',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GuardiansOfTimeRoute = GuardiansOfTimeRouteImport.update({
   id: '/guardians-of-time',
   path: '/guardians-of-time',
@@ -111,9 +119,19 @@ const PlantBasedGastronomyRoute = PlantBasedGastronomyRouteImport.update({
   path: '/plant-based-gastronomy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RegenerativeTravelRoute = RegenerativeTravelRouteImport.update({
+  id: '/regenerative-travel',
+  path: '/regenerative-travel',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RetireInTheGambiaRoute = RetireInTheGambiaRouteImport.update({
   id: '/retire-in-the-gambia',
   path: '/retire-in-the-gambia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SustainableTourismRoute = SustainableTourismRouteImport.update({
+  id: '/sustainable-tourism',
+  path: '/sustainable-tourism',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TourismSitesRoute = TourismSitesRouteImport.update({
@@ -297,13 +315,16 @@ export interface FileRoutesByFullPath {
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
+  '/ecotourism': typeof EcotourismRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
+  '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
+  '/sustainable-tourism': typeof SustainableTourismRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
@@ -345,13 +366,16 @@ export interface FileRoutesByTo {
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
+  '/ecotourism': typeof EcotourismRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
+  '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
+  '/sustainable-tourism': typeof SustainableTourismRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
@@ -394,13 +418,16 @@ export interface FileRoutesById {
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
+  '/ecotourism': typeof EcotourismRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
+  '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
+  '/sustainable-tourism': typeof SustainableTourismRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
@@ -444,13 +471,16 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
+    | '/ecotourism'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/let-us-choose'
     | '/map'
     | '/plant-based-gastronomy'
+    | '/regenerative-travel'
     | '/retire-in-the-gambia'
+    | '/sustainable-tourism'
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
@@ -492,13 +522,16 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
+    | '/ecotourism'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/let-us-choose'
     | '/map'
     | '/plant-based-gastronomy'
+    | '/regenerative-travel'
     | '/retire-in-the-gambia'
+    | '/sustainable-tourism'
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
@@ -540,13 +573,16 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
+    | '/ecotourism'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
     | '/let-us-choose'
     | '/map'
     | '/plant-based-gastronomy'
+    | '/regenerative-travel'
     | '/retire-in-the-gambia'
+    | '/sustainable-tourism'
     | '/tourism-sites'
     | '/trip-planner'
     | '/visit'
@@ -589,13 +625,16 @@ export interface RootRouteChildren {
   ChallengeRoute: typeof ChallengeRoute
   ChristianHeritageRoute: typeof ChristianHeritageRoute
   ContactRoute: typeof ContactRoute
+  EcotourismRoute: typeof EcotourismRoute
   GuardiansOfTimeRoute: typeof GuardiansOfTimeRoute
   HalalGastronomyRoute: typeof HalalGastronomyRoute
   HalalTravelRoute: typeof HalalTravelRoute
   LetUsChooseRoute: typeof LetUsChooseRoute
   MapRoute: typeof MapRoute
   PlantBasedGastronomyRoute: typeof PlantBasedGastronomyRoute
+  RegenerativeTravelRoute: typeof RegenerativeTravelRoute
   RetireInTheGambiaRoute: typeof RetireInTheGambiaRoute
+  SustainableTourismRoute: typeof SustainableTourismRoute
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
   VisitRoute: typeof VisitRoute
@@ -669,6 +708,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ecotourism': {
+      id: '/ecotourism'
+      path: '/ecotourism'
+      fullPath: '/ecotourism'
+      preLoaderRoute: typeof EcotourismRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/guardians-of-time': {
       id: '/guardians-of-time'
       path: '/guardians-of-time'
@@ -711,11 +757,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlantBasedGastronomyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/regenerative-travel': {
+      id: '/regenerative-travel'
+      path: '/regenerative-travel'
+      fullPath: '/regenerative-travel'
+      preLoaderRoute: typeof RegenerativeTravelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/retire-in-the-gambia': {
       id: '/retire-in-the-gambia'
       path: '/retire-in-the-gambia'
       fullPath: '/retire-in-the-gambia'
       preLoaderRoute: typeof RetireInTheGambiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sustainable-tourism': {
+      id: '/sustainable-tourism'
+      path: '/sustainable-tourism'
+      fullPath: '/sustainable-tourism'
+      preLoaderRoute: typeof SustainableTourismRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tourism-sites': {
@@ -965,13 +1025,16 @@ const rootRouteChildren: RootRouteChildren = {
   ChallengeRoute: ChallengeRoute,
   ChristianHeritageRoute: ChristianHeritageRoute,
   ContactRoute: ContactRoute,
+  EcotourismRoute: EcotourismRoute,
   GuardiansOfTimeRoute: GuardiansOfTimeRoute,
   HalalGastronomyRoute: HalalGastronomyRoute,
   HalalTravelRoute: HalalTravelRoute,
   LetUsChooseRoute: LetUsChooseRoute,
   MapRoute: MapRoute,
   PlantBasedGastronomyRoute: PlantBasedGastronomyRoute,
+  RegenerativeTravelRoute: RegenerativeTravelRoute,
   RetireInTheGambiaRoute: RetireInTheGambiaRoute,
+  SustainableTourismRoute: SustainableTourismRoute,
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,
   VisitRoute: VisitRoute,

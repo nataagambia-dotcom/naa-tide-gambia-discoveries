@@ -5,6 +5,8 @@ import { Button } from "@/components/ui/button";
 import { BanjulClock } from "@/components/SiteHeader";
 import experience from "@/data/experience.json";
 import { CardLabels } from "@/components/tourism/CardLabels";
+import { ImageCredits } from "@/components/ImageCredits";
+import { responsiblePaths } from "@/lib/responsible-travel";
 
 /* ---------- Welcome + Banjul weather + travel essentials ---------- */
 type Day = { date: string; max: number; min: number; code: number };
@@ -143,27 +145,24 @@ export function HomeRecommendations() {
 
 /* ---------- Ecotourism, sustainable tourism and regenerative travel ---------- */
 export function HomeResponsibleTravel() {
-  return <section className="hrt" aria-labelledby="hrt-title">
-    <div className="hrt-copy">
+  return <section className="hrt2" aria-labelledby="hrt-title">
+    <div className="hrt2-head">
       <p className="hw-kicker">Nature, care & positive impact</p>
       <h2 id="hrt-title" className="font-display">Discover The Gambia <span>in a new light</span></h2>
-      <p className="hrt-intro">Choose the kind of difference you want your journey to make.</p>
-      <div className="hrt-links">
-        <Link to="/things-to-do/$collection" params={{ collection: "wildlife-watching" }}>
-          <span><strong>Ecotourism</strong><small>Activities that connect you to nature</small></span><ArrowRight aria-hidden />
-        </Link>
-        <Link to="/things-to-do/$collection" params={{ collection: "sustainable-travel" }}>
-          <span><strong>Sustainable Tourism</strong><small>Travel lightly and support local communities</small></span><ArrowRight aria-hidden />
-        </Link>
-        <a href="#regenerative-travel">
-          <span><strong>Regenerative Travel</strong><small>Travel that gives back — restore nature and strengthen livelihoods</small></span><ArrowRight aria-hidden />
-        </a>
-      </div>
+      <p>Mangrove creeks at sunrise, forests alive with monkeys, villages that welcome you like family. The Gambia offers some of West Africa's richest nature in one easy, river-long country — choose the kind of difference you want your journey to make.</p>
     </div>
-    <figure className="hrt-photo">
-      <img src={experience.regenerative[1]!.photo.url} alt="Gambian women harvesting oysters from the mangroves" loading="lazy" />
-      <figcaption>Gambian women oyster harvesters · Photo: Fajola / Wikimedia Commons (CC BY-SA 4.0)</figcaption>
-    </figure>
+    <div className="hrt2-grid">
+      {responsiblePaths.map(p => <Link key={p.id} to={p.to} className="hrt2-card">
+        <img src={p.photo.url} alt="" loading="lazy" />
+        <span className="hrt2-body">
+          <small>{p.line}</small>
+          <strong className="font-display">{p.title}</strong>
+          <span className="hrt2-intro">{p.intro}</span>
+          <em>Explore <ArrowRight className="size-4" aria-hidden /></em>
+        </span>
+      </Link>)}
+    </div>
+    <ImageCredits entries={responsiblePaths.map(p => ({ label: p.title, credit: p.photo.credit }))} />
   </section>;
 }
 
