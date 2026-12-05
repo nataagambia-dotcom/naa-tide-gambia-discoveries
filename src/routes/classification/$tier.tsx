@@ -10,7 +10,7 @@ import { filterTier, findTier, siteType, tiers, tierSites, tierTypes, type TierF
 const BATCH = 24;
 export const Route = createFileRoute("/classification/$tier")({
   validateSearch: (raw: Record<string, unknown>): TierFilters => ({
-    ...(typeof raw["q"] === "string" && raw["q"] ? { q: raw["q"] } : {}),
+    ...(raw["q"] !== undefined && raw["q"] !== "" ? { q: String(raw["q"]) } : {}),
     ...(typeof raw["type"] === "string" && raw["type"] ? { type: raw["type"] } : {}),
     ...(Number(raw["page"]) > 1 ? { page: Math.floor(Number(raw["page"])) } : {}),
   }),

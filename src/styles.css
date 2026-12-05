@@ -3399,3 +3399,22 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .rt-flagship-copy > p { color: var(--muted-foreground); line-height: 1.75; }
 @media (max-width: 1000px) { .rt-principle-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rt-cols, .rt-cat-grid, .rt-mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rt-cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .rt-intro, .rt-dest, .rt-path-grid, .rt-flagship-card { grid-template-columns: minmax(0, 1fr); } .rt-dest.is-flipped .rt-dest-media { order: 0; } .rt-cols, .rt-cols-3, .rt-cat-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Full numbered list */
+.numbered-search { position: relative; max-width: 40rem; margin: 1.5rem 0 .5rem; }
+.numbered-search > svg { position: absolute; left: .9rem; top: 50%; translate: 0 -50%; width: 1.1rem; color: var(--muted-foreground); }
+.numbered-search input { padding-left: 2.6rem; height: 3rem; font-size: 1rem; }
+.numbered-search button { position: absolute; right: .6rem; top: 50%; translate: 0 -50%; color: var(--muted-foreground); }
+.numbered-search button svg { width: 1.1rem; }
+.numbered-count { font-size: .85rem; color: var(--muted-foreground); margin-bottom: 1rem; }
+.numbered-list { list-style: none; padding: 0; border-top: 1px solid var(--border); }
+.numbered-list a { display: grid; grid-template-columns: 3.5rem minmax(0,1fr) auto auto; gap: 1rem; align-items: center; padding: .8rem .5rem; border-bottom: 1px solid var(--border); }
+.numbered-list a:hover { background: var(--muted); }
+.numbered-no { font-weight: 800; font-size: 1.15rem; color: var(--brand-navy); font-variant-numeric: tabular-nums; }
+.numbered-main { min-width: 0; display: flex; flex-direction: column; }
+.numbered-main strong, .numbered-main small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.numbered-main small { color: var(--muted-foreground); }
+.numbered-id { font-size: .8rem; font-weight: 700; color: var(--brand-navy); white-space: nowrap; }
+.numbered-tier { font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; padding: .2rem .6rem; border-radius: 999px; border: 1px solid var(--border); }
+.numbered-empty { padding: 2rem 0; color: var(--muted-foreground); }
+@media (max-width: 640px) { .numbered-list a { grid-template-columns: 2.5rem minmax(0,1fr); } .numbered-id, .numbered-tier { grid-column: 2; justify-self: start; } }

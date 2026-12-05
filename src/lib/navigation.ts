@@ -43,7 +43,7 @@ export const leftTabs: NavTab[] = [
     groups: [
       { section: "sites", to: "/tourism-sites", title: "Tourism Sites & Places", image: historicFort, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places"] },
       { section: "themes", to: "/themes", title: "Browse by Themes", image: birdThemes, items: ["Heritage & Culture", "Nature & Wildlife", "Birding", "Beaches & Coast", "Food & Gastronomy"] },
-      { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
+      { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets", "Full Numbered List"] },
       { section: "regions", to: "/regions", title: "Explore by Region", image: riverAerial, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
       { section: "map", to: "/map", title: "Tourism Map", image: tourismMap, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
       { section: "wonders", to: "/wonders-of-the-gambia", cta: "Ancient stones. Living giants.", title: "Wonders of The Gambia", image: signaturePhoto(signatureCollection("stone-circles").heroPhoto).url, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs"] },

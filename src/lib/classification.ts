@@ -1,5 +1,5 @@
 import data from "@/data/classification.json";
-import { tourismSites, type TourismSite } from "@/lib/tourism";
+import { matchesSiteQuery, tourismSites, type TourismSite } from "@/lib/tourism";
 
 export type TierSlug = "gold" | "platinum" | "diamond";
 export type Tier = { slug: TierSlug; name: "Gold" | "Platinum" | "Diamond"; title: string; description: string; before: string };
@@ -29,7 +29,5 @@ export function tierTypes(tier: Tier) {
 }
 export type TierFilters = { q?: string; type?: string; page?: number };
 export function filterTier(tier: Tier, f: TierFilters) {
-  const q = (f.q ?? "").trim().toLowerCase();
-  return tierSites(tier).filter(s => (!f.type || siteType(s) === f.type) &&
-    (!q || `${s.title} ${s.registryId ?? s.manuscriptId} ${s.location} ${s.region}`.toLowerCase().includes(q)));
+  return tierSites(tier).filter(s => (!f.type || siteType(s) === f.type) && matchesSiteQuery(s, f.q ?? ""));
 }

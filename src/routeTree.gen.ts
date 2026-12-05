@@ -34,6 +34,7 @@ import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
+import { Route as ClassificationListRouteImport } from './routes/classification/list'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
 import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
 import { Route as DiscoverSlugRouteImport } from './routes/discover.$slug'
@@ -182,6 +183,11 @@ const ClassificationIndexRoute = ClassificationIndexRouteImport.update({
 const ClassificationTierRoute = ClassificationTierRouteImport.update({
   id: '/classification/$tier',
   path: '/classification/$tier',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClassificationListRoute = ClassificationListRouteImport.update({
+  id: '/classification/list',
+  path: '/classification/list',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CultureHeritageIndexRoute = CultureHeritageIndexRouteImport.update({
@@ -333,6 +339,7 @@ export interface FileRoutesByFullPath {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
+  '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
@@ -384,6 +391,7 @@ export interface FileRoutesByTo {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
+  '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
@@ -436,6 +444,7 @@ export interface FileRoutesById {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
+  '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
@@ -489,6 +498,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/classification/$tier'
+    | '/classification/list'
     | '/culture-heritage/$collection'
     | '/discover/$slug'
     | '/experience/$id'
@@ -540,6 +550,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/classification/$tier'
+    | '/classification/list'
     | '/culture-heritage/$collection'
     | '/discover/$slug'
     | '/experience/$id'
@@ -591,6 +602,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/classification/$tier'
+    | '/classification/list'
     | '/culture-heritage/$collection'
     | '/discover/$slug'
     | '/experience/$id'
@@ -643,6 +655,7 @@ export interface RootRouteChildren {
   ApiAssistantRoute: typeof ApiAssistantRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
+  ClassificationListRoute: typeof ClassificationListRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
   DiscoverSlugRoute: typeof DiscoverSlugRoute
   ExperienceIdRoute: typeof ExperienceIdRoute
@@ -848,6 +861,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ClassificationTierRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/classification/list': {
+      id: '/classification/list'
+      path: '/classification/list'
+      fullPath: '/classification/list'
+      preLoaderRoute: typeof ClassificationListRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/culture-heritage/': {
       id: '/culture-heritage/'
       path: '/culture-heritage'
@@ -1043,6 +1063,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAssistantRoute: ApiAssistantRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
   ClassificationTierRoute: ClassificationTierRoute,
+  ClassificationListRoute: ClassificationListRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
   DiscoverSlugRoute: DiscoverSlugRoute,
   ExperienceIdRoute: ExperienceIdRoute,

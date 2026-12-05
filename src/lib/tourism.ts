@@ -6,10 +6,21 @@ export const tourismSites: TourismSite[] = records as TourismSite[];
 export const regions = [...new Set(tourismSites.map(site => site.region))];
 export const themes = [...new Set(tourismSites.flatMap(site => site.themes))].sort();
 export type SiteFilters = { q?: string; region?: string; classification?: string; theme?: string; page?: number };
+const idNorm = (v: string) => v.toLocaleLowerCase().replace(/[^a-z0-9]/g, "");
+/** Matches a search against a place: a bare number finds its continuous list number; IDs match printed, manuscript or key form, with or without spaces/hyphens. */
+export function matchesSiteQuery(site: TourismSite, raw: string | number, extra = "") {
+  const q = String(raw ?? "").trim().toLocaleLowerCase();
+  if (!q) return true;
+  const n = q.replace(/^(no\.?|#)\s*/, "");
+  if (/^\d+$/.test(n)) return Number(n) === Number(site.number);
+  const qid = idNorm(q);
+  if (qid.length >= 4 && [site.registryId, site.manuscriptId, site.key].some(id => id && idNorm(id).includes(qid))) return true;
+  return `${site.title} ${site.location} ${site.region} ${extra}`.toLocaleLowerCase().includes(q);
+}
 export function filterSites(filters: SiteFilters) {
   const query = (filters.q ?? "").trim().toLocaleLowerCase();
   return tourismSites.filter(site =>
-    (!query || `${site.title} ${site.manuscriptId} ${site.location} ${site.themes.join(" ")}`.toLocaleLowerCase().includes(query)) &&
+    matchesSiteQuery(site, query, site.themes.join(" ")) &&
     (!filters.region || site.region === filters.region) &&
     (!filters.classification || site.classification === filters.classification) &&
     (!filters.theme || site.themes.includes(filters.theme)));

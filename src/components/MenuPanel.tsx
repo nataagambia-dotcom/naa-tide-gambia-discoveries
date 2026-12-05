@@ -120,6 +120,9 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
                 if (region) {
                   return <li key={item}><Button asChild variant="category"><Link to="/regions/$region" params={{ region: region.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
+                if (tab.slug === "explore" && group.section === "classification" && item === "Full Numbered List") {
+                  return <li key={item}><Button asChild variant="category"><Link to="/classification/list" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
+                }
                 if (tierSlug) {
                   return <li key={item}><Button asChild variant="category"><Link to="/classification/$tier" params={{ tier: tierSlug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }

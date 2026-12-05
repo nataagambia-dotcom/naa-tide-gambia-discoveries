@@ -21,6 +21,7 @@ function ClassificationLanding() {
       <p className="section-number">03 / Explore The Gambia</p>
       <div className="directory-title-row"><div><h1>Explore by Classification</h1><p className="directory-lede">Three ways to discover The Gambia.</p></div></div>
       <p className="directory-copy">{classificationNote}</p>
+      <Link to="/classification/list" className="tier-go">See the full numbered list — search by number or NaTAA ID<ArrowRight /></Link>
     </div>
     <div className="tier-panels">{tiers.map(tier => {
       const sites = tierSites(tier);

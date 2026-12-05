@@ -11,7 +11,7 @@ import { filterSites, regions, themes, tourismSites, type SiteFilters } from "@/
 
 export const Route = createFileRoute("/tourism-sites")({
   validateSearch: (raw: Record<string, unknown>): SiteFilters => ({
-    ...(typeof raw["q"] === "string" && raw["q"] ? { q: raw["q"] } : {}),
+    ...(raw["q"] !== undefined && raw["q"] !== "" ? { q: String(raw["q"]) } : {}),
     ...(typeof raw["region"] === "string" && regions.includes(raw["region"]) ? { region: raw["region"] } : {}),
     ...(typeof raw["theme"] === "string" && themes.includes(raw["theme"]) ? { theme: raw["theme"] } : {}),
     ...(typeof raw["classification"] === "string" && ["Gold", "Platinum", "Diamond"].includes(raw["classification"]) ? { classification: raw["classification"] } : {}),
