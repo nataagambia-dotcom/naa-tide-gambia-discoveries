@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, MapPin, Leaf } from "lucide-react";
+import { ArrowRight, MapPin, Leaf, Award } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ImageCredits } from "@/components/ImageCredits";
 import { RtHero, RtPrinciples, RtOtherPaths } from "@/components/responsible/ResponsibleShared";
@@ -22,6 +22,8 @@ const facts = [
   { n: "1", l: "great river shaping the nation" },
 ];
 
+const flagship = ecoDestinations.find(d => "flagship" in d);
+
 function EcoPage() {
   return <div className="min-h-screen bg-background"><SiteHeader />
     <main className="rt-main">
@@ -31,6 +33,17 @@ function EcoPage() {
           <p>The Gambia is a ribbon of land wrapped around the River Gambia, and that river makes it one of Africa's richest places for nature lovers. Tidal mangroves give way to savanna woodland, palm-fringed creeks — the <em>bolongs</em> — and coastal lagoons. Distances are short, guides are passionate, and community-run camps mean your visit helps the people who protect these places.</p></div>
         <ul className="rt-facts">{facts.map(f => <li key={f.l}><strong className="font-display">{f.n}</strong><span>{f.l}</span></li>)}</ul>
       </section>
+      {flagship ? <section className="rt-section rt-flagship-band" aria-labelledby="eco-flagship-title">
+        <div className="rt-flagship-card">
+          <img src={flagship.photo.url} alt={flagship.photo.alt} loading="lazy" />
+          <div className="rt-flagship-copy">
+            <p className="rt-flagship-tag"><Award className="size-4" aria-hidden />NaTAA Flagship</p>
+            <h2 id="eco-flagship-title" className="font-display">{flagship.title}</h2>
+            <p>{flagship.flagship}</p>
+            <Link to="/sites/$siteId" params={{ siteId: flagship.key }} className="rt-link">Explore {flagship.title} <ArrowRight className="size-4" aria-hidden /></Link>
+          </div>
+        </div>
+      </section> : null}
       <section className="rt-section" aria-labelledby="eco-top-title">
         <p className="rt-kicker">Top {ecoDestinations.length}</p>
         <h2 id="eco-top-title" className="font-display">The Gambia's ecotourism destinations</h2>
@@ -38,6 +51,7 @@ function EcoPage() {
           {ecoDestinations.map((d, i) => <li key={d.key} className={`rt-dest ${i % 2 ? "is-flipped" : ""}`}>
             <div className="rt-dest-media"><img src={d.photo.url} alt={d.photo.alt} loading={i < 2 ? "eager" : "lazy"} /><span className="rt-rank font-display">{String(d.rank).padStart(2, "0")}</span></div>
             <div className="rt-dest-copy">
+              {"flagship" in d ? <p className="rt-flagship"><Award className="size-4" aria-hidden />NaTAA Flagship</p> : null}
               <p className="rt-region"><MapPin className="size-4" aria-hidden />{d.region}</p>
               <h3 className="font-display">{d.title}</h3>
               <p>{d.why}</p>

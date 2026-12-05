@@ -29,8 +29,8 @@ const overrides: Record<string, RtPhoto> = {
   "NATAA-ID-G006": { url: realMangroves.url, alt: "Representative photo: mangroves in The Gambia", credit: `${realMangroves.artist} (${realMangroves.license})`, source: realMangroves.page },
 };
 
-const picks: { key: string; why: string; doing: string }[] = [
-  { key: "NATAA-ID-G012", why: "The Gambia's first protected area — a pocket of gallery forest and crocodile pools minutes from the coast, loud with red colobus, green monkeys and hornbills.", doing: "Protected since 1968, with a rehabilitation centre for orphaned animals." },
+const picks: { key: string; why: string; doing: string; flagship?: string }[] = [
+  { key: "NATAA-ID-G012", why: "The Gambia's first protected area — a pocket of gallery forest and crocodile pools minutes from the coast, loud with red colobus, green monkeys and hornbills.", doing: "Protected since 1968, with a rehabilitation centre for orphaned animals.", flagship: "The Gambia's first protected nature reserve, since 1968 — and NaTAA's foundational ecotourism site." },
   { key: "NATAA-ID-G042", why: "Lagoons, dunes and coastal scrub where ospreys, gulls and terns gather — one of West Africa's most rewarding birding walks.", doing: "A protected coastal reserve managed together with the offshore Bijol Islands." },
   { key: "NATAA-ID-G083", why: "Wild riverside savanna and mangrove where bushbuck, warthogs and baboons roam and the river view from Tubabkollon point stops you still.", doing: "A national park safeguarding one of the country's largest remaining wilderness areas." },
   { key: "NATAA-ID-G064", why: "Glide by pirogue through palm-fringed bolongs, then walk sacred forest with local guides who tell its stories.", doing: "A forest restored from degraded land and run with the surrounding communities." },
@@ -47,7 +47,7 @@ export const ecoDestinations = picks.flatMap((p, i) => {
   if (!site) return [];
   const own = site.photos[0];
   const photo: RtPhoto = overrides[p.key] ?? (own ? { url: own.url, alt: own.alt, credit: own.credit, ...(own.source ? { source: own.source } : {}), ...(own.licenseUrl ? { licenseUrl: own.licenseUrl } : {}) } : responsibleHeroes.eco);
-  return [{ rank: i + 1, key: site.key, title: site.title, region: site.region, why: p.why, doing: p.doing, photo }];
+  return [{ rank: i + 1, key: site.key, title: site.title, region: site.region, why: p.why, doing: p.doing, photo, ...(p.flagship ? { flagship: p.flagship } : {}) }];
 });
 
 /** Five ways to travel well — inspired by the care principles used by leading destinations. */
