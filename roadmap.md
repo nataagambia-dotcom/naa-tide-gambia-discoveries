@@ -56,6 +56,11 @@
 - [x] Add clean city-specific filter tabs and verify town pages show only their own places and experiences.
 - [x] Run assignment regression tests and browser-check desktop and mobile map interactions.
 
+# Homepage closing sections
+- [x] Build newsletter, NaTAA editorial gallery, assistant support prompt and expanded footer from existing NaTAA content only.
+- [x] Verify desktop/mobile layouts, gallery links, inactive newsletter state and assistant opening.
+- [ ] Connect newsletter delivery and visitor enquiries after the user supplies NaTAA contact details later.
+
 # Current homepage refinements
 - [x] Move Tourism News to the bottom, align cover text left in contrasting colours, and align top controls right while retaining the gold Visit button.
 - [x] Tourism News ticker, What's near me, 18 languages, header/hero/welcome refinements.

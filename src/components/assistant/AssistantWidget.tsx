@@ -1,4 +1,4 @@
-import { lazy, Suspense, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 
 const AssistantPanel = lazy(() => import("./AssistantPanel"));
@@ -7,6 +7,16 @@ export function AssistantWidget() {
   const [open, setOpen] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const launcher = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const openFromPage = () => {
+      setLoaded(true);
+      setOpen(true);
+    };
+    window.addEventListener("nataa:open-assistant", openFromPage);
+    return () => window.removeEventListener("nataa:open-assistant", openFromPage);
+  }, []);
+
   const close = () => {
     setOpen(false);
     launcher.current?.focus();

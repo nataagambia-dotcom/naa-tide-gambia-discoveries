@@ -6,7 +6,7 @@ import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import { HomeHappening } from "@/components/happening/HomeHappening";
 import { HomeMoreThanMap } from "@/components/home/HomeMoreThanMap";
 import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
-import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker, HomeFooter } from "@/components/home/HomeSections";
+import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker } from "@/components/home/HomeSections";
 import { NearMe } from "@/components/home/NearMe";
 import { HomeTravelNews } from "@/components/home/HomeTravelNews";
 import { ExploreOpening } from "@/components/home/ExploreOpening";
@@ -14,6 +14,8 @@ import { HomeSignatureHeritage } from "@/components/home/HomeSignatureHeritage";
 import { Button } from "@/components/ui/button";
 import { ImageCredits } from "@/components/ImageCredits";
 import { HomeExperienceCollage } from "@/components/home/HomeExperienceCollage";
+import { HomeNewsletter, HomeSocialGallery, HomeSupport } from "@/components/home/HomeClosingSections";
+import { HomeFooter } from "@/components/home/HomeFooter";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -48,7 +50,7 @@ function HomeSearch() {
 
 function Index() {
   return (
-    <div className="home-page min-h-screen bg-card">
+    <div id="top" className="home-page min-h-screen bg-card">
       <SiteHeader />
       <main>
         <ExploreOpening>
@@ -93,6 +95,9 @@ function Index() {
 
         <HomeExperienceCollage />
         <HomeTravelNews />
+        <HomeNewsletter />
+        <HomeSupport />
+        <HomeSocialGallery />
       </main>
 
       <ImageCredits entries={stats.map(s => ({ label: s.alt, source: s.source, credit: "Original photograph and licence details at source" }))} />
