@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Instagram, Mail, ShieldCheck, Sparkles } from "lucide-react";
 import { ImageCredits } from "@/components/ImageCredits";
-import { NATAA_INSTAGRAM, openNataaAssistant } from "@/lib/nataa-contact";
+import { NATAA_INSTAGRAM, NATAA_INSTAGRAM_HANDLE, openNataaAssistant } from "@/lib/nataa-contact";
 import townHeroes from "@/data/town-heroes.json";
 
 const gallery = [
@@ -114,7 +114,7 @@ export function HomeSocialGallery() {
             </h2>
             <p>
               Follow our own collection of places, culture, coast and river stories. Tag{" "}
-              <strong>@nataagambia</strong> to share your Smiling Coast moments.
+              <strong>{NATAA_INSTAGRAM_HANDLE}</strong> to share your Smiling Coast moments.
             </p>
           </div>
           <a
@@ -124,7 +124,7 @@ export function HomeSocialGallery() {
             rel="noopener noreferrer"
           >
             <Instagram aria-hidden="true" />
-            @nataagambia
+            {NATAA_INSTAGRAM_HANDLE}
           </a>
         </header>
 
@@ -133,7 +133,7 @@ export function HomeSocialGallery() {
             <img src="/favicon.png" alt="" width={52} height={52} />
           </span>
           <div>
-            <strong>@nataagambia</strong>
+            <strong>{NATAA_INSTAGRAM_HANDLE}</strong>
             <p>Places, people and inspiration from The Smiling Coast of Africa.</p>
           </div>
           <span>NaTAA editorial selection</span>

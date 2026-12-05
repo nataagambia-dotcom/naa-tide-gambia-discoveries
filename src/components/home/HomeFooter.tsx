@@ -14,7 +14,7 @@ import {
   Youtube,
 } from "lucide-react";
 import logo from "@/assets/nataa-logo.png.asset.json";
-import { NATAA_INSTAGRAM, openNataaAssistant } from "@/lib/nataa-contact";
+import { NATAA_INSTAGRAM, NATAA_INSTAGRAM_HANDLE, openNataaAssistant } from "@/lib/nataa-contact";
 
 const groups = [
   {
