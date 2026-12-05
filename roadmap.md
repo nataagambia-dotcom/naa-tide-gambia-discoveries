@@ -1,7 +1,7 @@
 # NaTAA introduction & business enquiries
 - [x] Replace the footer introduction with the user's supplied registry description.
 - [x] Add a prominent Contact NaTAA Gambia button and tourism-business enquiry page.
-- [ ] Activate and test enquiry delivery (waiting for the user's chosen destination and connection details; form remains disabled).
+- [ ] Connect Formspree and test enquiry delivery (user chose Formspree; waiting for their form endpoint; form remains disabled).
 
 # Colourful year & experience highlights
 - [x] Make navigation dropdown labels darker, heavier and more pronounced.
