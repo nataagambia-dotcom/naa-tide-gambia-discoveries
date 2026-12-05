@@ -34,14 +34,14 @@ use the editor.
 - Smart personalised journeys live at /let-us-choose with a pure catalogue-based engine in src/lib/smart-planner.ts; estimates stay separate from verified site facts. Why: adjustable timing stays testable and permanent tourism identities remain unchanged.
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
-- All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; only section 01 links to the real directory, while unsupplied categories stay placeholders. Why: content is supplied section by section.
+- All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; sections with supplied content link to their real pages, while unsupplied categories stay placeholders. Why: content is supplied section by section.
 - Desktop header: logo centred on the viewport via symmetric grid; Visit button sits in the top utility bar (right); one navy tone, no flag band. Why: user request.
 - Every photo gets a visible credit line beneath it. Why: compulsory per user.
 - Tourism records use source-controlled JSON with manuscript IDs preserved; registry IDs come only from user-supplied corrections. Why: permanent identities must never be silently reassigned.
 - Directory filters live in validated URL search parameters and detail pages use shared dossier components. Why: searches and individual places stay shareable without duplicating 195 page implementations.
 - Site photos come from openly licensed online sources (Wikimedia Commons) with credit; unknown hours/fees read "Not confirmed yet". Why: user wants full pages now, refined later.
 - Trip planner selections live in browser storage (src/lib/trip-planner.ts) until the user's own Supabase is connected. Why: no backend yet.
-- Long lists use "Show more / Show all" (page param = batches shown), never page-by-page Previous/Next. Why: user finds paging through pages tedious.
+- Long lists use "See more options / See all" (page param = batches shown), never page-by-page Previous/Next. Why: user finds paging through pages tedious.
 - Themes (27) live in src/data/themes.json linking sites by key; the Food & Gastronomy theme renders src/data/food-guide.json. Why: user's themes guide and separate food research belong together.
 - Theme accents use semantic travel-theme CSS tokens; CardLabels shares visual category aliases and tier pairing without changing source tags or classifications. Why: discovery cards stay consistent without altering registry identities or filters.
 - Classification pages (src/lib/classification.ts) order sites by the user's master list and use shared CardLabels corner positioning. Why: classification and theme stay separated consistently across cards.
