@@ -10,7 +10,6 @@ import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendati
 import { NearMe } from "@/components/home/NearMe";
 import { HomeTravelNews } from "@/components/home/HomeTravelNews";
 import { ExploreOpening } from "@/components/home/ExploreOpening";
-import { HomeSignatureHeritage } from "@/components/home/HomeSignatureHeritage";
 import { Button } from "@/components/ui/button";
 import { ImageCredits } from "@/components/ImageCredits";
 import { HomeExperienceCollage } from "@/components/home/HomeExperienceCollage";
@@ -77,27 +76,25 @@ function Index() {
         </ExploreOpening>
 
         <HomeWelcome />
+        <HomeExperienceCollage />
+        <DiscoverGambia />
+        <HomeRecommendations />
+        <HomeStory />
+        <HomeMoreThanMap />
+        <HomeResponsibleTravel />
+        <HomeRegenerative />
+        <HomeEssentials />
         <section className="home-nearby" aria-label="Explore nearby">
           <div><Compass aria-hidden /><h2>Explore nearby</h2></div>
           <NearMe />
         </section>
-        <HomeRecommendations />
         <GambiaWeather />
-        <HomeStory />
-        <HomeSignatureHeritage />
-        <DiscoverGambia />
-        <HomeEssentials />
-        <HomeResponsibleTravel />
-        <HomeRegenerative />
-        <HomeMoreThanMap />
         <HomeWhenToGo />
         <HomeHappening />
-
-        <HomeExperienceCollage />
         <HomeTravelNews />
         <HomeNewsletter />
-        <HomeSupport />
         <HomeSocialGallery />
+        <HomeSupport />
       </main>
 
       <ImageCredits entries={stats.map(s => ({ label: s.alt, source: s.source, credit: "Original photograph and licence details at source" }))} />

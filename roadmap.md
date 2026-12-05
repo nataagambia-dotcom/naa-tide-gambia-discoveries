@@ -1,3 +1,8 @@
+# Homepage organisation & brand colours
+- [x] Remove Ancient stones. Living giants. from the homepage only, keeping its collection pages.
+- [x] Group discovery, travel planning, monthly events, news and closing sections into a clearer order.
+- [x] Apply the reference navy-and-yellow scheme across homepage accents and closing sections; verify desktop and phone layouts.
+
 # NaTAA introduction & business enquiries
 - [x] Replace the footer introduction with the user's supplied registry description.
 - [x] Add a prominent Contact NaTAA Gambia button and tourism-business enquiry page.

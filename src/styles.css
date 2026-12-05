@@ -3215,3 +3215,96 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 @media (max-width: 480px) {
   .nataa-enquiry-fields { grid-template-columns: 1fr; }
 }
+
+/* Homepage rhythm: shared brand accents, open bands and aligned content. */
+.home-page {
+  --home-navy: var(--brand-navy);
+  --home-yellow: var(--brand-yellow);
+  --home-soft: color-mix(in oklab, var(--home-navy) 4%, var(--card));
+  --closing-teal: var(--home-navy);
+  --closing-teal-deep: var(--home-navy);
+  --closing-teal-soft: var(--home-soft);
+  --closing-gold: var(--home-yellow);
+  --closing-paper: var(--home-soft);
+}
+.home-page main > :is(.hw, .hr, .hs, .when-to-go, .hap-home, .experience-collage, .home-social) {
+  max-width: none;
+  margin-inline: 0;
+  padding: 64px max(24px, calc((100% - 1232px) / 2));
+}
+.home-page main > :is(.hw, .hr, .when-to-go, .hap-home, .home-social) { border-top: 1px solid var(--border); }
+.home-page .hw-inner-solo { max-width: none; }
+.home-page .hw-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 0 52px; align-items: start; }
+.home-page .hw-welcome-row { grid-column: 1 / -1; margin-bottom: 14px; }
+.home-page .hw-intro h2 { grid-column: 1; margin-top: 0; }
+.home-page .hw-intro .hw-lead { grid-column: 1; font-size: 18px; }
+.home-page .hw-intro > p:not(.hw-lead):not(.hw-slogan) { grid-column: 2; grid-row: 2 / 4; font-size: 15px; }
+.home-page .hw-intro .hw-slogan { grid-column: 1 / -1; color: var(--home-navy) !important; padding-top: 12px; border-top: 3px solid var(--home-yellow); width: fit-content; }
+.home-page :is(.hw-kicker, .dg-kicker, .section-kicker, .tn-kicker, .home-social-kicker) { color: var(--home-navy); letter-spacing: 0; }
+.home-page :is(.hs, .experience-collage) { background: var(--home-navy); }
+.home-page :is(.hs-head .hs-hello em, .experience-collage-head h2 em, .experience-collage-head .section-kicker, .experience-tile-copy > span) { color: var(--home-yellow); }
+.home-page :is(.hs-head .hs-hello, .experience-collage-head h2) { font-size: 48px; letter-spacing: 0; }
+.home-page .experience-collage-head { max-width: none; text-align: left; }
+.home-page .experience-collage-head h2 em { display: inline; }
+.home-page .experience-tile:hover .experience-tile-arrow { background: var(--home-yellow); color: var(--home-navy); }
+.home-page :is(.hr, .hw-essentials, .when-to-go, .tn-home) { background: var(--home-soft); }
+.home-page :is(.hr-cta, .hw-icon, .hr-tabs button.is-active) { background: var(--home-navy); border-color: var(--home-navy); color: var(--primary-foreground); }
+.home-page .hr-cta { border-radius: 8px; padding: 14px 24px; height: auto; border-bottom: 3px solid var(--home-yellow); }
+.home-page :is(.hw-card, .hr-card, .hs-panel, .hg-card, .when-card, .hap-spot, .hap-hl, .hap-hl-card, .tn-card, .home-social-tile, .home-social-profile) { border-radius: 8px; }
+.home-page .hrt { background: var(--card); border-color: var(--border); }
+.home-page .hrt-copy h2 { color: var(--home-navy); }
+.home-page .hrt-copy h2 span { color: var(--gold); }
+.home-page .hg { background: var(--home-soft); padding-block: 54px; }
+.home-page .hg-head { max-width: 1280px; }
+.home-page .hw-cards { margin-top: 28px; gap: 20px; }
+.home-page .home-nearby { border-top: 1px solid var(--border); background: var(--card); }
+.home-page .gw { background: var(--home-navy); border-top: 3px solid var(--home-yellow); }
+.home-page .gw-days li:nth-child(odd) { background: color-mix(in oklab, var(--home-navy) 88%, var(--primary-foreground)); }
+.home-page :is(.gw-now-icon, .gw-days svg) { color: var(--home-yellow); }
+.home-page .when-to-go-head h2 em { color: var(--home-navy); text-decoration: underline; text-decoration-color: var(--home-yellow); text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.home-page .when-track { scrollbar-color: var(--home-navy) var(--home-soft); }
+.home-page .hap-home { --hap-accent: var(--home-navy); background: var(--card); }
+.home-page .hap-hl { background: var(--home-soft); border-top: 3px solid var(--home-yellow); }
+.home-page .hap-spot-panel { background: var(--home-navy); }
+.home-page :is(.hap-spark, .hap-spot-date) { color: var(--home-yellow); }
+.home-page .hap-spot-badge { background: var(--home-yellow); color: var(--home-navy); box-shadow: none; }
+.home-page :is(.hap-card-place svg, .hap-card-link svg, .tn-read, .tn-head h2 span) { color: var(--home-navy); }
+.home-page .tn-all { background: var(--home-navy); color: var(--primary-foreground); border-radius: 8px; }
+.home-page .home-newsletter::before { background: color-mix(in oklab, var(--home-navy) 92%, transparent); }
+.home-page .home-newsletter h2 span { color: var(--home-yellow); }
+.home-page :is(.home-social h2 span, .home-social-profile > span:last-child) { color: var(--home-navy); }
+.home-page .home-social-bottom a { border-color: var(--home-navy); color: var(--home-navy); }
+.home-page .home-social-bottom a:hover { background: var(--home-navy); color: var(--primary-foreground); }
+.home-page .home-support { padding: 44px 24px; background: var(--home-soft); }
+.home-page .home-support-card { display: grid; grid-template-columns: auto 1fr; gap: 0 24px; text-align: left; border: 0; border-radius: 0; background: transparent; box-shadow: none; padding: 20px 0; }
+.home-page .home-support-icon { grid-row: 1 / 4; margin: 0; background: var(--home-yellow); color: var(--home-navy); }
+.home-page .home-support-card > p { margin: 12px 0 20px; }
+.home-page .home-support-actions { justify-content: flex-start; }
+.home-page .home-support-actions button { background: var(--home-navy); border-radius: 8px; box-shadow: none; }
+.home-page .hf-journey { padding-top: 0; border-bottom: 1px solid color-mix(in oklab, var(--primary-foreground) 18%, transparent); }
+.home-page .hf-journey-inner { background: transparent; border: 0; border-radius: 0; padding: 40px 0; }
+.home-page .hf-journey h2 { color: var(--home-yellow); }
+.home-page :is(.hf-journey-inner > a, .home-social-follow) { border-radius: 8px; }
+.home-page .hf-main { grid-template-columns: 1.25fr repeat(3, .72fr) 1.2fr; gap: 28px; }
+.home-page .ht { background: var(--home-soft); }
+@media (min-width: 1100px) {
+  .home-page .hw-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .home-page .hw-card { grid-template-rows: 170px auto; }
+  .home-page .hw-card-body { padding: 28px 18px 20px; }
+  .home-page .hw-card p { font-size: 13px; line-height: 1.7; }
+}
+@media (max-width: 1120px) {
+  .home-page .hf-main { grid-template-columns: 1.2fr repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  .home-page main > :is(.hw, .hr, .hs, .when-to-go, .hap-home, .experience-collage, .home-social) { padding: 44px 20px; }
+  .home-page .hw-intro { display: block; }
+  .home-page :is(.hs-head .hs-hello, .experience-collage-head h2) { font-size: 34px; line-height: 1.2; }
+  .home-page .hf-main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .home-page .home-support-card { display: block; text-align: center; }
+  .home-page .home-support-icon { margin: 0 auto 18px; }
+  .home-page .home-support-actions { justify-content: center; }
+  .home-page .hf-journey-inner { padding: 32px 0; }
+}
