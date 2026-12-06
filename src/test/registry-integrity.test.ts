@@ -21,6 +21,8 @@ import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, tourism
   it("keeps Niumi Biosphere Reserve separate from Niumi National Park", () => {
     expect(findSite("NATAA-ID-D015")?.title).toBe("Niumi Biosphere Reserve");
     expect(findSite("NATAA-ID-G072")?.title).toBe("Niumi National Park");
+    expect(findSite("NATAA-ID-P074")?.title).toBe("Kingdom of Niumi — Historic Heartland");
+    expect(new Set(["NATAA-ID-D015", "NATAA-ID-G072", "NATAA-ID-P074"]).size).toBe(3);
   });
 
   it("finds the new entries by continuous number and flexible permanent ID", () => {

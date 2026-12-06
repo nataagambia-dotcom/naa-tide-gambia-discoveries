@@ -8,7 +8,8 @@ describe("Wonders of The Gambia", () => {
   it("adds the roofs as a dedicated collection without changing existing identities", () => {
     const roofs = wonders.find(wonder => wonder.id === "roofs");
     expect(roofs?.path).toBe("/wonders/roofs-of-the-gambia");
-    expect(wonders.find(wonder => wonder.id === "niumi-biosphere")?.siteKey).toBe("NATAA-ID-D015");
+    const niumi = wonders.find(wonder => wonder.id === "niumi-biosphere");
+    expect(niumi && "siteKey" in niumi ? niumi.siteKey : null).toBe("NATAA-ID-D015");
     expect(riverWonderSite?.key).toBe("NATAA-ID-D014");
   });
   it("links the river to its unchanged Diamond identity", () => {

@@ -56,9 +56,9 @@ function SiteDossier() {
         { label: "Opening hours", value: visit?.hours ?? site.hours ?? unknown, Icon: Clock },
         { label: "Locality", value: site.locality ?? "Exact locality awaiting confirmation", Icon: MapPin },
         { label: "Region", value: site.region, Icon: MapPin },
-        { label: "Entry & cost", value: visit?.cost ?? unknown, Icon: Banknote },
-        { label: "Visit length", value: visit?.length ?? unknown, Icon: Clock },
-        { label: "Best time", value: visit?.bestTime ?? unknown, Icon: Sun },
+        { label: "Entry & cost", value: visit?.cost ?? site.entryCost ?? unknown, Icon: Banknote },
+        { label: "Visit length", value: visit?.length ?? site.visitLength ?? unknown, Icon: Clock },
+        { label: "Best time", value: visit?.bestTime ?? site.bestTime ?? unknown, Icon: Sun },
         { label: "Visitor availability", value: "Available for tourists. Visitor availability confirmed — any days the site is closed to visitors will be communicated accordingly.", Icon: CalendarCheck },
       ].map(({ label, value, Icon }) => <div key={label}><dt><Icon />{label}</dt><dd>{value}</dd></div>)}</dl></section>
       <section className="dossier-section"><h2>Contact & links</h2><p><Mail />info@nataagambia.com</p><p><Phone />Direct telephone not confirmed yet</p>{site.website.filter(s => s !== "Not available").map(s => <p key={s}>{s}</p>)}</section>

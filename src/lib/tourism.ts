@@ -1,7 +1,7 @@
 import records from "@/data/tourism-sites.json";
 
 export type SitePhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
-export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string };
+export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string; visitLength?: string; bestTime?: string; entryCost?: string };
 export const tourismSites: TourismSite[] = records as TourismSite[];
 export const regions = [...new Set(tourismSites.map(site => site.region))];
 export const themes = [...new Set(tourismSites.flatMap(site => site.themes))].sort();
@@ -27,11 +27,11 @@ export function filterSites(filters: SiteFilters) {
 }
 export function findSite(key: string) { return tourismSites.find(site => site.key === key); }
 
-export type RegistryIdentity = Pick<TourismSite, "title" | "number" | "key" | "registryId" | "manuscriptId">;
+export type RegistryIdentity = Omit<Pick<TourismSite, "title" | "number" | "key" | "registryId" | "manuscriptId">, "registryId" | "manuscriptId"> & { registryId?: string | null; manuscriptId?: string | null };
 /** Permanent public IDs, internal keys and continuous numbers must remain unique; missing IDs are explicitly flagged. */
 export function findRegistryIssues(sites: RegistryIdentity[]) {
   const issues: string[] = [];
-  const checkUnique = (label Somerset: string, valueFor: (site: RegistryIdentity) => string | number | null | undefined) => {
+  const checkUnique = (label: string, valueFor: (site: RegistryIdentity) => string | number | null | undefined) => {
     const seen = new Map<string | number, string>();
     for (const site of sites) {
       const value = valueFor(site);

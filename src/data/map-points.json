@@ -993,5 +993,25 @@
   "type": "Hill / national highpoint",
   "lat": 13.221566,
   "lng": -14.159756
+ },
+ "NATAA-ID-G114": {
+  "type": "Hill / working geographical reference",
+  "lat": 13.330719,
+  "lng": -13.846185
+ },
+ "NATAA-ID-G115": {
+  "type": "Hill / working geographical reference",
+  "lat": 13.391589,
+  "lng": -13.799529
+ },
+ "NATAA-ID-G116": {
+  "type": "Hill / working geographical reference",
+  "lat": 13.235365,
+  "lng": -14.356052
+ },
+ "NATAA-ID-G117": {
+  "type": "Village-area reference / unconfirmed Red Rock landscape",
+  "lat": 13.3471,
+  "lng": -13.8421
  }
 }

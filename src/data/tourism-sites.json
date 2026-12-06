@@ -13307,7 +13307,7 @@
    "Sustainable Tourism",
    "Adventure & Outdoor"
   ],
-  "description": "Discover The Gambia’s first UNESCO-designated Biosphere Reserve, recognised in 2024. Niumi encompasses approximately 193,665 hectares of coastal and riverine mangroves, savannah woodlands, tropical forests, wetlands and marine environments. Adjoining Senegal’s Delta de Saloum, it is a living landscape where biodiversity, cultural heritage, fishing, agriculture and traditional livelihoods remain closely connected. This is an extensive reserve with many communities and attractions, not a single visitor entrance.",
+  "description": "Discover The Gambia’s first UNESCO-designated Biosphere Reserve, recognised in 2024. Niumi encompasses approximately 193,665 hectares of coastal and riverine mangroves, savannah woodlands, tropical forests, wetlands and marine environments. Adjoining Senegal’s Delta de Saloum, it is a living landscape where biodiversity, cultural heritage, fishing, agriculture and traditional livelihoods remain closely connected. This is an extensive reserve with many communities and attractions, not a single visitor entrance. UNESCO reports more than 500 bird species, an estimated 80 mammal species and approximately 70 fish species in the reserve.",
   "storyTitle": "Where Nature Knows No Borders — Discover the Niumi Biosphere Reserve",
   "story": "Nature recognises no national boundaries. Rivers flow, birds migrate and ecosystems flourish across borders drawn by people. In Niumi, that interconnected world becomes beautifully apparent: the Atlantic Ocean, the River Gambia and the Delta de Saloum form a shared landscape of nature, memory and community life. Come for the wildlife and stay for a deeper understanding of how conservation and livelihoods can share a common future.",
   "visitorNote": "Allow one to three days for the wider reserve. Guided mangrove, birdwatching, heritage and community visits are recommended. Admission, accessibility and arrangements vary by individual attraction and community.",
@@ -13360,7 +13360,10 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "visitLength": "One to three days",
+  "bestTime": "Year-round; November–April generally offers drier conditions",
+  "entryCost": "Varies according to individual attractions"
  },
  {
   "number": 203,
@@ -13433,7 +13436,10 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "visitLength": "1–2 hours, excluding travel",
+  "bestTime": "November–April",
+  "entryCost": "No established admission arrangements"
  },
  {
   "number": 204,
@@ -13502,7 +13508,10 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "visitLength": "45–90 minutes",
+  "bestTime": "November–April",
+  "entryCost": "Not established"
  },
  {
   "number": 205,
@@ -13571,7 +13580,10 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "visitLength": "45–90 minutes",
+  "bestTime": "November–April",
+  "entryCost": "Not established"
  },
  {
   "number": 206,
@@ -13640,7 +13652,10 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "visitLength": "45–90 minutes",
+  "bestTime": "November–April",
+  "entryCost": "Not established"
  },
  {
   "number": 207,
@@ -13713,6 +13728,9 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "visitLength": "1–2 hours",
+  "bestTime": "November–April",
+  "entryCost": "Not established"
  }
 ]

@@ -3418,3 +3418,77 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .numbered-tier { font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; padding: .2rem .6rem; border-radius: 999px; border: 1px solid var(--border); }
 .numbered-empty { padding: 2rem 0; color: var(--muted-foreground); }
 @media (max-width: 640px) { .numbered-list a { grid-template-columns: 2.5rem minmax(0,1fr); } .numbered-id, .numbered-tier { grid-column: 2; justify-self: start; } }
+
+/* Conspicuous registry gateway */
+.numbered-list-cta { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem; margin-top: 1.5rem; padding: 1.1rem 1.25rem; border: 2px solid var(--brand-yellow); border-radius: 1rem; background: var(--brand-navy); color: var(--brand-yellow); box-shadow: var(--shadow-elegant); transition: transform 180ms, box-shadow 180ms; }
+.numbered-list-cta:hover { transform: translateY(-2px); box-shadow: 0 18px 36px -18px var(--brand-navy); }
+.numbered-list-cta-icon { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: .8rem; background: var(--brand-yellow); color: var(--brand-navy); }
+.numbered-list-cta-icon svg { width: 1.5rem; height: 1.5rem; }
+.numbered-list-cta strong { display: block; font-family: var(--font-display); font-size: 1.25rem; }
+.numbered-list-cta small { display: block; margin-top: .25rem; color: var(--primary-foreground); font-size: .8rem; line-height: 1.5; }
+.numbered-list-cta > svg { width: 1.35rem; }
+.menu-category-feature { margin: .35rem 0; border-radius: .45rem; background: var(--brand-navy); }
+.menu-category-feature .menu-category-control { min-height: 44px; padding: .65rem .75rem; color: var(--brand-yellow); font-weight: 900; }
+.menu-category-feature .menu-category-control:hover { background: var(--brand-yellow); color: var(--brand-navy); }
+.menu-category-feature .menu-category-control span { display: flex; align-items: center; gap: .5rem; }
+.menu-category-feature .menu-category-control span svg { width: 1rem; height: 1rem; margin: 0; opacity: 1; }
+
+/* Academic further reading */
+.further-reading-section { margin-top: 2rem; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid color-mix(in oklab, var(--brand-navy) 14%, var(--border)); border-radius: 1.25rem; background: color-mix(in oklab, var(--brand-navy) 4%, var(--card)); }
+.reading-heading { display: flex; align-items: center; gap: .85rem; margin-bottom: .75rem; }
+.reading-heading > svg { width: 2.75rem; height: 2.75rem; padding: .65rem; border-radius: .8rem; background: var(--brand-navy); color: var(--brand-yellow); }
+.reading-heading h2 { margin: 0; }
+.reading-heading .section-number { margin-bottom: .15rem; }
+.reading-intro { max-width: 48rem; color: var(--muted-foreground); font-size: .9rem; line-height: 1.75; }
+.reading-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.reading-card { display: flex; flex-direction: column; min-width: 0; padding: 1.1rem; border: 1px solid var(--border); border-top: 3px solid var(--brand-yellow); border-radius: .9rem; background: var(--card); box-shadow: var(--shadow-elegant); }
+.reading-card-top { display: flex; align-items: center; gap: .45rem; color: var(--brand-green); font-size: .7rem; font-weight: 850; letter-spacing: .05em; text-transform: uppercase; }
+.reading-card-top svg { width: 1rem; height: 1rem; }
+.reading-citation { margin: .85rem 0 1rem; color: var(--brand-navy); font-family: Georgia, serif; font-size: .92rem; line-height: 1.7; overflow-wrap: anywhere; }
+.reading-card-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .65rem; margin-top: auto; }
+.reading-age { display: inline-flex; padding: .28rem .55rem; border-radius: 999px; background: var(--muted); color: var(--muted-foreground); font-size: .68rem; font-weight: 800; }
+.reading-recent { background: color-mix(in oklab, var(--brand-green) 14%, var(--card)); color: var(--brand-green); }
+.reading-card-bottom a { display: inline-flex; align-items: center; gap: .3rem; color: var(--brand-blue); font-size: .75rem; font-weight: 800; }
+.reading-card-bottom a:hover { text-decoration: underline; }
+.reading-card-bottom a svg { width: .8rem; }
+.sources-consulted { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+.sources-consulted h3 { display: flex; align-items: center; gap: .45rem; color: var(--brand-navy); font-size: .85rem; }
+.sources-consulted h3 svg { width: 1rem; }
+.sources-consulted ul { display: grid; gap: .45rem; margin-top: .75rem; padding-left: 1.1rem; list-style: disc; }
+.sources-consulted li { color: var(--muted-foreground); font-size: .75rem; line-height: 1.55; overflow-wrap: anywhere; }
+.sources-consulted a { display: inline; color: var(--brand-blue); }
+.sources-consulted a svg { display: inline; width: .7rem; margin-left: .3rem; vertical-align: middle; }
+.reading-empty { color: var(--muted-foreground); }
+
+/* The Roofs of The Gambia */
+.roofs-hero { min-height: 620px; }
+.roofs-hero .wonders-breadcrumb { display: inline-flex; align-items: center; gap: .4rem; }
+.roofs-hero .wonders-breadcrumb svg { width: .9rem; }
+.roof-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; max-width: 1160px; margin: 2rem auto 0; border-radius: 1rem; overflow: hidden; background: color-mix(in oklab, var(--brand-yellow) 30%, var(--brand-navy)); box-shadow: var(--shadow-elegant); }
+.roof-facts article { display: flex; flex-direction: column; align-items: center; padding: 1.5rem; text-align: center; background: var(--brand-navy); color: var(--primary-foreground); }
+.roof-facts svg { width: 1.5rem; color: var(--brand-yellow); }
+.roof-facts strong { margin-top: .65rem; color: var(--brand-yellow); font-family: var(--font-display); font-size: 1.55rem; }
+.roof-facts span { margin-top: .25rem; font-size: .75rem; }
+.roof-collection { padding-bottom: 3rem; }
+.roof-collection .signature-section-heading > p:last-child { max-width: 46rem; margin-top: .8rem; color: var(--muted-foreground); line-height: 1.7; }
+.roof-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.roof-card { min-width: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 1.1rem; background: var(--card); box-shadow: var(--shadow-elegant); }
+.roof-card:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+.roof-card-media { position: relative; display: block; min-width: 0; }
+.roof-card-media .site-photo { height: 100%; margin: 0; }
+.roof-card-media .site-photo img { width: 100%; height: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.roof-card-media .site-photo figcaption { min-height: 2.4rem; font-size: .62rem; line-height: 1.4; }
+.roof-card-body { display: flex; flex-direction: column; align-items: flex-start; padding: 1.35rem; }
+.roof-card-body h3 { color: var(--brand-navy); font-family: var(--font-display); font-size: 1.65rem; line-height: 1.2; }
+.roof-card-body > p:not(.wonders-number, .roof-kind) { margin-top: .8rem; color: var(--muted-foreground); font-size: .85rem; line-height: 1.75; }
+.roof-kind { display: flex; align-items: center; gap: .4rem; margin-top: .55rem; color: var(--brand-green); font-size: .75rem; font-weight: 800; }
+.roof-kind svg { width: 1rem; }
+.roof-card-body .signature-text-link { margin-top: auto; }
+.roof-research-note { display: grid; grid-template-columns: .9fr 1.1fr; gap: 3rem; padding: 3.5rem max(24px, calc((100% - 1160px) / 2)); background: var(--brand-navy); color: var(--primary-foreground); }
+.roof-research-note h2 { font-size: 2rem; line-height: 1.25; }
+.roof-research-note p:not(.signature-eyebrow) { margin-bottom: .8rem; font-size: .9rem; line-height: 1.85; }
+.roof-reading { max-width: 1160px; margin: auto; padding: 2.5rem 24px 0; }
+.roof-reading .further-reading-section { margin-top: 0; }
+.roof-back { display: flex; justify-content: center; padding: 2rem 24px 3rem; }
+@media (max-width: 900px) { .roof-card:first-child, .roof-research-note { grid-template-columns: minmax(0, 1fr); } .roof-facts { margin-inline: 24px; } }
+@media (max-width: 640px) { .reading-grid, .roof-grid, .roof-facts { grid-template-columns: minmax(0, 1fr); } .roof-card:first-child { grid-column: auto; } .roofs-hero { min-height: 500px; } .roof-research-note { gap: 1.25rem; } .numbered-list-cta { grid-template-columns: auto minmax(0, 1fr); } .numbered-list-cta > svg { display: none; } .numbered-list-cta small { font-size: .72rem; } }

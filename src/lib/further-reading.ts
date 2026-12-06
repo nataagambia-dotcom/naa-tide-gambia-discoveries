@@ -76,7 +76,8 @@ export function readingsForSite(site: TourismSite): Reading[] {
   if (hillKeys.has(site.key)) return highpointReadings;
   return site.furtherReading.map(text => {
     const year = Number(text.match(/\b(19|20)\d{2}\b/)?.[0]) || undefined;
-    return { citation: text, medium: inferMedium(text), ...(year ? { year } : {}), ...(inferUrl(text) ? { url: inferUrl(text) } : {}) };
+    const url = inferUrl(text);
+    return { citation: text, medium: inferMedium(text), ...(year ? { year } : {}), ...(url ? { url } : {}) };
   });
 }
 

@@ -1,13 +1,14 @@
 # Registry integrity, numbered list & further reading
-- [ ] Make Full Numbered List conspicuous in Classification navigation and on its landing page.
-- [ ] Cross-check the uploaded entries against permanent IDs, keys and continuous numbers; add or update full profiles without duplicating places.
-- [ ] Add registry integrity tests for permanent IDs, continuous numbers and missing-ID flags.
-- [ ] Present academic-style Further reading with dates, publication types and research-age labels on place profiles.
+- [x] Make Full Numbered List conspicuous in Classification navigation and on its landing page.
+- [x] Cross-check the uploaded entries against permanent IDs, keys and continuous numbers; add or update full profiles without duplicating places.
+- [x] Keep Niumi Biosphere Reserve (D015) entirely separate from Niumi National Park (G072), Kingdom of Niumi (P074) and every Niumi village profile; use both supplied write-ups for the six new additions.
+- [x] Add registry integrity tests for permanent IDs, continuous numbers and missing-ID flags.
+- [x] Present academic-style Further reading with dates, publication types and research-age labels on place profiles.
 
 # The Roofs of The Gambia
-- [ ] Verify the country’s flatness and highest-point claims with reliable sources.
-- [ ] Add The Roofs of The Gambia under Wonders, with an editorial introduction and hill profiles labelled as hills/geographical landmarks.
-- [ ] Verify the new collection, profiles, searches, further reading and mobile/desktop layouts.
+- [x] Verify the country’s flatness and highest-point claims with reliable sources.
+- [x] Add The Roofs of The Gambia under Wonders, with an editorial introduction and hill profiles labelled as hills/geographical landmarks.
+- [x] Verify the new collection, profiles, searches, further reading and mobile/desktop layouts.
 
 # Homepage organisation & brand colours
 - [x] Remove Ancient stones. Living giants. from the homepage only, keeping its collection pages.
