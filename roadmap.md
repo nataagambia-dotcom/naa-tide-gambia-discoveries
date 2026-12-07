@@ -138,7 +138,7 @@
 
 # Island collection refinement
 - [x] Bring Historical Chair before the long collection, expose the full video reference and show one searchable chapter at a time.
-- [ ] Clarify which sub-tabs repeat listings (waiting for the owner’s answer).
+- [x] Remove the repeated seven-section strip from Stories collection pages and keep topic results scoped to the chosen collection.
 - [x] Label island cards Islands and remove Lamin/Daranka from the collection.
 - [x] Update G062’s lodge/creek title consistently without changing its identity.
 - [x] Organise searchable Historical Chair segments with context and direct timestamps, including individual profiles.

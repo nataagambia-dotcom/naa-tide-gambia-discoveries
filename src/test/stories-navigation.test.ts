@@ -1,8 +1,20 @@
 import { describe, expect, it } from "vitest";
 import { rightTabs } from "@/lib/navigation";
-import { storyMenuTarget } from "@/lib/stories";
+import { storyMenuTarget, storySections, storyTopicCollections } from "@/lib/stories";
 
 describe("Stories destinations", () => {
+  it.each(storySections)("keeps $title topics within their own collection", section => {
+    for (const sub of section.subs) {
+      if (section.tabGroups[0]?.tabs.includes(sub.title)) expect(storyTopicCollections(section, sub.title).map(item => item.title)).toEqual([sub.title]);
+    }
+    expect(storyTopicCollections(section, "unrelated topic")).toEqual([]);
+    expect(storyTopicCollections(section)).toEqual(section.subs);
+  });
+  it("finds the news sub-collections by topic instead of their tab position", () => {
+    const news = storySections.find(section => section.slug === "tourism-news")!;
+    expect(storyTopicCollections(news, "Beyond the Headlines").map(sub => sub.title)).toEqual(["Beyond the Headlines"]);
+    expect(storyTopicCollections(news, "Festivals & Events").map(sub => sub.title)).toEqual(["Culture, Events & Conservation"]);
+  });
   it("keeps Echoes in the Voices and Legends group with its original destination", () => {
     const group = rightTabs.find(tab => tab.slug === "stories")?.groups.find(g => g.title === "Voices & Legends");
     expect(group?.items).toContain("Echoes of the Past");

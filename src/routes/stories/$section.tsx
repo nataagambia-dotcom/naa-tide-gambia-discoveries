@@ -1,12 +1,11 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowLeft, BookOpen } from "lucide-react";
-import { z } from "zod";
 import { SiteHeader } from "@/components/SiteHeader";
-import { findStorySection, storyAnchor, storySections, type StorySub, type TabGroup } from "@/lib/stories";
+import { findStorySection, storyAnchor, storySections, storyTopicCollections, type StorySub, type TabGroup } from "@/lib/stories";
 
 export const Route = createFileRoute("/stories/$section")({
-  validateSearch: z.object({ tab: z.string().optional().catch(undefined) }),
+  validateSearch: (raw: Record<string, unknown>): { tab?: string } => typeof raw["tab"] === "string" && raw["tab"] ? { tab: raw["tab"] } : {},
   loader: ({ params }) => { const s = findStorySection(params.section); if (!s) throw notFound(); return s; },
   head: ({ loaderData }) => {
     if (!loaderData) return { meta: [{ title: "Stories of The Gambia | NaTAA Gambia" }, { name: "robots", content: "noindex" }] };
@@ -46,7 +45,7 @@ function StorySectionPage() {
   const [extra, setExtra] = useState<Record<string, string>>({});
   const main = s.tabGroups[0];
   const tabIndex = main && tab ? main.tabs.indexOf(tab) : -1;
-  const subs = tabIndex > 0 && s.subs[tabIndex - 1] ? [s.subs[tabIndex - 1]!] : s.subs;
+  const subs = storyTopicCollections(s, tab);
   const [lead, ...rest] = s.paras;
   return <div className={`min-h-screen bg-background st-tone-${idx}`}><SiteHeader />
     <header className="by-hero"><img src={s.photo.url} alt={s.photo.alt} width={1600} height={700} />
@@ -54,9 +53,8 @@ function StorySectionPage() {
     <p className="ttd-hero-credit by-hero-credit"><a href={s.photo.source} target="_blank" rel="noopener noreferrer">{s.photo.credit}</a></p>
     <main className="tourism-main by-main">
       <Link to="/stories" className="editorial-back"><ArrowLeft />All Stories of The Gambia</Link>
-      <nav className="by-collection-tabs" aria-label="Stories collections">{storySections.map((o, i) => <Link key={o.slug} to="/stories/$section" params={{ section: o.slug }} className={`by-ctab st-ctab-${i}`} aria-current={o.slug === s.slug ? "page" : undefined}><span>{String(i + 1).padStart(2, "0")}</span>{o.title}</Link>)}</nav>
       {rest.length > 0 && <section className="st-intro">{rest.map(p => <p key={p}>{p}</p>)}</section>}
-      {main && <div className="st-filter"><h2 className="by-h2">Filter Tabs</h2><div className="st-chips st-chips-main" role="group" aria-label="Filter Tabs">{main.tabs.map((t, i) => <button key={t} type="button" aria-pressed={tab ? tab === t : i === 0} onClick={() => void navigate({ search: i === 0 ? {} : { tab: t }, resetScroll: false })}>{t}</button>)}</div>
+      {main && <div className="st-filter"><h2 className="by-h2">Explore {s.title}</h2><div className="st-chips st-chips-main" role="group" aria-label="Filter Tabs">{main.tabs.map((t, i) => <button key={t} type="button" aria-pressed={tab ? tab === t : i === 0} onClick={() => void navigate({ search: i === 0 ? {} : { tab: t }, resetScroll: false })}>{t}</button>)}</div>
         {s.tabGroups.slice(1).map(g => <div key={g.label}><h3 className="st-group-label">{g.label}</h3><Chips group={g} active={extra[g.label] ?? ""} onPick={t => setExtra({ ...extra, [g.label]: t })} /></div>)}</div>}
       {subs.length > 0 ? <div className="st-subs">{subs.map(sub => <SubCollection key={sub.title} sub={sub} n={s.subs.indexOf(sub)} />)}</div>
         : <p className="st-coming"><BookOpen aria-hidden="true" />{tab && tabIndex > 0 ? tab : "This collection"} is being added by NaTAA Gambia.</p>}

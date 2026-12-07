@@ -9,6 +9,24 @@ export const storySections = data as StorySection[];
 export const findStorySection = (slug: string) => storySections.find(s => s.slug === slug);
 export const storyAnchor = (t: string) => t.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
+/** Topic choices belong to this section only; an unmatched choice must not show every sub-collection. */
+export function storyTopicCollections(section: StorySection, tab?: string) {
+  if (!tab || tab === section.tabGroups[0]?.tabs[0]) return section.subs;
+  if (section.slug === "tourism-news") {
+    const titles: Record<string, string> = {
+      "Destination Updates": "Tourism & Destination Updates",
+      "Tourism & Hospitality": "Tourism & Destination Updates",
+      "Tourism Development": "Tourism & Destination Updates",
+      "Culture & Heritage": "Culture, Events & Conservation",
+      "Festivals & Events": "Culture, Events & Conservation",
+      "Interviews & Features": "Beyond the Headlines",
+      "Beyond the Headlines": "Beyond the Headlines",
+    };
+    return section.subs.filter(sub => sub.title === titles[tab]);
+  }
+  return section.subs.filter(sub => sub.title === tab);
+}
+
 /** Menu item (navigation.ts) → section page, plus a sub-collection anchor (e.g. Gambian Proverbs). */
 export function storyMenuTarget(item: string): { slug: string; hash?: string } | undefined {
   const norm = (s: string) => s.replace(/[’']/g, "'").toLowerCase();
