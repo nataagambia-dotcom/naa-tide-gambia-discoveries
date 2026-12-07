@@ -6,3 +6,4 @@
 - tourismSites contains active destinations only; registryRecords preserves retired identities, canonicalSiteKey resolves old dossier links and shared search accepts retired names/IDs/numbers on the replacement. Why: consolidating excursions must not duplicate attractions or lose permanent history.
 - Historical Chair uses one source-video reference and one selected chapter panel; collection query and chapter selection are URL state, and dossier chapters are scoped by site key. Why: keep references visible, links shareable and topic content non-repeating.
 - Stories collection pages omit the cross-collection strip and scope topic results through storyTopicCollections, with explicit news-topic mappings rather than array positions. Why: each collection stays focused and unmatched filters never display unrelated content.
+- Off Season profile (/off-season, data in off-season.ts) shares SeasonCarousel with the homepage. Why: one source.

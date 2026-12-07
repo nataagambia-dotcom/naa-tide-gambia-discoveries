@@ -3651,3 +3651,69 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
  .islands-page .island-profile { break-inside: avoid; margin-bottom: 24px; }
  .islands-page .island-profile img { max-height: 220px; }
 }
+
+/* ---------- Off season ---------- */
+.offs { position: relative; padding: clamp(3rem, 6vw, 5.5rem) clamp(1.25rem, 5vw, 4rem); background: var(--card); overflow: hidden; }
+.offs-head { position: relative; text-align: center; max-width: 46rem; margin: 0 auto 2rem; }
+.offs-ghost { position: absolute; inset: -2.5rem 0 auto; font-size: clamp(6rem, 18vw, 13rem); font-weight: 800; line-height: 1; color: color-mix(in oklab, var(--primary) 7%, transparent); pointer-events: none; z-index: 0; }
+.offs-head > *:not(.offs-ghost) { position: relative; z-index: 1; }
+.offs-head h2 { font-size: clamp(2.5rem, 6vw, 4.25rem); color: var(--primary); line-height: 1.05; margin: .4rem 0 .8rem; }
+.offs-head p:last-child { color: var(--muted-foreground); }
+.offs-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; margin-bottom: 1rem; }
+.offs-tabs button { display: inline-flex; align-items: center; gap: .45rem; padding: .65rem 1.2rem; border-radius: 999px; background: color-mix(in oklab, var(--brand-green) 8%, var(--card)); color: var(--primary); font-weight: 700; transition: background .2s, color .2s; }
+.offs-tabs button svg { width: 1rem; height: 1rem; }
+.offs-tabs button small { font-weight: 500; opacity: .75; }
+.offs-tabs button[aria-selected="true"] { background: var(--brand-green); color: var(--primary-foreground); }
+.offs-summary { text-align: center; max-width: 40rem; margin: 0 auto 1.75rem; color: var(--muted-foreground); }
+.offs-track-wrap { position: relative; }
+.offs-track { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(15rem, 22rem); gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; scrollbar-width: none; }
+.offs-card { position: relative; aspect-ratio: 4 / 5; border-radius: 1.1rem; overflow: hidden; scroll-snap-align: start; box-shadow: 0 18px 40px -24px color-mix(in oklab, var(--primary) 60%, transparent); }
+.offs-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.offs-card:hover img { transform: scale(1.05); }
+.offs-card > div { position: absolute; inset: auto 0 0; padding: 4rem 1.1rem 1.1rem; background: linear-gradient(transparent, color-mix(in oklab, var(--primary) 88%, transparent)); color: var(--primary-foreground); }
+.offs-card strong { font-size: 1.3rem; display: block; }
+.offs-card p { font-size: .88rem; opacity: .9; margin-top: .3rem; }
+.offs-badge { position: absolute; top: .9rem; left: .9rem; display: inline-flex; align-items: center; gap: .35rem; padding: .35rem .7rem; border-radius: .5rem; background: var(--card); color: var(--brand-green); border: 1px solid color-mix(in oklab, var(--brand-green) 40%, transparent); font-size: .8rem; font-weight: 700; }
+.offs-badge svg { width: .9rem; height: .9rem; }
+.offs-arrows { display: flex; justify-content: flex-end; gap: .5rem; margin-top: .75rem; }
+.offs-arrows button { width: 2.75rem; height: 2.75rem; border-radius: 999px; display: grid; place-items: center; background: var(--primary); color: var(--primary-foreground); }
+.offs-cta { text-align: center; margin-top: 1.5rem; }
+.offs-cta a, .offs-hero-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.5rem; border-radius: 999px; background: var(--brand-green); color: var(--primary-foreground); font-weight: 700; }
+.offs-cta svg, .offs-hero-btn svg { width: 1.1rem; height: 1.1rem; }
+.offs-hero { min-height: 78vh; display: grid; align-items: end; background-size: cover; background-position: center; position: relative; }
+.offs-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in oklab, var(--primary) 25%, transparent), color-mix(in oklab, var(--primary) 88%, transparent)); }
+.offs-hero > div { position: relative; padding: clamp(2rem, 6vw, 5rem); max-width: 52rem; color: var(--primary-foreground); }
+.offs-hero h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.02; margin: .6rem 0 1rem; }
+.offs-hero h1 em { color: var(--brand-yellow, var(--accent)); }
+.offs-hero p { font-size: 1.1rem; opacity: .92; margin-bottom: 1.5rem; }
+.offs-eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; opacity: .85; }
+.offs-block { padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 5vw, 4rem); max-width: 80rem; margin: 0 auto; }
+.offs-block > h2 { font-size: clamp(1.9rem, 4vw, 3rem); color: var(--primary); margin: .4rem 0 .8rem; line-height: 1.1; }
+.offs-lead { color: var(--muted-foreground); max-width: 44rem; margin-bottom: 2rem; }
+.offs-tint { max-width: none; background: color-mix(in oklab, var(--brand-green) 7%, var(--card)); }
+.offs-tint > * { max-width: 72rem; margin-left: auto; margin-right: auto; }
+.offs-compare { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.offs-compare article { padding: 1.75rem; border-radius: 1.25rem; background: var(--card); border: 1px solid var(--border); }
+.offs-compare article[data-season="green"] { background: var(--brand-green); color: var(--primary-foreground); border: 0; }
+.offs-compare small { font-size: .72rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; opacity: .8; }
+.offs-compare h3 { font-size: 2rem; margin: .3rem 0 .1rem; }
+.offs-compare p { margin: .8rem 0 1rem; opacity: .9; }
+.offs-compare li { display: flex; gap: .55rem; align-items: flex-start; margin: .45rem 0; }
+.offs-compare li svg { width: 1.1rem; flex-shrink: 0; margin-top: .15rem; }
+.offs-note { margin-top: 1.5rem; padding: 1rem 1.25rem; border-left: 4px solid var(--brand-green); background: color-mix(in oklab, var(--brand-green) 6%, var(--card)); border-radius: .5rem; font-size: .93rem; }
+.offs-why { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.offs-why li { padding: 1.5rem; background: var(--card); border-radius: 1rem; }
+.offs-why span { font-size: 2rem; font-weight: 800; color: var(--brand-green); }
+.offs-why h3 { font-size: 1.3rem; color: var(--primary); margin: .3rem 0; }
+.offs-why p { color: var(--muted-foreground); font-size: .93rem; }
+.offs-diaspora { background: var(--primary); color: var(--primary-foreground); text-align: center; padding: clamp(3rem, 7vw, 5.5rem) clamp(1.25rem, 5vw, 4rem); }
+.offs-diaspora h2 { font-size: clamp(1.9rem, 4.5vw, 3.2rem); margin: .6rem auto 1rem; max-width: 42rem; }
+.offs-diaspora p { max-width: 40rem; margin: 0 auto 1rem; opacity: .9; }
+.offs-diaspora strong { color: var(--brand-yellow, var(--accent)); font-size: 1.15rem; }
+.offs-faq { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.offs-faq details { padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-radius: .9rem; }
+.offs-faq summary { font-weight: 700; color: var(--primary); cursor: pointer; }
+.offs-faq p { margin-top: .6rem; color: var(--muted-foreground); }
+.offs-final { margin-top: 3rem; text-align: center; display: grid; gap: 1.25rem; justify-items: center; }
+.offs-final p { font-size: clamp(1.5rem, 3.5vw, 2.3rem); color: var(--primary); }
+.offs-sources { margin-top: 2rem; font-size: .8rem; color: var(--muted-foreground); text-align: center; }

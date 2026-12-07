@@ -20,6 +20,7 @@ import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
 import { Route as LetUsChooseRouteImport } from './routes/let-us-choose'
 import { Route as MapRouteImport } from './routes/map'
+import { Route as OffSeasonRouteImport } from './routes/off-season'
 import { Route as PlantBasedGastronomyRouteImport } from './routes/plant-based-gastronomy'
 import { Route as RegenerativeTravelRouteImport } from './routes/regenerative-travel'
 import { Route as RetireInTheGambiaRouteImport } from './routes/retire-in-the-gambia'
@@ -115,6 +116,11 @@ const LetUsChooseRoute = LetUsChooseRouteImport.update({
 const MapRoute = MapRouteImport.update({
   id: '/map',
   path: '/map',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OffSeasonRoute = OffSeasonRouteImport.update({
+  id: '/off-season',
+  path: '/off-season',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlantBasedGastronomyRoute = PlantBasedGastronomyRouteImport.update({
@@ -339,6 +345,7 @@ export interface FileRoutesByFullPath {
   '/halal-travel': typeof HalalTravelRoute
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
+  '/off-season': typeof OffSeasonRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -393,6 +400,7 @@ export interface FileRoutesByTo {
   '/halal-travel': typeof HalalTravelRoute
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
+  '/off-season': typeof OffSeasonRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -448,6 +456,7 @@ export interface FileRoutesById {
   '/halal-travel': typeof HalalTravelRoute
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
+  '/off-season': typeof OffSeasonRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -504,6 +513,7 @@ export interface FileRouteTypes {
     | '/halal-travel'
     | '/let-us-choose'
     | '/map'
+    | '/off-season'
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
@@ -558,6 +568,7 @@ export interface FileRouteTypes {
     | '/halal-travel'
     | '/let-us-choose'
     | '/map'
+    | '/off-season'
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
@@ -612,6 +623,7 @@ export interface FileRouteTypes {
     | '/halal-travel'
     | '/let-us-choose'
     | '/map'
+    | '/off-season'
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
@@ -667,6 +679,7 @@ export interface RootRouteChildren {
   HalalTravelRoute: typeof HalalTravelRoute
   LetUsChooseRoute: typeof LetUsChooseRoute
   MapRoute: typeof MapRoute
+  OffSeasonRoute: typeof OffSeasonRoute
   PlantBasedGastronomyRoute: typeof PlantBasedGastronomyRoute
   RegenerativeTravelRoute: typeof RegenerativeTravelRoute
   RetireInTheGambiaRoute: typeof RetireInTheGambiaRoute
@@ -787,6 +800,13 @@ declare module '@tanstack/react-router' {
       path: '/map'
       fullPath: '/map'
       preLoaderRoute: typeof MapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/off-season': {
+      id: '/off-season'
+      path: '/off-season'
+      fullPath: '/off-season'
+      preLoaderRoute: typeof OffSeasonRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/plant-based-gastronomy': {
@@ -1091,6 +1111,7 @@ const rootRouteChildren: RootRouteChildren = {
   HalalTravelRoute: HalalTravelRoute,
   LetUsChooseRoute: LetUsChooseRoute,
   MapRoute: MapRoute,
+  OffSeasonRoute: OffSeasonRoute,
   PlantBasedGastronomyRoute: PlantBasedGastronomyRoute,
   RegenerativeTravelRoute: RegenerativeTravelRoute,
   RetireInTheGambiaRoute: RetireInTheGambiaRoute,
