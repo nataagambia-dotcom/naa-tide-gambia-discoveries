@@ -55,6 +55,7 @@ import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
 import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
 import { Route as TravelNewsIndexRouteImport } from './routes/travel-news/index'
 import { Route as TravelNewsSlugRouteImport } from './routes/travel-news/$slug'
+import { Route as WondersHiddenIslandsRouteImport } from './routes/wonders/hidden-islands'
 import { Route as WondersRoofsOfTheGambiaRouteImport } from './routes/wonders/roofs-of-the-gambia'
 import { Route as ExperienceRegenerativeCategoryRouteImport } from './routes/experience/regenerative/$category'
 import { Route as ExperienceTraditionalCollectionRouteImport } from './routes/experience/traditional/$collection'
@@ -292,6 +293,11 @@ const TravelNewsSlugRoute = TravelNewsSlugRouteImport.update({
   path: '/travel-news/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WondersHiddenIslandsRoute = WondersHiddenIslandsRouteImport.update({
+  id: '/wonders/hidden-islands',
+  path: '/wonders/hidden-islands',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WondersRoofsOfTheGambiaRoute = WondersRoofsOfTheGambiaRouteImport.update({
   id: '/wonders/roofs-of-the-gambia',
   path: '/wonders/roofs-of-the-gambia',
@@ -358,6 +364,7 @@ export interface FileRoutesByFullPath {
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
+  '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
   '/wonders/roofs-of-the-gambia': typeof WondersRoofsOfTheGambiaRoute
   '/beyond/': typeof BeyondIndexRoute
   '/classification/': typeof ClassificationIndexRoute
@@ -411,6 +418,7 @@ export interface FileRoutesByTo {
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
+  '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
   '/wonders/roofs-of-the-gambia': typeof WondersRoofsOfTheGambiaRoute
   '/beyond': typeof BeyondIndexRoute
   '/classification': typeof ClassificationIndexRoute
@@ -465,6 +473,7 @@ export interface FileRoutesById {
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
+  '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
   '/wonders/roofs-of-the-gambia': typeof WondersRoofsOfTheGambiaRoute
   '/beyond/': typeof BeyondIndexRoute
   '/classification/': typeof ClassificationIndexRoute
@@ -520,6 +529,7 @@ export interface FileRouteTypes {
     | '/things-to-do/$collection'
     | '/top-picks/$id'
     | '/travel-news/$slug'
+    | '/wonders/hidden-islands'
     | '/wonders/roofs-of-the-gambia'
     | '/beyond/'
     | '/classification/'
@@ -573,6 +583,7 @@ export interface FileRouteTypes {
     | '/things-to-do/$collection'
     | '/top-picks/$id'
     | '/travel-news/$slug'
+    | '/wonders/hidden-islands'
     | '/wonders/roofs-of-the-gambia'
     | '/beyond'
     | '/classification'
@@ -626,6 +637,7 @@ export interface FileRouteTypes {
     | '/things-to-do/$collection'
     | '/top-picks/$id'
     | '/travel-news/$slug'
+    | '/wonders/hidden-islands'
     | '/wonders/roofs-of-the-gambia'
     | '/beyond/'
     | '/classification/'
@@ -680,6 +692,7 @@ export interface RootRouteChildren {
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
   TravelNewsSlugRoute: typeof TravelNewsSlugRoute
+  WondersHiddenIslandsRoute: typeof WondersHiddenIslandsRoute
   WondersRoofsOfTheGambiaRoute: typeof WondersRoofsOfTheGambiaRoute
   BeyondIndexRoute: typeof BeyondIndexRoute
   ClassificationIndexRoute: typeof ClassificationIndexRoute
@@ -1021,6 +1034,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TravelNewsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/wonders/hidden-islands': {
+      id: '/wonders/hidden-islands'
+      path: '/wonders/hidden-islands'
+      fullPath: '/wonders/hidden-islands'
+      preLoaderRoute: typeof WondersHiddenIslandsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/wonders/roofs-of-the-gambia': {
       id: '/wonders/roofs-of-the-gambia'
       path: '/wonders/roofs-of-the-gambia'
@@ -1096,6 +1116,7 @@ const rootRouteChildren: RootRouteChildren = {
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   TopPicksIdRoute: TopPicksIdRoute,
   TravelNewsSlugRoute: TravelNewsSlugRoute,
+  WondersHiddenIslandsRoute: WondersHiddenIslandsRoute,
   WondersRoofsOfTheGambiaRoute: WondersRoofsOfTheGambiaRoute,
   BeyondIndexRoute: BeyondIndexRoute,
   ClassificationIndexRoute: ClassificationIndexRoute,

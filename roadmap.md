@@ -122,3 +122,9 @@
 - [x] Add supplied vegan dining guide with credited AI illustrations.
 - [x] Link Halal and Vegan choices from Gastronomy and Dine.
 - [ ] Verify restaurant menu claims with venues (awaiting confirmation).
+
+# Wonders covers & hidden islands
+- [x] Upgrade Wonders collection imagery and verify clickable covers.
+- [x] Build A Nation of Hidden Islands from the uploaded manuscript, linking existing permanent registry entries and flagging unmatched islands without assigning IDs.
+- [x] Verify collection filters, saved island selections, sources and desktop/phone layouts.
+- [ ] Register the 20 unmatched island discoveries after the owner confirms permanent IDs; resolve Elephant Island location and Dankunku Island identity before registration.

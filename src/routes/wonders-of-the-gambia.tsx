@@ -51,19 +51,21 @@ function WondersPage() {
       <section id="wonders" className="signature-collection wonders-collection mx-auto max-w-7xl" aria-label="Explore the wonders collections">
         <div className="signature-section-heading">
           <p className="signature-eyebrow">Wonders of The Gambia</p>
-          <h2>A river. Ancient stones. Living giants.</h2>
+          <h2>Small country.<br />Extraordinary discoveries.</h2>
         </div>
         <div className="signature-card-grid">
           {wonders.map((wonder, index) => {
             const photo = wonder.photo;
             const destination = wonder.path === "/sites/$siteId"
               ? { to: wonder.path, params: { siteId: wonder.siteKey } }
+              : wonder.path === "/wonders/hidden-islands"
+              ? { to: wonder.path, search: { q: "", interest: "All", page: 1 } }
               : { to: wonder.path };
             return <article key={wonder.id} className={`signature-card signature-${wonder.theme}`}>
               <div className="signature-card-media">
                 <figure className="signature-photo">
                   <Link {...destination} aria-label={`Open ${wonder.title}`}><img src={photo.url} alt={photo.alt} width={1280} height={850} loading="lazy" /></Link>
-                  <figcaption>{wonder.theme === "tree" && <strong>Gambian baobab · Collection image. </strong>}<a href={photo.source} target="_blank" rel="noopener noreferrer">Photo: {photo.credit}</a></figcaption>
+                  <figcaption>{photo.source ? <a href={photo.source} target="_blank" rel="noopener noreferrer">Photo: {photo.credit}</a> : photo.credit}</figcaption>
                 </figure>
                 <CardLabels label={wonder.label} {...(wonder.id === "river" && riverWonderSite ? { site: riverWonderSite } : {})} />
               </div>

@@ -3,7 +3,7 @@ import { riverWonderSite, wonders } from "@/lib/wonders";
 
 describe("Wonders of The Gambia", () => {
   it("places River Gambia before stone circles and baobabs", () => {
-    expect(wonders.map(wonder => wonder.id)).toEqual(["river", "stone-circles", "guardians", "niumi-biosphere", "roofs"]);
+    expect(wonders.map(wonder => wonder.id)).toEqual(["river", "stone-circles", "guardians", "niumi-biosphere", "roofs", "hidden-islands"]);
   });
   it("adds the roofs as a dedicated collection without changing existing identities", () => {
     const roofs = wonders.find(wonder => wonder.id === "roofs");
