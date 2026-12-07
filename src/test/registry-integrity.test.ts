@@ -14,7 +14,7 @@ import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, tourism
   });
 
   it("keeps all six supplied additions in continuous order with their cross-checked permanent IDs", () => {
-    expect(tourismSites).toHaveLength(225);
+    expect(tourismSites).toHaveLength(227);
     expect(tourismSites.slice(201,207).map(site => [site.number, site.title, site.registryId])).toEqual([
       [202, "Niumi Biosphere Reserve", "NATAA ID-D015"],
       [203, "Sare Firasu Hill", "NATAA ID-D016"],
@@ -46,13 +46,15 @@ import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, tourism
   });
 });
 
-it("protects reserved numbers and IDs from reuse", async () => {
+it("protects activated island numbers and IDs from reuse", async () => {
   const { registryReservations } = await import("@/lib/tourism");
-  const reserved = registryReservations.map(item => ({ ...item, title: item.name }));
+  expect(registryReservations).toEqual([]);
+  const elephant = findSite("NATAA-ID-P076")!;
   const conflicting = { ...tourismSites[0]!, title: "Another place", number: 212, registryId: "NATAA ID-P076", key: "NATAA-ID-P076" };
-  expect(findRegistryIssues([...reserved, conflicting])).toEqual(expect.arrayContaining([
+  expect(findRegistryIssues([elephant, conflicting])).toEqual(expect.arrayContaining([
     "Duplicate permanent NaTAA ID NATAA ID-P076: Elephant Island and Another place",
     "Duplicate internal key NATAA-ID-P076: Elephant Island and Another place",
     "Duplicate continuous number 212: Elephant Island and Another place",
   ]));
+  expect([...tourismSites].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 227 }, (_, index) => index + 1));
 });

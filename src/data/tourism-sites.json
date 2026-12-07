@@ -13994,6 +13994,138 @@
   "passIncluded": true
  },
  {
+  "number": 212,
+  "title": "Elephant Island",
+  "manuscriptId": "NATAA ID-P076",
+  "registryId": "NATAA ID-P076",
+  "key": "NATAA-ID-P076",
+  "classification": "Platinum",
+  "region": "Region not confirmed yet",
+  "location": "Lower River Region · gazetteer near Bambali; documentary location unresolved, The Gambia",
+  "locality": "Lower River Region · gazetteer near Bambali; documentary location unresolved",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Heritage & Culture",
+   "Rivers & Wetlands",
+   "Educational Tourism"
+  ],
+  "description": "Historian Hassoum Ceesay describes a former refuelling and servicing stop for riverboats, including the Prince of Wales, Lady Denham and MV Stanhope. The documentary places it near Dog Island, while mapping records identify an Elephant Island upstream; the precise location of the historic stop remains to be established. The documentary location and mapped namesake remain unresolved. Confirm which island preserves the historic riverboat stop before arranging a visit.",
+  "storyTitle": "The forgotten riverboat stop",
+  "story": "Historian Hassoum Ceesay describes a former refuelling and servicing stop for riverboats, including the Prince of Wales, Lady Denham and MV Stanhope. The documentary places it near Dog Island, while mapping records identify an Elephant Island upstream; the precise location of the historic stop remains to be established.",
+  "visitorNote": "Consult a guide; do not navigate using the documentary alone. The documentary location and mapped namesake remain unresolved. Confirm which island preserves the historic riverboat stop before arranging a visit. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available.",
+  "directions": "Consult a guide; do not navigate using the documentary alone. The documentary location and mapped namesake remain unresolved. Confirm which island preserves the historic riverboat stop before arranging a visit. The manuscript coordinate reference is indicative only, not a verified arrival point. Confirm the safe route and local permissions with an experienced boat guide.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation.",
+   "Historical Chair (n.d.). Island documentary featuring Hassoum Ceesay. YouTube video; publication date and original channel not supplied. https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=329s"
+  ],
+  "website": [
+   "https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=329s"
+  ],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation.",
+   "Historical Chair (n.d.). Island documentary featuring Hassoum Ceesay. YouTube video; publication date and original channel not supplied. https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=329s"
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Elephant Island, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 213,
+  "title": "Dankunku Island",
+  "manuscriptId": "NATAA ID-G122",
+  "registryId": "NATAA ID-G122",
+  "key": "NATAA-ID-G122",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region · Niamina Dankunku, The Gambia",
+  "locality": "Central River Region · Niamina Dankunku",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Its alternative name, Sea Horse Island, preserves a second geographical identity. The surrounding Niamina landscape offers a window into the relationship between inland wetlands and rural communities. Registered as a distinct island, also recorded as Sea Horse Island. Its precise identity and landing point still require field confirmation; this entry is not Dankunku Wetlands.",
+  "storyTitle": "One island, two names",
+  "story": "Its alternative name, Sea Horse Island, preserves a second geographical identity. The surrounding Niamina landscape offers a window into the relationship between inland wetlands and rural communities.",
+  "visitorNote": "Arrange river observation; confirm landing. Registered as a distinct island, also recorded as Sea Horse Island. Its precise identity and landing point still require field confirmation; this entry is not Dankunku Wetlands. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available.",
+  "directions": "Arrange river observation; confirm landing. Registered as a distinct island, also recorded as Sea Horse Island. Its precise identity and landing point still require field confirmation; this entry is not Dankunku Wetlands. The manuscript coordinate reference is indicative only, not a verified arrival point. Confirm the safe route and local permissions with an experienced boat guide.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Dankunku Island, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
   "number": 214,
   "title": "Little Pappa Island",
   "manuscriptId": "NATAA ID-G123",

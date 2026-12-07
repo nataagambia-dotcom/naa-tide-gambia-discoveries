@@ -1,5 +1,8 @@
 import records from "@/data/tourism-sites.json";
-import reservations from "@/data/registry-reservations.json";
+import reservationRecords from "@/data/registry-reservations.json";
+
+type RegistryReservation = { name: string; number: number; registryId: string; key: string; classification: string; reason: string };
+const reservations: RegistryReservation[] = reservationRecords;
 
 export type SitePhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
 export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string; visitLength?: string; bestTime?: string; entryCost?: string };

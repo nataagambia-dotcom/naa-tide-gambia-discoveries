@@ -1,18 +1,1 @@
-[
-  {
-    "name": "Elephant Island",
-    "number": 212,
-    "registryId": "NATAA ID-P076",
-    "key": "NATAA-ID-P076",
-    "classification": "Platinum",
-    "reason": "Location unresolved"
-  },
-  {
-    "name": "Dankunku Island",
-    "number": 213,
-    "registryId": "NATAA ID-G122",
-    "key": "NATAA-ID-G122",
-    "classification": "Gold",
-    "reason": "Distinct island identity requires confirmation; do not merge with Dankunku Wetlands"
-  }
-]
+[]

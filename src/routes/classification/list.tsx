@@ -34,7 +34,7 @@ function NumberedList() {
       {q && <button type="button" aria-label="Clear search" onClick={() => setQ("")}><X /></button>}
     </div>
     <p className="numbered-count" aria-live="polite">{rows.length} of {tourismSites.length} places</p>
-    <p className="directory-copy">List numbers 212 and 213 are reserved for Elephant Island (P076) and Dankunku Island (G122), pending confirmation. They are not active registrations.</p>
+    {registryReservations.length > 0 && <p className="directory-copy">Reserved identities awaiting registration: {registryReservations.map(item => `${item.name} (${item.registryId}, list number ${item.number})`).join("; ")}.</p>}
     <ol className="numbered-list">
       {rows.map(s => <li key={s.key}>
         <Link to="/sites/$siteId" params={{ siteId: s.key }}>
@@ -45,6 +45,6 @@ function NumberedList() {
         </Link>
       </li>)}
     </ol>
-    {rows.length === 0 && <p className="numbered-empty">{registryReservations.some(item => String(item.number) === q.trim() || item.registryId.toLowerCase().includes(q.trim().toLowerCase())) ? "This identity is reserved and under review, not an active site registration." : `No place matches “${q}”. Try a number between 1 and ${Math.max(...tourismSites.map(site => site.number))}, excluding reserved numbers 212 and 213.`}</p>}
+    {rows.length === 0 && <p className="numbered-empty">{registryReservations.some(item => String(item.number) === q.trim() || item.registryId.toLowerCase().includes(q.trim().toLowerCase())) ? "This identity is reserved and under review, not an active site registration." : `No place matches “${q}”. Try a number between 1 and ${Math.max(...tourismSites.map(site => site.number))}.`}</p>}
   </main></div>;
 }

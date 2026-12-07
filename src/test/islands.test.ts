@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { filterIslands, islands, islandsAwaitingIds } from "@/lib/islands";
+import { filterTier, findTier } from "@/lib/classification";
+import themeRecords from "@/data/themes.json";
 
 describe("Hidden Islands registry integrity", () => {
   it("keeps all 27 manuscript entries with distinct collection slugs", () => {
@@ -15,7 +17,7 @@ describe("Hidden Islands registry integrity", () => {
       expect(["Diamond", "Platinum", "Gold"]).toContain(island.classification);
     }
   });
-  it("shows approved classifications for the two reserved identities", () => {
+  it("shows approved classifications for Elephant and Dankunku", () => {
     expect(islands.find(island => island.name === "Elephant Island")?.classification).toBe("Platinum");
     expect(islands.find(island => island.name === "Dankunku Island")?.classification).toBe("Gold");
   });
@@ -28,11 +30,18 @@ describe("Hidden Islands registry integrity", () => {
     expect(island?.site?.key).toBe(`NATAA-ID-${id}`);
     expect(Number(island?.site?.number)).toBe(number);
   });
-  it("keeps only Elephant and Dankunku reserved without registering them", () => {
-    expect(islandsAwaitingIds.map(island => island.name)).toEqual(["Elephant Island", "Dankunku Island"]);
-    expect(islandsAwaitingIds.every(island => island.siteKey === null)).toBe(true);
-    expect(islands.find(island => island.name === "Dankunku Island")?.site).toBeUndefined();
-    expect(islandsAwaitingIds.map(island => [island.reservation?.registryId, island.reservation?.number])).toEqual([["NATAA ID-P076", 212], ["NATAA ID-G122", 213]]);
+  it("activates both approved identities while preserving uncertainty notes and separate records", () => {
+    expect(islandsAwaitingIds).toEqual([]);
+    const elephant = islands.find(island => island.name === "Elephant Island")!;
+    const dankunku = islands.find(island => island.name === "Dankunku Island")!;
+    expect([elephant.site?.key, elephant.site?.number, elephant.site?.classification]).toEqual(["NATAA-ID-P076", 212, "Platinum"]);
+    expect([dankunku.site?.key, dankunku.site?.number, dankunku.site?.classification]).toEqual(["NATAA-ID-G122", 213, "Gold"]);
+    expect(elephant.site?.coords).toBeNull();
+    expect(dankunku.site?.coords).toBeNull();
+    expect(elephant.site?.description).toContain("location and mapped namesake remain unresolved");
+    expect(dankunku.site?.description).toContain("not Dankunku Wetlands");
+    expect(elephant.identityReviewNote).toBeTruthy();
+    expect(dankunku.identityReviewNote).toBeTruthy();
   });
   it.each(["Banjul", "Bathurst", "St Mary's Island", "6", "NATAA ID-P006"])("finds the same island capital with %s", q => {
     expect(filterIslands(q).map(island => island.site?.key)).toContain("NATAA-ID-P006");
@@ -40,6 +49,16 @@ describe("Hidden Islands registry integrity", () => {
   it("finds Bijol by its list number and corrected ID", () => {
     expect(filterIslands("90").map(island => island.name)).toEqual(["Bijol Islands"]);
     expect(filterIslands("NATAA ID-G063").map(island => island.name)).toEqual(["Bijol Islands"]);
+  });
+  it.each([["212", "Elephant Island"], ["P076", "Elephant Island"], ["213", "Dankunku Island"], ["G122", "Dankunku Island"]])("finds activated island %s", (query, name) => {
+    expect(filterIslands(query).map(island => island.name)).toEqual([name]);
+  });
+  it("includes activated islands in their classification and island theme discovery", () => {
+    expect(filterTier(findTier("platinum")!, { q: "P076" }).map(site => site.key)).toEqual(["NATAA-ID-P076"]);
+    expect(filterTier(findTier("gold")!, { q: "G122" }).map(site => site.key)).toEqual(["NATAA-ID-G122"]);
+    const islandKeys = themeRecords.find(theme => theme.slug === "rivers-wetlands")!.categories.find(category => category.name === "Islands")!.siteKeys;
+    expect(islandKeys).toContain("NATAA-ID-P076");
+    expect(islandKeys).toContain("NATAA-ID-G122");
   });
   it("filters interests and accepts an unknown filter as All", () => {
     expect(filterIslands("", "History").every(island => island.interests.includes("History"))).toBe(true);

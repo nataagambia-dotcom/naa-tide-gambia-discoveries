@@ -236,10 +236,11 @@
     "coordinateReference": "13.45,-15.33333",
     "nearby": "Dog Island and Pelican Island (documentary); Bambali (mapped namesake)",
     "video": "https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=329s",
-    "siteKey": null,
+    "siteKey": "NATAA-ID-P076",
     "approvedRegistryId": "NATAA ID-P076",
     "approvedNumber": 212,
-    "registrationStatus": "reserved"
+    "registrationStatus": "registered",
+    "identityReviewNote": "The documentary location and mapped namesake remain unresolved. Confirm which island preserves the historic riverboat stop before arranging a visit."
   },
   {
     "slug": "dankunku-island",
@@ -261,10 +262,11 @@
     "coordinateReference": "13.56667,-15.36667",
     "nearby": "Dankunku Wetlands, Niamina",
     "video": null,
-    "siteKey": null,
+    "siteKey": "NATAA-ID-G122",
     "approvedRegistryId": "NATAA ID-G122",
     "approvedNumber": 213,
-    "registrationStatus": "reserved"
+    "registrationStatus": "registered",
+    "identityReviewNote": "Registered as a distinct island, also recorded as Sea Horse Island. Its precise identity and landing point still require field confirmation; this entry is not Dankunku Wetlands."
   },
   {
     "slug": "little-pappa-island",
