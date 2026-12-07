@@ -1,4 +1,5 @@
 import records from "@/data/islands.json";
+import reservations from "@/data/registry-reservations.json";
 import islandCover from "@/assets/wonders/islands.webp.asset.json";
 import mangroveCover from "@/assets/wonders/mangroves.webp.asset.json";
 import { findSite, matchesSiteQuery } from "@/lib/tourism";
@@ -6,7 +7,7 @@ import type { Reading } from "@/lib/further-reading";
 
 export const islandHero = { url: islandCover.url, alt: "Illustrated forested river island inspired by The Gambia", credit: "AI-generated illustration · Representative River Gambia landscape, not a verified island photograph", source: "" };
 export const islandInterests = ["All", "History", "Nature", "Family", "Education", "Adventure", "Relaxation"];
-export const islands = records.map(island => ({ ...island, site: island.siteKey ? findSite(island.siteKey) : undefined }));
+export const islands = records.map(island => ({ ...island, site: island.siteKey ? findSite(island.siteKey) : undefined, reservation: reservations.find(item => item.name === island.name) }));
 export type Island = typeof islands[number];
 export const islandsAwaitingIds = islands.filter(island => !island.site);
 export function filterIslands(q = "", interest = "All") {

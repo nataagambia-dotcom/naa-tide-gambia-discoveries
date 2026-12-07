@@ -76,7 +76,7 @@
     "intro": "A named island in the estuarine network around Banjul, Chitabong invites a closer look at tidal channels and the geography of the capital’s wetlands.",
     "context": "The island is part of the same mapped estuarine network as Daranka and Lamin. A journey through these channels offers a new perspective on the capital’s wetland setting.",
     "region": "Tanbi estuary · administrative boundary to confirm",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education"
@@ -88,7 +88,10 @@
     "coordinateReference": null,
     "nearby": "Daranka Island, Lamin Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G118",
+    "approvedRegistryId": "NATAA ID-G118",
+    "approvedNumber": 208,
+    "registrationStatus": "registered"
   },
   {
     "slug": "daranka-island",
@@ -98,7 +101,7 @@
     "intro": "Daranka offers a geographical window into the intricate tidal landscape near Banjul. Discover the relationship between mangrove habitats, waterways and the communities that depend on them.",
     "context": "The tidal channels around Daranka illustrate why mangroves are so important: they shelter aquatic life and help protect muddy shores.",
     "region": "Tanbi estuary",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Adventure",
@@ -111,7 +114,10 @@
     "coordinateReference": "13.425,-16.610556",
     "nearby": "Chitabong Island, Lamin Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G119",
+    "approvedRegistryId": "NATAA ID-G119",
+    "approvedNumber": 209,
+    "registrationStatus": "registered"
   },
   {
     "slug": "lamin-island",
@@ -121,7 +127,7 @@
     "intro": "The island’s estuarine setting offers a starting point for exploring the remarkable waterways near Lamin, where mangroves support coastal ecosystems and livelihoods.",
     "context": "The waterways around Lamin offer a different kind of coastal discovery, away from the open ocean. Explore the mangrove landscape by boat rather than assuming every island has a beach.",
     "region": "Lamin–Daranka waterways",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education"
@@ -133,7 +139,10 @@
     "coordinateReference": null,
     "nearby": "Daranka Island, Chitabong Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G120",
+    "approvedRegistryId": "NATAA ID-G120",
+    "approvedNumber": 210,
+    "registrationStatus": "registered"
   },
   {
     "slug": "dog-island",
@@ -166,7 +175,7 @@
     "intro": "The supplied documentary describes Pelican Island as a quiet bird habitat named for the distinctive waterbird. Its proximity to Dog Island makes it a natural companion to a heritage and birdwatching excursion. Specific species and seasonal abundance require field confirmation.",
     "context": "The documentary introduces this island as a haven for waterbirds. Its name recalls the pelican, whose long bill and throat pouch are adapted for catching fish. Pair a visit to the surrounding waters with Dog Island’s heritage story.",
     "region": "Lower River Gambia estuary · near Dog Island",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education"
@@ -178,7 +187,10 @@
     "coordinateReference": "13.36111,-16.51194",
     "nearby": "Dog Island, Sitanunku",
     "video": "https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=300s",
-    "siteKey": null
+    "siteKey": "NATAA-ID-G121",
+    "approvedRegistryId": "NATAA ID-G121",
+    "approvedNumber": 211,
+    "registrationStatus": "registered"
   },
   {
     "slug": "kunta-kinteh-island",
@@ -224,7 +236,10 @@
     "coordinateReference": "13.45,-15.33333",
     "nearby": "Dog Island and Pelican Island (documentary); Bambali (mapped namesake)",
     "video": "https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=329s",
-    "siteKey": null
+    "siteKey": null,
+    "approvedRegistryId": "NATAA ID-P076",
+    "approvedNumber": 212,
+    "registrationStatus": "reserved"
   },
   {
     "slug": "dankunku-island",
@@ -246,7 +261,10 @@
     "coordinateReference": "13.56667,-15.36667",
     "nearby": "Dankunku Wetlands, Niamina",
     "video": null,
-    "siteKey": null
+    "siteKey": null,
+    "approvedRegistryId": "NATAA ID-G122",
+    "approvedNumber": 213,
+    "registrationStatus": "reserved"
   },
   {
     "slug": "little-pappa-island",
@@ -256,7 +274,7 @@
     "intro": "Compare its recorded position with Pappa Island and discover how neighbouring river landforms acquire related names.",
     "context": "Little Pappa and Pappa appear as neighbouring names in historical mapping. Compare their positions and consider how channels separate and reconnect river landscapes over time.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -269,7 +287,10 @@
     "coordinateReference": "13.63284,-15.23870",
     "nearby": "Pappa Island, N’Jubdu Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G123",
+    "approvedRegistryId": "NATAA ID-G123",
+    "approvedNumber": 214,
+    "registrationStatus": "registered"
   },
   {
     "slug": "n-jubdu-island",
@@ -279,7 +300,7 @@
     "intro": "Also recorded as Njubou, this island invites exploration of the spellings and local names preserved in river maps.",
     "context": "The alternative spelling Njubou is a reminder that written maps do not always preserve local pronunciation. This is a particularly interesting stop for a geography-focused journey.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -292,7 +313,10 @@
     "coordinateReference": "13.66244,-15.25409",
     "nearby": "Little Pappa Island, Pappa Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G124",
+    "approvedRegistryId": "NATAA ID-G124",
+    "approvedNumber": 215,
+    "registrationStatus": "registered"
   },
   {
     "slug": "pappa-island",
@@ -302,7 +326,7 @@
     "intro": "Its position near other named islands offers a useful setting for learning about sediment, channels and river landscapes.",
     "context": "Together with Little Pappa, this island offers a chance to compare related geographical names and the shapes of river landforms.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -315,7 +339,10 @@
     "coordinateReference": "13.63530,-15.21562",
     "nearby": "Little Pappa Island, Ba Faraba Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G125",
+    "approvedRegistryId": "NATAA ID-G125",
+    "approvedNumber": 216,
+    "registrationStatus": "registered"
   },
   {
     "slug": "ba-faraba-island",
@@ -325,7 +352,7 @@
     "intro": "Also recorded as Ba Faraka, this named landform introduces visitors to the less familiar geography of central Gambia.",
     "context": "Also recorded as Ba Faraka, the island lies in a cluster of inland river features. Its surroundings invite exploration of the river beyond the established visitor circuit.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -338,7 +365,10 @@
     "coordinateReference": "13.65690,-15.17934",
     "nearby": "Pappa Island, Pasul Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G126",
+    "approvedRegistryId": "NATAA ID-G126",
+    "approvedNumber": 217,
+    "registrationStatus": "registered"
   },
   {
     "slug": "pasul-island",
@@ -348,7 +378,7 @@
     "intro": "Recorded near Dasilami and Sotokoi, Pasul provides a geographical context for discovering settlements along the river.",
     "context": "The recorded settlements near Pasul provide a human context for this river landscape. A journey through the area can connect geographical discovery with rural life.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -361,7 +391,10 @@
     "coordinateReference": "13.66667,-15.13333",
     "nearby": "Ba Faraba Island, Dasilami, Sotokoi",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G127",
+    "approvedRegistryId": "NATAA ID-G127",
+    "approvedNumber": 218,
+    "registrationStatus": "registered"
   },
   {
     "slug": "pasari-island",
@@ -371,7 +404,7 @@
     "intro": "This recorded island name invites further investigation of neighbouring channels and possible alternative names, including Pasan.",
     "context": "Pasari is a name preserved in geographical records. Its exact position is still being established, so it is best discovered through local geographical knowledge rather than an assumed landing point.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -384,7 +417,10 @@
     "coordinateReference": null,
     "nearby": "Deer Islands (reported association)",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G128",
+    "approvedRegistryId": "NATAA ID-G128",
+    "approvedNumber": 219,
+    "registrationStatus": "registered"
   },
   {
     "slug": "deer-islands",
@@ -394,7 +430,7 @@
     "intro": "The island group’s evocative name offers a starting point for exploring historical mapping; the name does not establish the presence of deer.",
     "context": "The name invites curiosity, but does not establish that deer inhabit the islands. Historical mapping offers a starting point for discovering this less familiar stretch of river.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -407,7 +443,10 @@
     "coordinateReference": "13.71144,-15.06453",
     "nearby": "Pasari Island (reported association)",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G129",
+    "approvedRegistryId": "NATAA ID-G129",
+    "approvedNumber": 220,
+    "registrationStatus": "registered"
   },
   {
     "slug": "bird-island",
@@ -417,7 +456,7 @@
     "intro": "A named river landform whose ecological characteristics and naming history remain to be documented.",
     "context": "The name Bird Island is evocative in a country renowned for birdwatching. Its particular bird populations have yet to be documented, but the wider river landscape offers a rewarding setting for nature observation.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -430,7 +469,10 @@
     "coordinateReference": "13.71000,-14.92583",
     "nearby": "Baboon Islands (regional cluster)",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G130",
+    "approvedRegistryId": "NATAA ID-G130",
+    "approvedNumber": 221,
+    "registrationStatus": "registered"
   },
   {
     "slug": "brikama-island",
@@ -440,7 +482,7 @@
     "intro": "Also recorded as Brikana, this inland island shares a familiar name with a western Gambian town, offering a distinctive geographical discovery.",
     "context": "Also recorded as Brikana, this island is distinct from the well-known town of Brikama in western Gambia. It offers a surprising geographical discovery for domestic travellers.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -453,7 +495,10 @@
     "coordinateReference": "13.57486,-14.96013",
     "nearby": "Mimang Island, Kayai Islands",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G131",
+    "approvedRegistryId": "NATAA ID-G131",
+    "approvedNumber": 222,
+    "registrationStatus": "registered"
   },
   {
     "slug": "mimang-island",
@@ -463,7 +508,7 @@
     "intro": "Also recorded as Miniang, this small landform forms part of the wider island landscape near Wali Kunda.",
     "context": "Also known in records as Miniang, Mimang lies within the wider Wali Kunda landscape. Its proximity to other named islands makes it part of an interesting geographical cluster.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -476,7 +521,10 @@
     "coordinateReference": "13.58333,-14.91667",
     "nearby": "Brikama Island, Kayai Islands",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G132",
+    "approvedRegistryId": "NATAA ID-G132",
+    "approvedNumber": 223,
+    "registrationStatus": "registered"
   },
   {
     "slug": "kayai-islands",
@@ -486,7 +534,7 @@
     "intro": "A group of named islands and channels, offering a geographical perspective on the diversity of the inland river.",
     "context": "Kayai brings together a group of river islands whose channels offer a striking example of the diversity of inland Gambian geography. Explore the surrounding landscape as a collection rather than isolated stops.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -499,7 +547,10 @@
     "coordinateReference": "13.55908,-14.88660",
     "nearby": "Kajakat Island, Mimang Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G133",
+    "approvedRegistryId": "NATAA ID-G133",
+    "approvedNumber": 224,
+    "registrationStatus": "registered"
   },
   {
     "slug": "kajakat-island",
@@ -509,7 +560,7 @@
     "intro": "Its recorded proximity to Kayai makes it a useful point of reference for exploring this island-rich stretch of river.",
     "context": "Kajakat is recorded close to Kayai. Together they offer a useful starting point for understanding how the river divides around neighbouring landforms.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -522,7 +573,10 @@
     "coordinateReference": "13.56667,-14.88333",
     "nearby": "Kayai Islands, Mimang Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G134",
+    "approvedRegistryId": "NATAA ID-G134",
+    "approvedNumber": 225,
+    "registrationStatus": "registered"
   },
   {
     "slug": "pangon-island",
@@ -532,7 +586,7 @@
     "intro": "West of Janjanbureh, Pangon offers a geographical complement to a journey centred on the historic island town.",
     "context": "Pangon offers a natural geographical complement to a visit to Janjanbureh. Discover the wider river setting of the historic town from the water.",
     "region": "Central River Region",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -545,7 +599,10 @@
     "coordinateReference": "13.55000,-14.80000",
     "nearby": "Janjanbureh Island",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G135",
+    "approvedRegistryId": "NATAA ID-G135",
+    "approvedNumber": 226,
+    "registrationStatus": "registered"
   },
   {
     "slug": "sansankoto-island",
@@ -555,7 +612,7 @@
     "intro": "A name preserved in historical satellite documentation, offering a starting point for further exploration of western Gambian waterways.",
     "context": "Historical satellite documentation preserves the name Sansankoto. It offers a starting point for discovering lesser-known western Gambian waterways and recording local knowledge.",
     "region": "Western Gambia · region to confirm",
-    "proposedClassification": "Gold — proposed",
+    "proposedClassification": "Gold",
     "interests": [
       "Nature",
       "Education",
@@ -568,7 +625,10 @@
     "coordinateReference": "13.26356,-16.39266",
     "nearby": "Western Gambian waterways",
     "video": null,
-    "siteKey": null
+    "siteKey": "NATAA-ID-G136",
+    "approvedRegistryId": "NATAA ID-G136",
+    "approvedNumber": 227,
+    "registrationStatus": "registered"
   },
   {
     "slug": "baboon-islands",

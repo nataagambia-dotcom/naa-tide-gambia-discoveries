@@ -1,4 +1,5 @@
 import records from "@/data/tourism-sites.json";
+import reservations from "@/data/registry-reservations.json";
 
 export type SitePhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
 export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string; visitLength?: string; bestTime?: string; entryCost?: string };
@@ -48,7 +49,8 @@ export function findRegistryIssues(sites: RegistryIdentity[]) {
   checkUnique("continuous number", site => site.number);
   return issues;
 }
-export const registryIssues = findRegistryIssues(tourismSites);
+export const registryReservations = reservations;
+export const registryIssues = findRegistryIssues([...tourismSites, ...reservations.map(item => ({ ...item, title: item.name }))]);
 export const hubs = ["Kololi / Senegambia strip", "Banjul city centre", "Banjul International Airport", "Kotu", "Janjanbureh"];
 export function mapsUrl(site: TourismSite, origin?: string) {
   const destination = site.mapQuery ?? `${site.title}, ${site.location}`;

@@ -127,4 +127,11 @@
 - [x] Upgrade Wonders collection imagery and verify clickable covers.
 - [x] Build A Nation of Hidden Islands from the uploaded manuscript, linking existing permanent registry entries and flagging unmatched islands without assigning IDs.
 - [x] Verify collection filters, saved island selections, sources and desktop/phone layouts.
-- [ ] Register the 20 unmatched island discoveries after the owner confirms permanent IDs; resolve Elephant Island location and Dankunku Island identity before registration.
+- [ ] Activate reserved Elephant P076/#212 and Dankunku G122/#213 after location/identity confirmation.
+
+# Approved island registrations
+- [x] Register the 18 approved islands with full dossiers, linked collection entries and searchable IDs.
+- [x] Reserve Elephant P076/#212 and Dankunku G122/#213 without registering them.
+- [x] Update regional and classification discovery; keep unconfirmed locations honest.
+- [x] Test identity preservation, reservation protection, filters and dossiers on desktop/phone.
+- [ ] Confirm administrative regions for Chitabong, Daranka, Lamin, Pelican and Sansankoto; confirm island coordinates/arrival points before map pins are added.

@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { RibbonCard } from "@/components/tourism/RibbonCard";
 import { CardLabels } from "@/components/tourism/CardLabels";
 import { siteType } from "@/lib/classification";
-import { nationalSites, regions, regionCover, regionSites, regionsHeadline, regionsLede, riverNote } from "@/lib/regions";
+import { nationalSites, pendingRegionSites, regions, regionCover, regionSites, regionsHeadline, regionsLede, riverNote } from "@/lib/regions";
 
 export const Route = createFileRoute("/regions/")({
   head: () => ({ meta: [
@@ -42,6 +42,7 @@ function RegionsLanding() {
     <section className="region-national"><h2>Across the whole country</h2><p>{riverNote}</p>
       <div className="ribbon-grid">{nationalSites.map(s => <RibbonCard key={s.key} site={s} type={siteType(s)} />)}</div>
     </section>
+    {pendingRegionSites.length > 0 && <section className="region-national"><h2>Island regions to confirm</h2><p>These registered islands have manuscript locations, but their administrative regions are not yet confirmed. They are not classified as nationwide places.</p><ul>{pendingRegionSites.map(site => <li key={site.key}><Link to="/sites/$siteId" params={{ siteId: site.key }}>{site.title} · {site.registryId}</Link></li>)}</ul></section>}
     <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;
 }

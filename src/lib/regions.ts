@@ -10,6 +10,7 @@ export const riverNote = "River Gambia is a nationwide Diamond feature, not a si
 
 const byKey = new Map(tourismSites.map(s => [s.key, s]));
 export const nationalSites = (data.national as string[]).map(k => byKey.get(k)).filter((s): s is TourismSite => !!s);
+export const pendingRegionSites = data.pending.map(k => byKey.get(k)).filter((s): s is TourismSite => !!s);
 export function findRegion(slug: string) { return regions.find(r => r.slug === slug); }
 export function regionByMenuItem(item: string) { return regions.find(r => r.name.toLowerCase().startsWith(item.toLowerCase())); }
 // Sites in the order of the user's Explore by Region register.

@@ -755,7 +755,25 @@
      "NATAA-ID-G082",
      "NATAA-ID-P049",
      "NATAA-ID-G099",
-     "NATAA-ID-G106"
+     "NATAA-ID-G106",
+     "NATAA-ID-G118",
+     "NATAA-ID-G119",
+     "NATAA-ID-G120",
+     "NATAA-ID-G121",
+     "NATAA-ID-G123",
+     "NATAA-ID-G124",
+     "NATAA-ID-G125",
+     "NATAA-ID-G126",
+     "NATAA-ID-G127",
+     "NATAA-ID-G128",
+     "NATAA-ID-G129",
+     "NATAA-ID-G130",
+     "NATAA-ID-G131",
+     "NATAA-ID-G132",
+     "NATAA-ID-G133",
+     "NATAA-ID-G134",
+     "NATAA-ID-G135",
+     "NATAA-ID-G136"
     ]
    },
    {
@@ -2024,7 +2042,26 @@
    {
     "code": "17.06",
     "name": "Research & Discovery",
-    "siteKeys": []
+    "siteKeys": [
+     "NATAA-ID-G118",
+     "NATAA-ID-G119",
+     "NATAA-ID-G120",
+     "NATAA-ID-G121",
+     "NATAA-ID-G123",
+     "NATAA-ID-G124",
+     "NATAA-ID-G125",
+     "NATAA-ID-G126",
+     "NATAA-ID-G127",
+     "NATAA-ID-G128",
+     "NATAA-ID-G129",
+     "NATAA-ID-G130",
+     "NATAA-ID-G131",
+     "NATAA-ID-G132",
+     "NATAA-ID-G133",
+     "NATAA-ID-G134",
+     "NATAA-ID-G135",
+     "NATAA-ID-G136"
+    ]
    },
    {
     "code": "17.07",

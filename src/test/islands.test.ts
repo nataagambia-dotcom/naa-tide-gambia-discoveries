@@ -15,10 +15,11 @@ describe("Hidden Islands registry integrity", () => {
     expect(island?.site?.key).toBe(`NATAA-ID-${id}`);
     expect(Number(island?.site?.number)).toBe(number);
   });
-  it("flags twenty unmatched islands without inventing registration", () => {
-    expect(islandsAwaitingIds).toHaveLength(20);
+  it("keeps only Elephant and Dankunku reserved without registering them", () => {
+    expect(islandsAwaitingIds.map(island => island.name)).toEqual(["Elephant Island", "Dankunku Island"]);
     expect(islandsAwaitingIds.every(island => island.siteKey === null)).toBe(true);
     expect(islands.find(island => island.name === "Dankunku Island")?.site).toBeUndefined();
+    expect(islandsAwaitingIds.map(island => [island.reservation?.registryId, island.reservation?.number])).toEqual([["NATAA ID-P076", 212], ["NATAA ID-G122", 213]]);
   });
   it.each(["Banjul", "Bathurst", "St Mary's Island", "6", "NATAA ID-P006"])("finds the same island capital with %s", q => {
     expect(filterIslands(q).map(island => island.site?.key)).toContain("NATAA-ID-P006");
@@ -30,5 +31,25 @@ describe("Hidden Islands registry integrity", () => {
   it("filters interests and accepts an unknown filter as All", () => {
     expect(filterIslands("", "History").every(island => island.interests.includes("History"))).toBe(true);
     expect(filterIslands("", "unknown")).toHaveLength(27);
+  });
+});
+describe("Owner-approved new island registrations", () => {
+  it.each([
+    ["Chitabong Island", "G118", 208], ["Daranka Island", "G119", 209],
+    ["Lamin Island", "G120", 210], ["Pelican Island", "G121", 211],
+    ["Little Pappa Island", "G123", 214], ["N’Jubdu Island", "G124", 215],
+    ["Pappa Island", "G125", 216], ["Ba Faraba Island", "G126", 217],
+    ["Pasul Island", "G127", 218], ["Pasari Island", "G128", 219],
+    ["Deer Islands", "G129", 220], ["Bird Island", "G130", 221],
+    ["Brikama Island", "G131", 222], ["Mimang Island", "G132", 223],
+    ["Kayai Islands", "G133", 224], ["Kajakat Island", "G134", 225],
+    ["Pangon Island", "G135", 226], ["Sansankoto Island", "G136", 227],
+  ])("registers %s with its approved ID and number", (name, id, number) => {
+    const island = islands.find(item => item.name === name);
+    expect(island?.site?.key).toBe(`NATAA-ID-${id}`);
+    expect(island?.site?.number).toBe(number);
+    expect(island?.site?.classification).toBe("Gold");
+    expect(island?.site?.photos).toHaveLength(3);
+    expect(filterIslands(String(number)).map(item => item.name)).toEqual([name]);
   });
 });

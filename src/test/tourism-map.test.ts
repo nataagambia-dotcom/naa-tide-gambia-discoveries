@@ -6,8 +6,9 @@ describe("tourism map", () => {
   it.each(["Banjul", "Bathurst", "St. Mary’s Island", "St. Mary Island", "p006", "6"])("finds the capital entry on the map for %s", q => {
     expect(filterPlaces({ q }).some(place => place.site.key === "NATAA-ID-P006")).toBe(true);
   });
-  it("places every attraction on the map", () => {
-    expect(mapPlaces.length).toBe(tourismSites.length);
+  it("retains existing map places without inventing pins for unverified island locations", () => {
+    expect(mapPlaces.map(place => place.site.key).sort()).toEqual(tourismSites.filter(site => site.number <= 207).map(site => site.key).sort());
+    expect(tourismSites.filter(site => site.number >= 208).every(site => site.coords === null)).toBe(true);
   });
   it("filters by classification", () => {
     expect(filterPlaces({ tier: "Diamond" }).every(p => p.site.classification === "Diamond")).toBe(true);

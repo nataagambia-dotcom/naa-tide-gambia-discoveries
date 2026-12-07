@@ -13732,5 +13732,1161 @@
   "visitLength": "1–2 hours",
   "bestTime": "November–April",
   "entryCost": "Not established"
+ },
+ {
+  "number": 208,
+  "title": "Chitabong Island",
+  "manuscriptId": "NATAA ID-G118",
+  "registryId": "NATAA ID-G118",
+  "key": "NATAA-ID-G118",
+  "classification": "Gold",
+  "region": "Region not confirmed yet",
+  "location": "Tanbi estuary · administrative boundary to confirm, The Gambia",
+  "locality": "Tanbi estuary · administrative boundary to confirm",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "A named island in the estuarine network around Banjul, Chitabong invites a closer look at tidal channels and the geography of the capital’s wetlands.",
+  "storyTitle": "The islands beside the capital",
+  "story": "The island is part of the same mapped estuarine network as Daranka and Lamin. A journey through these channels offers a new perspective on the capital’s wetland setting.",
+  "visitorNote": "Arrange observation from waterways; landing unconfirmed. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Arrange observation from waterways; landing unconfirmed. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Chitabong Island, Tanbi estuary · administrative boundary to confirm, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 209,
+  "title": "Daranka Island",
+  "manuscriptId": "NATAA ID-G119",
+  "registryId": "NATAA ID-G119",
+  "key": "NATAA-ID-G119",
+  "classification": "Gold",
+  "region": "Region not confirmed yet",
+  "location": "Tanbi estuary, The Gambia",
+  "locality": "Tanbi estuary",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Daranka offers a geographical window into the intricate tidal landscape near Banjul. Discover the relationship between mangrove habitats, waterways and the communities that depend on them.",
+  "storyTitle": "Where land meets the tides",
+  "story": "The tidal channels around Daranka illustrate why mangroves are so important: they shelter aquatic life and help protect muddy shores.",
+  "visitorNote": "Guided wetland observation; landing unconfirmed. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Guided wetland observation; landing unconfirmed. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Daranka Island, Tanbi estuary, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 210,
+  "title": "Lamin Island",
+  "manuscriptId": "NATAA ID-G120",
+  "registryId": "NATAA ID-G120",
+  "key": "NATAA-ID-G120",
+  "classification": "Gold",
+  "region": "Region not confirmed yet",
+  "location": "Lamin–Daranka waterways, The Gambia",
+  "locality": "Lamin–Daranka waterways",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "The island’s estuarine setting offers a starting point for exploring the remarkable waterways near Lamin, where mangroves support coastal ecosystems and livelihoods.",
+  "storyTitle": "A world between land and water",
+  "story": "The waterways around Lamin offer a different kind of coastal discovery, away from the open ocean. Explore the mangrove landscape by boat rather than assuming every island has a beach.",
+  "visitorNote": "Arrange creek excursions; exact island position and landing to confirm. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Arrange creek excursions; exact island position and landing to confirm. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Lamin Island, Lamin–Daranka waterways, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 211,
+  "title": "Pelican Island",
+  "manuscriptId": "NATAA ID-G121",
+  "registryId": "NATAA ID-G121",
+  "key": "NATAA-ID-G121",
+  "classification": "Gold",
+  "region": "Region not confirmed yet",
+  "location": "Lower River Gambia estuary · near Dog Island, The Gambia",
+  "locality": "Lower River Gambia estuary · near Dog Island",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "The supplied documentary describes Pelican Island as a quiet bird habitat named for the distinctive waterbird. Its proximity to Dog Island makes it a natural companion to a heritage and birdwatching excursion. Specific species and seasonal abundance require field confirmation.",
+  "storyTitle": "Wings over the estuary",
+  "story": "The documentary introduces this island as a haven for waterbirds. Its name recalls the pelican, whose long bill and throat pouch are adapted for catching fish. Pair a visit to the surrounding waters with Dog Island’s heritage story.",
+  "visitorNote": "Observe from a boat with a guide; avoid nesting areas. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Observe from a boat with a guide; avoid nesting areas. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation.",
+   "Historical Chair (n.d.). Island documentary featuring Hassoum Ceesay. YouTube video; publication date and original channel not supplied. https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=300s"
+  ],
+  "website": [
+   "https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=300s"
+  ],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation.",
+   "Historical Chair (n.d.). Island documentary featuring Hassoum Ceesay. YouTube video; publication date and original channel not supplied. https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=300s"
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Pelican Island, Lower River Gambia estuary · near Dog Island, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 214,
+  "title": "Little Pappa Island",
+  "manuscriptId": "NATAA ID-G123",
+  "registryId": "NATAA ID-G123",
+  "key": "NATAA-ID-G123",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Compare its recorded position with Pappa Island and discover how neighbouring river landforms acquire related names.",
+  "storyTitle": "Little Pappa Island — A closer look",
+  "story": "Little Pappa and Pappa appear as neighbouring names in historical mapping. Compare their positions and consider how channels separate and reconnect river landscapes over time.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Little Pappa Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 215,
+  "title": "N’Jubdu Island",
+  "manuscriptId": "NATAA ID-G124",
+  "registryId": "NATAA ID-G124",
+  "key": "NATAA-ID-G124",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Also recorded as Njubou, this island invites exploration of the spellings and local names preserved in river maps.",
+  "storyTitle": "N’Jubdu Island — A closer look",
+  "story": "The alternative spelling Njubou is a reminder that written maps do not always preserve local pronunciation. This is a particularly interesting stop for a geography-focused journey.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "N’Jubdu Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 216,
+  "title": "Pappa Island",
+  "manuscriptId": "NATAA ID-G125",
+  "registryId": "NATAA ID-G125",
+  "key": "NATAA-ID-G125",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Its position near other named islands offers a useful setting for learning about sediment, channels and river landscapes.",
+  "storyTitle": "Pappa Island — A closer look",
+  "story": "Together with Little Pappa, this island offers a chance to compare related geographical names and the shapes of river landforms.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Pappa Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 217,
+  "title": "Ba Faraba Island",
+  "manuscriptId": "NATAA ID-G126",
+  "registryId": "NATAA ID-G126",
+  "key": "NATAA-ID-G126",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Also recorded as Ba Faraka, this named landform introduces visitors to the less familiar geography of central Gambia.",
+  "storyTitle": "Ba Faraba Island — A closer look",
+  "story": "Also recorded as Ba Faraka, the island lies in a cluster of inland river features. Its surroundings invite exploration of the river beyond the established visitor circuit.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Ba Faraba Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 218,
+  "title": "Pasul Island",
+  "manuscriptId": "NATAA ID-G127",
+  "registryId": "NATAA ID-G127",
+  "key": "NATAA-ID-G127",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Recorded near Dasilami and Sotokoi, Pasul provides a geographical context for discovering settlements along the river.",
+  "storyTitle": "Pasul Island — A closer look",
+  "story": "The recorded settlements near Pasul provide a human context for this river landscape. A journey through the area can connect geographical discovery with rural life.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Pasul Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 219,
+  "title": "Pasari Island",
+  "manuscriptId": "NATAA ID-G128",
+  "registryId": "NATAA ID-G128",
+  "key": "NATAA-ID-G128",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "This recorded island name invites further investigation of neighbouring channels and possible alternative names, including Pasan.",
+  "storyTitle": "Pasari Island — A closer look",
+  "story": "Pasari is a name preserved in geographical records. Its exact position is still being established, so it is best discovered through local geographical knowledge rather than an assumed landing point.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Pasari Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 220,
+  "title": "Deer Islands",
+  "manuscriptId": "NATAA ID-G129",
+  "registryId": "NATAA ID-G129",
+  "key": "NATAA-ID-G129",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "The island group’s evocative name offers a starting point for exploring historical mapping; the name does not establish the presence of deer.",
+  "storyTitle": "Deer Islands — A closer look",
+  "story": "The name invites curiosity, but does not establish that deer inhabit the islands. Historical mapping offers a starting point for discovering this less familiar stretch of river.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Deer Islands, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 221,
+  "title": "Bird Island",
+  "manuscriptId": "NATAA ID-G130",
+  "registryId": "NATAA ID-G130",
+  "key": "NATAA-ID-G130",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "A named river landform whose ecological characteristics and naming history remain to be documented.",
+  "storyTitle": "Bird Island — A closer look",
+  "story": "The name Bird Island is evocative in a country renowned for birdwatching. Its particular bird populations have yet to be documented, but the wider river landscape offers a rewarding setting for nature observation.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Bird Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 222,
+  "title": "Brikama Island",
+  "manuscriptId": "NATAA ID-G131",
+  "registryId": "NATAA ID-G131",
+  "key": "NATAA-ID-G131",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Also recorded as Brikana, this inland island shares a familiar name with a western Gambian town, offering a distinctive geographical discovery.",
+  "storyTitle": "Brikama Island — A closer look",
+  "story": "Also recorded as Brikana, this island is distinct from the well-known town of Brikama in western Gambia. It offers a surprising geographical discovery for domestic travellers.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Brikama Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 223,
+  "title": "Mimang Island",
+  "manuscriptId": "NATAA ID-G132",
+  "registryId": "NATAA ID-G132",
+  "key": "NATAA-ID-G132",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Also recorded as Miniang, this small landform forms part of the wider island landscape near Wali Kunda.",
+  "storyTitle": "Mimang Island — A closer look",
+  "story": "Also known in records as Miniang, Mimang lies within the wider Wali Kunda landscape. Its proximity to other named islands makes it part of an interesting geographical cluster.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Mimang Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 224,
+  "title": "Kayai Islands",
+  "manuscriptId": "NATAA ID-G133",
+  "registryId": "NATAA ID-G133",
+  "key": "NATAA-ID-G133",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "A group of named islands and channels, offering a geographical perspective on the diversity of the inland river.",
+  "storyTitle": "Kayai Islands — A closer look",
+  "story": "Kayai brings together a group of river islands whose channels offer a striking example of the diversity of inland Gambian geography. Explore the surrounding landscape as a collection rather than isolated stops.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Kayai Islands, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 225,
+  "title": "Kajakat Island",
+  "manuscriptId": "NATAA ID-G134",
+  "registryId": "NATAA ID-G134",
+  "key": "NATAA-ID-G134",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "Its recorded proximity to Kayai makes it a useful point of reference for exploring this island-rich stretch of river.",
+  "storyTitle": "Kajakat Island — A closer look",
+  "story": "Kajakat is recorded close to Kayai. Together they offer a useful starting point for understanding how the river divides around neighbouring landforms.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Kajakat Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 226,
+  "title": "Pangon Island",
+  "manuscriptId": "NATAA ID-G135",
+  "registryId": "NATAA ID-G135",
+  "key": "NATAA-ID-G135",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Central River Region, The Gambia",
+  "locality": "Central River Region",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "West of Janjanbureh, Pangon offers a geographical complement to a journey centred on the historic island town.",
+  "storyTitle": "Pangon Island — A closer look",
+  "story": "Pangon offers a natural geographical complement to a visit to Janjanbureh. Discover the wider river setting of the historic town from the water.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Pangon Island, Central River Region, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 227,
+  "title": "Sansankoto Island",
+  "manuscriptId": "NATAA ID-G136",
+  "registryId": "NATAA ID-G136",
+  "key": "NATAA-ID-G136",
+  "classification": "Gold",
+  "region": "Region not confirmed yet",
+  "location": "Western Gambia · region to confirm, The Gambia",
+  "locality": "Western Gambia · region to confirm",
+  "categoryLabel": "Islands & River Landscapes",
+  "themes": [
+   "Rivers & Wetlands",
+   "Nature & Wildlife",
+   "Educational Tourism"
+  ],
+  "description": "A name preserved in historical satellite documentation, offering a starting point for further exploration of western Gambian waterways.",
+  "storyTitle": "Sansankoto Island — A closer look",
+  "story": "Historical satellite documentation preserves the name Sansankoto. It offers a starting point for discovering lesser-known western Gambian waterways and recording local knowledge.",
+  "visitorNote": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. Arrange local guidance and permissions before travelling. Do not assume landing, boat services or visitor facilities are available. Respect wildlife and avoid nesting areas.",
+  "directions": "Discover the surrounding waterways on an arranged boat outing; confirm local landing arrangements before travelling. The manuscript location is a research reference, not a verified landing point. Confirm the island identity, safe route, tides and local permissions with an experienced boat guide before setting out.",
+  "sources": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "website": [],
+  "furtherReading": [
+   "NaTAA Gambia (n.d.). A Nation of Hidden Islands: Discover the extraordinary islands of The Gambia. Revised collection manuscript. Unpublished; named landforms, local knowledge and indicative coordinate references require field confirmation."
+  ],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/b4cc6d20-379c-401d-9454-da3b5df70fe8/wonders-river-islands.webp",
+    "alt": "Representative Gambian river island illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/7a3242cd-4e03-483c-baf9-b0e1c0f8710f/wonders-mangroves.webp",
+    "alt": "Representative Gambian mangrove landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   },
+   {
+    "url": "/__l5e/assets-v1/6598acec-362e-446b-82ba-65da6bd93516/wonders-hills.webp",
+    "alt": "Representative Gambian river-country landscape illustration, not a photograph of this island",
+    "credit": "AI-generated illustration · Representative landscape, not a verified island photograph",
+    "source": "",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Sansankoto Island, Western Gambia · region to confirm, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
  }
 ]
