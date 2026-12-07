@@ -16,7 +16,7 @@ export function ReadingCards({ readings }: { readings: Reading[] }) {
 
 export function FurtherReadingSection({ readings, sources = [], id = "sources" }: { readings: Reading[]; sources?: string[]; id?: string }) {
   return <section id={id} className="dossier-section further-reading-section">
-    <div className="reading-heading"><GraduationCap aria-hidden="true" /><div><p className="section-number">For students & researchers</p><h2>Further reading</h2></div></div>
+    <div className="reading-heading"><GraduationCap aria-hidden="true" /><div><h2>Further reading</h2></div></div>
     <p className="reading-intro">Continue your research with academic works, institutional records and contemporary reporting. Additional recommendations are not all sources consulted for this profile.</p>
     <ReadingCards readings={readings} />
     {sources.length > 0 && <div className="sources-consulted"><h3><Library aria-hidden="true" />Sources consulted for this profile</h3><ul>{sources.map(source => {

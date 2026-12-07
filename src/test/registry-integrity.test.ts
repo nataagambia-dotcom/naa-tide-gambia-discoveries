@@ -2,6 +2,13 @@ import { describe, expect, it } from "vitest";
 import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, tourismSites } from "@/lib/tourism";
 
  describe("Permanent tourism registry identities", () => {
+  it.each(["Banjul", "Bathurst", "St. Mary’s Island", "St Mary's Island", "St. Mary Island", "Saint Mary's Island", "Banjul Island"])("finds the same permanent capital entry for %s", query => {
+    const site = findSite("NATAA-ID-P006")!;
+    expect(matchesSiteQuery(site, query)).toBe(true);
+    expect(site.number).toBe(6);
+    expect(site.registryId).toBe("NATAA ID-P006");
+    expect(matchesSiteQuery(findSite("NATAA-ID-D015")!, query)).toBe(false);
+  });
   it("has no missing permanent IDs, duplicate registry IDs, duplicate keys or duplicate continuous numbers", () => {
     expect(registryIssues).toEqual([]);
   });

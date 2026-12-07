@@ -3,6 +3,9 @@ import { distanceKm, filterPlaces, mapPlaces } from "@/lib/tourism-map";
 import { tourismSites } from "@/lib/tourism";
 
 describe("tourism map", () => {
+  it.each(["Banjul", "Bathurst", "St. Mary’s Island", "St. Mary Island", "p006", "6"])("finds the capital entry on the map for %s", q => {
+    expect(filterPlaces({ q }).some(place => place.site.key === "NATAA-ID-P006")).toBe(true);
+  });
   it("places every attraction on the map", () => {
     expect(mapPlaces.length).toBe(tourismSites.length);
   });

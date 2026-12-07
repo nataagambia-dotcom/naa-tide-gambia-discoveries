@@ -1,5 +1,5 @@
 import points from "@/data/map-points.json";
-import { tourismSites, type TourismSite } from "@/lib/tourism";
+import { matchesSiteQuery, tourismSites, type TourismSite } from "@/lib/tourism";
 import { allThemes } from "@/lib/themes";
 
 /** Map theme filter uses the 27 NaTAA themes (src/data/themes.json), keyed by slug. */
@@ -35,7 +35,7 @@ export type MapFilters = { q?: string | undefined; tier?: string | undefined; re
 export function filterPlaces(f: MapFilters) {
   const q = f.q?.trim().toLowerCase();
   return mapPlaces.filter(({ site, type }) =>
-    (!q || `${site.title} ${site.key} ${site.locality}`.toLowerCase().includes(q)) &&
+    matchesSiteQuery(site, q ?? "", site.locality ?? "") &&
     (!f.tier || site.classification === f.tier) &&
     (!f.region || site.region === f.region) &&
     (!f.type || type === f.type) &&
