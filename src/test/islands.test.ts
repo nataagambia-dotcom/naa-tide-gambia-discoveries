@@ -6,6 +6,19 @@ describe("Hidden Islands registry integrity", () => {
     expect(islands).toHaveLength(27);
     expect(new Set(islands.map(island => island.slug)).size).toBe(27);
   });
+  it("resolves every displayed identity from the master registry or approved reservations", () => {
+    for (const island of islands) {
+      expect(island.registryId).toBe(island.site ? island.site.registryId ?? island.site.manuscriptId : island.reservation?.registryId);
+      expect(island.registryId).toMatch(/^NATAA[ -]ID-[DPG]\d{3}$/);
+      expect(island.number).toBe(island.site?.number ?? island.reservation?.number);
+      expect(island.classification).toBe(island.site?.classification ?? island.reservation?.classification);
+      expect(["Diamond", "Platinum", "Gold"]).toContain(island.classification);
+    }
+  });
+  it("shows approved classifications for the two reserved identities", () => {
+    expect(islands.find(island => island.name === "Elephant Island")?.classification).toBe("Platinum");
+    expect(islands.find(island => island.name === "Dankunku Island")?.classification).toBe("Gold");
+  });
   it.each([
     ["Banjul", "P006", 6], ["Bijol", "G063", 90], ["Jinack", "G070", 109],
     ["Dog Island", "G081", 128], ["Kunta Kinteh", "D001", 105],

@@ -1,3 +1,4 @@
 - Explore menu groups carry explicit section IDs and route targets; MenuPanel reads those instead of their positions. Why: inserting a sub-tab must not redirect neighbouring groups.
 - Wonders gateway order lives in wonders.ts and reuses signature collections and the river’s existing site key. Why: ordered discovery must preserve growing inventories and permanent identities.
 - Registry integrity includes registry-reservations.json; pending regional assignments are separate from nationwide sites. Why: approved reserved identities must not be reused or misleadingly located.
+- Islands resolve public ID, list number and classification from the master record (including manuscript ID fallback) or approved reservation in islands.ts; registration status stays separate. Why: approved identities must not appear unassigned or proposed.
