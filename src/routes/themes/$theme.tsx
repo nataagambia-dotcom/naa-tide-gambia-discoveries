@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SeeMore } from "@/components/SeeMore";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
+import { EcoLabel } from "@/components/EcoLabel";
 import { allThemes, categorySites, findTheme, foodGuide, themeLook, type ThemeCategory, type ThemePhoto } from "@/lib/themes";
 
 export const Route = createFileRoute("/themes/$theme")({
@@ -40,6 +41,7 @@ function CategoryBlock({ category, id }: { category: ThemeCategory; id: string }
 function FoodGuide() {
   return <>
     <div className="diet-filters"><span>Dietary filters</span><Link to="/halal-gastronomy" className="ttd-filter">Halal</Link><Link to="/plant-based-gastronomy" className="ttd-filter">Vegan &amp; Plant-Based</Link></div>
+    <Link to="/gambian-chefs-cooking-sustainably" className="food-chefs-link"><EcoLabel>Food, culture &amp; community</EcoLabel><span><strong>Gambian chefs cooking sustainably</strong><small>Meet the people preserving recipes, creating opportunity and testing cleaner ways to cook.</small></span><ArrowRight aria-hidden /></Link>
     <nav className="theme-jump" aria-label="Food sections">{foodGuide.sections.map(s => <a key={s.id} href={`#food-${s.id}`}>{s.title} ({s.items.length})</a>)}<a href="#food-culture">Eating together</a></nav>
     {foodGuide.sections.map(section => <section key={section.id} id={`food-${section.id}`} className="theme-category">
       <div className="theme-category-head"><h2>{section.title}</h2><span>{section.items.length} foods</span></div>

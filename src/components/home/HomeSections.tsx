@@ -7,6 +7,7 @@ import experience from "@/data/experience.json";
 import { CardLabels } from "@/components/tourism/CardLabels";
 import { ImageCredits } from "@/components/ImageCredits";
 import { responsiblePaths } from "@/lib/responsible-travel";
+import { EcoLabel } from "@/components/EcoLabel";
 
 /* ---------- Welcome + Banjul weather + travel essentials ---------- */
 type Day = { date: string; max: number; min: number; code: number };
@@ -155,6 +156,7 @@ export function HomeResponsibleTravel() {
       {responsiblePaths.map(p => <Link key={p.id} to={p.to} className="hrt2-card">
         <img src={p.photo.url} alt="" loading="lazy" />
         <span className="hrt2-body">
+          <EcoLabel>Responsible journey</EcoLabel>
           <small>{p.line}</small>
           <strong className="font-display">{p.title}</strong>
           <span className="hrt2-intro">{p.intro}</span>

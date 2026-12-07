@@ -7,3 +7,4 @@
 - Historical Chair uses one source-video reference and one selected chapter panel; collection query and chapter selection are URL state, and dossier chapters are scoped by site key. Why: keep references visible, links shareable and topic content non-repeating.
 - Stories collection pages omit the cross-collection strip and scope topic results through storyTopicCollections, with explicit news-topic mappings rather than array positions. Why: each collection stays focused and unmatched filters never display unrelated content.
 - Off Season profile (/off-season, data in off-season.ts) shares SeasonCarousel with the homepage. Why: one source.
+- Sustainable chef profiles (/gambian-chefs-cooking-sustainably, data in sustainable-chefs.ts) share publisher credits and official cookbook links with the homepage; EcoLabel is editorial, never certification. Why: one verified source without implying accreditation.

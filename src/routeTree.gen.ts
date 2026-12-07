@@ -15,6 +15,7 @@ import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EcotourismRouteImport } from './routes/ecotourism'
+import { Route as GambianChefsCookingSustainablyRouteImport } from './routes/gambian-chefs-cooking-sustainably'
 import { Route as GuardiansOfTimeRouteImport } from './routes/guardians-of-time'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
@@ -93,6 +94,12 @@ const EcotourismRoute = EcotourismRouteImport.update({
   path: '/ecotourism',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GambianChefsCookingSustainablyRoute =
+  GambianChefsCookingSustainablyRouteImport.update({
+    id: '/gambian-chefs-cooking-sustainably',
+    path: '/gambian-chefs-cooking-sustainably',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const GuardiansOfTimeRoute = GuardiansOfTimeRouteImport.update({
   id: '/guardians-of-time',
   path: '/guardians-of-time',
@@ -340,6 +347,7 @@ export interface FileRoutesByFullPath {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/ecotourism': typeof EcotourismRoute
+  '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -395,6 +403,7 @@ export interface FileRoutesByTo {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/ecotourism': typeof EcotourismRoute
+  '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -451,6 +460,7 @@ export interface FileRoutesById {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/ecotourism': typeof EcotourismRoute
+  '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -508,6 +518,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/ecotourism'
+    | '/gambian-chefs-cooking-sustainably'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -563,6 +574,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/ecotourism'
+    | '/gambian-chefs-cooking-sustainably'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -618,6 +630,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/ecotourism'
+    | '/gambian-chefs-cooking-sustainably'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -674,6 +687,7 @@ export interface RootRouteChildren {
   ChristianHeritageRoute: typeof ChristianHeritageRoute
   ContactRoute: typeof ContactRoute
   EcotourismRoute: typeof EcotourismRoute
+  GambianChefsCookingSustainablyRoute: typeof GambianChefsCookingSustainablyRoute
   GuardiansOfTimeRoute: typeof GuardiansOfTimeRoute
   HalalGastronomyRoute: typeof HalalGastronomyRoute
   HalalTravelRoute: typeof HalalTravelRoute
@@ -765,6 +779,13 @@ declare module '@tanstack/react-router' {
       path: '/ecotourism'
       fullPath: '/ecotourism'
       preLoaderRoute: typeof EcotourismRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gambian-chefs-cooking-sustainably': {
+      id: '/gambian-chefs-cooking-sustainably'
+      path: '/gambian-chefs-cooking-sustainably'
+      fullPath: '/gambian-chefs-cooking-sustainably'
+      preLoaderRoute: typeof GambianChefsCookingSustainablyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/guardians-of-time': {
@@ -1106,6 +1127,7 @@ const rootRouteChildren: RootRouteChildren = {
   ChristianHeritageRoute: ChristianHeritageRoute,
   ContactRoute: ContactRoute,
   EcotourismRoute: EcotourismRoute,
+  GambianChefsCookingSustainablyRoute: GambianChefsCookingSustainablyRoute,
   GuardiansOfTimeRoute: GuardiansOfTimeRoute,
   HalalGastronomyRoute: HalalGastronomyRoute,
   HalalTravelRoute: HalalTravelRoute,

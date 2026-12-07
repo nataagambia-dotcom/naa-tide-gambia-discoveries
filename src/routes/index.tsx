@@ -7,6 +7,7 @@ import { HomeHappening } from "@/components/happening/HomeHappening";
 import { HomeMoreThanMap } from "@/components/home/HomeMoreThanMap";
 import { HomeWhenToGo } from "@/components/home/HomeWhenToGo";
 import { HomeOffSeason } from "@/components/home/HomeOffSeason";
+import { HomeSustainableChefs } from "@/components/home/HomeSustainableChefs";
 import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker } from "@/components/home/HomeSections";
 import { NearMe } from "@/components/home/NearMe";
 import { HomeTravelNews } from "@/components/home/HomeTravelNews";
@@ -83,6 +84,7 @@ function Index() {
         <HomeRecommendations />
         <HomeStory />
         <HomeResponsibleTravel />
+        <HomeSustainableChefs />
         <HomeRegenerative />
         <HomeWhenToGo />
         <HomeOffSeason />

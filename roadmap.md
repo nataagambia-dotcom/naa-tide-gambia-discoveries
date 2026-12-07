@@ -136,6 +136,11 @@
 - [x] Test identity preservation, reservation protection, filters and dossiers on desktop/phone.
 - [ ] Confirm administrative regions for Chitabong, Pelican, Sansankoto and Elephant; confirm Elephant's documentary location and Dankunku's distinct identity; confirm island coordinates/arrival points before map pins are added.
 
+# Sustainable Gambian chefs
+- [ ] Build the sourced Gambian Chefs Cooking Sustainably page with five profiles, eco-story labels and publisher-credited photographs.
+- [ ] Feature the chef stories and official MECS/Mbolo cookbook links on the homepage and Food & Gastronomy page; do not host a separate cookbook download.
+- [ ] Add data/source tests and verify desktop, phone, navigation and cookbook links.
+
 # Island collection refinement
 - [x] Bring Historical Chair before the long collection, expose the full video reference and show one searchable chapter at a time.
 - [x] Remove the repeated seven-section strip from Stories collection pages and keep topic results scoped to the chosen collection.
