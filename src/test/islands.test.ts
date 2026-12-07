@@ -110,4 +110,10 @@ describe("Owner-approved new island registrations", () => {
     expect(filterIslandChapters("", "NATAA-ID-P076").map(chapter => chapter.slug)).toEqual(["elephant-island"]);
     expect(filterIslandChapters("", "NATAA-ID-G062")).toEqual([]);
   });
+  it.each(["Sf1I1x3tw-k", "https://www.youtube.com/watch?v=Sf1I1x3tw-k", "Historical Chair", "Hassoum Ceesay"])("finds the documentary chapters by source reference %s", query => {
+    expect(filterIslandChapters(query).map(chapter => chapter.slug)).toEqual(["dog-island", "pelican-island", "elephant-island"]);
+  });
+  it("finds the referenced segment by its timestamp", () => {
+    expect(filterIslandChapters("5:29").map(chapter => chapter.slug)).toEqual(["elephant-island"]);
+  });
 });
