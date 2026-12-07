@@ -77,20 +77,20 @@ function Index() {
 
         <HomeWelcome />
         <HomeExperienceCollage />
+        <HomeMoreThanMap />
         <DiscoverGambia />
         <HomeRecommendations />
         <HomeStory />
-        <HomeMoreThanMap />
         <HomeResponsibleTravel />
         <HomeRegenerative />
+        <HomeWhenToGo />
+        <HomeHappening />
         <HomeEssentials />
         <section className="home-nearby" aria-label="Explore nearby">
           <div><Compass aria-hidden /><h2>Explore nearby</h2></div>
           <NearMe />
         </section>
         <GambiaWeather />
-        <HomeWhenToGo />
-        <HomeHappening />
         <HomeTravelNews />
         <HomeNewsletter />
         <HomeSocialGallery />
