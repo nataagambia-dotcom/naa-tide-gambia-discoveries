@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, tourismSites } from "@/lib/tourism";
+import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, registryRecords, tourismSites } from "@/lib/tourism";
 
  describe("Permanent tourism registry identities", () => {
   it.each(["Banjul", "Bathurst", "St. Mary’s Island", "St Mary's Island", "St. Mary Island", "Saint Mary's Island", "Banjul Island"])("finds the same permanent capital entry for %s", query => {
@@ -14,7 +14,7 @@ import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, tourism
   });
 
   it("keeps all six supplied additions in continuous order with their cross-checked permanent IDs", () => {
-    expect(tourismSites).toHaveLength(227);
+    expect(tourismSites).toHaveLength(225);
     expect(tourismSites.slice(201,207).map(site => [site.number, site.title, site.registryId])).toEqual([
       [202, "Niumi Biosphere Reserve", "NATAA ID-D015"],
       [203, "Sare Firasu Hill", "NATAA ID-D016"],
@@ -56,5 +56,5 @@ it("protects activated island numbers and IDs from reuse", async () => {
     "Duplicate internal key NATAA-ID-P076: Elephant Island and Another place",
     "Duplicate continuous number 212: Elephant Island and Another place",
   ]));
-  expect([...tourismSites].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 227 }, (_, index) => index + 1));
+  expect([...registryRecords].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 227 }, (_, index) => index + 1));
 });

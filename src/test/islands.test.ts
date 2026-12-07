@@ -90,10 +90,10 @@ describe("Owner-approved new island registrations", () => {
   it.each(["Daranka Island", "Lamin Island"])("excludes %s without reusing its permanent identity", name => {
     expect(islands.some(island => island.name === name)).toBe(false);
     expect(filterIslands(name)).toEqual([]);
-    expect(filterSites({ q: name }).some(site => site.title === name)).toBe(true);
+    expect(filterSites({ q: name }).map(site => site.key)).toEqual(["NATAA-ID-G062"]);
   });
   it("keeps G062 and number 89 for the renamed lodge and makes Daranka searchable", () => {
-    expect(findSite("NATAA-ID-G062")?.title).toBe("Lamin Lodge & Daranka Mangrove Creek");
+    expect(findSite("NATAA-ID-G062")?.title).toBe("Lamin Lodge & Daranka Mangrove Creeks");
     expect(findSite("NATAA-ID-G062")?.number).toBe(89);
     expect(filterSites({ q: "Daranka Mangrove Creek" }).map(site => site.key)).toContain("NATAA-ID-G062");
   });

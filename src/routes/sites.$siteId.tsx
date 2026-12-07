@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, MapPin, Navigation, Clock, Banknote, CalendarCheck, Sun, Mail, Phone, ExternalLink, BookOpen, Share2 } from "lucide-react";
 import { useState } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -10,9 +10,13 @@ import { TripPlannerButton } from "@/components/tourism/TripPlannerButton";
 import { PassIndicator } from "@/components/tourism/PassIndicator";
 import { IslandDocumentary } from "@/components/tourism/IslandDocumentary";
 import { FurtherReading } from "@/components/tourism/FurtherReading";
-import { findSite, tourismSites, hubs, kuntaVisit, mapsUrl } from "@/lib/tourism";
+import { canonicalSiteKey, findSite, tourismSites, hubs, kuntaVisit, mapsUrl } from "@/lib/tourism";
 
 export const Route = createFileRoute("/sites/$siteId")({
+  beforeLoad: ({ params }) => {
+    const siteId = canonicalSiteKey(params.siteId);
+    if (siteId !== params.siteId) throw redirect({ to: "/sites/$siteId", params: { siteId }, statusCode: 301 });
+  },
   head: ({ params }) => {
     const site = findSite(params.siteId);
     const title = site ? `${site.title} | NaTAA Gambia` : "Place unavailable | NaTAA Gambia";

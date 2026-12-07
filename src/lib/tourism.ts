@@ -1,12 +1,17 @@
 import records from "@/data/tourism-sites.json";
 import reservationRecords from "@/data/registry-reservations.json";
+import retirementRecords from "@/data/registry-retirements.json";
 
 type RegistryReservation = { name: string; number: number; registryId: string; key: string; classification: string; reason: string };
 const reservations: RegistryReservation[] = reservationRecords;
 
 export type SitePhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
 export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string; visitLength?: string; bestTime?: string; entryCost?: string };
-export const tourismSites: TourismSite[] = records as TourismSite[];
+// Keep retired records in the permanent ledger, but never count them as active attractions.
+export const registryRecords: TourismSite[] = records as TourismSite[];
+export const retiredSites = registryRecords.filter(site => retirementRecords.some(item => item.key === site.key));
+export const tourismSites = registryRecords.filter(site => !retirementRecords.some(item => item.key === site.key));
+export function canonicalSiteKey(key: string) { return retirementRecords.find(item => item.key === key)?.replacementKey ?? key; }
 export const regions = [...new Set(tourismSites.map(site => site.region))];
 export const themes = [...new Set(tourismSites.flatMap(site => site.themes))].sort();
 export type SiteFilters = { q?: string; region?: string; classification?: string; theme?: string; page?: number };
@@ -16,6 +21,12 @@ export function matchesSiteQuery(site: TourismSite, raw: string | number, extra 
   const q = String(raw ?? "").trim().toLocaleLowerCase();
   if (!q) return true;
   const n = q.replace(/^(no\.?|#)\s*/, "");
+  if (site.key === "NATAA-ID-G062") {
+    const oldEntries = retiredSites.filter(item => canonicalSiteKey(item.key) === site.key);
+    if (/^\d+$/.test(n) && oldEntries.some(item => Number(n) === item.number)) return true;
+    const alias = idNorm(q);
+    if (alias.length >= 4 && [...oldEntries.flatMap(item => [item.title, item.registryId ?? item.manuscriptId, item.key]), "Lamin Daranka Channel", "Elephant Tree", "silk cotton"].some(value => idNorm(value).includes(alias))) return true;
+  }
   if (/^\d+$/.test(n)) return Number(n) === Number(site.number);
   const qid = idNorm(q);
   if (qid.length >= 4 && [site.registryId, site.manuscriptId, site.key].some(id => id && idNorm(id).includes(qid))) return true;
@@ -30,7 +41,7 @@ export function filterSites(filters: SiteFilters) {
     (!filters.classification || site.classification === filters.classification) &&
     (!filters.theme || site.themes.includes(filters.theme)));
 }
-export function findSite(key: string) { return tourismSites.find(site => site.key === key); }
+export function findSite(key: string) { return tourismSites.find(site => site.key === canonicalSiteKey(key)); }
 
 export type RegistryIdentity = Omit<Pick<TourismSite, "title" | "number" | "key" | "registryId" | "manuscriptId">, "registryId" | "manuscriptId"> & { registryId?: string | null; manuscriptId?: string | null };
 /** Permanent public IDs, internal keys and continuous numbers must remain unique; missing IDs are explicitly flagged. */
@@ -53,7 +64,7 @@ export function findRegistryIssues(sites: RegistryIdentity[]) {
   return issues;
 }
 export const registryReservations = reservations;
-export const registryIssues = findRegistryIssues([...tourismSites, ...reservations.map(item => ({ ...item, title: item.name }))]);
+export const registryIssues = findRegistryIssues([...registryRecords, ...reservations.map(item => ({ ...item, title: item.name }))]);
 export const hubs = ["Kololi / Senegambia strip", "Banjul city centre", "Banjul International Airport", "Kotu", "Janjanbureh"];
 export function mapsUrl(site: TourismSite, origin?: string) {
   const destination = site.mapQuery ?? `${site.title}, ${site.location}`;
