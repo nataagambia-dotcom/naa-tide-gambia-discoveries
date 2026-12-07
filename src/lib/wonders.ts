@@ -60,7 +60,7 @@ export const wonders = [
     id: "hidden-islands", title: "A Nation of Hidden Islands",
     subtitle: "Discover the extraordinary islands of The Gambia.",
     description: "Follow the waters from Atlantic sanctuaries to historic river settlements. Your country. Your islands. Your next adventure.",
-    photo: islandHero, label: "Islands & River Landscapes", theme: "river",
+    photo: islandHero, label: "Islands", theme: "river",
     path: "/wonders/hidden-islands" as const,
   },
 ];

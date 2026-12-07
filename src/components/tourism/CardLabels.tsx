@@ -24,9 +24,9 @@ const unescoKeys = new Set(["NATAA-ID-D001", "NATAA-ID-D002", "NATAA-ID-D003", "
 export const isUnescoSite = (site?: TourismSite) => !!site && unescoKeys.has(site.key);
 
 export function CategoryLabel({ label, site }: { label?: string; site?: TourismSite }) {
-  if (isUnescoSite(site)) return <span className="category-label category-label-unesco">UNESCO</span>;
+  if (isUnescoSite(site) && site?.categoryLabel !== "Islands" && label !== "Islands") return <span className="category-label category-label-unesco">UNESCO</span>;
   const matched = allThemes.find(theme => theme.categories.some(category => category.siteKeys.includes(site?.key ?? "")));
-  const title = label || site?.categoryLabel || matched?.name || site?.themes[0] || "Explore The Gambia";
+  const title = site?.categoryLabel === "Islands" ? "Islands" : label || site?.categoryLabel || matched?.name || site?.themes[0] || "Explore The Gambia";
   const exact = allThemes.find(theme => theme.name.toLowerCase() === title.toLowerCase());
   const tone = exact?.num ?? categoryTones.find(([pattern]) => pattern.test(title))?.[1]
     ?? (Array.from(title).reduce((sum, character) => sum + character.charCodeAt(0), 0) % 27 + 1);

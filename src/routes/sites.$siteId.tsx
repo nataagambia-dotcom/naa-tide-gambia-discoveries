@@ -8,6 +8,7 @@ import { SitePhoto } from "@/components/tourism/SitePhoto";
 import { VisitAction } from "@/components/tourism/VisitAction";
 import { TripPlannerButton } from "@/components/tourism/TripPlannerButton";
 import { PassIndicator } from "@/components/tourism/PassIndicator";
+import { IslandDocumentary } from "@/components/tourism/IslandDocumentary";
 import { FurtherReading } from "@/components/tourism/FurtherReading";
 import { findSite, tourismSites, hubs, kuntaVisit, mapsUrl } from "@/lib/tourism";
 
@@ -50,6 +51,7 @@ function SiteDossier() {
       <section id="location" className="dossier-section"><p className="section-number">Find your way</p><h2>Location & getting there</h2><p className="location-callout"><MapPin />{site.location}</p><p>{visit?.directions ?? site.directions}</p><div className="map-surface"><iframe title={`Map showing ${site.title}`} src={`https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=14&output=embed`} width="100%" height="360" loading="lazy" allowFullScreen referrerPolicy="no-referrer-when-downgrade" /></div><Button asChild><a href={mapsUrl(site)} target="_blank" rel="noopener noreferrer"><Navigation />Open in Google Maps<ExternalLink /></a></Button></section>
       <section className="dossier-section"><h2>Distance from</h2><div className="distance-list">{hubs.map((hub, i) => <div key={hub}><div><strong>{hub}</strong><p>{visit?.distances[i] ?? site.distances[i] ?? "Not confirmed yet"}</p></div></div>)}</div><p className="editorial-note">Approximate road distance and driving time; ferry and road conditions can change journey times.</p></section>
       <section className="dossier-section"><h2>Tips for your visit</h2><ul className="highlight-list">{(visit?.tips ?? [site.visitorNote]).map(tip => <li key={tip}>{tip}</li>)}</ul></section>
+      <IslandDocumentary siteKey={site.key} />
       <FurtherReading site={site} />
     </div><aside id="plan" className="dossier-sidebar">
       <section className="plan-visit"><p className="section-number">Before you go</p><h2>Plan your visit</h2><dl>{[

@@ -59,7 +59,7 @@ function WondersPage() {
             const destination = wonder.path === "/sites/$siteId"
               ? { to: wonder.path, params: { siteId: wonder.siteKey } }
               : wonder.path === "/wonders/hidden-islands"
-              ? { to: wonder.path, search: { q: "", interest: "All", page: 1 } }
+              ? { to: wonder.path, search: { q: "", interest: "All", page: 1, videoQ: "" } }
               : { to: wonder.path };
             return <article key={wonder.id} className={`signature-card signature-${wonder.theme}`}>
               <div className="signature-card-media">

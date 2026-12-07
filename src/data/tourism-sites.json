@@ -340,6 +340,7 @@
   "manuscriptId": "NATAA ID-P006",
   "registryId": "NATAA ID-P006",
   "key": "NATAA-ID-P006",
+  "categoryLabel": "Islands",
   "classification": "Platinum",
   "region": "Greater Banjul & Capital District",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
@@ -5821,7 +5822,7 @@
  },
  {
   "number": 89,
-  "title": "Lamin Lodge & Mangrove Creek",
+  "title": "Lamin Lodge & Daranka Mangrove Creek",
   "manuscriptId": "NATAA ID-G062",
   "registryId": "NATAA ID-G062",
   "key": "NATAA-ID-G062",
@@ -5834,9 +5835,9 @@
    "Rivers & Wetlands",
    "Ecotourism"
   ],
-  "description": "Lamin Lodge overlooks mangrove waterways, offering a perspective on the estuary's tidal landscape.",
-  "storyTitle": "Lamin Lodge & Mangrove Creek — A closer look",
-  "story": "Lamin Lodge is associated with the mangrove creek landscape, where the view changes with the tide. A visit can connect waterside architecture with birdlife and estuarine ecology. Check the lodge's current operating status and boat arrangements.",
+  "description": "Lamin Lodge & Daranka Mangrove Creek opens a window onto The Gambia’s tidal waterways. Discover a waterside landscape of winding channels, mangrove habitats and birdlife, where the rhythm of the tides connects nature with nearby communities.",
+  "storyTitle": "Lamin Lodge & Daranka Mangrove Creek — A closer look",
+  "story": "Around Lamin and Daranka, the waterways offer a quieter kind of coastal discovery. Mangroves shelter aquatic life and help protect muddy shores, while their winding channels reveal the relationship between estuarine ecology and local livelihoods. Begin with the lodge’s waterside setting and explore the surrounding creek landscape with a local guide. Confirm the lodge’s current operating status, tides and boat arrangements before travelling.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
@@ -5853,21 +5854,21 @@
   "photos": [
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Lamin Lodge & Mangrove Creek area, The Gambia",
+    "alt": "Lamin Lodge & Daranka Mangrove Creek area, The Gambia",
     "credit": "Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gambia_%28463327432%29.jpg/1280px-Gambia_%28463327432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Lamin Lodge & Mangrove Creek area, The Gambia",
+    "alt": "Lamin Lodge & Daranka Mangrove Creek area, The Gambia",
     "credit": "Photo: Greg Walters from Eaton, United States / Wikimedia Commons (CC BY 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_(463327432).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Abuko_Nature_Reserve%2C_Gambia_-_December_2013.jpg/1280px-Abuko_Nature_Reserve%2C_Gambia_-_December_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Lamin Lodge & Mangrove Creek area, The Gambia",
+    "alt": "Lamin Lodge & Daranka Mangrove Creek area, The Gambia",
     "credit": "Photo: Theinfamousfinatic / Wikimedia Commons (CC BY-SA 3.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Abuko_Nature_Reserve,_Gambia_-_December_2013.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
@@ -5894,6 +5895,7 @@
   "manuscriptId": "NATAA ID-G063",
   "registryId": "NATAA ID-G063",
   "key": "NATAA-ID-G063",
+  "categoryLabel": "Islands",
   "classification": "Gold",
   "region": "West Coast Region",
   "location": "West Coast Region, The Gambia",
@@ -6846,6 +6848,7 @@
   "manuscriptId": "NATAA ID-D001",
   "registryId": "NATAA ID-D001",
   "key": "NATAA-ID-D001",
+  "categoryLabel": "Islands",
   "classification": "Diamond",
   "region": "North Bank Region",
   "location": "North Bank Region, The Gambia",
@@ -7119,6 +7122,7 @@
   "manuscriptId": "NATAA ID-G070",
   "registryId": "NATAA ID-G070",
   "key": "NATAA-ID-G070",
+  "categoryLabel": "Islands",
   "classification": "Gold",
   "region": "North Bank Region",
   "location": "North Bank Region, The Gambia",
@@ -8406,6 +8410,7 @@
   "manuscriptId": "NATAA ID-G081",
   "registryId": "NATAA ID-G081",
   "key": "NATAA-ID-G081",
+  "categoryLabel": "Islands",
   "classification": "Gold",
   "region": "North Bank Region",
   "location": "North Bank Region, The Gambia",
@@ -9736,6 +9741,7 @@
   "manuscriptId": "NATAA ID-P050",
   "registryId": "NATAA ID-P050",
   "key": "NATAA-ID-P050",
+  "categoryLabel": "Islands",
   "classification": "Platinum",
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
@@ -11889,6 +11895,7 @@
   "manuscriptId": "NATAA ID-G105",
   "registryId": "NATAA ID-G105",
   "key": "NATAA-ID-G105",
+  "categoryLabel": "Islands",
   "classification": "Gold",
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
@@ -13743,7 +13750,7 @@
   "region": "Region not confirmed yet",
   "location": "Tanbi estuary · administrative boundary to confirm, The Gambia",
   "locality": "Tanbi estuary · administrative boundary to confirm",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -13807,7 +13814,7 @@
   "region": "Region not confirmed yet",
   "location": "Tanbi estuary, The Gambia",
   "locality": "Tanbi estuary",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -13871,7 +13878,7 @@
   "region": "Region not confirmed yet",
   "location": "Lamin–Daranka waterways, The Gambia",
   "locality": "Lamin–Daranka waterways",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -13935,7 +13942,7 @@
   "region": "Region not confirmed yet",
   "location": "Lower River Gambia estuary · near Dog Island, The Gambia",
   "locality": "Lower River Gambia estuary · near Dog Island",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14003,7 +14010,7 @@
   "region": "Region not confirmed yet",
   "location": "Lower River Region · gazetteer near Bambali; documentary location unresolved, The Gambia",
   "locality": "Lower River Region · gazetteer near Bambali; documentary location unresolved",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Heritage & Culture",
    "Rivers & Wetlands",
@@ -14071,7 +14078,7 @@
   "region": "Central River Region",
   "location": "Central River Region · Niamina Dankunku, The Gambia",
   "locality": "Central River Region · Niamina Dankunku",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14135,7 +14142,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14199,7 +14206,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14263,7 +14270,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14327,7 +14334,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14391,7 +14398,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14455,7 +14462,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14519,7 +14526,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14583,7 +14590,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14647,7 +14654,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14711,7 +14718,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14775,7 +14782,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14839,7 +14846,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14903,7 +14910,7 @@
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": "Central River Region",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",
@@ -14967,7 +14974,7 @@
   "region": "Region not confirmed yet",
   "location": "Western Gambia · region to confirm, The Gambia",
   "locality": "Western Gambia · region to confirm",
-  "categoryLabel": "Islands & River Landscapes",
+  "categoryLabel": "Islands",
   "themes": [
    "Rivers & Wetlands",
    "Nature & Wildlife",

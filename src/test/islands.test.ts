@@ -1,12 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { filterIslands, islands, islandsAwaitingIds } from "@/lib/islands";
+import { filterIslands, islands, islandsAwaitingIds, filterIslandChapters, islandChapterUrl } from "@/lib/islands";
+import { findSite, filterSites } from "@/lib/tourism";
 import { filterTier, findTier } from "@/lib/classification";
 import themeRecords from "@/data/themes.json";
 
 describe("Hidden Islands registry integrity", () => {
-  it("keeps all 27 manuscript entries with distinct collection slugs", () => {
-    expect(islands).toHaveLength(27);
-    expect(new Set(islands.map(island => island.slug)).size).toBe(27);
+  it("shows 25 island entries with distinct collection slugs", () => {
+    expect(islands).toHaveLength(25);
+    expect(new Set(islands.map(island => island.slug)).size).toBe(25);
   });
   it("resolves every displayed identity from the master registry or approved reservations", () => {
     for (const island of islands) {
@@ -62,13 +63,12 @@ describe("Hidden Islands registry integrity", () => {
   });
   it("filters interests and accepts an unknown filter as All", () => {
     expect(filterIslands("", "History").every(island => island.interests.includes("History"))).toBe(true);
-    expect(filterIslands("", "unknown")).toHaveLength(27);
+    expect(filterIslands("", "unknown")).toHaveLength(25);
   });
 });
 describe("Owner-approved new island registrations", () => {
   it.each([
-    ["Chitabong Island", "G118", 208], ["Daranka Island", "G119", 209],
-    ["Lamin Island", "G120", 210], ["Pelican Island", "G121", 211],
+    ["Chitabong Island", "G118", 208], ["Pelican Island", "G121", 211],
     ["Little Pappa Island", "G123", 214], ["N’Jubdu Island", "G124", 215],
     ["Pappa Island", "G125", 216], ["Ba Faraba Island", "G126", 217],
     ["Pasul Island", "G127", 218], ["Pasari Island", "G128", 219],
@@ -83,5 +83,31 @@ describe("Owner-approved new island registrations", () => {
     expect(island?.site?.classification).toBe("Gold");
     expect(island?.site?.photos).toHaveLength(3);
     expect(filterIslands(String(number)).map(item => item.name)).toEqual([name]);
+  });
+});
+
+ describe("Island collection editorial rules", () => {
+  it.each(["Daranka Island", "Lamin Island"])("excludes %s without reusing its permanent identity", name => {
+    expect(islands.some(island => island.name === name)).toBe(false);
+    expect(filterIslands(name)).toEqual([]);
+    expect(filterSites({ q: name }).some(site => site.title === name)).toBe(true);
+  });
+  it("keeps G062 and number 89 for the renamed lodge and makes Daranka searchable", () => {
+    expect(findSite("NATAA-ID-G062")?.title).toBe("Lamin Lodge & Daranka Mangrove Creek");
+    expect(findSite("NATAA-ID-G062")?.number).toBe(89);
+    expect(filterSites({ q: "Daranka Mangrove Creek" }).map(site => site.key)).toContain("NATAA-ID-G062");
+  });
+  it("labels registered collection places Islands without changing classifications", () => {
+    expect(islands.every(island => island.site?.categoryLabel === "Islands")).toBe(true);
+    expect(findSite("NATAA-ID-D001")?.classification).toBe("Diamond");
+  });
+  it.each([["Bathurst", "dog-island", 150], ["birds", "pelican-island", 300], ["riverboats", "elephant-island", 329]])("finds the supplied %s chapter at its timestamp", (query, slug, seconds) => {
+    const matches = filterIslandChapters(String(query));
+    expect(matches.map(chapter => chapter.slug)).toEqual([slug]);
+    expect(islandChapterUrl(matches[0]!.seconds)).toBe(`https://www.youtube.com/watch?v=Sf1I1x3tw-k&t=${seconds}s`);
+  });
+  it("shows only the appropriate chapter on each individual dossier", () => {
+    expect(filterIslandChapters("", "NATAA-ID-P076").map(chapter => chapter.slug)).toEqual(["elephant-island"]);
+    expect(filterIslandChapters("", "NATAA-ID-G062")).toEqual([]);
   });
 });

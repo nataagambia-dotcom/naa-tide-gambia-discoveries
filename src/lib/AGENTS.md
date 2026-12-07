@@ -2,3 +2,4 @@
 - Wonders gateway order lives in wonders.ts and reuses signature collections and the river’s existing site key. Why: ordered discovery must preserve growing inventories and permanent identities.
 - Registry integrity includes registry-reservations.json; pending regional assignments are separate from nationwide sites. Why: approved reserved identities must not be reused or misleadingly located.
 - Islands resolve public ID, list number and classification from the master record (including manuscript ID fallback) or approved reservation in islands.ts; registration status stays separate. Why: approved identities must not appear unassigned or proposed.
+- Island documentary chapters and timestamps live in islands.ts and render through IslandDocumentary in the collection and matching dossiers; exclusions affect the collection only unless retirement is approved. Why: keep historical context consistent without discarding permanent identities.

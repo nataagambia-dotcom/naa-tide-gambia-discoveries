@@ -135,3 +135,10 @@
 - [x] Update regional and classification discovery; keep unconfirmed locations honest.
 - [x] Test identity preservation, reservation protection, filters and dossiers on desktop/phone.
 - [ ] Confirm administrative regions for Chitabong, Daranka, Lamin, Pelican, Sansankoto and Elephant; confirm Elephant's documentary location and Dankunku's distinct identity; confirm island coordinates/arrival points before map pins are added.
+
+# Island collection refinement
+- [x] Label island cards Islands and remove Lamin/Daranka from the collection.
+- [x] Update G062’s lodge/creek title consistently without changing its identity.
+- [x] Organise searchable Historical Chair segments with context and direct timestamps, including individual profiles.
+- [x] Verify collection, profiles and desktop/phone layouts.
+- [ ] Clarify whether Lamin G120 and Daranka G119 should also be retired from the master list (awaiting owner answer).
