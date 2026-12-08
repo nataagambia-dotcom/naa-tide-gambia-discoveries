@@ -8,3 +8,6 @@
 - Stories collection pages omit the cross-collection strip and scope topic results through storyTopicCollections, with explicit news-topic mappings rather than array positions. Why: each collection stays focused and unmatched filters never display unrelated content.
 - Off Season profile (/off-season, data in off-season.ts) shares SeasonCarousel with the homepage. Why: one source.
 - Sustainable chef profiles (/gambian-chefs-cooking-sustainably, data in sustainable-chefs.ts) share publisher credits and official cookbook links with the homepage; EcoLabel is editorial, never certification. Why: one verified source without implying accreditation.
+
+- Social exports for events, sites and experiences use event-share-card.ts and SocialShareButton; pre-render the blob before a native-share/download click and burn NaTAA branding into every format. Why: consistent branding and mobile user activation.
+- Year-specific event announcements live in dated-events.json with primary/directory provenance; happenings.ts keeps undated seasonal ideas out of live/upcoming status. Why: prior-year or month-level content is not evidence of a live event.

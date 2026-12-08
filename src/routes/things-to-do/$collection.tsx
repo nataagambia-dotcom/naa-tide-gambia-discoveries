@@ -1,3 +1,4 @@
+import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -27,7 +28,7 @@ function TtdCollectionPage() {
     <p className="ttd-hero-credit">{ttdCredit(c)}</p>
     <main className="tourism-main">
       <Link to="/things-to-do" className="editorial-back"><ArrowLeft />All Things to Do & See</Link>
-      <div className="trip-actions"><TripPlannerButton siteKey={`ttd:${c.slug}`} /></div>
+      <div className="trip-actions"><TripPlannerButton siteKey={`ttd:${c.slug}`} /><SocialShareButton label="Share this experience" card={{ title: c.title, when: "Plan your next adventure", place: "The Gambia", label: "Things to do", photoUrl: c.image, credit: ttdCredit(c) }} /></div>
       <section className="ttd-lead"><h2>{leadTitle}</h2><p>{leadText}</p></section>
       <h2 className="ttd-h2">Explore this collection</h2>
       <div className="ttd-filters">

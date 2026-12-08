@@ -1,6 +1,6 @@
 import { createFileRoute, Link, redirect } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, MapPin, Navigation, Clock, Banknote, CalendarCheck, Sun, Mail, Phone, ExternalLink, BookOpen, Share2 } from "lucide-react";
-import { useState } from "react";
+import { ArrowLeft, ArrowRight, MapPin, Navigation, Clock, Banknote, CalendarCheck, Sun, Mail, Phone, ExternalLink, BookOpen } from "lucide-react";
+import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { ClassificationBadge } from "@/components/tourism/ClassificationBadge";
@@ -30,23 +30,16 @@ export const Route = createFileRoute("/sites/$siteId")({
 function SiteDossier() {
   const { siteId } = Route.useParams();
   const site = findSite(siteId);
-  const [shareStatus, setShareStatus] = useState("");
   if (!site) return <div><SiteHeader /><main className="tourism-main empty-collection"><h1>Place not found</h1><Button asChild><Link to="/tourism-sites">Back to all places</Link></Button></main></div>;
   const visit = site.number === 105 ? kuntaVisit : null;
   const previous = tourismSites.find(s => s.number === site.number - 1);
   const next = tourismSites.find(s => s.number === site.number + 1);
   const mapQuery = site.coords ? site.coords.join(",") : site.mapQuery ?? `${site.title}, ${site.location}`;
   const highlights = visit?.highlights ?? site.description.split(/(?<=[.!?])\s+/).filter(Boolean).slice(0, 3);
-  const share = async () => {
-    try {
-      if (navigator.share) await navigator.share({ title: site.title, url: window.location.href });
-      else { await navigator.clipboard.writeText(window.location.href); setShareStatus("Link copied"); }
-    } catch { setShareStatus("Use your browser’s address bar to copy this page’s link."); }
-  };
   const unknown = "Not confirmed yet";
   return <div className="min-h-screen dossier-page"><SiteHeader /><main className="tourism-main dossier-main">
     <Link to="/tourism-sites" className="editorial-back"><ArrowLeft />All {tourismSites.length} Tourism Sites & Places</Link>
-    <header className="dossier-heading"><p className="section-number">{String(site.number).padStart(3, "0")} / {site.region}</p><div className="dossier-registry"><ClassificationBadge classification={site.classification} /><span>{site.registryId ?? site.manuscriptId}</span><PassIndicator included={site.passIncluded} /></div><h1>{site.title}</h1><p className="dossier-location"><MapPin />{site.location}</p><div className="dossier-actions"><VisitAction siteKey={site.key} /><TripPlannerButton siteKey={site.key} /><Button variant="ghost" onClick={() => void share()}><Share2 />Share this place</Button><span role="status">{shareStatus}</span></div></header>
+    <header className="dossier-heading"><p className="section-number">{String(site.number).padStart(3, "0")} / {site.region}</p><div className="dossier-registry"><ClassificationBadge classification={site.classification} /><span>{site.registryId ?? site.manuscriptId}</span><PassIndicator included={site.passIncluded} /></div><h1>{site.title}</h1><p className="dossier-location"><MapPin />{site.location}</p><div className="dossier-actions"><VisitAction siteKey={site.key} /><TripPlannerButton siteKey={site.key} /><SocialShareButton label="Share this place" card={{ title: site.title, when: `${site.registryId ?? site.manuscriptId} · ${site.classification}`, place: site.location, label: "Discover this place", photoUrl: site.photos[0]?.url, credit: site.photos[0] ? site.photos[0].credit : undefined, attribution: site.photos[0] ? `${site.photos[0].credit} · ${site.photos[0].source}` : undefined, pageUrl: `/sites/${site.key}` }} /></div></header>
     <div className="dossier-gallery">{[0, 1, 2].map((index) => <SitePhoto key={index} title={site.title} priority {...(site.photos[index] ? { photo: site.photos[index] } : {})} />)}</div>
     <nav className="dossier-jump" aria-label="On this page">{[["about", "The place"], ["plan", "Plan your visit"], ["location", "Map & directions"], ["sources", "Further reading"]].map(([id, label]) => <Button key={id} asChild variant="ghost"><a href={`#${id}`}>{label}</a></Button>)}</nav>
     <div className="dossier-layout"><div className="dossier-editorial">

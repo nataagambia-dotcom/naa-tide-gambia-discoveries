@@ -1,3 +1,4 @@
+import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -28,6 +29,7 @@ function ExperiencePage() {
     <main className="tourism-main">
       <Link to="/experience/traditional/$collection" params={{ collection: e.collection.toLowerCase() }} className="editorial-back"><ArrowLeft />{col?.name}</Link>
       <div className="challenge-inline"><ChallengeButton itemKey={expKey(e.id)} kind="experience" /><Link to="/challenge">My NaTAA Gambia Challenge</Link></div>
+      <SocialShareButton label="Share this experience" card={{ title: e.title, when: e.id, place: "The Gambia", label: "Authentic experience", photoUrl: e.photo?.url, credit: photoCredit(e.photo) }} />
       {e.sub && <p className="exp-eyebrow">{e.subCode} · {e.sub}</p>}
       <section className="ttd-lead"><h2>The story</h2><p>{e.intro}</p></section>
       <h2 className="ttd-h2">Four chapters of the experience</h2>

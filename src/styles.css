@@ -3875,3 +3875,24 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 @media (prefers-reduced-motion: reduce) {
   .hsc-home-card, .hsc-home-media > img, .gcs-related-card .gcs-photo img { transition: none; }
 }
+
+/* Shared, pixel-branded social exports; do not alter surrounding discovery layouts. */
+.social-share-trigger { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; padding: .55rem .8rem; border-radius: .4rem; border: 1px solid var(--border); background: var(--background); color: var(--primary); font-size: .78rem; font-weight: 700; cursor: pointer; }
+.social-share-dialog { max-height: 92dvh; overflow-y: auto; width: calc(100% - 24px); max-width: 560px; }
+.social-share-formats, .social-share-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.social-share-formats button, .social-share-actions button { border: 1px solid var(--border); border-radius: .5rem; padding: .6rem .75rem; font-size: .8rem; font-weight: 700; cursor: pointer; }
+.social-share-formats button[aria-pressed=true], .social-share-actions button:first-child { background: var(--primary); color: var(--primary-foreground); }
+.social-share-actions button { display: inline-flex; gap: .4rem; align-items: center; }
+.social-share-actions button:disabled { opacity: .4; cursor: wait; }
+.social-share-preview { background: var(--muted); display: grid; place-items: center; min-height: 200px; border-radius: .5rem; padding: .65rem; }
+.social-share-preview img { max-height: 44dvh; width: auto; max-width: 100%; object-fit: contain; }
+.social-share-note { color: var(--muted-foreground); font-size: .75rem; line-height: 1.5; }
+.hap-card > .social-share-trigger { margin: 0 1rem 1rem; }
+.hap-card-source { font-size: .72rem; margin: .5rem 1rem; color: var(--muted-foreground); }
+.hap-card-source a { text-decoration: underline; }
+.hap-card-main { display: block; }
+.hap-card-main:hover h3 { color: var(--primary); }
+.sc-photo-item > .sc-photo { width: 100%; }
+.sc-photo-item > .social-share-trigger { margin-top: .5rem; }
+
+.hap-spot-panel .hap-card-source { color: var(--primary-foreground); opacity: .85; margin-left: 0; line-height: 1.55; }

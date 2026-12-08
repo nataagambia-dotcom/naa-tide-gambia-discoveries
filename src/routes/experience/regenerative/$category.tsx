@@ -1,3 +1,4 @@
+import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
@@ -22,11 +23,13 @@ function RegenPage() {
     {r.photo && <p className="ttd-hero-credit exp-hero-credit"><a href={r.photo.page} target="_blank" rel="noreferrer">{photoCredit(r.photo)}</a></p>}
     <main className="tourism-main">
       <Link to="/experience" hash="regenerative" className="editorial-back"><ArrowLeft />Experience The Gambia</Link>
+      <SocialShareButton label="Share this experience" card={{ title: r.title, when: r.id, place: "The Gambia", label: "Regenerative experience", photoUrl: r.photo?.url, credit: photoCredit(r.photo) }} />
       <section className="ttd-lead"><h2>Why it matters</h2><p>{r.intro}</p></section>
       <h2 className="ttd-h2">Ways to take part</h2>
       <div className="exp-acts">{r.activities.map(a => <article key={a.title} className="exp-act">
         <div className="labelled-media"><ExpFigure photo={a.photo} alt={a.title} /><CardLabels label={r.title} /></div>
         <div><h3>{a.title}</h3><p>{a.text}</p>
+          <SocialShareButton label="Share this activity" card={{ title: a.title, when: a.availability, place: a.hosts, label: "Regenerative activity", photoUrl: a.photo?.url, credit: photoCredit(a.photo) }} />
           <p className="exp-hosts"><strong>Local hosts:</strong> {a.hosts}</p>
           <p className="exp-avail"><strong>Availability:</strong> {a.availability}</p></div>
       </article>)}</div>

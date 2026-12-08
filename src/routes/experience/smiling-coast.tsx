@@ -1,9 +1,10 @@
+import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, CalendarDays, LayoutGrid } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ExpFigure } from "@/components/experience/ExpFigure";
-import { months } from "@/lib/experience";
+import { months, photoCredit } from "@/lib/experience";
 import { CardLabels } from "@/components/tourism/CardLabels";
 
 export const Route = createFileRoute("/experience/smiling-coast")({
@@ -57,10 +58,10 @@ function MonthCard({ m, color }: { m: (typeof months)[number]; color: string }) 
       <div className="min-w-0"><p className="sc-month-name">{m.name}</p><h3>{m.headline}</h3><p className="sc-month-meta">{m.theme} · {m.season}</p></div>
     </header>
     <p className="sc-month-summary">{m.summary}</p>
-    <div className="sc-photos">{m.items.map(it => <button type="button" key={it.title} className="sc-photo">
+    <div className="sc-photos">{m.items.map(it => <div className="sc-photo-item" key={it.title}><button type="button" key={it.title} className="sc-photo">
       <div className="labelled-media"><ExpFigure photo={it.photo} alt={it.title} /><CardLabels label={m.theme.replace(/^Theme:\s*/, "")} /></div>
       <strong>{it.title}</strong><span>{it.place}</span>
-    </button>)}</div>
+    </button><SocialShareButton card={{ title: it.title, when: `${m.name} · Seasonal experience; exact dates not confirmed`, place: it.place, label: "Smiling Coast experience", photoUrl: it.photo?.url, credit: photoCredit(it.photo), pageUrl: `/experience/smiling-coast?month=${m.num}` }} /></div>)}</div>
   </section>;
 }
 

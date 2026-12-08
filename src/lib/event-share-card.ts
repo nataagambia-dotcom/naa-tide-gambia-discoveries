@@ -1,70 +1,91 @@
-/** Draws a 1080×1350 social-ready event card in the browser and downloads or shares it. */
-export type ShareEvent = { title: string; when: string; place: string; label: string; photoUrl?: string | undefined };
+import logo from "@/assets/nataa-logo.png.asset.json";
+
+/** One branded renderer for events, registered places and experiences. Browser APIs run only on demand. */
+export type ShareEvent = { title: string; when: string; place: string; label: string; photoUrl?: string | undefined; credit?: string | undefined; pageUrl?: string | undefined; attribution?: string | undefined };
+export type SocialFormat = "feed" | "story";
+export const socialDimensions = (format: SocialFormat) => ({ width: 1080, height: format === "story" ? 1920 : 1350 });
+export const socialFilename = (title: string, format: SocialFormat) => `nataa-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "discovery"}-${format}.png`;
 
 function loadImage(src: string) {
-  return new Promise<HTMLImageElement>((res, rej) => {
+  return new Promise<HTMLImageElement>((resolve, reject) => {
     const img = new Image(); img.crossOrigin = "anonymous";
-    img.onload = () => res(img); img.onerror = rej; img.src = src;
+    const timer = setTimeout(() => reject(new Error("Image unavailable")), 8000);
+    img.onload = () => { clearTimeout(timer); resolve(img); };
+    img.onerror = () => { clearTimeout(timer); reject(new Error("Image unavailable")); };
+    img.src = src;
   });
 }
-
-function wrap(ctx: CanvasRenderingContext2D, text: string, max: number) {
-  const lines: string[] = []; let line = "";
-  for (const w of text.split(" ")) {
-    const t = line ? `${line} ${w}` : w;
-    if (ctx.measureText(t).width > max && line) { lines.push(line); line = w; } else line = t;
+function lines(ctx: CanvasRenderingContext2D, text: string, width: number) {
+  const result: string[] = []; let line = "";
+  for (const word of text.split(/\s+/)) {
+    const next = line ? `${line} ${word}` : word;
+    if (ctx.measureText(next).width > width && line) { result.push(line); line = word; } else line = next;
   }
-  if (line) lines.push(line);
-  return lines.slice(0, 4);
+  if (line) result.push(line);
+  return result;
+}
+function fittedText(ctx: CanvasRenderingContext2D, text: string, x: number, y: number, width: number, height: number, initial: number, weight: string, color: string) {
+  let size = initial, rows: string[] = [];
+  do { ctx.font = `${weight} ${size}px system-ui, sans-serif`; rows = lines(ctx, text, width); if (rows.length * size * 1.22 <= height) break; size -= 2; } while (size > 16);
+  ctx.fillStyle = color;
+  rows.forEach((row, i) => ctx.fillText(row, x, y + i * size * 1.22, width));
 }
 
-async function render(e: ShareEvent): Promise<Blob> {
-  const W = 1080, H = 1350, c = document.createElement("canvas");
+export async function renderSocialCard(e: ShareEvent, format: SocialFormat = "feed"): Promise<Blob> {
+  const { width: W, height: H } = socialDimensions(format), c = document.createElement("canvas");
   c.width = W; c.height = H;
-  const ctx = c.getContext("2d")!;
-  const bg = ctx.createLinearGradient(0, 0, W, H);
-  bg.addColorStop(0, "#0b1f3a"); bg.addColorStop(1, "#123a5e");
-  ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
-  if (e.photoUrl) {
-    try {
-      const img = await loadImage(e.photoUrl);
-      const ph = 780, s = Math.max(W / img.width, ph / img.height);
-      ctx.drawImage(img, (W - img.width * s) / 2, (ph - img.height * s) / 2, img.width * s, img.height * s);
-      const fade = ctx.createLinearGradient(0, 460, 0, 800);
-      fade.addColorStop(0, "rgba(11,31,58,0)"); fade.addColorStop(1, "#0b1f3a");
-      ctx.fillStyle = fade; ctx.fillRect(0, 0, W, 800);
-    } catch { /* keep the plain card if the photo cannot be drawn */ }
+  const ctx = c.getContext("2d"); if (!ctx) throw new Error("Image cards are unavailable in this browser.");
+  const [photo, brand] = await Promise.all([e.photoUrl ? loadImage(e.photoUrl).catch(() => null) : null, loadImage(logo.url).catch(() => null)]);
+  ctx.fillStyle = "#0b1f3a"; ctx.fillRect(0, 0, W, H);
+  const ph = format === "story" ? 1190 : 700;
+  if (photo) {
+    const scale = Math.max(W / photo.width, ph / photo.height);
+    ctx.drawImage(photo, (W - photo.width * scale) / 2, (ph - photo.height * scale) / 2, photo.width * scale, photo.height * scale);
   }
-  ctx.fillStyle = "#e9c46a";
-  ctx.font = "800 30px system-ui, sans-serif";
-  ctx.fillText(`✦  ${e.label.toUpperCase()}`, 72, 860);
-  ctx.fillStyle = "#ffffff"; ctx.font = "800 76px Georgia, serif";
-  let y = 960;
-  for (const l of wrap(ctx, e.title, W - 144)) { ctx.fillText(l, 72, y); y += 86; }
-  ctx.fillStyle = "#f4e3b5"; ctx.font = "600 36px system-ui, sans-serif";
-  ctx.fillText(e.when, 72, y + 20);
-  ctx.font = "500 32px system-ui, sans-serif";
-  ctx.fillText(e.place.length > 52 ? `${e.place.slice(0, 50)}…` : e.place, 72, y + 70);
-  ctx.fillStyle = "#e9c46a"; ctx.fillRect(72, H - 150, 120, 5);
-  ctx.fillStyle = "#ffffff"; ctx.font = "800 34px system-ui, sans-serif";
-  ctx.fillText("NaTAA Gambia", 72, H - 90);
-  ctx.fillStyle = "#c9d6e6"; ctx.font = "500 28px system-ui, sans-serif";
-  ctx.fillText("Come. Experience. Belong.", 72, H - 48);
-  return new Promise((res, rej) => c.toBlob(b => (b ? res(b) : rej(new Error("render"))), "image/png"));
+  const fade = ctx.createLinearGradient(0, 0, 0, ph + 100);
+  fade.addColorStop(0, "rgba(11,31,58,.2)"); fade.addColorStop(.55, "rgba(11,31,58,.1)"); fade.addColorStop(1, "#0b1f3a");
+  ctx.fillStyle = fade; ctx.fillRect(0, 0, W, ph + 100);
+  // Burn the watermark into the pixels after the photograph, never as a removable layer.
+  if (brand) {
+    const stamp = document.createElement("canvas"); stamp.width = 500; stamp.height = 500;
+    const sc = stamp.getContext("2d");
+    if (sc) {
+      sc.drawImage(brand, 0, 0, 500, 500);
+      const image = sc.getImageData(0, 0, 500, 500);
+      for (let i = 0; i < image.data.length; i += 4) {
+        if (image.data[i]! > 235 && image.data[i + 1]! > 235 && image.data[i + 2]! > 235) image.data[i + 3] = 0;
+      }
+      sc.putImageData(image, 0, 0);
+      ctx.save(); ctx.globalAlpha = .24; ctx.drawImage(stamp, 140, ph / 2 - 400, 800, 800); ctx.restore();
+    }
+  }
+  if (!brand) {
+  ctx.save(); ctx.translate(W / 2, ph * .62); ctx.rotate(-.18); ctx.globalAlpha = .2;
+  ctx.font = "900 100px system-ui, sans-serif"; ctx.fillStyle = "#ffffff"; ctx.textAlign = "center";
+  ctx.fillText("NaTAA Gambia", 0, 0, 920); ctx.restore();
+  }
+  ctx.font = "800 30px system-ui, sans-serif"; ctx.fillStyle = "#f9d649";
+  ctx.fillText("COME. EXPERIENCE. BELONG.", 64, format === "story" ? 170 : 75);
+  const base = H - 620;
+  fittedText(ctx, e.label.toUpperCase(), 64, base, 952, 62, 28, "800", "#f9d649");
+  fittedText(ctx, e.title, 64, base + 80, 952, 245, 68, "800", "#ffffff");
+  fittedText(ctx, e.when, 64, H - 285, 952, 70, 30, "700", "#f9d649");
+  fittedText(ctx, e.place, 64, H - 210, 952, 62, 28, "500", "#d8e3ee");
+  ctx.fillStyle = "#f9d649"; ctx.fillRect(64, H - 155, 952, 2);
+  ctx.font = "800 34px system-ui, sans-serif"; ctx.fillStyle = "#ffffff"; ctx.fillText("NaTAA Gambia", 64, H - 109);
+  fittedText(ctx, e.pageUrl ?? "Discover The Smiling Coast of Africa", 64, H - 76, 952, 24, 18, "500", "#d8e3ee");
+  fittedText(ctx, photo ? (e.credit ?? "") : "NaTAA editorial card · photograph unavailable", 64, H - 39, 952, 32, 16, "400", "#b8c7d9");
+  return new Promise((resolve, reject) => c.toBlob(b => b ? resolve(b) : reject(new Error("Your card could not be created.")), "image/png"));
 }
-
-export async function downloadEventCard(e: ShareEvent) {
-  const blob = await render(e);
-  const file = `nataa-${e.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.png`;
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob); a.download = file; a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+export function downloadSocialBlob(blob: Blob, filename: string) {
+  const url = URL.createObjectURL(blob), a = document.createElement("a"); a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 30_000);
 }
-
+export async function downloadEventCard(e: ShareEvent) { downloadSocialBlob(await renderSocialCard(e), socialFilename(e.title, "feed")); }
+export const socialCaption = (e: ShareEvent) => `${e.title} — ${e.when}. ${e.place}. #NaTAAGambia #VisitTheGambia #SmilingCoast${e.pageUrl ? `\n${e.pageUrl}` : ""}${e.attribution ? `\n${e.attribution}` : ""}`;
 export async function shareEventCard(e: ShareEvent) {
-  const blob = await render(e);
-  const f = new File([blob], "nataa-event.png", { type: "image/png" });
-  const data = { files: [f], title: e.title, text: `${e.title} — ${e.when}, ${e.place}. #VisitTheGambia` };
-  if (navigator.canShare?.(data)) return navigator.share(data);
-  return downloadEventCard(e);
+  const blob = await renderSocialCard(e), file = new File([blob], socialFilename(e.title, "feed"), { type: "image/png" });
+  const data = { files: [file], title: e.title, text: socialCaption(e) };
+  if (navigator.canShare?.(data)) { try { await navigator.share(data); return; } catch (error) { if (error instanceof DOMException && error.name === "AbortError") return; } }
+  downloadSocialBlob(blob, file.name);
 }

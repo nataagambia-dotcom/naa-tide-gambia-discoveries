@@ -6,7 +6,8 @@ import { SeeMore } from "@/components/SeeMore";
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { HappeningCard } from "@/components/happening/HappeningCard";
 import { months } from "@/lib/experience";
-import { filterHappenings, happeningThemes, happenings, upcomingFrom } from "@/lib/happenings";
+import { SocialShareButton } from "@/components/sharing/SocialShareButton";
+import { happeningDate, happeningShareCard, datedHappenings, filterHappenings, happeningThemes, happenings, upcomingFrom } from "@/lib/happenings";
 
 const BATCH = 9;
 
@@ -53,8 +54,9 @@ function WhatsHappening() {
       <div className="hap-key-text">
         <h2 id="hap-key-title" className="font-display">Key Upcoming Happenings</h2>
         <p className="hap-key-name">{k.title}</p>
-        <p className="hap-date">All of {k.monthName} · {k.season}</p>
+        <p className="hap-date">{happeningDate(k)}</p>
         <p>{k.place}</p>
+        <SocialShareButton card={happeningShareCard(k)} />
         <Link to="." search={{ month: k.monthIndex + 1 }} className="hap-link">Find out more</Link>
       </div>
       <div className="hap-key-media">
@@ -78,13 +80,14 @@ function WhatsHappening() {
           <strong>{m.short}</strong><span>{counts[i]}</span>
         </button>)}
       </div>
+      {(month === 12 || month === undefined) && <p className="hap-note">December 2026 research: {datedHappenings.filter(h => h.startDate).length} listings publish year-specific dates; {datedHappenings.filter(h => !h.startDate).length} further listings need their year or programme confirmed. Sources checked 8 December 2026. This is a curated selection, not a complete national count. Confirm details with organisers before travelling.</p>}
       <p className="hap-result">{list.length} happening{list.length === 1 ? "" : "s"}{monthIdx !== null ? ` in ${months[monthIdx]!.name}` : " through the year"}</p>
       <div className="hap-grid">{shown.map(h => <HappeningCard key={h.id} h={h} />)}</div>
       {list.length === 0 && <p className="hap-result">Nothing listed for this choice yet — try another month or theme.</p>}
       {shown.length < list.length && <SeeMore shown={shown.length} total={list.length}
         onMore={() => navigate({ to: ".", search: (prev) => ({ ...prev, page: page + 1 }), resetScroll: false })}
         onAll={() => navigate({ to: ".", search: (prev) => ({ ...prev, page: Math.ceil(list.length / BATCH) }), resetScroll: false })} />}
-      <p className="hap-note">Exact dates are being confirmed; each happening shows the month it takes place. See the full month-by-month story in the <Link to="/experience/smiling-coast">Smiling Coast Experience</Link>.</p>
+      <p className="hap-note">Sourced events show their published dates and verification notes. Seasonal experiences are month-level inspiration, not confirmed live events. See the full month-by-month story in the <Link to="/experience/smiling-coast">Smiling Coast Experience</Link>.</p>
     </section>
   </main></div>;
 }

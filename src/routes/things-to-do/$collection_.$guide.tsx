@@ -1,3 +1,4 @@
+import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -25,6 +26,7 @@ function GuidePage() {
     <p className="ttd-hero-credit">{ttdCredit(c)}</p>
     <main className="tourism-main">
       <Link to="/things-to-do/$collection" params={{ collection: c.slug }} className="editorial-back"><ArrowLeft />{c.title}</Link>
+      <SocialShareButton label="Share this experience" card={{ title: name, when: c.title, place: "The Gambia", label: "Experience guide", photoUrl: c.image, credit: ttdCredit(c) }} />
       <section className="ttd-lead"><h2>Discover the experience</h2><p>{leadText}</p><p>{name} is part of the {c.title} collection.</p></section>
       <div className="ttd-info">
         <div><h3>What to expect</h3><p>Not confirmed yet — details for this experience are being researched.</p></div>

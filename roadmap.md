@@ -149,3 +149,10 @@
 - [x] Organise searchable Historical Chair segments with context and direct timestamps, including individual profiles.
 - [x] Verify collection, profiles and desktop/phone layouts.
 - [x] Consolidate Lamin/Daranka under G062, retire separate G119/#209 and G120/#210 listings without reusing their IDs, and verify searches and old links.
+
+# Branded social sharing & December calendar
+- [x] Add downloadable branded feed/story cards for every event, site and experience.
+- [x] Research December 2026 listings, cite sources and distinguish date confirmation from seasonal experiences.
+- [x] Test downloads, formats, calendar status and phone/desktop sharing.
+- [ ] Verify the reported 50+ December total (My Gambia’s accessible calendar did not substantiate it; waiting for the exact page or screenshot).
+- [x] Cross-check all ten researched listings on official hotel/organiser websites; two have primary confirmation, eight retain My Gambia attribution and explicit confirmation notes.
