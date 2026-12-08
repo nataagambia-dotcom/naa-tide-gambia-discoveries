@@ -3787,6 +3787,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .gcs-story > .gcs-photo { overflow: hidden; border-radius: 1rem; }
 .gcs-story > .gcs-photo > img { max-height: 440px; }
 .gcs-story#ida-cham-njai > .gcs-photo > img { object-position: center 30%; }
+.gcs-story#baboucar-saho > .gcs-photo > img { object-fit: contain; background: var(--muted); }
 .gcs-story-copy { padding-top: 1.75rem; }
 .gcs-story-name { color: var(--brand-green); font-size: .72rem; font-weight: 900; letter-spacing: .11em; text-transform: uppercase; }
 .gcs-story h2 { max-width: 760px; margin: .55rem 0 .85rem; color: var(--brand-navy); font-size: clamp(1.85rem, 3.4vw, 2.75rem); line-height: 1.15; }
@@ -3860,6 +3861,8 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
   .food-chefs-link > .eco-label { grid-column: 1 / -1; }
   .gcs-hero-copy { min-height: 500px; padding: 40px 24px; }
   .gcs-hero-copy h1 { font-size: 2.75rem; }
+  .gcs-hero-photo { min-height: 0; }
+  .gcs-hero-photo > img { min-height: 0; height: auto; aspect-ratio: 16 / 10; }
   .gcs-intro { grid-template-columns: minmax(0, 1fr); }
   .gcs-reading-meta { grid-template-columns: auto 1fr auto; }
   .gcs-reading-meta small { grid-column: 3; margin-top: 0; }
