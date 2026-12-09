@@ -4267,3 +4267,8 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .sp-quick-grid a:first-child { background: color-mix(in oklab, var(--brand-blue) 80%, black); }
 .sp-quick-grid strong { font-size: 15px; }
 .sp-quick-grid span { font-size: 12px; opacity: .8; }
+.header-utility { display: flex; align-items: center; }
+.header-reco { margin-right: auto; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; background: var(--cover-cta-green, #0b4d2c); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .04em; white-space: nowrap; }
+.header-reco svg { width: 14px; height: 14px; }
+.header-reco:hover, .header-reco:focus-visible { background: var(--cover-cta-green-hover, #083a21); color: #fff; }
+@media (max-width: 700px) { .header-reco { padding: 6px 10px; font-size: 11px; } }

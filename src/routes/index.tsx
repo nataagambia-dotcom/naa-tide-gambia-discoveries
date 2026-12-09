@@ -49,7 +49,6 @@ function Index() {
         <ExploreOpening>
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="home-opening-inner relative">
-              <Button asChild className="home-recommendations-cta home-recommendations-top"><Link to="/let-us-choose"><Sparkles />Get recommendations</Link></Button>
               <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
               <div className="home-discovery-tools">
               <DiscoverySearch />
