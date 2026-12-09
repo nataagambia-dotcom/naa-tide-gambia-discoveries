@@ -7,7 +7,7 @@ type Recording = { id: string; url?: string; title: string; channel: string; pub
 
 const recordings = data.recordings as Recording[];
 const topics = data.topics;
-const LANGS = ["English", "Mandinka", "Wolof", "Fula (Pulaar)", "Jola", "Serahule (Soninke)", "Serer", "Manjago", "Aku (Krio)", "Bambara", "French", "Arabic", "Not yet documented"];
+const LANGS = ["English", "Mandinka", "Wolof", "Fula (Pulaar)", "Jola", "Serahule (Soninke)", "Serer", "Manjago", "Aku (Krio)", "Bambara", "French", "Arabic"];
 const isYt = (r: Recording) => !r.url && /^[\w-]{11}$/.test(r.id);
 const href = (r: Recording, t = 0) => r.url ?? `https://www.youtube.com/watch?v=${r.id}${t ? `&t=${t}s` : ""}`;
 const fmt = (d: string) => /^\d{4}-\d{2}-\d{2}$/.test(d) ? new Date(`${d}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : d;
@@ -33,31 +33,11 @@ export function HistoricalChairArchive() {
     <div className="hc-top">
       <p className="hc-eyebrow">The living memory of a nation</p>
       <h2 id="hc-title">Explore the archive</h2>
-      <p>{recordings.length} recordings · {topics.length} historical and tourism subjects. Browse by topic or search for a speaker, place or recording.</p>
       <div className="hc-stats"><span><strong>{recordings.length}</strong> recordings</span><span><strong>{topics.length}</strong> subjects</span><span><strong>500–1,000</strong> recording target</span></div>
     </div>
 
-    <div className="hc-lang">
-      <Languages aria-hidden="true" />
-      <div>
-        <p className="hc-eyebrow">Listen in your language</p>
-        <h3>Our History. Our Voices. Our Languages.</h3>
-        <p>The history of The Gambia lives not only in written records but also in the languages, memories and voices of its people. The Historical Chair embraces this linguistic richness, providing a space for historical knowledge to be shared in the languages in which it has been carried across generations.</p>
-        <p>Through original conversations, oral testimonies, translations and transcripts, we seek to make this knowledge accessible while preserving the authenticity of the voices that tell our story.</p>
-        <p className="hc-note">For the long-term archive, recordings will support multiple spoken languages, searchable transcripts, English translations and subtitles wherever available.</p>
-        <label>Original spoken language
-          <select value={lang} onChange={e => setLang(e.target.value)}><option value="">All languages</option>{LANGS.map(l => <option key={l}>{l}</option>)}</select>
-        </label>
-      </div>
-    </div>
-
-    <div className="hc-recent">
-      <div className="hc-recent-head"><Sparkles aria-hidden="true" /><div><p className="hc-eyebrow">Recently added to the archive</p><p>When NaTAA added a recording — even if the original interview was conducted decades ago.</p></div></div>
-      <ol>{recent.map(r => <li key={r.id}><a href={href(r)} target="_blank" rel="noopener noreferrer">{r.title}</a>
-        <span>Recorded: {r.recorded ?? "Not yet documented"} · Published: {fmt(r.published)} · Added: {fmt(r.added)}</span></li>)}</ol>
-    </div>
-
-    <div className="hc-search"><Search aria-hidden="true" /><input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search a speaker, place, topic or recording…" aria-label="Search the archive" /></div>
+    <div className="hc-search"><Search aria-hidden="true" /><input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search a speaker, place, topic or recording…" aria-label="Search the archive" />
+      <select value={lang} onChange={e => setLang(e.target.value)} aria-label="Spoken language"><option value="">All languages</option>{LANGS.map(l => <option key={l}>{l}</option>)}</select></div>
     <div className="hc-modes" role="group" aria-label="Archive view">
       <button type="button" aria-pressed={mode === "all"} onClick={() => setMode("all")}>All recordings</button>
       <button type="button" aria-pressed={mode === "recent"} onClick={() => setMode("recent")}>Recently added</button>
@@ -88,16 +68,31 @@ export function HistoricalChairArchive() {
             <dl>
               {r.speaker && <><dt>Speaker</dt><dd>{r.speaker}</dd></>}
               <dt>Publisher</dt><dd>{r.channel}</dd>
-              <dt>Original recording</dt><dd>{r.recorded ?? "Not yet documented"}</dd>
+              {r.recorded && <><dt>Original recording</dt><dd>{r.recorded}</dd></>}
               <dt>Original publication</dt><dd>{fmt(r.published)}</dd>
               <dt>Added to The Historical Chair</dt><dd>{fmt(r.added)}</dd>
               <dt>Spoken language</dt><dd>{r.language}</dd>
-              <dt>Translations & subtitles</dt><dd>{r.subtitles ?? "Not yet documented"}</dd>
+              {r.subtitles && <><dt>Translations & subtitles</dt><dd>{r.subtitles}</dd></>}
             </dl>
             <a className="hc-watch" href={href(r)} target="_blank" rel="noopener noreferrer">Watch original recording ↗</a>
             {r.chapters.length > 0 && <details><summary>Discussion chapters</summary>{r.chapters.map(c => <p key={c.t}><a href={href(r, c.t)} target="_blank" rel="noopener noreferrer">{Math.floor(c.t / 60)}:{String(c.t % 60).padStart(2, "0")} — {c.label}</a></p>)}</details>}
           </div>
         </article>)}</div>}
+      </div>
+    </div>
+
+    <div className="hc-recent">
+      <div className="hc-recent-head"><Sparkles aria-hidden="true" /><div><p className="hc-eyebrow">Recently added to the archive</p><p>When NaTAA added a recording — even if the original interview was conducted decades ago.</p></div></div>
+      <ol>{recent.map(r => <li key={r.id}><a href={href(r)} target="_blank" rel="noopener noreferrer">{r.title}</a>
+        <span>{r.recorded ? `Recorded: ${r.recorded} · ` : ""}Published: {fmt(r.published)} · Added: {fmt(r.added)} · {r.language}</span></li>)}</ol>
+    </div>
+
+    <div className="hc-lang">
+      <Languages aria-hidden="true" />
+      <div>
+        <p className="hc-eyebrow">Listen in your language</p>
+        <h3>Our History. Our Voices. Our Languages.</h3>
+        <p>The history of The Gambia lives in the languages, memories and voices of its people — shared here in the languages in which it has been carried across generations.</p>
       </div>
     </div>
 
@@ -110,7 +105,7 @@ export function HistoricalChairArchive() {
     </div>
 
     <details className="hc-sources"><summary>Sources ({recordings.length})</summary>
-      <ol>{recordings.map(r => <li key={r.id}>{r.channel}. <cite>{r.title}</cite>. {r.published !== "Not yet documented" ? `${r.published}. ` : ""}{isYt(r) ? "YouTube. " : ""}<a href={href(r)} target="_blank" rel="noopener noreferrer">{href(r)}</a></li>)}</ol>
+      <ol>{recordings.map(r => <li key={r.id}>{r.channel}. <cite>{r.title}</cite>. {fmt(r.published)}. {isYt(r) ? "YouTube. " : ""}<a href={href(r)} target="_blank" rel="noopener noreferrer">{href(r)}</a></li>)}</ol>
     </details>
   </section>;
 }

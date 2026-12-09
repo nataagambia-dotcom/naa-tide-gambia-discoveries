@@ -4346,3 +4346,6 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .hc-sources summary { font-weight: 800; color: var(--brand-navy); cursor: pointer; }
 .hc-sources ol { padding-left: 22px; display: grid; gap: 6px; margin-top: 10px; overflow-wrap: anywhere; }
 @media (max-width: 760px) { .hc-work { grid-template-columns: 1fr; } .hc-work aside { position: static; } .hc-topics { max-height: 220px; } .hc-lang { grid-template-columns: 1fr; } }
+.hc-hero-sub{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#f5c518;margin:.25rem 0 .5rem}
+.hc-jump{display:inline-block;margin-top:1rem;padding:.6rem 1.2rem;border-radius:999px;background:#f5c518;color:#0b1f3a;font-weight:700;text-decoration:none}
+.hc-search select{margin-left:.5rem;border:0;background:transparent;font:inherit;color:inherit;max-width:11rem}

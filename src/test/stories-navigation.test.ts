@@ -22,7 +22,9 @@ describe("Stories destinations", () => {
   });
   it("removes the duplicate river group without breaking the other story destinations", () => {
     const groups = rightTabs.find(tab => tab.slug === "stories")?.groups ?? [];
-    expect(groups.length).toBe(3);
+    expect(groups.length).toBe(4);
+    expect(groups.find(g => g.title === "Hall of Gambian Legends & Icons")?.items).toEqual(["Hall of Gambian Legends & Icons"]);
+    expect(storyMenuTarget("The Historical Chair")).toEqual({ slug: "historians-chair" });
     expect(groups.flatMap(g => g.items)).not.toContain("The River That Named a Nation");
     expect(storyMenuTarget("Gambian Folktales")).toEqual({ slug: "folktales" });
     expect(storyMenuTarget("Gambia Tourism News")).toEqual({ slug: "tourism-news" });

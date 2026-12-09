@@ -97,8 +97,9 @@ export const rightTabs: NavTab[] = [
     label: "Stories of The Gambia", slug: "stories", intro,
     tagline: "The people, memories and traditions that shaped a nation.",
     groups: [
-      { title: "Voices & Legends", image: rootsElder, items: ["The Historian's Chair", "Hall of Gambian Legends & Icons", "Echoes of the Past"] },
-      { title: "Tales & Archives", image: musicPeople, items: ["Gambian Folktales", "Gambian Proverbs", "Gambia History & Archive Gallery"] },
+      { title: "Voices & Legends", image: rootsElder, items: ["The Historical Chair", "Echoes of the Past", "Gambia History & Archive Gallery"] },
+      { title: "Tales & Archives", image: musicPeople, items: ["Gambian Folktales", "Gambian Proverbs"] },
+      { title: "Hall of Gambian Legends & Icons", image: rootsElder, items: ["Hall of Gambian Legends & Icons"] },
       { title: "Gambia Tourism News", image: tourismMap, items: ["Gambia Tourism News"] },
     ],
   },

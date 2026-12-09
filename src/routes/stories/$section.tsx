@@ -50,11 +50,11 @@ function StorySectionPage() {
   const [lead, ...rest] = s.paras;
   return <div className={`min-h-screen bg-background st-tone-${idx}`}><SiteHeader />
     <header className="by-hero"><img src={s.photo.url} alt={s.photo.alt} width={1600} height={700} />
-      <div className="by-hero-text"><p>Stories of The Gambia · {String(idx + 1).padStart(2, "0")}</p><h1>{s.title}</h1><span>{lead}</span></div></header>
+      <div className="by-hero-text"><p>Stories of The Gambia · {String(idx + 1).padStart(2, "0")}</p>{s.slug === "historians-chair" ? <><h1>{s.title}</h1><strong className="hc-hero-sub">Listen to Our History Explained</strong><span>Preserving the voices of the past. Connecting the generations of tomorrow.</span><a className="hc-jump" href="#hc-title">Start listening ↓</a></> : <><h1>{s.title}</h1><span>{lead}</span></>}</div></header>
     <p className="ttd-hero-credit by-hero-credit"><a href={s.photo.source} target="_blank" rel="noopener noreferrer">{s.photo.credit}</a></p>
     <main className="tourism-main by-main">
       <Link to="/stories" className="editorial-back"><ArrowLeft />All Stories of The Gambia</Link>
-      {rest.length > 0 && <section className="st-intro">{rest.map(p => <p key={p}>{p}</p>)}</section>}
+      {rest.length > 0 && s.slug !== "historians-chair" && <section className="st-intro">{rest.map(p => <p key={p}>{p}</p>)}</section>}
       {s.slug === "historians-chair" && <HistoricalChairArchive />}
       {main && <div className="st-filter"><h2 className="by-h2">Explore {s.title}</h2><div className="st-chips st-chips-main" role="group" aria-label="Filter Tabs">{main.tabs.map((t, i) => <button key={t} type="button" aria-pressed={tab ? tab === t : i === 0} onClick={() => void navigate({ search: i === 0 ? {} : { tab: t }, resetScroll: false })}>{t}</button>)}</div>
         {s.tabGroups.slice(1).map(g => <div key={g.label}><h3 className="st-group-label">{g.label}</h3><Chips group={g} active={extra[g.label] ?? ""} onPick={t => setExtra({ ...extra, [g.label]: t })} /></div>)}</div>}
