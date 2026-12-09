@@ -189,3 +189,9 @@
 - [x] Add clickable location searches and Google Maps directions only; no interactive map or connector.
 - [x] Generate one requested tourism-and-bird-photography cover, clearly labelled as an illustration.
 - [x] Cross-check related registry profiles and verify filters, links and phone/desktop layout.
+
+# Three-pillar Challenge gateway
+- [x] Preserve the existing passport and add three shareable programme filters.
+- [x] Add polished creator information, a copyable collaboration brief and an interactive ambassador programme.
+- [x] Verify switching, saved progress, legacy links and phone layout.
+- [ ] Confirm the creator application email before enabling email delivery (waiting for owner confirmation).

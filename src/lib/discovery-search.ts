@@ -4,6 +4,7 @@ import { ttdCollections } from "./things-to-do";
 import { happenings } from "./happenings";
 
 const pages = [
+  { title: "NaTAA Gambia Challenge", to: "/challenge", keywords: "challenge passport influencer creator network ambassador programme collaboration", detail: "Your Explorer Passport and three NaTAA programmes" },
   { title: "Birding & Photography Hotspots", to: "/birding-hotspots", keywords: "birding birdwatching photography hotspots birds locations directions", detail: "Explore 51 birdwatching landscapes with directions" },
   { title: "Bird Directory — A Birder’s Paradise", to: "/birds", keywords: "birds bird birding species checklist Egyptian Plover bee eater", detail: "Explore 699 regional bird references and identification groups" },
   { title: "Where Nature Breathes", to: "/where-nature-breathes", keywords: "nature forest forests woodland canopy Abuko", detail: "Discover the forests and woodlands of The Gambia" },

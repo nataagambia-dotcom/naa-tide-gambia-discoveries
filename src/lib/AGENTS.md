@@ -21,3 +21,5 @@
 - Bird Directory (/birds) uses birds.ts and the fixed supplied birds.json reference set; preserve source numbering, regional-versus-occurrence labels and URL filters, with existing cover photography and external species photo references. Why: a regional list is not evidence of national occurrence and image generation was declined.
 
 - Birding hotspots (/birding-hotspots) use bird-hotspots.json and bird-hotspots.ts with explicit registry references, regional reconciliation and URL filters; map search and directions target the named hotspot, never a related profile’s different entrance. Why: destination suggestions must not invent precise access, sightings or registrations.
+
+- Challenge programme filters are validated URL state in challenge-programmes.ts; the existing passport remains the default with its original keys, XP and tabs, and ChallengeProgrammes renders the creator and ambassador editorial panels. Why: new programmes must not replace saved visitor progress or imply unconfirmed appointments.

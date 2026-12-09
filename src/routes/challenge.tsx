@@ -7,6 +7,8 @@ import { SeeMore } from "@/components/SeeMore";
 import { tourismSites, regions } from "@/lib/tourism";
 import { traditional, expCollections, expSlug, photoCredit } from "@/lib/experience";
 import { expKey, levelFor, levels, useChallenge } from "@/lib/challenge";
+import { challengeProgrammes, challengeSearch } from "@/lib/challenge-programmes";
+import { ChallengeProgrammes } from "@/components/challenge/ChallengeProgrammes";
 
 type Tab = "moments" | "sites" | "experiences" | "rewards";
 const tabs: { id: Tab; label: string }[] = [
@@ -17,13 +19,10 @@ const tabs: { id: Tab; label: string }[] = [
 ];
 
 export const Route = createFileRoute("/challenge")({
-  validateSearch: (search: Record<string, unknown>): { tab?: Tab } => {
-    const t = search["tab"];
-    return tabs.some(x => x.id === t) ? { tab: t as Tab } : {};
-  },
+  validateSearch: challengeSearch,
   head: () => ({ meta: [
     { title: "NaTAA Gambia Challenge — Your Explorer Passport | NaTAA Gambia" },
-    { name: "description", content: "Record the places you visited and the Gambian food and culture you experienced. Earn XP, levels and badges on your Explorer Passport." },
+    { name: "description", content: "Explore three NaTAA journeys: your original Explorer Passport, the Global Influencer & Creator Network and the Ambassador Programme." },
     { property: "og:title", content: "NaTAA Gambia Challenge" },
     { property: "og:description", content: "I tried domoda. I visited Kunta Kinteh Island. Collect your Gambian memories." },
     { property: "og:type", content: "website" },
@@ -49,7 +48,7 @@ const moments = [
 ].flatMap(m => { const e = traditional.find(t => t.id === m.id); return e ? [{ ...m, exp: e }] : []; });
 
 function ChallengePage() {
-  const { tab = "moments" } = Route.useSearch();
+  const { tab = "moments", programme = "passport" } = Route.useSearch();
   const done = useChallenge();
   const doneSet = useMemo(() => new Set(done), [done]);
   const visitedSites = tourismSites.filter(s => doneSet.has(s.key));
@@ -66,6 +65,9 @@ function ChallengePage() {
 
   return <div className="min-h-screen bg-background"><SiteHeader />
     <main className="chl-main">
+      <header className="initiative-intro"><p className="initiative-eyebrow">Discover. Document. Share. Inspire.</p><h2>Three ways to connect.<br /><em>One extraordinary Gambia.</em></h2><p>Collect your own memories, bring a creative perspective or discover the voices that champion our nation.</p></header>
+      <nav className="initiative-filters" aria-label="NaTAA Challenge programmes">{challengeProgrammes.map((p, i) => <Link key={p.id} to="/challenge" search={{ programme: p.id, ...(tab !== "moments" ? { tab } : {}) }} aria-current={programme === p.id ? "page" : undefined}><span>{String(i + 1).padStart(2, "0")}</span><strong>{p.title}</strong><small>{p.note}</small></Link>)}</nav>
+      {programme !== "passport" ? <ChallengeProgrammes programme={programme} /> : <>
       <section className="chl-hero">
         <div className="chl-hero-text">
           <p className="chl-kicker">Come. Experience. Belong.</p>
@@ -120,6 +122,7 @@ function ChallengePage() {
           <article className={`chl-badge tone-4 ${regionCount === regions.length ? "is-on" : ""}`}><MapPinned /><strong>All Regions Explorer</strong><span>{regionCount === regions.length ? "Unlocked!" : `${regionCount} of ${regions.length} regions`}</span></article>
         </div>
       </section>}
+      </>}
     </main></div>;
 }
 
