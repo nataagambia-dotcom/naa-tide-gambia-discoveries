@@ -4262,7 +4262,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .sp-quick { max-width: 1200px; margin: 0 auto; padding: 28px clamp(1rem, 4vw, 3rem) 8px; }
 .sp-quick-title { font-weight: 800; color: var(--brand-blue); letter-spacing: .06em; text-transform: uppercase; font-size: 13px; margin-bottom: 12px; }
 .sp-quick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
-.sp-quick-grid a { display: grid; gap: 4px; padding: 16px 18px; border-radius: 14px; background: var(--brand-blue); color: #fff; border-bottom: 4px solid var(--brand-yellow, #f5c400); transition: transform .15s; }
+.sp-quick-grid a { display: flex; flex-direction: column; overflow: hidden; padding: 0; border-radius: 14px; background: var(--brand-blue); color: #fff; border-bottom: 4px solid var(--brand-yellow, #f5c400); transition: transform .15s; }
 .sp-quick-grid a:hover, .sp-quick-grid a:focus-visible { transform: translateY(-2px); }
 .sp-quick-grid a:first-child { background: color-mix(in oklab, var(--brand-blue) 80%, black); }
 .sp-quick-grid strong { font-size: 15px; }
@@ -4273,3 +4273,10 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .header-reco svg { width: 14px; height: 14px; }
 .header-reco:hover, .header-reco:focus-visible { background: color-mix(in oklab, var(--brand-green) 92%, black); color: #fff; }
 @media (max-width: 700px) { .header-reco { padding: 6px 10px; font-size: 11px; } }
+
+.sp-quick-grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+.sp-q-text { display: grid; gap: 4px; padding: 14px 16px 16px; opacity: 1 !important; font-size: inherit !important; }
+.sp-quick-grid strong { color: #fff; font-size: 16px; }
+.sp-quick-grid em { color: var(--brand-yellow, #f5c400); font-family: inherit; font-weight: 600; }
+.header-reco { background: oklch(0.42 0.14 305); box-shadow: 0 0 0 3px color-mix(in oklab, var(--brand-yellow) 28%, transparent), 0 4px 14px -4px oklch(0.25 0.1 305); }
+.header-reco:hover, .header-reco:focus-visible { background: oklch(0.35 0.14 305); }

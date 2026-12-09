@@ -27,6 +27,19 @@ import { towns } from "@/lib/discover";
 import collections from "@/data/things-to-do.json";
 import { tourismSites, mapsUrl } from "@/lib/tourism";
 import { toggleTrip, useTripPlanner } from "@/lib/trip-planner";
+import qPlaces from "@/assets/quick/places.jpg.asset.json";
+import qGuides from "@/assets/quick/guides.jpg.asset.json";
+import qDrivers from "@/assets/quick/drivers.jpg.asset.json";
+import qStay from "@/assets/quick/stay.jpg.asset.json";
+import qPartners from "@/assets/quick/partners.jpg.asset.json";
+
+const QUICK: { title: string; sub: string; img: string; href?: string; search?: Record<string, string> }[] = [
+  { title: "Where to go", sub: "Let's help you choose the places and experiences", img: qPlaces.url, href: "#planner" },
+  { title: "Eat. Stay. Shop. Relax.", sub: "Hotels, Lodges & Guesthouses", img: qStay.url, search: { section: "featured", cat: "Hotels & Accommodation" } },
+  { title: "Experienced Guides & Tour Operators", sub: "To take you there", img: qGuides.url, search: { section: "essentials", cat: "Tour Guides & Tour Operators" } },
+  { title: "Getting around", sub: "Reliable drivers all round the clock", img: qDrivers.url, search: { section: "essentials", cat: "Transport & Mobility" } },
+  { title: "NaTAA Partner Services", sub: "Tourism services for all your needs while you explore our beautiful country", img: qPartners.url, search: { section: "partners" } },
+];
 import { buildItinerary, clock, durations, type PlannerPreferences } from "@/lib/smart-planner";
 
 const questions = [
@@ -220,11 +233,10 @@ export function SmartPlanner() {
         <nav className="sp-quick" aria-label="In a hurry? Find it fast">
           <p className="sp-quick-title">In a hurry? Find it fast</p>
           <div className="sp-quick-grid">
-            <a href="#planner"><strong>Places & experiences for you</strong><span>Let us choose where to go</span><em>First, let us help you choose the places and experiences you want to see</em></a>
-            <Link to="/top-picks" search={{ section: "essentials", cat: "Tour Guides & Tour Operators" }}><strong>Tour guides</strong><span>Guides & tour operators</span><em>Experienced guides</em></Link>
-            <Link to="/top-picks" search={{ section: "essentials", cat: "Transport & Mobility" }}><strong>Transportation</strong><span>Getting around</span><em>Reliable drivers</em></Link>
-            <Link to="/top-picks" search={{ section: "partners" }}><strong>NaTAA partner services</strong><span>Tourism partners</span><em>Tourism services for all your needs while you explore our beautiful country</em></Link>
-            <Link to="/top-picks" search={{ section: "featured", cat: "Hotels & Accommodation" }}><strong>Top Picks & Hotspots</strong><span>Eat. Stay. Shop. Relax. · Hotels, lodges & guesthouses</span></Link>
+            {QUICK.map((q) => {
+              const body = (<><img src={q.img} alt="" loading="lazy" /><span className="sp-q-text"><strong>{q.title}</strong><em>{q.sub}</em></span></>);
+              return q.href ? <a key={q.title} href={q.href}>{body}</a> : <Link key={q.title} to="/top-picks" search={q.search as never}>{body}</Link>;
+            })}
           </div>
         </nav>
         <div className="sp-main" id="planner">
