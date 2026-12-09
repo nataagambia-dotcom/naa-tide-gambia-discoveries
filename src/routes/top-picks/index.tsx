@@ -32,7 +32,7 @@ export const Route = createFileRoute("/top-picks/")({
 function TopPicks() {
   const s = Route.useSearch();
   const navigate = Route.useNavigate();
-  const section = s.section ?? "neighbourhoods";
+  const section = s.section ?? "featured";
   const set = (next: Search, replace = false) => void navigate({ search: next, replace, resetScroll: false });
   const base = sectionListings(section);
   const cats = categories(base);
@@ -50,7 +50,7 @@ function TopPicks() {
       <div className="directory-title-row"><div><h1>Top Picks & Hotspots</h1><p className="directory-lede">Eat. Stay. Shop. Relax. Discover.</p></div></div>
       <p className="directory-copy">Find places, neighbourhoods and trusted visitor services.</p>
     </div>
-    <nav className="tp-tabs" aria-label="Top Picks sections">{sections.map(x => { const Icon = icons[x.slug]; return <button key={x.slug} type="button" data-active={section === x.slug} onClick={() => set({ section: x.slug, ...(s.q ? { q: s.q } : {}) })}><Icon aria-hidden="true" /><span>{x.name}</span></button>; })}</nav>
+    <nav className="tp-tabs" aria-label="Top Picks sections">{sections.filter(x => x.slug !== "neighbourhoods").map(x => { const Icon = icons[x.slug]; return <button key={x.slug} type="button" data-active={section === x.slug} onClick={() => set({ section: x.slug, ...(s.q ? { q: s.q } : {}) })}><Icon aria-hidden="true" /><span>{x.name}</span></button>; })}</nav>
     <div className="tier-tools">
       <label className="search-field"><Search aria-hidden="true" /><Input aria-label="Search Top Picks" placeholder="Search a place, town or service" value={s.q ?? ""} onChange={e => { const n = { ...s }; delete n.page; if (e.target.value) n.q = e.target.value; else delete n.q; set(n, true); }} /></label>
       {(section === "featured" || section === "essentials") && <div className="tier-type-pills" role="group" aria-label="Filter by category">

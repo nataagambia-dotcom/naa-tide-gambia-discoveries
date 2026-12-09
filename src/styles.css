@@ -4255,3 +4255,15 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
   .home-page .home-opening-shade { background: linear-gradient(270deg, color-mix(in oklab, var(--home-navy) 80%, transparent) 0%, color-mix(in oklab, var(--home-navy) 40%, transparent) 40%, transparent 70%), linear-gradient(0deg, color-mix(in oklab, var(--home-navy) 60%, transparent), transparent 45%); }
 }
 .home-page .home-recommendations-top { margin-bottom: 1.1rem; }
+
+/* Top-left recommendations on the cover; quick finder on the planner */
+.home-page .home-recommendations-top { position: absolute; top: 18px; left: clamp(1.25rem, 4vw, 4rem); margin: 0; z-index: 2; }
+@media (max-width: 700px) { .home-page .home-recommendations-top { position: static; align-self: flex-start; margin-bottom: 1rem; } }
+.sp-quick { max-width: 1200px; margin: 0 auto; padding: 28px clamp(1rem, 4vw, 3rem) 8px; }
+.sp-quick-title { font-weight: 800; color: var(--brand-blue); letter-spacing: .06em; text-transform: uppercase; font-size: 13px; margin-bottom: 12px; }
+.sp-quick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.sp-quick-grid a { display: grid; gap: 4px; padding: 16px 18px; border-radius: 14px; background: var(--brand-blue); color: #fff; border-bottom: 4px solid var(--brand-yellow, #f5c400); transition: transform .15s; }
+.sp-quick-grid a:hover, .sp-quick-grid a:focus-visible { transform: translateY(-2px); }
+.sp-quick-grid a:first-child { background: color-mix(in oklab, var(--brand-blue) 80%, black); }
+.sp-quick-grid strong { font-size: 15px; }
+.sp-quick-grid span { font-size: 12px; opacity: .8; }

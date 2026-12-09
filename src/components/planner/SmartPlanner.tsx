@@ -217,6 +217,16 @@ export function SmartPlanner() {
             <p>Your time. Your interests. Your Gambia.</p>
           </div>
         </section>
+        <nav className="sp-quick" aria-label="In a hurry? Find it fast">
+          <p className="sp-quick-title">In a hurry? Find it fast</p>
+          <div className="sp-quick-grid">
+            <Link to="/top-picks" search={{ section: "featured", cat: "Hotels & Accommodation" }}><strong>Hotels, lodges & guesthouses</strong><span>Where to stay</span></Link>
+            <Link to="/top-picks" search={{ section: "essentials", cat: "Tour Guides & Tour Operators" }}><strong>Tour guides</strong><span>Guides & tour operators</span></Link>
+            <Link to="/top-picks" search={{ section: "essentials", cat: "Transport & Mobility" }}><strong>Transportation</strong><span>Getting around</span></Link>
+            <Link to="/top-picks" search={{ section: "partners" }}><strong>NaTAA partner services</strong><span>Tourism partners</span></Link>
+            <Link to="/top-picks" search={{ section: "featured" }}><strong>Top Picks & Hotspots</strong><span>Eat. Stay. Shop. Relax.</span></Link>
+          </div>
+        </nav>
         <div className="sp-main">
           <nav className="sp-progress" aria-label="Planner stages">
             {labels.map((label, i) => (
