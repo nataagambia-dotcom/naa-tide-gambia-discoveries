@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AncientStoneCirclesRouteImport } from './routes/ancient-stone-circles'
+import { Route as BirdsRouteImport } from './routes/birds'
 import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -75,6 +76,11 @@ const IndexRoute = IndexRouteImport.update({
 const AncientStoneCirclesRoute = AncientStoneCirclesRouteImport.update({
   id: '/ancient-stone-circles',
   path: '/ancient-stone-circles',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BirdsRoute = BirdsRouteImport.update({
+  id: '/birds',
+  path: '/birds',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ChallengeRoute = ChallengeRouteImport.update({
@@ -361,6 +367,7 @@ const TopPicksAreaAreaRoute = TopPicksAreaAreaRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
+  '/birds': typeof BirdsRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
@@ -420,6 +427,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
+  '/birds': typeof BirdsRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
@@ -480,6 +488,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
+  '/birds': typeof BirdsRoute
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
@@ -541,6 +550,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/ancient-stone-circles'
+    | '/birds'
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
@@ -600,6 +610,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/ancient-stone-circles'
+    | '/birds'
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
@@ -659,6 +670,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/ancient-stone-circles'
+    | '/birds'
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
@@ -719,6 +731,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AncientStoneCirclesRoute: typeof AncientStoneCirclesRoute
+  BirdsRoute: typeof BirdsRoute
   ChallengeRoute: typeof ChallengeRoute
   ChristianHeritageRoute: typeof ChristianHeritageRoute
   ContactRoute: typeof ContactRoute
@@ -790,6 +803,13 @@ declare module '@tanstack/react-router' {
       path: '/ancient-stone-circles'
       fullPath: '/ancient-stone-circles'
       preLoaderRoute: typeof AncientStoneCirclesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/birds': {
+      id: '/birds'
+      path: '/birds'
+      fullPath: '/birds'
+      preLoaderRoute: typeof BirdsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/challenge': {
@@ -1183,6 +1203,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AncientStoneCirclesRoute: AncientStoneCirclesRoute,
+  BirdsRoute: BirdsRoute,
   ChallengeRoute: ChallengeRoute,
   ChristianHeritageRoute: ChristianHeritageRoute,
   ContactRoute: ContactRoute,

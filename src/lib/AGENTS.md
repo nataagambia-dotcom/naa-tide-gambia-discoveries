@@ -17,3 +17,5 @@
 - Monthly event totals count unique sourced listings across all themes and separate dated, pending and seasonal entries. Why: multi-day events and inspiration must not inflate a month's event count.
 
 - Nature collections (/where-nature-breathes and /guardians-of-nature) share NatureCollectionPage and nature-collections.ts; nature-inventories.json keeps fixed research rows with explicit current site keys, never registering unmatched or related landscapes. Why: archived IDs and provisional access must not override permanent identities.
+
+- Bird Directory (/birds) uses birds.ts and the fixed supplied birds.json reference set; preserve source numbering, regional-versus-occurrence labels and URL filters, with existing cover photography and external species photo references. Why: a regional list is not evidence of national occurrence and image generation was declined.

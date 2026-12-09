@@ -178,3 +178,8 @@
 - [x] Build Guardians of Nature and Where Nature Breathes with photo-led introductions and the supplied inventories.
 - [x] Reconcile current site identities, flag unmatched entries, and add Nature menu/theme/search links.
 - [x] Test inventory filtering and identity protection; verify both pages and navigation on desktop and phone.
+
+# Birding directory
+- [x] Add the supplied 699-entry directory under Birding with search, identification groups and occurrence filters.
+- [x] Preserve credits: skip generated photos, reuse existing cover imagery and keep species photo-source links.
+- [x] Test filters and verify desktop/mobile directory and navigation.

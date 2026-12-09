@@ -4,6 +4,7 @@ import { ttdCollections } from "./things-to-do";
 import { happenings } from "./happenings";
 
 const pages = [
+  { title: "Bird Directory — A Birder’s Paradise", to: "/birds", keywords: "birds bird birding species checklist Egyptian Plover bee eater", detail: "Explore 699 regional bird references and identification groups" },
   { title: "Where Nature Breathes", to: "/where-nature-breathes", keywords: "nature forest forests woodland canopy Abuko", detail: "Discover the forests and woodlands of The Gambia" },
   { title: "Guardians of Nature", to: "/guardians-of-nature", keywords: "nature community conservation conserved ICCA landscapes", detail: "Discover community-conserved Gambian landscapes" },
   { title: "Events in The Gambia", to: "/events", keywords: "events event calendar festival festivals happening concerts December months", detail: "Open the full Events page and monthly calendar" },
