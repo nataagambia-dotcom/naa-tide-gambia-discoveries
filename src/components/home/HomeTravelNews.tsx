@@ -1,13 +1,11 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, Newspaper } from "lucide-react";
-import { HomeNewsTicker } from "./HomeNewsTicker";
 import { NewsCard } from "@/components/news/NewsCard";
 import { travelNews } from "@/lib/travel-news";
 
 export function HomeTravelNews() {
   return (
     <section className="tn-home" aria-labelledby="tn-home-title">
-      <HomeNewsTicker />
       <div className="tn-inner">
         <div className="tn-head">
           <div>

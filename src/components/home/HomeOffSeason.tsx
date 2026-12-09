@@ -37,8 +37,9 @@ export function HomeOffSeason() {
     <div className="offs-head">
       <span className="offs-ghost" aria-hidden>Visit</span>
       <p className="hw-kicker">The Gambia · All year round</p>
-      <h2 id="offs-title" className="font-display">Off season</h2>
-      <p>The seasons change. The magic remains. Come for the winter sunshine, fall in love with the summer greenery.</p>
+      <span className="offs-spark a" aria-hidden>✦</span><span className="offs-spark b" aria-hidden>✧</span><span className="offs-spark c" aria-hidden>✦</span>
+      <h2 id="offs-title" className="font-display">The Seasons Change. <em>The Magic Remains.</em></h2>
+      <p>Come for the winter sunshine. Fall in love with the summer greenery. Return for the experiences you have yet to discover — the green season is The Gambia’s best-kept secret, with lush landscapes, fewer crowds and festivals you won’t want to miss.</p>
     </div>
     <SeasonCarousel />
     <div className="offs-cta"><Link to="/off-season">Discover the off season <ArrowRight aria-hidden /></Link></div>

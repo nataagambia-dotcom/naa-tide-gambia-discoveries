@@ -2,12 +2,16 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowRight, CloudSun, Sun, Cloud, CloudRain, CloudLightning, FileCheck2, HelpCircle, Plane, Route as RouteIcon, User, Heart, Users, PartyPopper, UsersRound, Leaf, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { BanjulClock } from "@/components/SiteHeader";
 import experience from "@/data/experience.json";
 import { CardLabels } from "@/components/tourism/CardLabels";
 import { ImageCredits } from "@/components/ImageCredits";
 import { responsiblePaths } from "@/lib/responsible-travel";
 import { EcoLabel } from "@/components/EcoLabel";
+import storyCome from "@/assets/home/story_come.jpg.asset.json";
+import storyTaste from "@/assets/home/story_taste.jpg.asset.json";
+import storyWear from "@/assets/home/story_wear.jpg.asset.json";
+import storyExperience from "@/assets/home/story_experience.jpg.asset.json";
+import storyBelong from "@/assets/home/story_belong.jpg.asset.json";
 
 /* ---------- Welcome + Banjul weather + travel essentials ---------- */
 type Day = { date: string; max: number; min: number; code: number };
@@ -61,7 +65,7 @@ export function HomeWelcome() {
   return <section id="welcome" className="hw">
     <div className="hw-inner hw-inner-solo">
       <div className="hw-intro">
-        <div className="hw-welcome-row"><p className="hw-kicker">Welcome to the Smiling Coast of Africa</p><div className="hw-clock"><BanjulClock /></div></div>
+        <div className="hw-welcome-row"><p className="hw-kicker">Welcome to the Smiling Coast of Africa</p></div>
         <h2 className="font-display">Discover The Gambia</h2>
         <p className="hw-lead">Africa's smallest mainland country, with one of its biggest hearts and smiles. A ribbon of land along one of West Africa's great rivers.</p>
         <p>Whether you are looking to experience our tourism products, explore our history and heritage, discover Gambian culture and identity, or experience living traditions, NaTAA brings the diversity of The Gambia's tourism assets together in one place. Find it all here.</p>
@@ -90,11 +94,11 @@ export function HomeEssentials() {
 
 /* ---------- Come · Taste · Wear · Experience · Belong ---------- */
 const story = [
-  { word: "Come", caption: "Pass beneath Arch 22 into Banjul — an open-armed welcome on the Smiling Coast.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG" },
-  { word: "Taste", caption: "Benachin, domoda and fresh-grilled fish — eaten together, from one bowl.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/JOLLOF_RICE_WITH_CHICKEN.jpg/1280px-JOLLOF_RICE_WITH_CHICKEN.jpg" },
-  { word: "Wear", caption: "Bold Gambian prints and tailored kaftans — colour you can carry home.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Jaliba_Mamadou_in_the_Gambia.jpg/1280px-Jaliba_Mamadou_in_the_Gambia.jpg" },
-  { word: "Experience", caption: "Drums, chants and sand — watch Gambian wrestling come alive on the beach.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gambian_wrestlers_on_the_beach_%2811135266145%29.jpg/1280px-Gambian_wrestlers_on_the_beach_%2811135266145%29.jpg" },
-  { word: "Belong", caption: "Sun setting over the Atlantic — and the feeling you've come home.", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sunset_on_the_beach_in_The_Gambia_%2823848454151%29.jpg/1280px-Sunset_on_the_beach_in_The_Gambia_%2823848454151%29.jpg" },
+  { word: "Come", caption: "Pass beneath Arch 22 into Banjul — an open-armed welcome on the Smiling Coast.", img: storyCome.url },
+  { word: "Taste", caption: "Benachin, domoda and fresh-grilled fish — eaten together, from one bowl.", img: storyTaste.url },
+  { word: "Wear", caption: "Traditional wedding attire, bold wax prints and kaftans — colour you can carry home.", img: storyWear.url },
+  { word: "Experience", caption: "Drums, chants and sand — watch Gambian wrestling come alive on the beach.", img: storyExperience.url },
+  { word: "Belong", caption: "Sun setting over the Atlantic — and the feeling you've come home.", img: storyBelong.url },
 ];
 export function HomeStory() {
   const [active, setActive] = useState(0);
@@ -111,7 +115,7 @@ export function HomeStory() {
         <span className="hs-caption">{s.caption}</span>
       </button>)}
     </div>
-    <p className="hw-credit">Photos via Wikimedia Commons: Arch 22 by Atamari (CC BY-SA 3.0) · Jollof rice by DromoTetteh (CC BY-SA 4.0) · Jaliba Mamadou by Nadielle (CC BY-SA 3.0) · Gambian wrestlers by Gisela Gerson Lohman-Braun (CC BY-SA 2.0) · Beach sunset by Tjeerd Wiersma (CC BY 2.0)</p>
+    <p className="hw-credit">Photos: AI-generated illustrations for NaTAA Gambia</p>
   </section>;
 }
 
@@ -145,10 +149,11 @@ export function HomeRecommendations() {
 }
 
 /* ---------- Ecotourism, sustainable tourism and regenerative travel ---------- */
+const pathTag: Record<string, string> = { eco: "Connect with nature", sustainable: "Travel lightly", regenerative: "Give back" };
 export function HomeResponsibleTravel() {
   return <section className="hrt2" aria-labelledby="hrt-title">
     <div className="hrt2-head">
-      <p className="hw-kicker">Nature, care & positive impact</p>
+      <p className="hw-kicker">Travel with purpose · Three ways to travel well</p>
       <h2 id="hrt-title" className="font-display">Discover The Gambia <span>in a new light</span></h2>
       <p>Mangrove creeks at sunrise, forests alive with monkeys, villages that welcome you like family. The Gambia offers some of West Africa's richest nature in one easy, river-long country — choose the kind of difference you want your journey to make.</p>
     </div>
@@ -156,7 +161,7 @@ export function HomeResponsibleTravel() {
       {responsiblePaths.map(p => <Link key={p.id} to={p.to} className="hrt2-card">
         <img src={p.photo.url} alt="" loading="lazy" />
         <span className="hrt2-body">
-          <EcoLabel>Responsible journey</EcoLabel>
+          <EcoLabel>{pathTag[p.id] ?? p.title}</EcoLabel>
           <small>{p.line}</small>
           <strong className="font-display">{p.title}</strong>
           <span className="hrt2-intro">{p.intro}</span>
@@ -173,7 +178,7 @@ export function HomeRegenerative() {
   const items = experience.regenerative;
   return <section id="regenerative-travel" className="hg" aria-labelledby="hg-title">
     <div className="hg-head">
-      <p className="hw-kicker"><Leaf className="inline size-4" aria-hidden /> Regenerative Travel · Travel that gives back</p>
+      <p className="hw-kicker"><Leaf className="inline size-4" aria-hidden /> Go further with Regenerative Travel</p>
       <h2 id="hg-title" className="font-display">Your visit can make a difference</h2>
       <p>Go beyond reducing your impact. Leave The Gambia better than you found it — plant mangroves, cook with village women, learn from cultural custodians and help create lasting benefits for nature and communities.</p>
     </div>
@@ -184,6 +189,7 @@ export function HomeRegenerative() {
       </Link>)}
     </div>
     <p className="hw-credit">Photos: Wikimedia Commons contributors (CC licences), credited on each regenerative page</p>
+    <div className="hg-cta"><Link to="/regenerative-travel">Explore Regenerative Travel <ArrowRight className="size-4" /></Link></div>
   </section>;
 }
 

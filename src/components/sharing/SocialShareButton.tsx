@@ -3,7 +3,7 @@ import { Download, Link2, Share2 } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { downloadSocialBlob, renderSocialCard, socialCaption, socialFilename, type ShareEvent, type SocialFormat } from "@/lib/event-share-card";
 
-export function SocialShareButton({ card, label = "Share / Download", className = "" }: { card: ShareEvent; label?: string; className?: string }) {
+export function SocialShareButton({ card, label = "Share", className = "" }: { card: ShareEvent; label?: string; className?: string }) {
   const [open, setOpen] = useState(false), [format, setFormat] = useState<SocialFormat>("feed");
   const [ready, setReady] = useState<{ blob: Blob; url: string } | null>(null), [notice, setNotice] = useState("");
   const { title, when, place, photoUrl, credit, pageUrl, label: kind } = card;
@@ -39,7 +39,7 @@ export function SocialShareButton({ card, label = "Share / Download", className 
     <button type="button" className={`social-share-trigger ${className}`} onClick={e => { e.preventDefault(); e.stopPropagation(); setOpen(true); }}><Share2 size={15} />{label}</button>
     <Dialog open={open} onOpenChange={setOpen}><DialogContent className="social-share-dialog" onClick={e => e.stopPropagation()}>
       <DialogTitle>Share your Gambia discovery</DialogTitle>
-      <DialogDescription>NaTAA branding is included in every image. Download for Instagram, Facebook or TikTok, or share through your device.</DialogDescription>
+      <DialogDescription>Download the image or share it to Instagram, Facebook, TikTok, WhatsApp and more. NaTAA branding is included in every image. Download for Instagram, Facebook or TikTok, or share through your device.</DialogDescription>
       <div className="social-share-formats" role="group" aria-label="Image format">
         <button type="button" aria-pressed={format === "feed"} onClick={() => setFormat("feed")}>Feed · 1080 × 1350</button>
         <button type="button" aria-pressed={format === "story"} onClick={() => setFormat("story")}>Story · 1080 × 1920</button>

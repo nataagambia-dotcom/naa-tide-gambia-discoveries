@@ -11,6 +11,8 @@ import { HomeSustainableChefs } from "@/components/home/HomeSustainableChefs";
 import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendations, HomeResponsibleTravel, HomeRegenerative, HomeTicker } from "@/components/home/HomeSections";
 import { NearMe } from "@/components/home/NearMe";
 import { HomeTravelNews } from "@/components/home/HomeTravelNews";
+import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
+import { HeroGambiaTime, HeroUnesco } from "@/components/home/HomeHeroExtras";
 import { ExploreOpening } from "@/components/home/ExploreOpening";
 import { Button } from "@/components/ui/button";
 import { ImageCredits } from "@/components/ImageCredits";
@@ -48,46 +50,57 @@ function Index() {
       <main>
         <ExploreOpening>
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
-            <div className="home-opening-inner relative">
-              <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
-              <div className="home-discovery-tools">
-              <DiscoverySearch />
-              <section className="nation-highlights" aria-label="Highlights of The Gambia">
-                <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
-                <div className="nation-highlights-row">
-                  {stats.map(s => <figure key={s.value} className="nation-highlight" data-tone={s.tone}>
-                    <Link to={s.to} className="nation-highlight-link">
-                      <img src={s.photo} alt={s.alt} width={38} height={38} />
-                      <strong>{s.value}</strong><span>{s.label}</span>
-                    </Link>
-                  </figure>)}
+            <div className="home-opening-inner hero-v2 relative">
+              <div className="hero-v2-copy">
+                <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
+                <div className="home-discovery-tools">
+                  <DiscoverySearch />
+                  <section className="nation-highlights" aria-label="Highlights of The Gambia">
+                    <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
+                    <div className="nation-highlights-row">
+                      {stats.map(s => <figure key={s.value} className="nation-highlight" data-tone={s.tone}>
+                        <Link to={s.to} className="nation-highlight-link">
+                          <img src={s.photo} alt={s.alt} width={38} height={38} />
+                          <strong>{s.value}</strong><span>{s.label}</span>
+                        </Link>
+                      </figure>)}
+                    </div>
+                  </section>
                 </div>
-              </section>
+              </div>
+              <div className="hero-v2-side">
+                <HeroGambiaTime />
+                <HeroUnesco />
               </div>
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
         </ExploreOpening>
 
+        <div className="home-pulse">
+          <GambiaWeather />
+          <HomeNewsTicker />
+        </div>
         <HomeWelcome />
         <HomeExperienceCollage />
-        <HomeMoreThanMap />
         <DiscoverGambia />
-        <HomeRecommendations />
-        <HomeStory />
-        <HomeResponsibleTravel />
-        <HomeSustainableChefs />
-        <HomeRegenerative />
-        <HomeWhenToGo />
         <HomeOffSeason />
         <HomeHappening />
+        <HomeRecommendations />
+        <HomeStory />
+        <section className="home-impact" aria-label="Travel with purpose in The Gambia">
+          <HomeResponsibleTravel />
+          <HomeRegenerative />
+        </section>
+        <HomeSustainableChefs />
+        <HomeWhenToGo />
         <HomeEssentials />
         <section className="home-nearby" aria-label="Explore nearby">
           <div><Compass aria-hidden /><h2>Explore nearby</h2></div>
           <NearMe />
         </section>
-        <GambiaWeather />
         <HomeTravelNews />
         <HomeNewsletter />
+        <HomeMoreThanMap />
         <HomeSocialGallery />
         <HomeSupport />
       </main>

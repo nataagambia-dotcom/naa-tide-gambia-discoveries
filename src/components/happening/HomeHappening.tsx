@@ -1,4 +1,16 @@
-import { useRef, useState } from "react";
+import { useRef, useState, type CSSProperties } from "react";
+import type { Happening } from "@/lib/happenings";
+
+const monthColors = ["#1f6fb2", "#c2185b", "#2e7d32", "#ef6c00", "#6a1b9a", "#00838f", "#558b2f", "#ad1457", "#4527a0", "#d84315", "#00695c", "#b8860b"];
+function monthGroups(list: Happening[]) {
+  const out: { month: number; name: string; year: number | undefined; items: Happening[] }[] = [];
+  for (const h of list) {
+    const last = out[out.length - 1];
+    if (last && last.month === h.monthIndex) last.items.push(h);
+    else out.push({ month: h.monthIndex, name: h.monthName, year: h.startDate ? Number(h.startDate.slice(0, 4)) : undefined, items: [h] });
+  }
+  return out;
+}
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, ChevronLeft, ChevronRight, MapPin, Sparkles } from "lucide-react";
@@ -20,6 +32,8 @@ export function HomeHappening() {
   const [active, setActive] = useState(0);
   const n = highlights.length;
   const cur = highlights[active];
+  const touchX = useRef<number | null>(null);
+  const go = (d: number) => n && setActive(a => (a + d + n) % n);
   const at = (o: number) => highlights[(active + o + n) % n];
   const visual = feature && !feature.source ? homeMonthVisuals[feature.monthIndex] : undefined;
   const track = useRef<HTMLDivElement>(null);
@@ -59,19 +73,27 @@ export function HomeHappening() {
       )}
 
       {cur && (
-        <div className="hap-hl">
+        <div className="hap-hl hap-hl-glow">
+          <span className="hap-spark s1" aria-hidden>✦</span><span className="hap-spark s3" aria-hidden>✧</span>
           <div className="hap-hl-text">
-            <h3>Highlight Events</h3>
-            <p className="hap-hl-title">{cur.title}</p>
+            <h3><Sparkles size={22} aria-hidden /> Highlight Events</h3>
+            <p className="hap-hl-count">{active + 1} / {n}</p>
+            <p className="hap-hl-title" key={cur.id}>{cur.title}</p>
             <p className="hap-hl-date">{happeningDate(cur)} · {cur.place}</p>
-            <Link to="/whats-happening" search={{ theme: undefined, month: cur.monthIndex + 1, page: undefined }} className="hap-hl-more">View More</Link>
-            <SocialShareButton card={happeningShareCard(cur)} />
+            <div className="hap-hl-actions">
+              <Link to="/whats-happening" search={{ theme: undefined, month: cur.monthIndex + 1, page: undefined }} className="hap-hl-more">View More</Link>
+              <SocialShareButton card={happeningShareCard(cur)} className="hap-hl-sharebtn" />
+            </div>
           </div>
-          <div className="hap-hl-stage">
-            {n > 1 && <button type="button" className="hap-hl-card side left" aria-label={`Show ${at(-1)!.title}`} onClick={() => setActive((active - 1 + n) % n)}><ExpFigure photo={at(-1)!.photo} alt="" className="hap-figure" /></button>}
-            <div className="hap-hl-card main"><ExpFigure photo={cur.photo} alt={cur.title} className="hap-figure" /></div>
-            {n > 1 && <button type="button" className="hap-hl-card side right" aria-label={`Show ${at(1)!.title}`} onClick={() => setActive((active + 1) % n)}><ExpFigure photo={at(1)!.photo} alt="" className="hap-figure" /></button>}
-            <button type="button" className="hap-hl-next" aria-label="Next highlight event" onClick={() => setActive((active + 1) % n)}><ChevronRight size={22} /></button>
+          <div className="hap-hl-stage"
+            onTouchStart={e => { touchX.current = e.touches[0]?.clientX ?? null; }}
+            onTouchEnd={e => { const end = e.changedTouches[0]?.clientX; if (touchX.current !== null && end !== undefined && Math.abs(end - touchX.current) > 40) go(end < touchX.current ? 1 : -1); touchX.current = null; }}
+            onWheel={e => { if (Math.abs(e.deltaX) > 30 && Math.abs(e.deltaX) > Math.abs(e.deltaY)) go(e.deltaX > 0 ? 1 : -1); }}>
+            {n > 1 && <button type="button" className="hap-hl-card side left" aria-label={`Show ${at(-1)!.title}`} onClick={() => go(-1)}><ExpFigure photo={at(-1)!.photo} alt="" className="hap-figure" /></button>}
+            <div className="hap-hl-card main" key={cur.id}><ExpFigure photo={cur.photo} alt={cur.title} className="hap-figure" /></div>
+            {n > 1 && <button type="button" className="hap-hl-card side right" aria-label={`Show ${at(1)!.title}`} onClick={() => go(1)}><ExpFigure photo={at(1)!.photo} alt="" className="hap-figure" /></button>}
+            {n > 1 && <button type="button" className="hap-hl-prev" aria-label="Previous highlight event" onClick={() => go(-1)}><ChevronLeft size={22} /></button>}
+            <button type="button" className="hap-hl-next" aria-label="Next highlight event" onClick={() => go(1)}><ChevronRight size={22} /></button>
           </div>
         </div>
       )}
@@ -79,15 +101,23 @@ export function HomeHappening() {
       {now.length === 0 && <p className="hap-note">No sourced dated event is listed as happening today. Browse upcoming events and seasonal experiences below.</p>}
       {trackEvents.length > 0 && <>
       <div className="hap-up-head">
-        <h3>{now.length ? <><span className="hap-now-tag"><span className="hap-live-dot" />Happening now</span> Dated events taking place today</> : "Upcoming events & seasonal experiences"}</h3>
+        <h3>{now.length ? <><span className="hap-now-tag"><span className="hap-live-dot" />Happening now</span> Dated events taking place today</> : "Month by month"}</h3>
         <div className="hap-up-nav">
           <button type="button" aria-label="Previous events" onClick={() => scroll(-1)}><ChevronLeft size={20} /></button>
           <button type="button" aria-label="Next events" onClick={() => scroll(1)}><ChevronRight size={20} /></button>
         </div>
       </div>
       <div className="hap-up-track" ref={track}>
-        {trackEvents.map(h => <div className="hap-up-item" key={h.id}><HappeningCard h={h} /></div>)}
+        {monthGroups(trackEvents).map(g => <div className="hap-month-group" key={g.month} style={{ "--m-color": monthColors[g.month] } as CSSProperties}>
+          <Link to="/events" search={{ month: g.month + 1, year: g.year, day: undefined }} className="hap-month-tile">
+            {homeMonthVisuals[g.month]?.url && <img src={homeMonthVisuals[g.month]!.url} alt="" loading="lazy" />}
+            <span className="hap-month-imprint">The Gambia in<br /><strong>{g.name}</strong></span>
+            <small>{g.items.length} {g.items.length === 1 ? "listing" : "listings"}</small>
+          </Link>
+          {g.items.map(h => <div className="hap-up-item" key={h.id}><HappeningCard h={h} /></div>)}
+        </div>)}
       </div>
+      <div className="hap-up-foot"><Link to="/events" search={{ month: undefined, year: undefined, day: undefined }} className="hap-all-link">Explore all months <ArrowRight size={16} /></Link></div>
       </>}
     </section>
   );
