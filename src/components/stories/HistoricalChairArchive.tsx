@@ -33,11 +33,14 @@ export function HistoricalChairArchive() {
     <div className="hc-top">
       <p className="hc-eyebrow">The living memory of a nation</p>
       <h2 id="hc-title">Explore the archive</h2>
-      <div className="hc-stats"><span><strong>{recordings.length}</strong> recordings</span><span><strong>{topics.length}</strong> subjects</span><span><strong>500–1,000</strong> recording target</span></div>
+      <div className="hc-stats"><span><strong>{recordings.length}</strong> recordings</span><span><strong>{topics.length}</strong> subjects</span><span><strong>500–5,000</strong> recording target</span></div>
     </div>
 
     <div className="hc-search"><Search aria-hidden="true" /><input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search a speaker, place, topic or recording…" aria-label="Search the archive" />
-      <select value={lang} onChange={e => setLang(e.target.value)} aria-label="Spoken language"><option value="">All languages</option>{LANGS.map(l => <option key={l}>{l}</option>)}</select></div>
+      </div>
+    <div className="hc-langbar" role="group" aria-label="Spoken language"><span className="hc-langbar-label"><Languages aria-hidden="true" /> Language</span>
+      {["", "English", "French"].map(l => <button key={l || "all"} type="button" aria-pressed={lang === l} onClick={() => setLang(l)}>{l || "All"}{l === "French" ? " · Français" : ""}</button>)}
+      <select value={["", "English", "French"].includes(lang) ? "" : lang} onChange={e => setLang(e.target.value)} aria-label="More languages"><option value="">More languages…</option>{LANGS.filter(l => l !== "English" && l !== "French").map(l => <option key={l}>{l}</option>)}</select></div>
     <div className="hc-modes" role="group" aria-label="Archive view">
       <button type="button" aria-pressed={mode === "all"} onClick={() => setMode("all")}>All recordings</button>
       <button type="button" aria-pressed={mode === "recent"} onClick={() => setMode("recent")}>Recently added</button>
