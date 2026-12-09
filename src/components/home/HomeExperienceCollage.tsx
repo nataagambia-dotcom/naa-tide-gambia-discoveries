@@ -6,7 +6,7 @@ import { homeVisuals } from "@/lib/home-visuals";
 const tiles = [
   { id: "food", title: "Gambia Food", subtitle: "Taste the Smiling Coast", visual: homeVisuals.food, to: "/themes/$theme", params: { theme: "food-gastronomy" } },
   { id: "culture", title: "Living Culture", subtitle: "Traditional wedding clothing", visual: homeVisuals.wedding, to: "/culture-heritage/$collection", params: { collection: "intangible" } },
-  { id: "beach", title: "Sanyang Beach", subtitle: "Atlantic sunsets", visual: homeVisuals.sanyang, to: "/discover/$slug", params: { slug: "sanyang" } },
+  { id: "beach", title: "Beaches", subtitle: "Atlantic sunsets", visual: homeVisuals.sanyang, to: "/discover/$slug", params: { slug: "sanyang" } },
   { id: "festivals", title: "Festivals & Masquerades", subtitle: "Kankurang · Ximba · Banjul", visual: homeVisuals.festivals, to: "/experience/smiling-coast" },
   { id: "nature", title: "River & Forest", subtitle: "Marakissa · Canoe journeys", visual: homeVisuals.canoe, to: "/discover/$slug", params: { slug: "marakissa" } },
   { id: "birds", title: "Birdlife", subtitle: "Wild encounters", visual: homeVisuals.birdlife, to: "/things-to-do/$collection", params: { collection: "birdwatching" } },

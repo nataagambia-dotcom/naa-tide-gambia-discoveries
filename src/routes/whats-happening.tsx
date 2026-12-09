@@ -7,6 +7,7 @@ import { ExpFigure } from "@/components/experience/ExpFigure";
 import { HappeningCard } from "@/components/happening/HappeningCard";
 import { months } from "@/lib/experience";
 import { SocialShareButton } from "@/components/sharing/SocialShareButton";
+import { MonthlyEventsDownload } from "@/components/sharing/MonthlyEventsDownload";
 import { happeningDate, happeningShareCard, datedHappenings, filterHappenings, happeningThemes, happenings, upcomingFrom } from "@/lib/happenings";
 
 const BATCH = 9;
@@ -82,6 +83,7 @@ function WhatsHappening() {
       </div>
       {(month === 12 || month === undefined) && <p className="hap-note">December 2026 research: {datedHappenings.filter(h => h.startDate).length} listings publish year-specific dates; {datedHappenings.filter(h => !h.startDate).length} further listings need their year or programme confirmed. Sources checked 8 December 2026. This is a curated selection, not a complete national count. Confirm details with organisers before travelling.</p>}
       <p className="hap-result">{list.length} happening{list.length === 1 ? "" : "s"}{monthIdx !== null ? ` in ${months[monthIdx]!.name}` : " through the year"}</p>
+      {monthIdx !== null ? <MonthlyEventsDownload key={`${monthIdx}-${theme}`} month={months[monthIdx]!.name} items={list} /> : <p className="hap-note">Choose a month above to download its branded carousel images and captions.</p>}
       <div className="hap-grid">{shown.map(h => <HappeningCard key={h.id} h={h} />)}</div>
       {list.length === 0 && <p className="hap-result">Nothing listed for this choice yet — try another month or theme.</p>}
       {shown.length < list.length && <SeeMore shown={shown.length} total={list.length}

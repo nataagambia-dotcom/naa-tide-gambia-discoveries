@@ -156,3 +156,10 @@
 - [x] Test downloads, formats, calendar status and phone/desktop sharing.
 - [ ] Verify the reported 50+ December total (My Gambia’s accessible calendar did not substantiate it; waiting for the exact page or screenshot).
 - [x] Cross-check all ten researched listings on official hotel/organiser websites; two have primary confirmation, eight retain My Gambia attribution and explicit confirmation notes.
+
+# Monthly carousel exports & pending homepage copy
+- [x] Add selected-month ZIP exports with all matching cards, numbered images, format choice and credited captions.
+- [x] Apply the supplied Beaches label, six-part NaTAA Experience copy and town-specific Must-Sees heading without redesigning.
+- [x] Verify monthly exports, archive contents and homepage interactions on desktop and phone.
+
+- [ ] Enable real login/sign-up, wishlist accounts and automatic WhatsApp continuity (waiting for the user’s own connected account service and team inbox; no fake account controls).

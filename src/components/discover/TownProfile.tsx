@@ -73,7 +73,7 @@ export function TownProfile({ town, intro: introOverride, hero: heroOverride }: 
 
     {current && <section className="dx-highlights" aria-labelledby="dx-highlights-title">
       <header className="dx-highlights-head">
-        <h2 id="dx-highlights-title">Must-Sees <span aria-hidden>|</span> City Highlights</h2>
+        <h2 id="dx-highlights-title">Must-Sees <span aria-hidden>|</span> What to see in {town.name}</h2>
         <span className="dx-selection">Our selection</span>
       </header>
       <div className="dx-spot">

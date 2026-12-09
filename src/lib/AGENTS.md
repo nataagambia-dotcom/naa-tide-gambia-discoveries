@@ -11,3 +11,4 @@
 
 - Social exports for events, sites and experiences use event-share-card.ts and SocialShareButton; pre-render the blob before a native-share/download click and burn NaTAA branding into every format. Why: consistent branding and mobile user activation.
 - Year-specific event announcements live in dated-events.json with primary/directory provenance; happenings.ts keeps undated seasonal ideas out of live/upcoming status. Why: prior-year or month-level content is not evidence of a live event.
+- Monthly social exports use the full month/theme-filtered list and month-social-export.ts for ordered filenames and credited captions; generate ZIPs on demand before a separate download click. Why: carousel packs must not silently omit hidden batches or lose mobile user activation.
