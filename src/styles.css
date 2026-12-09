@@ -4267,6 +4267,9 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .sp-quick-grid a:first-child { background: color-mix(in oklab, var(--brand-blue) 80%, black); }
 .sp-quick-grid strong { font-size: 15px; }
 .sp-quick-grid span { font-size: 12px; opacity: .8; }
+.sp-quick-grid em { font-family: Georgia, serif; font-style: italic; font-size: 13px; line-height: 1.45; color: var(--gold-light); margin-top: 2px; }
+.sp-quick-grid em::before { content: "\2192"; margin-right: 6px; color: var(--gold); font-style: normal; }
+.sp-quick-grid a:first-child em::before { content: ""; margin-right: 0; }
 .header-utility { display: flex; align-items: center; }
 .header-reco { margin-right: auto; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; background: #12a150; color: #fff; border: 2px solid #f5c518; box-shadow: 0 0 0 3px rgba(245,197,24,.25), 0 4px 14px rgba(18,161,80,.45); font-size: 12px; font-weight: 800; letter-spacing: .04em; white-space: nowrap; }
 .header-reco svg { width: 14px; height: 14px; }
