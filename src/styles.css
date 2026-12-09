@@ -4244,3 +4244,14 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .initiative-modes input { width: auto; margin-top: .2rem; accent-color: var(--brand-navy); }
 .initiative-modes span { display: grid; gap: .15rem; } .initiative-modes small { font-weight: 400; }
 .initiative-errors { margin: 0 0 1rem; padding: .8rem 1rem .8rem 2rem; list-style: disc; border-radius: 8px; background: rgb(11 31 58 / .06); color: var(--brand-navy); font-size: .85rem; }
+
+/* ---------- Cover: right-aligned, smaller writing; recommendations on top ---------- */
+@media (min-width: 761px) {
+  .home-page .home-opening-inner { align-items: flex-end; text-align: right; padding-right: clamp(5rem, 7vw, 7rem); }
+  .home-page .home-title { font-size: clamp(2.2rem, 4vw, 3.5rem); text-align: right; max-width: 560px !important; }
+  .home-page .home-title .home-kicker { justify-content: flex-end; }
+  .home-page .home-discovery-tools { max-width: 460px !important; display: flex; flex-direction: column; align-items: flex-end; }
+  .home-page .nation-highlights { text-align: left; }
+  .home-page .home-opening-shade { background: linear-gradient(270deg, color-mix(in oklab, var(--home-navy) 80%, transparent) 0%, color-mix(in oklab, var(--home-navy) 40%, transparent) 40%, transparent 70%), linear-gradient(0deg, color-mix(in oklab, var(--home-navy) 60%, transparent), transparent 45%); }
+}
+.home-page .home-recommendations-top { margin-bottom: 1.1rem; }

@@ -17,6 +17,7 @@ import { ImageCredits } from "@/components/ImageCredits";
 import { HomeExperienceCollage } from "@/components/home/HomeExperienceCollage";
 import { HomeNewsletter, HomeSocialGallery, HomeSupport } from "@/components/home/HomeClosingSections";
 import { HomeFooter } from "@/components/home/HomeFooter";
+import { HomeDock } from "@/components/home/HomeDock";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -48,9 +49,9 @@ function Index() {
         <ExploreOpening>
             <div className="home-opening-shade pointer-events-none absolute inset-0" />
             <div className="home-opening-inner relative">
+              <Button asChild className="home-recommendations-cta home-recommendations-top"><Link to="/let-us-choose"><Sparkles />Get recommendations</Link></Button>
               <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
               <div className="home-discovery-tools">
-              <Button asChild className="home-recommendations-cta"><Link to="/let-us-choose"><Sparkles />Get recommendations</Link></Button>
               <DiscoverySearch />
               <section className="nation-highlights" aria-label="Highlights of The Gambia">
                 <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
@@ -95,6 +96,7 @@ function Index() {
       <ImageCredits entries={stats.map(s => ({ label: s.alt, source: s.source, credit: "Original photograph and licence details at source" }))} />
       <HomeTicker />
       <HomeFooter />
+      <HomeDock />
     </div>
   );
 }

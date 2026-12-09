@@ -1,0 +1,36 @@
+.home-dock { position: fixed; right: 0; top: 50%; transform: translateY(-50%); z-index: 60; display: flex; flex-direction: column; gap: 10px; }
+.home-dock button { width: 52px; height: 46px; display: grid; place-items: center; padding-left: 8px; border-radius: 999px 0 0 999px; background: var(--brand-navy); color: var(--brand-yellow); box-shadow: 0 6px 18px -6px rgb(0 0 0 / .5); border: 1px solid color-mix(in oklab, var(--brand-yellow) 35%, transparent); border-right: 0; transition: width .2s, background .2s; }
+.home-dock button:hover, .home-dock button[data-active="true"] { width: 62px; background: var(--brand-yellow); color: var(--brand-navy); }
+.home-dock button:focus-visible { outline: 2px solid var(--brand-yellow); outline-offset: 2px; }
+.home-dock svg { width: 22px; height: 22px; }
+.home-dock-panel { position: fixed; right: 72px; top: 50%; transform: translateY(-50%); z-index: 61; width: min(420px, calc(100vw - 90px)); max-height: 80vh; overflow-y: auto; padding: 26px 24px 22px; border-radius: 14px; background: var(--brand-navy); color: var(--primary-foreground); box-shadow: 0 24px 60px -20px rgb(0 0 0 / .6); border-top: 4px solid var(--brand-yellow); }
+.home-dock-close { position: absolute; top: 10px; right: 10px; padding: 6px; color: var(--primary-foreground); opacity: .8; }
+.home-dock-close:hover { opacity: 1; }
+.hd-kicker { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--brand-yellow); font-weight: 700; }
+.hd-title { font-family: var(--font-display); font-size: 26px; margin: 4px 0 12px; }
+.hd-date { font-family: var(--font-display); font-style: italic; font-size: 18px; margin-top: 6px; }
+.hd-clock { font-size: 48px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--brand-yellow); line-height: 1.1; margin: 4px 0 14px; }
+.hd-facts { display: grid; gap: 6px; font-size: 13px; padding-bottom: 14px; border-bottom: 1px solid color-mix(in oklab, var(--primary-foreground) 20%, transparent); }
+.hd-facts div { display: flex; justify-content: space-between; gap: 12px; } .hd-facts dt { opacity: .7; } .hd-facts dd { text-align: right; }
+.hd-sub { margin: 14px 0 6px; font-size: 13px; opacity: .8; }
+.hd-cities li { display: grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 14px; padding: 8px 0; border-bottom: 1px solid color-mix(in oklab, var(--primary-foreground) 15%, transparent); font-size: 14px; font-variant-numeric: tabular-nums; }
+.hd-cities strong { color: var(--brand-yellow); font-weight: 600; min-width: 88px; text-align: right; }
+.hd-map { width: 100%; border-radius: 10px; margin-bottom: 14px; }
+.hd-sea { fill: color-mix(in oklab, var(--brand-blue) 55%, var(--brand-navy)); }
+.hd-land { fill: var(--brand-yellow); stroke: var(--primary-foreground); stroke-width: .6; }
+.hd-river { fill: none; stroke: var(--brand-blue); stroke-width: 3; stroke-linecap: round; }
+.hd-pin { fill: var(--brand-navy); stroke: var(--primary-foreground); stroke-width: .8; }
+.hd-label { font-size: 6.5px; font-weight: 700; fill: var(--brand-navy); text-anchor: middle; }
+.hd-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.hd-btn { display: inline-flex; align-items: center; padding: 9px 16px; border-radius: 999px; background: var(--brand-yellow); color: var(--brand-navy); font-weight: 700; font-size: 13px; }
+.hd-btn-ghost { background: transparent; color: var(--primary-foreground); border: 1px solid color-mix(in oklab, var(--primary-foreground) 45%, transparent); }
+.hd-body { font-size: 14px; line-height: 1.6; opacity: .92; }
+.hd-share { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; margin-bottom: 10px; }
+.hd-share a, .hd-share button { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 10px; background: color-mix(in oklab, var(--primary-foreground) 10%, transparent); font-size: 14px; font-weight: 600; }
+.hd-share a:hover, .hd-share button:hover { background: var(--brand-yellow); color: var(--brand-navy); }
+.hd-share svg { width: 18px; height: 18px; }
+.hd-note { font-size: 12px; opacity: .75; margin-bottom: 12px; }
+@media (max-width: 640px) {
+  .home-dock { gap: 6px; } .home-dock button { width: 42px; height: 38px; } .home-dock button:hover, .home-dock button[data-active="true"] { width: 48px; }
+  .home-dock-panel { right: 52px; width: calc(100vw - 64px); padding: 22px 16px 16px; } .hd-clock { font-size: 38px; }
+}
