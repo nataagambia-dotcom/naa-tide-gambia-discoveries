@@ -4268,8 +4268,6 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .sp-quick-grid strong { font-size: 15px; }
 .sp-quick-grid span { font-size: 12px; opacity: .8; }
 .sp-quick-grid em { font-family: Georgia, serif; font-style: italic; font-size: 13px; line-height: 1.45; color: var(--gold-light); margin-top: 2px; }
-.sp-quick-grid em::before { content: "\2192"; margin-right: 6px; color: var(--gold); font-style: normal; }
-.sp-quick-grid a:first-child em::before { content: ""; margin-right: 0; }
 .header-utility { display: flex; align-items: center; }
 .header-reco { margin-right: auto; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; background: color-mix(in oklab, var(--brand-green) 90%, var(--brand-yellow)); color: #fff; border: 2px solid var(--brand-yellow); box-shadow: 0 0 0 3px color-mix(in oklab, var(--brand-yellow) 28%, transparent), 0 4px 14px -4px color-mix(in oklab, var(--brand-green) 75%, black); font-size: 12px; font-weight: 800; letter-spacing: .04em; white-space: nowrap; }
 .header-reco svg { width: 14px; height: 14px; }

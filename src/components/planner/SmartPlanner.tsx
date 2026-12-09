@@ -220,11 +220,11 @@ export function SmartPlanner() {
         <nav className="sp-quick" aria-label="In a hurry? Find it fast">
           <p className="sp-quick-title">In a hurry? Find it fast</p>
           <div className="sp-quick-grid">
-            <a href="#planner"><strong>Places & experiences for you</strong><span>Let us choose where to go</span><em>First, choose the places you want to see</em></a>
-            <Link to="/top-picks" search={{ section: "essentials", cat: "Tour Guides & Tour Operators" }}><strong>Tour guides</strong><span>Guides & tour operators</span><em>to take you there</em></Link>
-            <Link to="/top-picks" search={{ section: "essentials", cat: "Transport & Mobility" }}><strong>Transportation</strong><span>Getting around</span><em>throughout the country to take you anywhere</em></Link>
+            <a href="#planner"><strong>Places & experiences for you</strong><span>Let us choose where to go</span><em>First, let us help you choose the places and experiences you want to see</em></a>
+            <Link to="/top-picks" search={{ section: "essentials", cat: "Tour Guides & Tour Operators" }}><strong>Tour guides</strong><span>Guides & tour operators</span><em>Experienced guides</em></Link>
+            <Link to="/top-picks" search={{ section: "essentials", cat: "Transport & Mobility" }}><strong>Transportation</strong><span>Getting around</span><em>Reliable drivers</em></Link>
             <Link to="/top-picks" search={{ section: "partners" }}><strong>NaTAA partner services</strong><span>Tourism partners</span><em>Tourism services for all your needs while you explore our beautiful country</em></Link>
-            <Link to="/top-picks" search={{ section: "featured", cat: "Hotels & Accommodation" }}><strong>Top Picks & Hotspots</strong><span>Eat. Stay. Shop. Relax. · Hotels, lodges & guesthouses</span><em>then settle in to eat, stay, shop and relax</em></Link>
+            <Link to="/top-picks" search={{ section: "featured", cat: "Hotels & Accommodation" }}><strong>Top Picks & Hotspots</strong><span>Eat. Stay. Shop. Relax. · Hotels, lodges & guesthouses</span></Link>
           </div>
         </nav>
         <div className="sp-main" id="planner">
