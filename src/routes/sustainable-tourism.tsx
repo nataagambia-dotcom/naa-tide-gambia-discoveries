@@ -7,9 +7,9 @@ import { responsibleHeroes, sustainableActions, travelWellPrinciples, ecoDestina
 
 export const Route = createFileRoute("/sustainable-tourism")({
   head: () => ({ meta: [
-    { title: "Sustainable Tourism in The Gambia | NaTAA Gambia" },
+    { title: "Sustainable Travel in The Gambia | NaTAA Gambia" },
     { name: "description", content: "Travel lightly on the Smiling Coast: embrace culture, celebrate community, preserve place, respect wildlife and take care." },
-    { property: "og:title", content: "Sustainable Tourism in The Gambia" },
+    { property: "og:title", content: "Sustainable Travel in The Gambia" },
     { property: "og:description", content: "How to travel lightly and support local communities in The Gambia." },
     { property: "og:type", content: "article" },
     { name: "twitter:card", content: "summary_large_image" },
@@ -20,7 +20,7 @@ export const Route = createFileRoute("/sustainable-tourism")({
 function SustainablePage() {
   return <div className="min-h-screen bg-background"><SiteHeader />
     <main className="rt-main">
-      <RtHero photo={responsibleHeroes.sustainable} kicker="Sustainable Tourism · Travel lightly" title="Travel that keeps the Smiling Coast smiling" lead="The Gambia's warmth comes from its people and its places. Travel in a way that protects both — and you'll find the welcome grows warmer every day." />
+      <RtHero photo={responsibleHeroes.sustainable} kicker="Sustainable Travel · Travel lightly" title="Travel that keeps the Smiling Coast smiling" lead="The Gambia's warmth comes from its people and its places. Travel in a way that protects both — and you'll find the welcome grows warmer every day." />
       <section className="rt-section rt-intro">
         <div><p className="rt-kicker">What it means here</p><h2 className="font-display">Every choice travels further</h2>
           <p>In a country where tourism supports fishing villages, craft markets, guides and farmers, how you travel matters. Sustainable tourism in The Gambia means money that stays local, cultures that are honoured rather than staged, and beaches, forests and rivers left as beautiful as you found them.</p>

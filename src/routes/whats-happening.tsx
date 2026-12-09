@@ -78,7 +78,7 @@ function WhatsHappening() {
       </div>
       <div className="hap-cal" role="group" aria-label="Filter by month">
         <button type="button" className="hap-cal-all" aria-pressed={monthIdx === null} onClick={() => set({ month: undefined })}><strong>All</strong><span>{counts.reduce((a, b) => a + b, 0)}</span></button>
-        {months.map((m, i) => <button key={m.short} type="button" className={`hap-cal-m m${i}`} aria-pressed={monthIdx === i} disabled={counts[i] === 0} onClick={() => set({ month: i + 1 })} aria-label={`${m.name}: ${counts[i]} happenings`}>
+        {months.map((m, i) => <button key={m.short} type="button" className={`hap-cal-m m${i}`} data-month={i} aria-pressed={monthIdx === i} disabled={counts[i] === 0} onClick={() => set({ month: i + 1 })} aria-label={`${m.name}: ${counts[i]} happenings`}>
           <strong>{m.short}</strong><span>{counts[i]}</span>
         </button>)}
       </div>

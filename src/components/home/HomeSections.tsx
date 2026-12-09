@@ -6,7 +6,8 @@ import experience from "@/data/experience.json";
 import { CardLabels } from "@/components/tourism/CardLabels";
 import { ImageCredits } from "@/components/ImageCredits";
 import { responsiblePaths } from "@/lib/responsible-travel";
-import { EcoLabel } from "@/components/EcoLabel";
+import { HeroGambiaTime } from "@/components/home/HomeHeroExtras";
+import community from "@/assets/responsible/community-gambia.png.asset.json";
 import storyCome from "@/assets/home/story_come.jpg.asset.json";
 import storyTaste from "@/assets/home/story_taste.jpg.asset.json";
 import storyWear from "@/assets/home/story_wear.jpg.asset.json";
@@ -71,6 +72,7 @@ export function HomeWelcome() {
         <p>Whether you are looking to experience our tourism products, explore our history and heritage, discover Gambian culture and identity, or experience living traditions, NaTAA brings the diversity of The Gambia's tourism assets together in one place. Find it all here.</p>
         <p className="hw-slogan font-display">Come. Experience. Belong.</p>
       </div>
+      <HeroGambiaTime />
     </div>
   </section>;
 }
@@ -149,21 +151,20 @@ export function HomeRecommendations() {
 }
 
 /* ---------- Ecotourism, sustainable tourism and regenerative travel ---------- */
-const pathTag: Record<string, string> = { eco: "Connect with nature", sustainable: "Travel lightly", regenerative: "Give back" };
 export function HomeResponsibleTravel() {
   return <section className="hrt2" aria-labelledby="hrt-title">
     <div className="hrt2-head">
       <p className="hw-kicker">Travel with purpose · Three ways to travel well</p>
-      <h2 id="hrt-title" className="font-display">Discover The Gambia <span>in a new light</span></h2>
-      <p>Mangrove creeks at sunrise, forests alive with monkeys, villages that welcome you like family. The Gambia offers some of West Africa's richest nature in one easy, river-long country — choose the kind of difference you want your journey to make.</p>
+      <h2 id="hrt-title" className="font-display">Explore sustainable travel <span>in The Gambia</span></h2>
+      <p className="travel-easy">Sustainable travel in The Gambia is easy.</p><p>Discover The Gambia in a new light — connect with nature, travel lightly and give back to the communities who welcome you.</p>
     </div>
     <div className="hrt2-grid">
       {responsiblePaths.map(p => <Link key={p.id} to={p.to} className="hrt2-card">
         <img src={p.photo.url} alt="" loading="lazy" />
         <span className="hrt2-body">
-          <EcoLabel>{pathTag[p.id] ?? p.title}</EcoLabel>
+          <span className="travel-path-label">{p.id === "eco" ? "Eco Travel" : p.id === "sustainable" ? "Sustainable Travel" : "Regenerative Travel"}</span>
           <small>{p.line}</small>
-          <strong className="font-display">{p.title}</strong>
+          <strong className="font-display">{p.id === "eco" ? "Eco Travel" : p.id === "sustainable" ? "Sustainable Travel" : p.title}</strong>
           <span className="hrt2-intro">{p.intro}</span>
           <em>Explore <ArrowRight className="size-4" aria-hidden /></em>
         </span>
@@ -175,21 +176,12 @@ export function HomeResponsibleTravel() {
 
 /* ---------- Regenerative impact ---------- */
 export function HomeRegenerative() {
-  const items = experience.regenerative;
-  return <section id="regenerative-travel" className="hg" aria-labelledby="hg-title">
-    <div className="hg-head">
-      <p className="hw-kicker"><Leaf className="inline size-4" aria-hidden /> Go further with Regenerative Travel</p>
-      <h2 id="hg-title" className="font-display">Your visit can make a difference</h2>
-      <p>Go beyond reducing your impact. Leave The Gambia better than you found it — plant mangroves, cook with village women, learn from cultural custodians and help create lasting benefits for nature and communities.</p>
-    </div>
-    <div className="hg-scroll">
-      {items.map(c => <Link key={c.slug} to="/experience/regenerative/$category" params={{ category: c.slug }} className="hg-card">
-        <div className="labelled-media"><img src={c.photo.url} alt="" loading="lazy" /><CardLabels label="Regenerative Travel" /></div>
-        <div><h3 className="font-display">{c.title}</h3><p>{c.tagline}</p><span className="hw-more">Get involved <ArrowRight className="size-4" /></span></div>
-      </Link>)}
-    </div>
-    <p className="hw-credit">Photos: Wikimedia Commons contributors (CC licences), credited on each regenerative page</p>
-    <div className="hg-cta"><Link to="/regenerative-travel">Explore Regenerative Travel <ArrowRight className="size-4" /></Link></div>
+  return <section id="regenerative-travel" className="regenerative-feature" aria-labelledby="hg-title">
+    <Link to="/regenerative-travel" className="regenerative-feature-link">
+      <img src={community.url} alt="Travellers and Gambian families planting trees together in a village community" loading="lazy" width={1344} height={756} />
+      <div className="regenerative-feature-copy"><div><h2 id="hg-title">Your visit can make a difference</h2><p>Regenerative travel in The Gambia — restore nature, support local livelihoods and leave a positive legacy.</p></div><span>Explore now <ArrowRight aria-hidden /></span></div>
+    </Link>
+    <p className="hw-credit">Image: AI-generated illustration supplied for NaTAA Gambia; not a documented community project.</p>
   </section>;
 }
 

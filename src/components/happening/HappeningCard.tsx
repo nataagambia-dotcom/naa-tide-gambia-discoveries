@@ -6,7 +6,7 @@ import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { happeningDate, happeningShareCard, themeLabel, type Happening } from "@/lib/happenings";
 
 export function HappeningCard({ h, featured = false }: { h: Happening; featured?: boolean }) {
-  return <article id={h.id} className={featured ? "hap-card hap-card-featured" : "hap-card"}>
+  return <article id={h.id} data-month={h.monthIndex} className={featured ? "hap-card hap-card-featured" : "hap-card"}>
     <Link to="/events" search={{ month: h.monthIndex + 1, year: h.startDate ? Number(h.startDate.slice(0, 4)) : 2026, day: h.startDate ? Number(h.startDate.slice(8, 10)) : undefined }} hash={h.id} className="hap-card-main">
       <div className="hap-card-media"><ExpFigure photo={h.photo} alt={h.source ? `${h.place} · representative area photograph` : h.title} className="hap-figure" />
         <span className="hap-card-month">{h.monthName}</span><CardLabels label={themeLabel(h.themes[0] ?? "culture")} /></div>

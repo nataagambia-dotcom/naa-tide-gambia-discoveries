@@ -195,3 +195,9 @@
 - [x] Add polished creator information, a copyable collaboration brief and an interactive ambassador programme.
 - [x] Verify switching, saved progress, legacy links and phone layout.
 - [ ] Confirm the creator application email before enabling email delivery (waiting for owner confirmation).
+
+# Current homepage reference refinements
+- [x] Match the river cover, move the clock and weather, and refine trip-planning typography.
+- [x] Show only the selected month's carousel and unify month colours across views.
+- [x] Refine story order, off-season heading, regenerative feature and compact nearby side tool.
+- [x] Check desktop and phone interactions and run relevant tests.

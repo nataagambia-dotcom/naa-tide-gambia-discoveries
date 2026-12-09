@@ -51,10 +51,10 @@ function SmilingCoast() {
   </main></div>;
 }
 
-const monthColors = ["#c0392b", "#d35400", "#e1a21b", "#7a9a1e", "#1e8449", "#138d75", "#1f7fb8", "#2e4fa3", "#6c3fa0", "#a93279", "#8e5a2b", "#0f2a4a"];
 
-function MonthCard({ m, color }: { m: (typeof months)[number]; color: string }) {
-  return <section className="sc-month" style={{ ["--mc" as string]: color }}>
+
+function MonthCard({ m }: { m: (typeof months)[number] }) {
+  return <section className="sc-month" data-month={Number(m.num) - 1}>
     <header className="sc-month-head">
       <span className="sc-month-num">{m.num}</span>
       <div className="min-w-0"><p className="sc-month-name">{m.name}</p><h3>{m.headline}</h3><p className="sc-month-meta">{m.theme} · {m.season}</p></div>
@@ -83,10 +83,10 @@ function MonthCalendar() {
     </div>
     {eventView ? <EventsCalendar embedded selection={selection} onChange={value => set(value)} /> : <>
     <div className="sc-pills" role="tablist" aria-label="Months">{months.map((mm, i) => <button key={mm.num} type="button" role="tab" aria-selected={!fullYear && i === active}
-      className={!fullYear && i === active ? "sc-pill active" : "sc-pill"} style={{ ["--mc" as string]: monthColors[i] }}
+      className={!fullYear && i === active ? "sc-pill active" : "sc-pill"} data-month={i}
       onClick={() => set({ month: i + 1, view: undefined, day: undefined })}><b>{mm.short}</b><small>{mm.num}</small></button>)}</div>
-    {fullYear ? months.map((mm, i) => <MonthCard key={mm.num} m={mm} color={monthColors[i]!} />) : <>
-      <MonthCard key={m.num} m={m} color={monthColors[active]!} />
+    {fullYear ? months.map((mm, i) => <MonthCard key={mm.num} m={mm} />) : <>
+      <MonthCard key={m.num} m={m} />
       <div className="sc-nav">
         <button type="button" onClick={() => set({ month: (active + 11) % 12 + 1, day: undefined })}><ArrowLeft />{months[(active + 11) % 12]!.name}</button>
         <button type="button" onClick={() => set({ month: (active + 1) % 12 + 1, day: undefined })}>{months[(active + 1) % 12]!.name}<ArrowRight /></button>

@@ -7,9 +7,9 @@ import { ecoDestinations, responsibleHeroes, travelWellPrinciples , creditOf } f
 
 export const Route = createFileRoute("/ecotourism")({
   head: () => ({ meta: [
-    { title: "Ecotourism in The Gambia — Top 10 Eco Destinations | NaTAA Gambia" },
+    { title: "Eco Travel in The Gambia — Top 10 Eco Destinations | NaTAA Gambia" },
     { name: "description", content: "Mangrove creeks, chimpanzee islands, gallery forests and 600+ bird species: the top ten places to experience ecotourism in The Gambia." },
-    { property: "og:title", content: "The Gambia's Top 10 Ecotourism Destinations" },
+    { property: "og:title", content: "The Gambia's Top 10 Eco Travel Destinations" },
     { property: "og:description", content: "Wild rivers, forests and wetlands — and how The Gambia protects them." },
     { property: "og:type", content: "article" },
     { name: "twitter:card", content: "summary_large_image" },
@@ -27,7 +27,7 @@ const flagship = ecoDestinations.find(d => "flagship" in d);
 function EcoPage() {
   return <div className="min-h-screen bg-background"><SiteHeader />
     <main className="rt-main">
-      <RtHero photo={responsibleHeroes.eco} kicker="Ecotourism · Activities that connect you to nature" title="The Gambia's wild heart" lead="A whole country shaped by one great river. Within a day you can drift through mangroves at sunrise, walk a forest full of monkeys and watch the sun set over a wetland humming with birds." />
+      <RtHero photo={responsibleHeroes.eco} kicker="Eco Travel · Activities that connect you to nature" title="The Gambia's wild heart" lead="A whole country shaped by one great river. Within a day you can drift through mangroves at sunrise, walk a forest full of monkeys and watch the sun set over a wetland humming with birds." />
       <section className="rt-section rt-intro">
         <div><p className="rt-kicker">Why The Gambia</p><h2 className="font-display">Small country. Extraordinary nature.</h2>
           <p>The Gambia is a ribbon of land wrapped around the River Gambia, and that river makes it one of Africa's richest places for nature lovers. Tidal mangroves give way to savanna woodland, palm-fringed creeks — the <em>bolongs</em> — and coastal lagoons. Distances are short, guides are passionate, and community-run camps mean your visit helps the people who protect these places.</p></div>

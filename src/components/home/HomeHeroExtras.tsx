@@ -11,7 +11,7 @@ export function HeroGambiaTime() {
   const d = now ? new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Banjul", weekday: "short", day: "numeric", month: "short", year: "numeric" }).format(now) : "";
   return <div className="hero-time" aria-label="Current time in The Gambia" role="timer">
     <p className="hero-time-head"><span className="hero-time-flag" aria-hidden><i /><i /><i /><i /><i /></span>The Gambia · Banjul</p>
-    <p className="hero-time-clock"><strong>{t}</strong><span>{s}</span></p>
+    <div className="hero-time-display"><svg className="gambia-analog" viewBox="0 0 100 100" role="img" aria-label="Analog clock showing Gambia time"><circle cx="50" cy="50" r="46" />{Array.from({ length: 12 }, (_, i) => <line key={i} x1="50" y1="9" x2="50" y2="15" transform={`rotate(${i * 30} 50 50)`} />)}<line className="analog-hour" x1="50" y1="50" x2="50" y2="27" transform={`rotate(${now ? (now.getUTCHours() % 12) * 30 + now.getUTCMinutes() / 2 : 0} 50 50)`} /><line className="analog-minute" x1="50" y1="50" x2="50" y2="18" transform={`rotate(${now ? now.getUTCMinutes() * 6 : 0} 50 50)`} /><line className="analog-second" x1="50" y1="55" x2="50" y2="16" transform={`rotate(${now ? now.getUTCSeconds() * 6 : 0} 50 50)`} /><circle cx="50" cy="50" r="3" /></svg><p className="hero-time-clock"><strong>{t}</strong><span>{s}</span></p></div>
     <p className="hero-time-foot"><span>{d}</span><b>GMT +0</b></p>
   </div>;
 }

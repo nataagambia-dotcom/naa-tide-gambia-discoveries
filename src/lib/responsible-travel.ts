@@ -16,8 +16,8 @@ export const responsibleHeroes = {
 
 /** The three ways in, shown on the homepage and linked between the pages. */
 export const responsiblePaths = [
-  { id: "eco", to: "/ecotourism", title: "Ecotourism", line: "Activities that connect you to nature", intro: "Paddle silent mangrove creeks, walk gallery forests alive with monkeys and count bee-eaters at dawn — The Gambia packs over 600 bird species and a network of protected parks and wetlands into one river-long country.", photo: responsibleHeroes.eco },
-  { id: "sustainable", to: "/sustainable-tourism", title: "Sustainable Tourism", line: "Travel lightly and support local communities", intro: "Stay locally, eat what the season brings, buy from the hands that made it. Small choices keep the Smiling Coast smiling for the people who call it home.", photo: responsibleHeroes.sustainable },
+  { id: "eco", to: "/ecotourism", title: "Eco Travel", line: "Activities that connect you to nature", intro: "Paddle silent mangrove creeks, walk gallery forests alive with monkeys and count bee-eaters at dawn — The Gambia packs over 600 bird species and a network of protected parks and wetlands into one river-long country.", photo: responsibleHeroes.eco },
+  { id: "sustainable", to: "/sustainable-tourism", title: "Sustainable Travel", line: "Travel lightly and support local communities", intro: "Stay locally, eat what the season brings, buy from the hands that made it. Small choices keep the Smiling Coast smiling for the people who call it home.", photo: responsibleHeroes.sustainable },
   { id: "regenerative", to: "/regenerative-travel", title: "Regenerative Travel", line: "Travel that gives back — restore nature and strengthen livelihoods", intro: "Go beyond leaving no trace. Plant mangroves, cook with village women and learn from cultural custodians — and leave The Gambia better than you found it.", photo: responsibleHeroes.regenerative },
 ] as const;
 

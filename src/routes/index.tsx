@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DiscoverySearch } from "@/components/DiscoverySearch";
-import { ChevronDown, Compass, Sparkles } from "lucide-react";
+import { ChevronDown, Compass, Landmark } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
 import { HomeHappening } from "@/components/happening/HomeHappening";
@@ -12,16 +12,19 @@ import { GambiaWeather, HomeWelcome, HomeEssentials, HomeStory, HomeRecommendati
 import { NearMe } from "@/components/home/NearMe";
 import { HomeTravelNews } from "@/components/home/HomeTravelNews";
 import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
-import { HeroGambiaTime, HeroUnesco } from "@/components/home/HomeHeroExtras";
 import { ExploreOpening } from "@/components/home/ExploreOpening";
-import { Button } from "@/components/ui/button";
 import { ImageCredits } from "@/components/ImageCredits";
 import { HomeExperienceCollage } from "@/components/home/HomeExperienceCollage";
 import { HomeNewsletter, HomeSocialGallery, HomeSupport } from "@/components/home/HomeClosingSections";
 import { HomeFooter } from "@/components/home/HomeFooter";
+import { tourismSites } from "@/lib/tourism";
 import { HomeDock } from "@/components/home/HomeDock";
 
 export const Route = createFileRoute("/")({
+  validateSearch: (raw: Record<string, unknown>): { month?: number } => {
+    const month = Number(raw["month"]);
+    return Number.isInteger(month) && month >= 1 && month <= 12 ? { month } : {};
+  },
   head: () => ({
     meta: [
       { title: "NaTAA Gambia — Let's Go2 Gambia | Come. Experience. Belong." },
@@ -36,7 +39,7 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { value: "200+", label: "Tourism sites", tone: "heritage", to: "/tourism-sites", photo: "/things-to-do/neighbourhood-and-town-walks.jpg", alt: "Banjul market", source: "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg" },
+  { value: `${tourismSites.length}`, label: "Tourism sites", tone: "heritage", to: "/tourism-sites", photo: "/things-to-do/neighbourhood-and-town-walks.jpg", alt: "Banjul market", source: "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg" },
   { value: "130+", label: "Immersive experiences", tone: "experience", to: "/experience", photo: "/things-to-do/water-sports-and-marine-activities.jpg", alt: "Boat excursion in The Gambia", source: "https://commons.wikimedia.org/wiki/File:Boat_for_sportfishing_Gambia.jpg" },
   { value: "30+", label: "Living cultures", tone: "culture", to: "/culture-heritage", photo: "/things-to-do/music,-performing-arts-and-live-shows.jpg", alt: "Gambian musician Jaliba Mamadou", source: "https://commons.wikimedia.org/wiki/File:Jaliba_Mamadou_in_the_Gambia.jpg" },
   { value: "600+", label: "Bird species", tone: "nature", to: "/things-to-do", photo: "/things-to-do/birdwatching.jpg", alt: "Yellow-billed shrike", source: "https://commons.wikimedia.org/wiki/File:Yellow-billed_shrike_%28Corvinella_corvina_corvina%29.jpg" },
@@ -64,29 +67,24 @@ function Index() {
                           <strong>{s.value}</strong><span>{s.label}</span>
                         </Link>
                       </figure>)}
+                      <figure className="nation-highlight"><Link to="/culture-heritage" className="nation-highlight-link"><Landmark className="unesco-circle" aria-hidden /><strong>3</strong><span>UNESCO<br />designations</span></Link></figure>
                     </div>
                   </section>
                 </div>
               </div>
-              <div className="hero-v2-side">
-                <HeroGambiaTime />
-                <HeroUnesco />
-              </div>
+
             </div>
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
         </ExploreOpening>
 
-        <div className="home-pulse">
-          <GambiaWeather />
-          <HomeNewsTicker />
-        </div>
         <HomeWelcome />
+        <div className="home-pulse"><GambiaWeather /><HomeNewsTicker /></div>
         <HomeExperienceCollage />
         <DiscoverGambia />
         <HomeOffSeason />
         <HomeHappening />
-        <HomeRecommendations />
         <HomeStory />
+        <HomeRecommendations />
         <section className="home-impact" aria-label="Travel with purpose in The Gambia">
           <HomeResponsibleTravel />
           <HomeRegenerative />

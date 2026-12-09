@@ -1,7 +1,6 @@
 import { useRef, useState, type CSSProperties } from "react";
 import type { Happening } from "@/lib/happenings";
 
-const monthColors = ["#1f6fb2", "#c2185b", "#2e7d32", "#ef6c00", "#6a1b9a", "#00838f", "#558b2f", "#ad1457", "#4527a0", "#d84315", "#00695c", "#b8860b"];
 function monthGroups(list: Happening[]) {
   const out: { month: number; name: string; year: number | undefined; items: Happening[] }[] = [];
   for (const h of list) {
@@ -108,7 +107,7 @@ export function HomeHappening() {
         </div>
       </div>
       <div className="hap-up-track" ref={track}>
-        {monthGroups(trackEvents).map(g => <div className="hap-month-group" key={g.month} style={{ "--m-color": monthColors[g.month] } as CSSProperties}>
+        {monthGroups(trackEvents).map(g => <div className="hap-month-group" key={g.month} data-month={g.month}>
           <Link to="/events" search={{ month: g.month + 1, year: g.year, day: undefined }} className="hap-month-tile">
             {homeMonthVisuals[g.month]?.url && <img src={homeMonthVisuals[g.month]!.url} alt="" loading="lazy" />}
             <span className="hap-month-imprint">The Gambia in<br /><strong>{g.name}</strong></span>

@@ -1,9 +1,10 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Clock, MapPin, Share2, Drum, Route as RouteIcon, X, Copy, Instagram, Facebook } from "lucide-react";
+import { Clock, MapPin, Share2, Route as RouteIcon, X, Copy, Instagram, Facebook } from "lucide-react";
 import "./HomeDock.css";
+import { NearMe } from "./NearMe";
 
-type Panel = "time" | "map" | "share" | "culture" | "plan";
+type Panel = "time" | "map" | "share" | "plan";
 const cities = [
   ["Los Angeles", "America/Los_Angeles"], ["New York", "America/New_York"], ["Toronto", "America/Toronto"],
   ["São Paulo", "America/Sao_Paulo"], ["London", "Europe/London"], ["Paris", "Europe/Paris"], ["Berlin", "Europe/Berlin"],
@@ -46,13 +47,12 @@ export function HomeDock() {
     { id: "time", label: "Gambia time", icon: <Clock /> },
     { id: "map", label: "Map of The Gambia", icon: <MapPin /> },
     { id: "share", label: "Share NaTAA Gambia", icon: <Share2 /> },
-    { id: "culture", label: "Kankurang and Gambian culture", icon: <Drum /> },
     { id: "plan", label: "Plan your trip", icon: <RouteIcon /> },
   ];
 
   return <>
     <nav className="home-dock" aria-label="Quick tools">
-      {items.map(i => <button key={i.id} type="button" aria-label={i.label} title={i.label} aria-expanded={open === i.id} data-active={open === i.id} onClick={() => setOpen(c => c === i.id ? null : i.id)}>{i.icon}</button>)}
+      {items.map(i => <button key={i.id} type="button" aria-label={i.label} title={i.label} aria-expanded={open === i.id} data-active={open === i.id} onClick={() => setOpen(c => c === i.id ? null : i.id)}>{i.icon}</button>)}<NearMe dock />
     </nav>
     {open && <div className="home-dock-panel" role="dialog" aria-label={items.find(i => i.id === open)?.label}>
       <button type="button" className="home-dock-close" aria-label="Close" onClick={() => setOpen(null)}><X /></button>
@@ -91,11 +91,6 @@ export function HomeDock() {
         </div>
         <p className="hd-note">Instagram and TikTok don't accept web links directly — copy the link, then paste it into your story or bio.</p>
         <button type="button" className="hd-btn" onClick={nativeShare}>Share from this device</button>
-      </div>}
-      {open === "culture" && <div>
-        <p className="hd-kicker">Living heritage</p><h2 className="hd-title">Kankurang &amp; Gambian culture</h2>
-        <p className="hd-body">From the Kankurang masquerade — a UNESCO-recognised Mandinka initiation guardian — to kora music, griots and wrestling, discover the traditions that make The Gambia belong to everyone who visits.</p>
-        <div className="hd-actions"><Link to="/culture-heritage" className="hd-btn">Explore culture &amp; heritage</Link></div>
       </div>}
       {open === "plan" && <div>
         <p className="hd-kicker">Your journey starts here</p><h2 className="hd-title">Plan your trip</h2>

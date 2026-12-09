@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { nearestPlaces } from "@/components/home/NearMe";
+import { nearestPlaces, nearestExperiences } from "@/components/home/NearMe";
 
 describe("What's near me", () => {
   it("orders places from nearest to farthest", () => {
@@ -11,4 +11,14 @@ describe("What's near me", () => {
     expect(p!.drive).toBeCloseTo(p!.km / 40);
     expect(p!.walk).toBeCloseTo(p!.km / 5);
   });
+});
+
+describe("Nearby experiences", () => {
+ it("uses real town assignments and nearest-first unique experiences", () => {
+  const rows = nearestExperiences([13.4549, -16.579]);
+  expect(rows.length).toBeGreaterThan(0);
+  expect(new Set(rows.map(r => r.experience.id)).size).toBe(rows.length);
+  for (const r of rows) expect(r.town.experiences.some(e => e.id === r.experience.id)).toBe(true);
+  for (let i=1;i<rows.length;i++) expect(rows[i]!.km).toBeGreaterThanOrEqual(rows[i-1]!.km);
+ });
 });

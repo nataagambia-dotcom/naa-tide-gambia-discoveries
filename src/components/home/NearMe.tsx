@@ -17,11 +17,19 @@ export function nearestPlaces(at: [number, number], limit = 12) {
   }).sort((a, b) => a.km - b.km).slice(0, limit);
 }
 
-export function NearMe() {
+/** Experience distances use existing town assignments, not an invented venue pin. */
+export function nearestExperiences(at: [number, number], limit = 8) {
+  const matches = towns.flatMap(t => t.experiences.map(e => ({ experience: e, town: t, km: distanceKm(at, [t.lat, t.lng]) * ROAD_FACTOR })));
+  const seen = new Set<string>();
+  return matches.sort((a, b) => a.km - b.km).filter(r => { if (seen.has(r.experience.id)) return false; seen.add(r.experience.id); return true; }).slice(0, limit);
+}
+
+export function NearMe({ dock = false }: { dock?: boolean }) {
   const [open, setOpen] = useState(false);
-  const [origin, setOrigin] = useState<Origin | null>(null);
+  const [origin, setOrigin] = useState<Origin | null>({ label: "Banjul · choose your location for accurate nearby results", at: [13.45535, -16.575646] });
   const [status, setStatus] = useState<string | null>(null);
   const results = useMemo(() => origin ? nearestPlaces(origin.at) : [], [origin]);
+  const nearbyActivities = useMemo(() => origin ? nearestExperiences(origin.at) : [], [origin]);
   const locate = () => {
     if (!("geolocation" in navigator)) { setStatus("Location is not available on this device. Choose where you are instead."); return; }
     setStatus("Finding your location…");
@@ -31,7 +39,7 @@ export function NearMe() {
       { enableHighAccuracy: true, timeout: 10000 });
   };
   return <>
-    <button type="button" className="near-me-btn" onClick={() => setOpen(true)}><LocateFixed aria-hidden />What's near me</button>
+    <button type="button" aria-label="What's near me" className={dock ? "near-me-dock-btn" : "near-me-btn"} onClick={() => setOpen(true)}><LocateFixed aria-hidden />{!dock && "What's near me"}</button>
     {open && <div className="near-me-overlay" role="dialog" aria-modal="true" aria-label="What's near me" onClick={e => { if (e.target === e.currentTarget) setOpen(false); }}>
       <div className="near-me-panel">
         <header className="near-me-head">
@@ -68,6 +76,8 @@ export function NearMe() {
               <a className="near-me-dir" href={`https://www.google.com/maps/dir/?api=1&origin=${origin.at[0]},${origin.at[1]}&destination=${r.lat},${r.lng}`} target="_blank" rel="noopener noreferrer">Directions</a>
             </li>)}
           </ol>
+          <h3 className="near-me-from">Experiences nearby · approximate town locations</h3>
+          <ol className="near-me-list">{nearbyActivities.map(r => <li key={r.experience.id}><Link to="/experience/$id" params={{ id: r.experience.id.toLowerCase() }} className="near-me-item" onClick={() => setOpen(false)}><span className="near-me-body"><strong>{r.experience.title}</strong><small>{r.town.name} · about {r.km.toFixed(1)} km to the town; confirm the activity meeting point</small></span></Link><a className="near-me-dir" href={`https://www.google.com/maps/dir/?api=1&origin=${origin?.at[0]},${origin?.at[1]}&destination=${r.town.lat},${r.town.lng}`} target="_blank" rel="noopener noreferrer">Town directions</a></li>)}</ol>
         </>}
       </div>
     </div>}

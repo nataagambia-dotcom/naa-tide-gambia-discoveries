@@ -23,3 +23,6 @@
 - Birding hotspots (/birding-hotspots) use bird-hotspots.json and bird-hotspots.ts with explicit registry references, regional reconciliation and URL filters; map search and directions target the named hotspot, never a related profile’s different entrance. Why: destination suggestions must not invent precise access, sightings or registrations.
 
 - Challenge programme filters are validated URL state in challenge-programmes.ts; the existing passport remains the default with its original keys, XP and tabs, and ChallengeProgrammes renders the creator and ambassador editorial panels. Why: new programmes must not replace saved visitor progress or imply unconfirmed appointments.
+
+- Homepage monthly spotlights use month-presentation.ts and shared data-month colour tokens; manual next/previous stops autoplay. Why: one selected month and consistent colours with accessible motion controls.
+- Nearby experiences reuse Discover town assignments and label distances/directions as town-level estimates. Why: no invented activity entrance coordinates.
