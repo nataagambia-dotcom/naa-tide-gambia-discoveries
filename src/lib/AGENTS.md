@@ -15,3 +15,5 @@
 - EventsCalendar is shared by /events and the Smiling Coast Events Calendar view; events-calendar.ts resolves month overlap and known-day filtering with URL state. Why: all ten researched listings must remain discoverable without pinning undated stories to invented days.
 - discovery-search.ts ranks real gateways and catalogue records with close-word matching; DiscoverySearch renders typed links and opens the top suggestion on submit. Why: visitors can discover Events and other content without knowing navigation labels.
 - Monthly event totals count unique sourced listings across all themes and separate dated, pending and seasonal entries. Why: multi-day events and inspiration must not inflate a month's event count.
+
+- Nature collections (/where-nature-breathes and /guardians-of-nature) share NatureCollectionPage and nature-collections.ts; nature-inventories.json keeps fixed research rows with explicit current site keys, never registering unmatched or related landscapes. Why: archived IDs and provisional access must not override permanent identities.

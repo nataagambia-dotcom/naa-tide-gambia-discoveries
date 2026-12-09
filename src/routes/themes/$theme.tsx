@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SeeMore } from "@/components/SeeMore";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
+import { NatureCollectionLinks } from "@/components/nature/NatureCollectionLinks";
 import { EcoLabel } from "@/components/EcoLabel";
 import { allThemes, categorySites, findTheme, foodGuide, themeLook, type ThemeCategory, type ThemePhoto } from "@/lib/themes";
 
@@ -76,6 +77,7 @@ function ThemePage() {
     </header>
     <main className="tourism-main">
       <p className="directory-copy">{theme.description}</p>
+      {theme.slug === "nature-wildlife" ? <NatureCollectionLinks /> : null}
       {theme.slug === "food-gastronomy" ? <FoodGuide /> : null}
       {theme.slug === "religious-spiritual-travel" ? <div className="diet-filters"><span>Spiritual journeys</span><Link to="/christian-heritage" className="ttd-filter">Christian Heritage &amp; Churches</Link><Link to="/halal-travel" className="ttd-filter">Halal Travel</Link></div> : null}
       {filled.length > 0 && <nav className="theme-jump" aria-label="Categories">{filled.map(c => <a key={c.code} href={`#cat-${c.code}`}>{c.name}</a>)}</nav>}

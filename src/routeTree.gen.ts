@@ -17,6 +17,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EcotourismRouteImport } from './routes/ecotourism'
 import { Route as EventsRouteImport } from './routes/events'
 import { Route as GambianChefsCookingSustainablyRouteImport } from './routes/gambian-chefs-cooking-sustainably'
+import { Route as GuardiansOfNatureRouteImport } from './routes/guardians-of-nature'
 import { Route as GuardiansOfTimeRouteImport } from './routes/guardians-of-time'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
 import { Route as HalalTravelRouteImport } from './routes/halal-travel'
@@ -31,6 +32,7 @@ import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as VisitRouteImport } from './routes/visit'
 import { Route as WhatsHappeningRouteImport } from './routes/whats-happening'
+import { Route as WhereNatureBreathesRouteImport } from './routes/where-nature-breathes'
 import { Route as WondersOfTheGambiaRouteImport } from './routes/wonders-of-the-gambia'
 import { Route as ApiAssistantRouteImport } from './routes/api/assistant'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
@@ -106,6 +108,11 @@ const GambianChefsCookingSustainablyRoute =
     path: '/gambian-chefs-cooking-sustainably',
     getParentRoute: () => rootRouteImport,
   } as any)
+const GuardiansOfNatureRoute = GuardiansOfNatureRouteImport.update({
+  id: '/guardians-of-nature',
+  path: '/guardians-of-nature',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GuardiansOfTimeRoute = GuardiansOfTimeRouteImport.update({
   id: '/guardians-of-time',
   path: '/guardians-of-time',
@@ -174,6 +181,11 @@ const VisitRoute = VisitRouteImport.update({
 const WhatsHappeningRoute = WhatsHappeningRouteImport.update({
   id: '/whats-happening',
   path: '/whats-happening',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhereNatureBreathesRoute = WhereNatureBreathesRouteImport.update({
+  id: '/where-nature-breathes',
+  path: '/where-nature-breathes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WondersOfTheGambiaRoute = WondersOfTheGambiaRouteImport.update({
@@ -355,6 +367,7 @@ export interface FileRoutesByFullPath {
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
+  '/guardians-of-nature': typeof GuardiansOfNatureRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -369,6 +382,7 @@ export interface FileRoutesByFullPath {
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
+  '/where-nature-breathes': typeof WhereNatureBreathesRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
@@ -412,6 +426,7 @@ export interface FileRoutesByTo {
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
+  '/guardians-of-nature': typeof GuardiansOfNatureRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -426,6 +441,7 @@ export interface FileRoutesByTo {
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
+  '/where-nature-breathes': typeof WhereNatureBreathesRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
@@ -470,6 +486,7 @@ export interface FileRoutesById {
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
+  '/guardians-of-nature': typeof GuardiansOfNatureRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
   '/halal-travel': typeof HalalTravelRoute
@@ -484,6 +501,7 @@ export interface FileRoutesById {
   '/trip-planner': typeof TripPlannerRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
+  '/where-nature-breathes': typeof WhereNatureBreathesRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
@@ -529,6 +547,7 @@ export interface FileRouteTypes {
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
+    | '/guardians-of-nature'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -543,6 +562,7 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/visit'
     | '/whats-happening'
+    | '/where-nature-breathes'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
@@ -586,6 +606,7 @@ export interface FileRouteTypes {
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
+    | '/guardians-of-nature'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -600,6 +621,7 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/visit'
     | '/whats-happening'
+    | '/where-nature-breathes'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
@@ -643,6 +665,7 @@ export interface FileRouteTypes {
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
+    | '/guardians-of-nature'
     | '/guardians-of-time'
     | '/halal-gastronomy'
     | '/halal-travel'
@@ -657,6 +680,7 @@ export interface FileRouteTypes {
     | '/trip-planner'
     | '/visit'
     | '/whats-happening'
+    | '/where-nature-breathes'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
@@ -701,6 +725,7 @@ export interface RootRouteChildren {
   EcotourismRoute: typeof EcotourismRoute
   EventsRoute: typeof EventsRoute
   GambianChefsCookingSustainablyRoute: typeof GambianChefsCookingSustainablyRoute
+  GuardiansOfNatureRoute: typeof GuardiansOfNatureRoute
   GuardiansOfTimeRoute: typeof GuardiansOfTimeRoute
   HalalGastronomyRoute: typeof HalalGastronomyRoute
   HalalTravelRoute: typeof HalalTravelRoute
@@ -715,6 +740,7 @@ export interface RootRouteChildren {
   TripPlannerRoute: typeof TripPlannerRoute
   VisitRoute: typeof VisitRoute
   WhatsHappeningRoute: typeof WhatsHappeningRoute
+  WhereNatureBreathesRoute: typeof WhereNatureBreathesRoute
   WondersOfTheGambiaRoute: typeof WondersOfTheGambiaRoute
   ApiAssistantRoute: typeof ApiAssistantRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
@@ -806,6 +832,13 @@ declare module '@tanstack/react-router' {
       path: '/gambian-chefs-cooking-sustainably'
       fullPath: '/gambian-chefs-cooking-sustainably'
       preLoaderRoute: typeof GambianChefsCookingSustainablyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guardians-of-nature': {
+      id: '/guardians-of-nature'
+      path: '/guardians-of-nature'
+      fullPath: '/guardians-of-nature'
+      preLoaderRoute: typeof GuardiansOfNatureRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/guardians-of-time': {
@@ -904,6 +937,13 @@ declare module '@tanstack/react-router' {
       path: '/whats-happening'
       fullPath: '/whats-happening'
       preLoaderRoute: typeof WhatsHappeningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/where-nature-breathes': {
+      id: '/where-nature-breathes'
+      path: '/where-nature-breathes'
+      fullPath: '/where-nature-breathes'
+      preLoaderRoute: typeof WhereNatureBreathesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/wonders-of-the-gambia': {
@@ -1149,6 +1189,7 @@ const rootRouteChildren: RootRouteChildren = {
   EcotourismRoute: EcotourismRoute,
   EventsRoute: EventsRoute,
   GambianChefsCookingSustainablyRoute: GambianChefsCookingSustainablyRoute,
+  GuardiansOfNatureRoute: GuardiansOfNatureRoute,
   GuardiansOfTimeRoute: GuardiansOfTimeRoute,
   HalalGastronomyRoute: HalalGastronomyRoute,
   HalalTravelRoute: HalalTravelRoute,
@@ -1163,6 +1204,7 @@ const rootRouteChildren: RootRouteChildren = {
   TripPlannerRoute: TripPlannerRoute,
   VisitRoute: VisitRoute,
   WhatsHappeningRoute: WhatsHappeningRoute,
+  WhereNatureBreathesRoute: WhereNatureBreathesRoute,
   WondersOfTheGambiaRoute: WondersOfTheGambiaRoute,
   ApiAssistantRoute: ApiAssistantRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,

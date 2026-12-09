@@ -69,6 +69,7 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
                 const region = tab.slug === "explore" && group.section === "regions" ? regionByMenuItem(item) : undefined;
                 const tp = tab.slug === "explore" && group.section === "top-picks" ? sectionByMenuItem(item) : undefined;
                 const ttd = tab.slug === "things-to-do" ? ttdByTitle(item) : undefined;
+                if (item === "Where Nature Breathes" || item === "Guardians of Nature") return <li key={item}><Button asChild variant="category"><Link to={item === "Where Nature Breathes" ? "/where-nature-breathes" : "/guardians-of-nature"} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (item === "The Roofs of The Gambia") return <li key={item}><Button asChild variant="category"><Link to="/wonders/roofs-of-the-gambia" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (item === "A Nation of Hidden Islands") return <li key={item}><Button asChild variant="category"><Link to="/wonders/hidden-islands" search={{ q: "", interest: "All", page: 1, videoQ: "" }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (item === "Where Nature Knows No Borders") return <li key={item}><Button asChild variant="category"><Link to="/sites/$siteId" params={{ siteId: "NATAA-ID-D015" }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
