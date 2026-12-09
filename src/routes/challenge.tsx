@@ -66,7 +66,7 @@ function ChallengePage() {
   return <div className="min-h-screen bg-background"><SiteHeader />
     <main className="chl-main">
       <header className="initiative-intro"><p className="initiative-eyebrow">Discover. Document. Share. Inspire.</p><h2>Three ways to connect.<br /><em>One extraordinary Gambia.</em></h2><p>Collect your own memories, bring a creative perspective or discover the voices that champion our nation.</p></header>
-      <nav className="initiative-filters" aria-label="NaTAA Challenge programmes">{challengeProgrammes.map((p, i) => <Link key={p.id} to="/challenge" search={{ programme: p.id, ...(tab !== "moments" ? { tab } : {}) }} aria-current={programme === p.id ? "page" : undefined}><span>{String(i + 1).padStart(2, "0")}</span><strong>{p.title}</strong><small>{p.note}</small></Link>)}</nav>
+      <nav className="initiative-filters" aria-label="NaTAA Challenge programmes">{challengeProgrammes.map((p, i) => <Link key={p.id} to="/challenge" search={{ programme: p.id, ...(tab !== "moments" ? { tab } : {}) }} aria-current={programme === p.id ? "page" : undefined}><span>{String(i + 1).padStart(2, "0")}</span><strong>{p.title}</strong></Link>)}</nav>
       {programme !== "passport" ? <ChallengeProgrammes programme={programme} /> : <>
       <section className="chl-hero">
         <div className="chl-hero-text">

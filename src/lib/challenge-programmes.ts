@@ -21,8 +21,31 @@ export const creatorSupport = [
   ['Community Impact', 'Bring thoughtful attention to lesser-known areas and the people who care for them.'],
   ['Creative Freedom', 'Your voice matters. Honest storytelling, not scripted promotion.'],
 ] as const;
-export function collaborationBrief(name: string, portfolio: string, discipline: string, idea: string) {
-  return `NaTAA Gambia — Creator Collaboration\n\nName: ${name.trim()}\nPortfolio / social link: ${portfolio.trim()}\nCreative focus: ${discipline}\n\nMy Gambian story idea:\n${idea.trim()}\n\nPlease discuss timing, local permissions, scope, costs and any support before a collaboration is agreed.`;
+export const socialPlatforms = ['Instagram', 'TikTok', 'Facebook', 'YouTube', 'X (Twitter)', 'LinkedIn', 'Snapchat', 'Website / Portfolio', 'Other'] as const;
+export const participationModes = [
+  { id: 'self', label: 'Apply as a creator', note: 'You will create the content yourself.' },
+  { id: 'nominate', label: 'Nominate a creator', note: 'Recommend someone whose work deserves to tell The Gambia’s story.' },
+  { id: 'alongside', label: 'Come alongside a creator', note: 'Join a creator as a partner, crew member or travel companion.' },
+] as const;
+export type ParticipationMode = (typeof participationModes)[number]['id'];
+export type SocialLink = { platform: string; url: string };
+export type CreatorApplication = { name: string; country: string; email: string; whatsapp: string; links: SocialLink[]; mode: ParticipationMode; partnerName: string; partnerLink: string; discipline: string; idea: string };
+export function applicationErrors(a: CreatorApplication) {
+  const e: string[] = [];
+  if (!a.name.trim()) e.push('Add your creator name.');
+  if (!a.country.trim()) e.push('Add your country.');
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a.email.trim())) e.push('Add a valid email address.');
+  if (a.whatsapp.trim() && a.whatsapp.replace(/[^0-9]/g, '').length < 7) e.push('Check your WhatsApp number, including the country code.');
+  if (!a.links.some(l => l.url.trim())) e.push('List at least one social media account or link.');
+  if (a.mode !== 'self' && !a.partnerName.trim()) e.push(a.mode === 'nominate' ? 'Add the name of the creator you are nominating.' : 'Add the name of the creator you are joining.');
+  if (!a.idea.trim()) e.push('Share your story idea.');
+  return e;
+}
+export function collaborationBrief(a: CreatorApplication) {
+  const mode = participationModes.find(m => m.id === a.mode)?.label ?? '';
+  const links = a.links.filter(l => l.url.trim()).map(l => `- ${l.platform}: ${l.url.trim()}`).join('\n');
+  const partner = a.mode === 'self' ? '' : `\n${a.mode === 'nominate' ? 'Nominated creator' : 'Creator I am joining'}: ${a.partnerName.trim()}${a.partnerLink.trim() ? ` (${a.partnerLink.trim()})` : ''}`;
+  return `NaTAA Gambia — Creator Collaboration\n\nName: ${a.name.trim()}\nCountry: ${a.country.trim()}\nEmail: ${a.email.trim()}\nWhatsApp: ${a.whatsapp.trim() || '—'}\nTaking part as: ${mode}${partner}\nCreative focus: ${a.discipline}\n\nSocial media & links:\n${links || '—'}\n\nMy Gambian story idea:\n${a.idea.trim()}\n\nPlease discuss timing, local permissions, scope, costs and any support before a collaboration is agreed.`;
 }
 export const ambassadorChapters = [
   ['Meet Our Ambassador', 'The official introduction and approved portrait will appear after an appointment is confirmed. No ambassador has been announced on this page.'],

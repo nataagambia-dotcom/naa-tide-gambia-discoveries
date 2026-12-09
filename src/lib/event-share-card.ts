@@ -56,13 +56,13 @@ export async function renderSocialCard(e: ShareEvent, format: SocialFormat = "fe
         if (image.data[i]! > 235 && image.data[i + 1]! > 235 && image.data[i + 2]! > 235) image.data[i + 3] = 0;
       }
       sc.putImageData(image, 0, 0);
-      ctx.save(); ctx.globalAlpha = .24; ctx.drawImage(stamp, 140, ph / 2 - 400, 800, 800); ctx.restore();
+      ctx.save(); ctx.globalAlpha = .38; ctx.drawImage(stamp, W - 64 - 150, format === "story" ? 110 : 40, 150, 150); ctx.restore();
     }
   }
   if (!brand) {
-  ctx.save(); ctx.translate(W / 2, ph * .62); ctx.rotate(-.18); ctx.globalAlpha = .2;
-  ctx.font = "900 100px system-ui, sans-serif"; ctx.fillStyle = "#ffffff"; ctx.textAlign = "center";
-  ctx.fillText("NaTAA Gambia", 0, 0, 920); ctx.restore();
+  ctx.save(); ctx.globalAlpha = .4;
+  ctx.font = "900 30px system-ui, sans-serif"; ctx.fillStyle = "#ffffff"; ctx.textAlign = "right";
+  ctx.fillText("NaTAA Gambia", W - 64, format === "story" ? 170 : 75); ctx.restore();
   }
   ctx.font = "800 30px system-ui, sans-serif"; ctx.fillStyle = "#f9d649";
   ctx.fillText("COME. EXPERIENCE. BELONG.", 64, format === "story" ? 170 : 75);
