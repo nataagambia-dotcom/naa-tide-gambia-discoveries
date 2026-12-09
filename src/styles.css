@@ -4349,3 +4349,11 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .hc-hero-sub{display:block;font-size:clamp(1.1rem,2vw,1.5rem);color:#f5c518;margin:.25rem 0 .5rem}
 .hc-jump{display:inline-block;margin-top:1rem;padding:.6rem 1.2rem;border-radius:999px;background:#f5c518;color:#0b1f3a;font-weight:700;text-decoration:none}
 .hc-search select{margin-left:.5rem;border:0;background:transparent;font:inherit;color:inherit;max-width:11rem}
+.by-hero-text .hc-hero-ask{font-family:Georgia,serif;font-style:italic;font-size:clamp(15px,1.5vw,18px);font-weight:400;letter-spacing:0;text-transform:none;color:#fff;opacity:.95;border-left:3px solid #f5c518;padding-left:14px;max-width:64ch;line-height:1.5;margin:6px 0 0}
+.by-hero-text .hc-hero-lead{font-size:clamp(14px,1.35vw,16px);font-weight:500;letter-spacing:0;text-transform:none;color:rgb(255 255 255 / .88);max-width:64ch;line-height:1.6;margin:0}
+.hc-lang-copy{display:grid;gap:10px}
+.hc-lang-copy p{margin:0;line-height:1.65}
+.hc-lang-copy .hc-lang-lead{font-weight:600;color:var(--brand-navy)}
+.hc-lang-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.hc-lang h3{margin:14px 0 0;padding-top:12px;border-top:2px solid var(--gold-light)}
+@media (max-width:760px){.hc-lang-two{grid-template-columns:1fr}}

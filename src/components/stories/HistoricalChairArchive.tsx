@@ -91,8 +91,14 @@ export function HistoricalChairArchive() {
       <Languages aria-hidden="true" />
       <div>
         <p className="hc-eyebrow">Listen in your language</p>
+        <div className="hc-lang-copy">
+          <p className="hc-lang-lead">The history of The Gambia lives not only in written records but also in the languages, memories and voices of its people. The Historical Chair embraces this linguistic richness, providing a space for historical knowledge to be shared in the languages in which it has been carried across generations.</p>
+          <div className="hc-lang-two">
+            <p>Through original conversations, oral testimonies, translations and transcripts, we seek to make this knowledge accessible while preserving the authenticity of the voices that tell our story.</p>
+            <p>For the long-term archive, recordings will support multiple spoken languages, searchable transcripts, English translations and subtitles wherever available.</p>
+          </div>
+        </div>
         <h3>Our History. Our Voices. Our Languages.</h3>
-        <p>The history of The Gambia lives in the languages, memories and voices of its people — shared here in the languages in which it has been carried across generations.</p>
       </div>
     </div>
 
