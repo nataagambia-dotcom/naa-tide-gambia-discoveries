@@ -168,3 +168,8 @@
 - [x] Add Events page with month/theme/day filters, clickable known dates and visible undated listings.
 - [x] Add Events Calendar after the two Smiling Coast views, link all months and include the added listings.
 - [x] Test day/date ranges and verify December discovery, linked filters and phone layout.
+
+# Monthly totals & discovery search
+- [x] Display conspicuous monthly event totals and hover/focus day colours.
+- [x] Add live homepage suggestions for pages, places, events and experiences with close-spelling matches.
+- [x] Test counts, suggestion ranking and real search navigation on desktop and phone.

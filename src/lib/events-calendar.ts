@@ -11,6 +11,10 @@ export const calendarISO = (year: number, month: number, day: number) => `${year
 export function occursOn(h: Happening, date: string) {
   return Boolean(h.startDate && h.endDate && h.startDate <= date && h.endDate >= date);
 }
+export function calendarTotals(items: Happening[]) {
+  const events = items.filter(h => h.source);
+  return { events: events.length, dated: events.filter(h => h.startDate && h.endDate).length, pending: events.filter(h => !h.startDate || !h.endDate).length, seasonal: items.filter(h => !h.source).length };
+}
 export function calendarItems(month: number, year: number, theme = "all") {
   const first = calendarISO(year, month, 1);
   const last = calendarISO(year, month, new Date(Date.UTC(year, month, 0)).getUTCDate());

@@ -1,13 +1,14 @@
 import { Link } from "@tanstack/react-router";
 import { months } from "@/lib/experience";
 import { happeningThemes } from "@/lib/happenings";
-import { calendarItems, calendarISO, occursOn, type CalendarSelection } from "@/lib/events-calendar";
+import { calendarItems, calendarISO, calendarTotals, occursOn, type CalendarSelection } from "@/lib/events-calendar";
 import { HappeningCard } from "./HappeningCard";
 import { MonthlyEventsDownload } from "@/components/sharing/MonthlyEventsDownload";
 
 export function EventsCalendar({ selection, onChange, embedded = false }: { selection: CalendarSelection; onChange: (value: CalendarSelection) => void; embedded?: boolean }) {
   const { month = 12, year = 2026, theme = "all", day } = selection;
   const items = calendarItems(month, year, theme);
+  const total = calendarTotals(calendarItems(month, year));
   const dated = items.filter(h => h.startDate && h.endDate);
   const undated = items.filter(h => !h.startDate || !h.endDate);
   const shown = day ? dated.filter(h => occursOn(h, calendarISO(year, month, day))) : dated;
@@ -23,7 +24,8 @@ export function EventsCalendar({ selection, onChange, embedded = false }: { sele
       {happeningThemes.map(t => <button key={t.slug} aria-pressed={theme === t.slug} onClick={() => onChange({ theme: t.slug, day: undefined })}>{t.label}</button>)}
     </div>
     <div className="events-months" role="group" aria-label="Events months">{months.map((m, i) => <button key={m.num} aria-pressed={month === i + 1} onClick={() => onChange({ month: i + 1, day: undefined })}>{m.name}</button>)}</div>
-    <div className="events-calendar-toolbar"><h3>{name} {year}</h3><label>Calendar year <select aria-label="Calendar year" value={year} onChange={e => onChange({ year: Number(e.target.value), day: undefined })}>{[...new Set([2026, 2027, year])].sort().map(y => <option key={y} value={y}>{y}</option>)}</select></label><MonthlyEventsDownload month={`${name} ${year}`} items={items} /></div>
+    <div className="events-calendar-toolbar"><h3>{name} {year}</h3><div className="events-total" aria-label={`${name}: ${total.events} event listings`}><strong>{total.events}</strong><span>EVENT LISTINGS IN {name.toUpperCase()}<small>{total.dated} dated · {total.pending} dates to confirm</small></span></div><label>Calendar year <select aria-label="Calendar year" value={year} onChange={e => onChange({ year: Number(e.target.value), day: undefined })}>{[...new Set([2026, 2027, year])].sort().map(y => <option key={y} value={y}>{y}</option>)}</select></label><MonthlyEventsDownload month={`${name} ${year}`} items={items} /></div>
+    <p className="hap-note">Plus {total.seasonal} seasonal experiences. Total counts unique listings across all themes, not event-days or a complete national total.{theme !== "all" ? ` Your theme matches ${items.filter(h => h.source).length} event listings.` : ""}</p>
     <p className="hap-note">{dated.length} dated listings · {undated.filter(h => h.source).length} listings with dates to confirm · {undated.filter(h => !h.source).length} seasonal experiences. Published dates are not a guarantee: check each organiser’s confirmation note.</p>
     <div className="events-days" role="group" aria-label={`${name} ${year} event days`}>
       {["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map(w => <span className="events-weekday" key={w}>{w}</span>)}

@@ -3917,3 +3917,18 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .events-calendar .hap-grid { margin-top: 1rem; }
 .events-calendar .ttd-h2 { margin-top: 2rem; }
 @media(max-width:640px) { .events-calendar-head { grid-template-columns: minmax(0,1fr); } .events-days { gap: .2rem; } .events-days button { min-height: 54px; padding: .2rem; } .events-day-word { display: none; } .events-calendar { padding: .75rem; } }
+
+.events-total { display: flex; align-items: center; gap: .8rem; padding: .65rem 1rem; border-radius: 8px; background: var(--brand-navy); color: var(--primary-foreground); border-bottom: 4px solid var(--gold); }
+.events-total > strong { color: var(--gold); font-size: 2.5rem; line-height: 1; font-weight: 800; }
+.events-total > span { font-size: .75rem; font-weight: 800; letter-spacing: .04em; }
+.events-total small { display: block; margin-top: .3rem; font-weight: 500; letter-spacing: 0; }
+.events-days button:not(:disabled):hover, .events-days button:not(:disabled):focus-visible { background: var(--gold); color: var(--brand-navy); border-color: var(--brand-navy); box-shadow: 0 0 0 2px var(--gold); }
+.events-days button:not(:disabled):hover span, .events-days button:not(:disabled):focus-visible span { color: var(--brand-navy); }
+.discovery-search-wrap { position: relative; z-index: 30; width: 100%; }
+.discovery-suggestions { position: absolute; top: calc(100% + .5rem); left: 0; right: 0; background: var(--card); color: var(--brand-navy); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 16px 36px rgb(0 0 0 / .3); padding: .5rem; max-height: min(480px,55vh); overflow-y: auto; text-align: left; }
+.discovery-suggestions > p { font-size: .72rem; padding: .4rem .6rem; font-weight: 700; color: var(--muted-foreground); }
+.discovery-suggestions a { display: block; border-radius: 6px; padding: .6rem; text-decoration: none; }
+.discovery-suggestions a strong { display: block; font-size: .9rem; }
+.discovery-suggestions a span { display: block; font-size: .73rem; line-height: 1.5; margin-top: .15rem; color: var(--muted-foreground); }
+.discovery-suggestions a:hover, .discovery-suggestions a:focus-visible { background: var(--muted); outline: 2px solid var(--brand-navy); outline-offset: -2px; }
+.discovery-suggestions .discovery-search-all { font-size: .75rem; border-top: 1px solid var(--border); border-radius: 0; margin-top: .4rem; }

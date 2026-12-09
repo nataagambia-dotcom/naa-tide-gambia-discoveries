@@ -1,5 +1,5 @@
-import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
-import { useState } from "react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { DiscoverySearch } from "@/components/DiscoverySearch";
 import { ChevronDown, Compass, Sparkles } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { DiscoverGambia } from "@/components/discover/DiscoverGambia";
@@ -40,15 +40,6 @@ const stats = [
 ] as const;
 
 
-function HomeSearch() {
-  const navigate = useNavigate();
-  const [q, setQ] = useState("");
-  return <form role="search" className="home-search" onSubmit={e => { e.preventDefault(); void navigate({ to: "/tourism-sites", search: q.trim() ? { q: q.trim() } : {} }); }}>
-    <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search Banjul, birding, UNESCO sites, pirogues..." aria-label="Search The Gambia" />
-    <button type="submit">Search</button>
-  </form>;
-}
-
 function Index() {
   return (
     <div id="top" className="home-page min-h-screen bg-card">
@@ -60,7 +51,7 @@ function Index() {
               <h1 className="home-title font-display"><span className="home-kicker">Your Gateway to</span>Explore <em>The Gambia</em></h1>
               <div className="home-discovery-tools">
               <Button asChild className="home-recommendations-cta"><Link to="/let-us-choose"><Sparkles />Get recommendations</Link></Button>
-              <HomeSearch />
+              <DiscoverySearch />
               <section className="nation-highlights" aria-label="Highlights of The Gambia">
                 <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
                 <div className="nation-highlights-row">
