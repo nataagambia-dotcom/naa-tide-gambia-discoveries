@@ -183,3 +183,9 @@
 - [x] Add the supplied 699-entry directory under Birding with search, identification groups and occurrence filters.
 - [x] Preserve credits: skip generated photos, reuse existing cover imagery and keep species photo-source links.
 - [x] Test filters and verify desktop/mobile directory and navigation.
+
+# Birdwatching & photography hotspots
+- [x] Build the supplied 51-location guide with an attractive opening, region/habitat/bird filters and links beside the Bird Directory.
+- [x] Add clickable location searches and Google Maps directions only; no interactive map or connector.
+- [x] Generate one requested tourism-and-bird-photography cover, clearly labelled as an illustration.
+- [x] Cross-check related registry profiles and verify filters, links and phone/desktop layout.

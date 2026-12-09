@@ -77,6 +77,7 @@ function ThemePage() {
     </header>
     <main className="tourism-main">
       <p className="directory-copy">{theme.description}</p>
+      {theme.slug === "birding" ? <Link to="/birding-hotspots" className="bird-directory-link"><div><h2>Birding &amp; Photography Hotspots</h2><p>Explore 51 landscapes by region and habitat, with Google Maps locations and directions.</p></div><span>Find your next frame <ArrowRight aria-hidden="true" /></span></Link> : null}
       {theme.slug === "birding" ? <Link to="/birds" className="bird-directory-link"><EcoLabel>Birdlife &amp; conservation</EcoLabel><div><h2>A Birder’s Paradise</h2><p>Explore the complete 699-entry regional bird reference directory, identification groups and occurrence notes.</p></div><span>Open Bird Directory <ArrowRight aria-hidden="true" /></span></Link> : null}
       {theme.slug === "nature-wildlife" ? <NatureCollectionLinks /> : null}
       {theme.slug === "food-gastronomy" ? <FoodGuide /> : null}
