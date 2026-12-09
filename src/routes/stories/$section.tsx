@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowLeft, BookOpen } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
+import { HistoricalChairArchive } from "@/components/stories/HistoricalChairArchive";
 import { findStorySection, storyAnchor, storySections, storyTopicCollections, type StorySub, type TabGroup } from "@/lib/stories";
 
 export const Route = createFileRoute("/stories/$section")({
@@ -54,6 +55,7 @@ function StorySectionPage() {
     <main className="tourism-main by-main">
       <Link to="/stories" className="editorial-back"><ArrowLeft />All Stories of The Gambia</Link>
       {rest.length > 0 && <section className="st-intro">{rest.map(p => <p key={p}>{p}</p>)}</section>}
+      {s.slug === "historians-chair" && <HistoricalChairArchive />}
       {main && <div className="st-filter"><h2 className="by-h2">Explore {s.title}</h2><div className="st-chips st-chips-main" role="group" aria-label="Filter Tabs">{main.tabs.map((t, i) => <button key={t} type="button" aria-pressed={tab ? tab === t : i === 0} onClick={() => void navigate({ search: i === 0 ? {} : { tab: t }, resetScroll: false })}>{t}</button>)}</div>
         {s.tabGroups.slice(1).map(g => <div key={g.label}><h3 className="st-group-label">{g.label}</h3><Chips group={g} active={extra[g.label] ?? ""} onPick={t => setExtra({ ...extra, [g.label]: t })} /></div>)}</div>}
       {subs.length > 0 ? <div className="st-subs">{subs.map(sub => <SubCollection key={sub.title} sub={sub} n={s.subs.indexOf(sub)} />)}</div>

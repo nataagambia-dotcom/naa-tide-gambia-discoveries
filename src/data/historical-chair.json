@@ -1,0 +1,934 @@
+{
+ "topics": [
+  "Islands of The Gambia",
+  "The River Gambia",
+  "Ancient Kingdoms & Empires",
+  "Historic Towns & Settlements",
+  "Origins of Our Communities",
+  "Ethnic Groups & Identity",
+  "Colonial History",
+  "Slavery & the Transatlantic Slave Trade",
+  "Independence & Nationhood",
+  "Islam & Religious Heritage",
+  "Christianity & Missionary History",
+  "Traditional Beliefs & Spirituality",
+  "Historic Buildings & Monuments",
+  "Wars, Resistance & Treaties",
+  "Historical Personalities",
+  "Traditional Leadership",
+  "Culture, Customs & Traditions",
+  "Languages & Oral Traditions",
+  "Music, Arts & Cultural Expression",
+  "Women in Gambian History",
+  "Trade & Economic History",
+  "Agriculture & Traditional Livelihoods",
+  "Education & Intellectual History",
+  "The Gambia & Senegal",
+  "Gambian Diaspora & African Roots",
+  "Archaeology & Ancient Civilisations",
+  "Geography & Natural Heritage",
+  "Tourism Through the Years",
+  "Sports & National Memory",
+  "Forgotten Histories",
+  "Political History & Governance",
+  "The First Republic",
+  "The Second Republic",
+  "Democratic Transition",
+  "Senegambia Confederation",
+  "Literature & Publishing",
+  "Press & Broadcasting History",
+  "National Symbols & Ceremonies",
+  "Historic Transport & Ferries",
+  "Maritime History",
+  "Food & Culinary Heritage",
+  "Traditional Medicine",
+  "Craftsmanship & Textiles",
+  "Migration & Settlement",
+  "Historic Markets",
+  "Museums & Archives",
+  "World Heritage Sites",
+  "Festivals & Masquerades",
+  "Historic Schools & Institutions",
+  "Environmental History",
+  "Family Histories & Genealogy",
+  "Village Founding Stories",
+  "Griots & Jaliya",
+  "Kora & Traditional Instruments",
+  "Mandinka Heritage",
+  "Wolof Heritage",
+  "Fula Heritage",
+  "Jola Heritage",
+  "Serahule Heritage",
+  "Serer Heritage",
+  "Aku Heritage",
+  "Manjago Heritage",
+  "Islamic Scholars & Learning",
+  "Historic Mosques",
+  "Churches & Christian Communities",
+  "Marriage & Family Traditions",
+  "Naming Ceremonies",
+  "Traditional Wrestling",
+  "Fishing Communities",
+  "Rice Cultivation",
+  "Groundnut Economy",
+  "Salt Making",
+  "Boat Building",
+  "Blacksmithing",
+  "Pottery & Weaving",
+  "Traditional Architecture",
+  "Historic Street Names",
+  "Banjul Through Time",
+  "Janjanbureh Through Time",
+  "Juffureh & Albreda",
+  "Dog Island",
+  "Kunta Kinteh Island",
+  "Fort Bullen",
+  "Wassu & Kerr Batch",
+  "Abolition of Slavery",
+  "Oral Testimonies & Elders",
+  "Women’s Knowledge & Enterprise",
+  "Childhood & Everyday Life",
+  "Health & Medical History",
+  "Labour & Trade Unions",
+  "Currency & Banking",
+  "Law & Justice",
+  "Constitutional History",
+  "Human Rights & Memory",
+  "Diplomatic History",
+  "Military History",
+  "Football Heritage",
+  "Radio & Television",
+  "Photography & Film",
+  "Historical Maps",
+  "Kaabu Empire",
+  "Niumi Kingdom",
+  "Badibu Kingdom",
+  "Fulladu Kingdom",
+  "Wuli Kingdom",
+  "Jarra Kingdom",
+  "Kiang Kingdom",
+  "Kombo Kingdom",
+  "Saloum Kingdom",
+  "Jinack Island",
+  "Janjanbureh Island",
+  "Baboon Islands",
+  "Basse Through Time",
+  "Barra Through Time",
+  "Bakau Through Time",
+  "Brikama Through Time",
+  "Serekunda Through Time",
+  "Farafenni Through Time",
+  "Koina Through Time",
+  "Kerewan Through Time",
+  "Soma Through Time",
+  "Bansang Through Time",
+  "Dawda Kairaba Jawara",
+  "Edward Francis Small",
+  "Gambian Independence Leaders",
+  "The 1981 Political Crisis",
+  "The 1994 Coup",
+  "Women in Politics",
+  "Political Parties Through Time",
+  "Traditional Courts",
+  "Alkalolu & Village Governance",
+  "Chieftaincy & District History",
+  "Royal Lineages",
+  "Sufi Traditions",
+  "Quranic Education",
+  "Pilgrimage Traditions",
+  "Religious Coexistence",
+  "Ramadan Through Time",
+  "Koriteh & Tobaski",
+  "Traditional Dress",
+  "Indigo Dyeing",
+  "Basketry",
+  "Leatherwork",
+  "Woodcarving",
+  "Traditional Dance",
+  "Wedding Songs",
+  "Lullabies & Folktales",
+  "Proverbs & Riddles",
+  "Praise Singing",
+  "Balafon Heritage",
+  "Traditional Drumming",
+  "Local Food Preservation",
+  "Palm Products",
+  "Oyster Harvesting",
+  "Pastoralism & Cattle",
+  "Traditional Irrigation",
+  "Community Forests",
+  "Historic Floods & Droughts",
+  "Wildlife Through Time",
+  "Mangrove Heritage",
+  "Railway & Road History",
+  "Ports & Shipping",
+  "Aviation History",
+  "Postal Services",
+  "Telecommunications History",
+  "Electricity & Water Services",
+  "Public Health Campaigns",
+  "Midwifery & Birth Traditions",
+  "Traditional Games",
+  "School Memories",
+  "University History",
+  "Libraries & Manuscripts",
+  "Historic Newspapers",
+  "Gambian Cinema",
+  "Popular Music Through Time",
+  "Women in Music",
+  "Gambian Theatre",
+  "Youth Movements",
+  "Cooperatives",
+  "Market Women",
+  "Cross-border Trade",
+  "Seasonal Migration",
+  "Gambians Overseas",
+  "Return & Reconnection",
+  "African Liberation Movements",
+  "Regional Integration",
+  "Peacekeeping History",
+  "National Census & Population",
+  "Place Names & Their Origins",
+  "Historic Cemeteries",
+  "Sacred Trees & Groves",
+  "Historic Wells",
+  "Border Communities",
+  "River Crossings",
+  "Local Tourism Pioneers",
+  "Hotel & Hospitality History",
+  "Traditional Hospitality",
+  "Community Memory Projects",
+  "Personal Life Histories",
+  "Family Photographs & Archives"
+ ],
+ "recordings": [
+  {
+   "id": "sNNOjl2iVEM",
+   "title": "The entire history of Gambia",
+   "channel": "HISTORIA",
+   "speaker": "",
+   "summary": "A broad overview of early societies, empires, Atlantic slavery, colonial rule and independence.",
+   "chapters": [
+    {
+     "t": 46,
+     "label": "Origins and early societies"
+    },
+    {
+     "t": 101,
+     "label": "West African empires"
+    },
+    {
+     "t": 163,
+     "label": "Atlantic slave trade"
+    },
+    {
+     "t": 215,
+     "label": "British colonisation"
+    },
+    {
+     "t": 305,
+     "label": "Independence"
+    },
+    {
+     "t": 366,
+     "label": "Dawda Jawara"
+    }
+   ],
+   "topics": [
+    "Ancient Kingdoms & Empires",
+    "Origins of Our Communities",
+    "Colonial History",
+    "Slavery & the Transatlantic Slave Trade",
+    "Independence & Nationhood",
+    "Historical Personalities",
+    "Political History & Governance",
+    "The First Republic",
+    "The Second Republic",
+    "Democratic Transition",
+    "Senegambia Confederation"
+   ],
+   "published": "2026-01-10",
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "9gBW8V2VXdg",
+   "title": "The 1981 Coup: Key Personalities, Defining Events & Untold Stories | Hassoum Ceesay",
+   "channel": "Bitilo | Nfally Fadera",
+   "speaker": "Hassoum Ceesay",
+   "summary": "A historical discussion of the 1981 political crisis and its legacy, including archival audio.",
+   "chapters": [],
+   "topics": [
+    "Independence & Nationhood",
+    "Wars, Resistance & Treaties",
+    "Historical Personalities",
+    "The Gambia & Senegal",
+    "Forgotten Histories"
+   ],
+   "published": "2026-08-07",
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "weQ9-BlQ6V0",
+   "title": "Gambia Independent (1965)",
+   "channel": "British Pathé",
+   "summary": "Original newsreel footage of the independence celebrations in Bathurst in 1965.",
+   "chapters": [],
+   "topics": [
+    "Historic Towns & Settlements",
+    "Independence & Nationhood",
+    "Historical Personalities",
+    "Culture, Customs & Traditions",
+    "Music, Arts & Cultural Expression",
+    "The First Republic",
+    "National Symbols & Ceremonies"
+   ],
+   "published": "2014-04-13",
+   "language": "Not yet documented",
+   "recorded": "1965",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "I5N2s_j1dKo",
+   "title": "Yahya Jammeh: The Coup That Brought Down The Gambia - History, Colonization, and Rise to Power",
+   "channel": "Mister Aress",
+   "summary": "A documentary account of colonial legacies, river trade, the groundnut economy and political change.",
+   "chapters": [],
+   "topics": [
+    "The River Gambia",
+    "Ancient Kingdoms & Empires",
+    "Colonial History",
+    "Slavery & the Transatlantic Slave Trade",
+    "Independence & Nationhood",
+    "Historical Personalities",
+    "Trade & Economic History",
+    "The Gambia & Senegal",
+    "Political History & Governance",
+    "The First Republic",
+    "The Second Republic",
+    "Senegambia Confederation",
+    "Groundnut Economy",
+    "Constitutional History",
+    "Military History"
+   ],
+   "published": "2026-04-12",
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "unesco927",
+   "url": "https://www.unesco.org/archives/multimedia/document-927",
+   "title": "Mysterious Stone Pillars: Stone Circles of Senegambia",
+   "channel": "NHK / UNESCO TV",
+   "duration": "2:29",
+   "summary": "A heritage documentary on the megalithic monuments of Senegambia.",
+   "chapters": [],
+   "topics": [
+    "Historic Buildings & Monuments",
+    "The Gambia & Senegal",
+    "Archaeology & Ancient Civilisations",
+    "World Heritage Sites",
+    "Wassu & Kerr Batch"
+   ],
+   "published": "2006",
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "unesco625",
+   "url": "https://www.unesco.org/archives/multimedia/document-625",
+   "title": "Le Kankurang rite d’initiation mandingue",
+   "channel": "Senegal Ministry of Culture and Heritage",
+   "duration": "11:03",
+   "summary": "French-language documentary produced by Hamadi Bocoum about Manding initiation traditions.",
+   "chapters": [],
+   "topics": [
+    "Ethnic Groups & Identity",
+    "Traditional Beliefs & Spirituality",
+    "Culture, Customs & Traditions",
+    "The Gambia & Senegal",
+    "Festivals & Masquerades",
+    "Mandinka Heritage"
+   ],
+   "published": "2004",
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "-pXxRSWezLk",
+   "title": "Kunta Kinteh Island and Related Sites (UNESCO/NHK)",
+   "channel": "UNESCO / NHK",
+   "summary": "A film about the historic encounters along the River Gambia and the memory of the slave trade.",
+   "chapters": [],
+   "topics": [
+    "Islands of The Gambia",
+    "The River Gambia",
+    "Slavery & the Transatlantic Slave Trade",
+    "Historic Buildings & Monuments",
+    "World Heritage Sites",
+    "Juffureh & Albreda",
+    "Dog Island",
+    "Kunta Kinteh Island",
+    "Fort Bullen",
+    "Abolition of Slavery"
+   ],
+   "published": "2013-03-26 (UNESCO catalogue date)",
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "lemonde-kora",
+   "url": "https://www.lemonde.fr/afrique/video/2019/11/08/une-lecon-de-kora-avec-sona-jobarteh_6018542_3212.html",
+   "title": "Une leçon de kora avec Sona Jobarteh",
+   "channel": "Le Monde",
+   "speaker": "Sona Jobarteh",
+   "summary": "An introduction to the kora and its musical heritage.",
+   "chapters": [],
+   "topics": [
+    "Music, Arts & Cultural Expression",
+    "Griots & Jaliya",
+    "Kora & Traditional Instruments",
+    "Mandinka Heritage",
+    "Women in Gambian History"
+   ],
+   "published": "2019-11-08",
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "1EFabEIN3pc",
+   "title": "The Gambia | A River that Became a Country",
+   "channel": "Ghost Countries",
+   "published": "2023-08-05",
+   "summary": "How the River Gambia shaped the country's unusual borders and colonial history.",
+   "topics": [
+    "The River Gambia",
+    "Colonial History",
+    "Geography & Natural Heritage",
+    "The Gambia & Senegal"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "vejPcqNLmHc",
+   "title": "How An African River Became Its Own Country (The Gambia)",
+   "channel": "General Knowledge",
+   "published": "2024-10-25",
+   "summary": "An explainer on the Anglo-French contest along the river and the making of the Gambian border.",
+   "topics": [
+    "The River Gambia",
+    "Colonial History",
+    "The Gambia & Senegal",
+    "Historical Maps"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "cveSQj--Lgc",
+   "title": "Why Does The Gambia Exist?",
+   "channel": "KhAnubis",
+   "published": "Not yet documented",
+   "summary": "An overview of why The Gambia emerged as a separate state inside Senegal.",
+   "topics": [
+    "Colonial History",
+    "The Gambia & Senegal",
+    "Senegambia Confederation"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tpdmAsckuzI",
+   "title": "How The Gambia Survives Inside Senegal",
+   "channel": "Outer Side",
+   "published": "2025-07-30",
+   "summary": "Geography, trade and cross-border life between The Gambia and Senegal.",
+   "topics": [
+    "The Gambia & Senegal",
+    "Cross-border Trade",
+    "Border Communities",
+    "Trade & Economic History"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "4dF6ZWCZ6RE",
+   "title": "Bathurst in the Gambia, mid 1960's. Archive film 93286",
+   "channel": "Huntley Film Archives",
+   "published": "2015-02-10",
+   "summary": "Archive film of Bathurst (today's Banjul) in the independence era.",
+   "topics": [
+    "Banjul Through Time",
+    "Photography & Film",
+    "Independence & Nationhood",
+    "Historic Towns & Settlements"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "recorded": "Mid-1960s",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "-_TzGWOX1KY",
+   "title": "Discover Banjul: Changing Face of Gambia's Capital City",
+   "channel": "EDUSPLORER",
+   "published": "2021-08-05",
+   "summary": "Banjul's founding as Bathurst and its role after the 1807 abolition of the slave trade.",
+   "topics": [
+    "Banjul Through Time",
+    "Abolition of Slavery",
+    "Historic Towns & Settlements",
+    "Historic Street Names"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "Cf_wc3Zn1rM",
+   "title": "Key facts about Banjul, Capital City of The Gambia!",
+   "channel": "Isatu Bokum’s Vlogs",
+   "published": "2020-08-18",
+   "summary": "A visitor-friendly introduction to Banjul's landmarks and history.",
+   "topics": [
+    "Banjul Through Time",
+    "Historic Buildings & Monuments",
+    "Tourism Through the Years"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "QwbcS402l2o",
+   "title": "Gambia at 60: Revisiting Our Interview With Sir Dawda Kairaba Jawara And Lady Chilel Jawara",
+   "channel": "Kerr Fatou Media",
+   "published": "2025-02-17",
+   "summary": "An archival interview with The Gambia's first president and Lady Chilel Jawara.",
+   "topics": [
+    "Dawda Kairaba Jawara",
+    "Independence & Nationhood",
+    "The First Republic",
+    "Oral Testimonies & Elders",
+    "Historical Personalities"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "7lTme6d6dLc",
+   "title": "Early Life, Education, and Leadership Formation of Dawda Jawara",
+   "channel": "La Plage Services",
+   "published": "Not yet documented",
+   "summary": "The formative years and education of Sir Dawda Jawara.",
+   "topics": [
+    "Dawda Kairaba Jawara",
+    "Historical Personalities",
+    "Education & Intellectual History"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "kDzCaUVMANM",
+   "title": "British Colonial Rule and the Rise of Gambian Nationalism",
+   "channel": "La Plage Services",
+   "published": "Not yet documented",
+   "summary": "Colonial administration and the growth of the nationalist movement.",
+   "topics": [
+    "Colonial History",
+    "Gambian Independence Leaders",
+    "Edward Francis Small",
+    "Political Parties Through Time"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "hRUbyxgCisY",
+   "title": "Gambia Uncharted: Battle of Sankandi 1900",
+   "channel": "Nyang Njie TV",
+   "published": "Not yet documented",
+   "summary": "The 1900 Sankandi clash in Kiang and resistance to colonial rule.",
+   "topics": [
+    "Wars, Resistance & Treaties",
+    "Kiang Kingdom",
+    "Colonial History",
+    "Forgotten Histories"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "bgkYTsIH-Ig",
+   "title": "Gambia at 56: Colonial Legacy on Basic Education Curriculum",
+   "channel": "EYEAFRICA TV",
+   "published": "Not yet documented",
+   "summary": "A discussion on how colonial history still shapes the school curriculum.",
+   "topics": [
+    "Education & Intellectual History",
+    "Colonial History",
+    "School Memories"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "IFoINfG_wnE",
+   "title": "The Gambia's 61st Independence Anniversary Celebration",
+   "channel": "LSTV1",
+   "published": "2026-02-18",
+   "summary": "Coverage of the 18 February national celebrations.",
+   "topics": [
+    "National Symbols & Ceremonies",
+    "Independence & Nationhood"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "nMSnGZ_uPOc",
+   "title": "Celebration of Gambia’s 58th Independence Anniversary",
+   "channel": "EYEAFRICA TV",
+   "published": "2023-02-18",
+   "summary": "Live coverage of the 58th Independence Day ceremony.",
+   "topics": [
+    "National Symbols & Ceremonies",
+    "Independence & Nationhood"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "DpBEy9Jm31w",
+   "title": "Bringing Down Jammeh - BBC Africa Eye Documentary",
+   "channel": "BBC News Africa",
+   "published": "2019-07-14",
+   "summary": "An investigative documentary on the end of the Second Republic and the 2016–17 transition.",
+   "topics": [
+    "The Second Republic",
+    "Democratic Transition",
+    "Human Rights & Memory",
+    "Political History & Governance"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dNlXobC9-bI",
+   "title": "History of Wassu Stone Circles in The Gambia",
+   "channel": "Discover Gambia",
+   "published": "2023-08-07",
+   "summary": "The Wassu stone circles, a UNESCO World Heritage site, and what they tell us.",
+   "topics": [
+    "Wassu & Kerr Batch",
+    "Archaeology & Ancient Civilisations",
+    "World Heritage Sites"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "Jl3opx5dh_U",
+   "title": "Walking amongst giants at the largest stone circle in the world",
+   "channel": "reppin’ nature (David O’Connor)",
+   "published": "Not yet documented",
+   "summary": "A field visit to the Senegambian megaliths.",
+   "topics": [
+    "Wassu & Kerr Batch",
+    "Archaeology & Ancient Civilisations",
+    "World Heritage Sites"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "IXns3edfdVc",
+   "title": "Origin of Stone Circles | Prehistory Documentary",
+   "channel": "Survive the Jive",
+   "published": "Not yet documented",
+   "summary": "A prehistory documentary exploring the origins of the Senegambian stone circles.",
+   "topics": [
+    "Archaeology & Ancient Civilisations",
+    "Wassu & Kerr Batch"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "5nA-H-IWXlg",
+   "title": "Exploring Kunta Kinteh Island: A Journey Through History",
+   "channel": "World Wonders",
+   "published": "2024-10-10",
+   "summary": "Kunta Kinteh (James) Island, its fort and the memory of the slave trade.",
+   "topics": [
+    "Kunta Kinteh Island",
+    "Slavery & the Transatlantic Slave Trade",
+    "World Heritage Sites",
+    "Islands of The Gambia"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "svTcrwScoIQ",
+   "title": "Tour of Kunta Kinteh Island, Formerly James Island",
+   "channel": "Africa for the Africans Tours",
+   "published": "2023-04-24",
+   "summary": "A roots-journey tour of the island and its ruins.",
+   "topics": [
+    "Kunta Kinteh Island",
+    "Gambian Diaspora & African Roots",
+    "Return & Reconnection"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "QWGDBeW5BDA",
+   "title": "Kunta Kinteh Island Trailer",
+   "channel": "KuntaKintehIsland",
+   "published": "2012-06-27",
+   "summary": "Trailer for a feature documentary about the island and its history.",
+   "topics": [
+    "Kunta Kinteh Island",
+    "Photography & Film",
+    "Slavery & the Transatlantic Slave Trade"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "-2qt0lOjRc8",
+   "title": "Welcome to Kunta Kinteh, Juffureh and Albreda",
+   "channel": "Nice Gambia",
+   "published": "2022-11-10",
+   "summary": "The villages of Juffureh and Albreda and the Roots heritage trail.",
+   "topics": [
+    "Juffureh & Albreda",
+    "Kunta Kinteh Island",
+    "Niumi Kingdom",
+    "Tourism Through the Years"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "9iEoe9VLLi0",
+   "title": "Take Ownership or Lose it All: Juffureh Documentary",
+   "channel": "Gano Did It",
+   "published": "2023-03-09",
+   "summary": "A documentary on Juffureh's community and the stewardship of its heritage.",
+   "topics": [
+    "Juffureh & Albreda",
+    "Community Memory Projects",
+    "Gambian Diaspora & African Roots"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "lARRJgjEkyw",
+   "title": "Gambia: Take Me To Learn My Roots (Film)",
+   "channel": "Bud Sugar",
+   "published": "2019-05-16",
+   "summary": "A diaspora film about reconnecting with ancestral roots in The Gambia.",
+   "topics": [
+    "Gambian Diaspora & African Roots",
+    "Return & Reconnection"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "3gNtkPUuxl0",
+   "title": "The Kankurang, Manding Initiatory Rite",
+   "channel": "UNESCO",
+   "published": "2009-09-28",
+   "summary": "UNESCO film on the Kankurang, inscribed as Intangible Cultural Heritage.",
+   "topics": [
+    "Festivals & Masquerades",
+    "Mandinka Heritage",
+    "Traditional Beliefs & Spirituality",
+    "Culture, Customs & Traditions"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dEBZCjM7yQY",
+   "title": "Janjangbureh holds 8th edition of Kankurang festival",
+   "channel": "GRTS TV",
+   "published": "Not yet documented",
+   "summary": "National broadcaster coverage of the Kankurang festival in Janjanbureh.",
+   "topics": [
+    "Festivals & Masquerades",
+    "Janjanbureh Through Time",
+    "Press & Broadcasting History"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "WStzre9jFaM",
+   "title": "Coming home to Janjanbureh - interview with Justice Saidykhan",
+   "channel": "MyGambia",
+   "published": "Not yet documented",
+   "summary": "A personal conversation about returning to Janjanbureh.",
+   "topics": [
+    "Janjanbureh Through Time",
+    "Personal Life Histories",
+    "Return & Reconnection"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "-41s3P2iOLI",
+   "title": "Aka Kenung Nyameng ft. Jali Kebba Conteh on the History of Kora",
+   "channel": "Gambian Talents TV",
+   "published": "2023-11-10",
+   "summary": "A jali explains the origin and story of the kora.",
+   "topics": [
+    "Kora & Traditional Instruments",
+    "Griots & Jaliya",
+    "Languages & Oral Traditions"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "eNPEy2tUwyo",
+   "title": "Jali Alagi M'Bye - storytelling from the Gambia! The Kora Story",
+   "channel": "Arne Forsén",
+   "published": "2016-09-02",
+   "summary": "A griot tells the story of the kora.",
+   "topics": [
+    "Griots & Jaliya",
+    "Kora & Traditional Instruments",
+    "Lullabies & Folktales"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "9IJbeeckNdk",
+   "title": "Alhaji Bai Konte",
+   "channel": "Marc Pevar",
+   "published": "2012-02-16",
+   "summary": "Rare footage of the celebrated Gambian kora master Alhaji Bai Konte.",
+   "topics": [
+    "Kora & Traditional Instruments",
+    "Griots & Jaliya",
+    "Historical Personalities",
+    "Music, Arts & Cultural Expression"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "XTOknt3JelY",
+   "title": "Griot Music of West Africa | Steve Pile and Jali Bakary Konteh | TEDxSonomaCounty",
+   "channel": "TEDx Talks",
+   "published": "2024-03-19",
+   "summary": "A talk and performance on the griot tradition.",
+   "topics": [
+    "Griots & Jaliya",
+    "Kora & Traditional Instruments",
+    "Praise Singing"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "9nqD8XWybpQ",
+   "title": "On the Road with Bob Holman: The Griots of West Africa",
+   "channel": "Bob Holman",
+   "published": "Not yet documented",
+   "summary": "A documentary journey among West African griots.",
+   "topics": [
+    "Griots & Jaliya",
+    "Languages & Oral Traditions",
+    "Praise Singing"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "uFCfFyfwHqE",
+   "title": "Gambia, an African odyssey",
+   "channel": "Stop Over",
+   "published": "2014-01-26",
+   "summary": "A travel documentary across the country's history, culture and nature.",
+   "topics": [
+    "Tourism Through the Years",
+    "Geography & Natural Heritage",
+    "Culture, Customs & Traditions"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "L2ce5p37TA8",
+   "title": "Kankurang Festival Trip 2024",
+   "channel": "MyGambia",
+   "published": "2023-08-08",
+   "summary": "A tourism view of the Kankurang festival experience.",
+   "topics": [
+    "Festivals & Masquerades",
+    "Tourism Through the Years"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "s4er0TpkyOk",
+   "title": "Odilleh hunting society annual play 2024, part 1",
+   "channel": "All Gambia hunting society",
+   "published": "2024-01-31",
+   "summary": "Footage of a hunting society's annual masquerade performance.",
+   "topics": [
+    "Festivals & Masquerades",
+    "Culture, Customs & Traditions"
+   ],
+   "chapters": [],
+   "language": "Not yet documented",
+   "added": "2026-12-09"
+  }
+ ]
+}
