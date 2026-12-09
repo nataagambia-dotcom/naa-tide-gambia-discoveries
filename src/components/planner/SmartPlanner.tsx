@@ -220,14 +220,14 @@ export function SmartPlanner() {
         <nav className="sp-quick" aria-label="In a hurry? Find it fast">
           <p className="sp-quick-title">In a hurry? Find it fast</p>
           <div className="sp-quick-grid">
-            <Link to="/top-picks" search={{ section: "featured", cat: "Hotels & Accommodation" }}><strong>Hotels, lodges & guesthouses</strong><span>Where to stay</span></Link>
+            <a href="#planner"><strong>Places & experiences for you</strong><span>Let us choose where to go</span></a>
             <Link to="/top-picks" search={{ section: "essentials", cat: "Tour Guides & Tour Operators" }}><strong>Tour guides</strong><span>Guides & tour operators</span></Link>
             <Link to="/top-picks" search={{ section: "essentials", cat: "Transport & Mobility" }}><strong>Transportation</strong><span>Getting around</span></Link>
             <Link to="/top-picks" search={{ section: "partners" }}><strong>NaTAA partner services</strong><span>Tourism partners</span></Link>
-            <Link to="/top-picks" search={{ section: "featured" }}><strong>Top Picks & Hotspots</strong><span>Eat. Stay. Shop. Relax.</span></Link>
+            <Link to="/top-picks" search={{ section: "featured", cat: "Hotels & Accommodation" }}><strong>Top Picks & Hotspots</strong><span>Eat. Stay. Shop. Relax. · Hotels, lodges & guesthouses</span></Link>
           </div>
         </nav>
-        <div className="sp-main">
+        <div className="sp-main" id="planner">
           <nav className="sp-progress" aria-label="Planner stages">
             {labels.map((label, i) => (
               <Button

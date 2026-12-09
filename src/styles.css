@@ -4268,7 +4268,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .sp-quick-grid strong { font-size: 15px; }
 .sp-quick-grid span { font-size: 12px; opacity: .8; }
 .header-utility { display: flex; align-items: center; }
-.header-reco { margin-right: auto; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; background: var(--cover-cta-green, #0b4d2c); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .04em; white-space: nowrap; }
+.header-reco { margin-right: auto; display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 999px; background: #12a150; color: #fff; border: 2px solid #f5c518; box-shadow: 0 0 0 3px rgba(245,197,24,.25), 0 4px 14px rgba(18,161,80,.45); font-size: 12px; font-weight: 800; letter-spacing: .04em; white-space: nowrap; }
 .header-reco svg { width: 14px; height: 14px; }
-.header-reco:hover, .header-reco:focus-visible { background: var(--cover-cta-green-hover, #083a21); color: #fff; }
+.header-reco:hover, .header-reco:focus-visible { background: #0e8a44; color: #fff; }
 @media (max-width: 700px) { .header-reco { padding: 6px 10px; font-size: 11px; } }
