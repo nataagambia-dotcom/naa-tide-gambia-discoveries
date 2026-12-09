@@ -7,7 +7,7 @@ import { happeningDate, happeningShareCard, themeLabel, type Happening } from "@
 
 export function HappeningCard({ h, featured = false }: { h: Happening; featured?: boolean }) {
   return <article id={h.id} className={featured ? "hap-card hap-card-featured" : "hap-card"}>
-    <Link to="/whats-happening" search={{ theme: undefined, month: h.monthIndex + 1, page: undefined }} hash={h.id} className="hap-card-main">
+    <Link to="/events" search={{ month: h.monthIndex + 1, year: h.startDate ? Number(h.startDate.slice(0, 4)) : 2026, day: h.startDate ? Number(h.startDate.slice(8, 10)) : undefined }} hash={h.id} className="hap-card-main">
       <div className="hap-card-media"><ExpFigure photo={h.photo} alt={h.source ? `${h.place} · representative area photograph` : h.title} className="hap-figure" />
         <span className="hap-card-month">{h.monthName}</span><CardLabels label={themeLabel(h.themes[0] ?? "culture")} /></div>
       <div className="hap-card-body"><h3>{h.title}</h3><p className="hap-card-place"><MapPin size={12} />{h.place}</p>

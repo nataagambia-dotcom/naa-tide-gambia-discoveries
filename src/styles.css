@@ -3896,3 +3896,24 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .sc-photo-item > .social-share-trigger { margin-top: .5rem; }
 
 .hap-spot-panel .hap-card-source { color: var(--primary-foreground); opacity: .85; margin-left: 0; line-height: 1.55; }
+
+.events-calendar { margin: 2rem 0; padding: clamp(1rem, 3vw, 2rem); background: var(--card); border: 1px solid var(--border); border-radius: 16px; }
+.events-calendar-head { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 1rem; align-items: center; margin-bottom: 1.5rem; }
+.events-calendar-head h2 { font-family: var(--font-display); font-size: clamp(1.8rem,3vw,2.7rem); color: var(--brand-navy); }
+.events-calendar-head p { max-width: 65ch; line-height: 1.7; }
+.events-months { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.events-months button { border: 1px solid var(--border); border-radius: 6px; padding: .6rem .8rem; font-size: .85rem; }
+.events-months button[aria-pressed=true] { background: var(--brand-navy); color: var(--primary-foreground); }
+.events-calendar-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 1.5rem 0 .5rem; }
+.events-calendar-toolbar h3 { font-family: var(--font-display); font-size: 1.5rem; color: var(--brand-navy); }
+.events-calendar-toolbar select { padding: .4rem; border: 1px solid var(--border); border-radius: 4px; background: var(--card); }
+.events-days { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: .4rem; margin: 1rem 0; }
+.events-weekday { text-align: center; font-size: .8rem; font-weight: 700; color: var(--brand-navy); }
+.events-days button { min-height: 76px; border: 1px solid var(--border); border-radius: 6px; padding: .5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .3rem; background: var(--brand-navy); color: var(--primary-foreground); }
+.events-days button span { color: var(--gold); font-size: .75rem; }
+.events-days button:disabled { background: var(--muted); color: var(--muted-foreground); }
+.events-days button[aria-pressed=true] { background: var(--gold); color: var(--brand-navy); border-color: var(--brand-navy); }
+.events-days button[aria-pressed=true] span { color: var(--brand-navy); }
+.events-calendar .hap-grid { margin-top: 1rem; }
+.events-calendar .ttd-h2 { margin-top: 2rem; }
+@media(max-width:640px) { .events-calendar-head { grid-template-columns: minmax(0,1fr); } .events-days { gap: .2rem; } .events-days button { min-height: 54px; padding: .2rem; } .events-day-word { display: none; } .events-calendar { padding: .75rem; } }

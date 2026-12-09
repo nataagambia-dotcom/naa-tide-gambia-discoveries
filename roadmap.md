@@ -163,3 +163,8 @@
 - [x] Verify monthly exports, archive contents and homepage interactions on desktop and phone.
 
 - [ ] Enable real login/sign-up, wishlist accounts and automatic WhatsApp continuity (waiting for the user’s own connected account service and team inbox; no fake account controls).
+
+# Linked events calendar
+- [x] Add Events page with month/theme/day filters, clickable known dates and visible undated listings.
+- [x] Add Events Calendar after the two Smiling Coast views, link all months and include the added listings.
+- [x] Test day/date ranges and verify December discovery, linked filters and phone layout.

@@ -107,7 +107,7 @@ export function HomeWhenToGo() {
                 <ul className="when-event-list">
                   {m.items.slice(0, 3).map(item => <li key={item.title}><ArrowRight size={13} aria-hidden="true" />{item.title}</li>)}
                 </ul>
-                <Link to="/experience/smiling-coast" search={{ month: m.num }} className="when-card-link" onClick={event => event.stopPropagation()}>
+                <Link to="/experience/smiling-coast" search={{ month: Number(m.num) }} className="when-card-link" onClick={event => event.stopPropagation()}>
                   <CalendarDays size={14} /> Visit {m.name} <ArrowRight size={14} />
                 </Link>
               </div>

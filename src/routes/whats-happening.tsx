@@ -71,6 +71,7 @@ function WhatsHappening() {
 
     <section className="hap-browse" aria-labelledby="hap-browse-title">
       <h2 id="hap-browse-title" className="font-display">Upcoming Happenings</h2>
+      <Link className="social-share-trigger" to="/events" search={{ month: month ?? 12, year: 2026, theme: theme === "all" ? undefined : theme }}>Open Events Calendar</Link>
       <div className="hap-chips" role="group" aria-label="Filter by theme">
         <button type="button" aria-pressed={theme === "all"} onClick={() => set({ theme: undefined })}>All</button>
         {happeningThemes.map(t => <button key={t.slug} type="button" aria-pressed={theme === t.slug} onClick={() => set({ theme: t.slug })}>{t.label}</button>)}

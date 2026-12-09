@@ -1,13 +1,15 @@
 import { SocialShareButton } from "@/components/sharing/SocialShareButton";
-import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, CalendarDays, LayoutGrid } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { months, photoCredit } from "@/lib/experience";
 import { CardLabels } from "@/components/tourism/CardLabels";
+import { EventsCalendar } from "@/components/happening/EventsCalendar";
+import { calendarSearch, type CalendarSelection } from "@/lib/events-calendar";
 
 export const Route = createFileRoute("/experience/smiling-coast")({
+  validateSearch: (s: Record<string, unknown>): CalendarSelection & { view?: string | undefined } => ({ ...calendarSearch(s), view: typeof s["view"] === "string" ? s["view"] : undefined }),
   head: () => ({ meta: [
     { title: "Smiling Coast Experience | NaTAA Gambia" },
     { name: "description", content: "Twelve months of festivals, living traditions, migratory wildlife, river expeditions and coastal retreats across The Gambia." },
@@ -58,6 +60,7 @@ function MonthCard({ m, color }: { m: (typeof months)[number]; color: string }) 
       <div className="min-w-0"><p className="sc-month-name">{m.name}</p><h3>{m.headline}</h3><p className="sc-month-meta">{m.theme} · {m.season}</p></div>
     </header>
     <p className="sc-month-summary">{m.summary}</p>
+    <Link className="social-share-trigger" to="/events" search={{ month: Number(m.num), year: 2026 }}>View {m.name} events & dates <ArrowRight size={16} /></Link>
     <div className="sc-photos">{m.items.map(it => <div className="sc-photo-item" key={it.title}><button type="button" key={it.title} className="sc-photo">
       <div className="labelled-media"><ExpFigure photo={it.photo} alt={it.title} /><CardLabels label={m.theme.replace(/^Theme:\s*/, "")} /></div>
       <strong>{it.title}</strong><span>{it.place}</span>
@@ -66,23 +69,29 @@ function MonthCard({ m, color }: { m: (typeof months)[number]; color: string }) 
 }
 
 function MonthCalendar() {
-  const [active, setActive] = useState(0);
-  const [fullYear, setFullYear] = useState(false);
+  const selection = Route.useSearch(); const navigate = Route.useNavigate();
+  const active = (selection.month ?? 12) - 1;
+  const fullYear = selection.view === "year";
+  const eventView = selection.view === "events";
+  const set = (value: Partial<typeof selection>) => { void navigate({ to: ".", search: prev => ({ ...prev, ...value }), resetScroll: false }); };
   const m = months[active]!;
   return <div className="sc-cal">
     <div className="sc-views">
-      <button type="button" className={!fullYear ? "active" : ""} onClick={() => setFullYear(false)}><CalendarDays />Month Spotlight</button>
-      <button type="button" className={fullYear ? "active" : ""} onClick={() => setFullYear(true)}><LayoutGrid />View Full Year (12 Months)</button>
+      <button type="button" className={!fullYear && !eventView ? "active" : ""} onClick={() => set({ view: undefined })}><CalendarDays />Month Spotlight</button>
+      <button type="button" className={fullYear ? "active" : ""} onClick={() => set({ view: "year" })}><LayoutGrid />View Full Year (12 Months)</button>
+      <button type="button" className={eventView ? "active" : ""} onClick={() => set({ view: "events" })}><CalendarDays />Events Calendar</button>
     </div>
+    {eventView ? <EventsCalendar embedded selection={selection} onChange={value => set(value)} /> : <>
     <div className="sc-pills" role="tablist" aria-label="Months">{months.map((mm, i) => <button key={mm.num} type="button" role="tab" aria-selected={!fullYear && i === active}
       className={!fullYear && i === active ? "sc-pill active" : "sc-pill"} style={{ ["--mc" as string]: monthColors[i] }}
-      onClick={() => { setActive(i); setFullYear(false); }}><b>{mm.short}</b><small>{mm.num}</small></button>)}</div>
+      onClick={() => set({ month: i + 1, view: undefined, day: undefined })}><b>{mm.short}</b><small>{mm.num}</small></button>)}</div>
     {fullYear ? months.map((mm, i) => <MonthCard key={mm.num} m={mm} color={monthColors[i]!} />) : <>
       <MonthCard key={m.num} m={m} color={monthColors[active]!} />
       <div className="sc-nav">
-        <button type="button" onClick={() => setActive((active + 11) % 12)}><ArrowLeft />{months[(active + 11) % 12]!.name}</button>
-        <button type="button" onClick={() => setActive((active + 1) % 12)}>{months[(active + 1) % 12]!.name}<ArrowRight /></button>
+        <button type="button" onClick={() => set({ month: (active + 11) % 12 + 1, day: undefined })}><ArrowLeft />{months[(active + 11) % 12]!.name}</button>
+        <button type="button" onClick={() => set({ month: (active + 1) % 12 + 1, day: undefined })}>{months[(active + 1) % 12]!.name}<ArrowRight /></button>
       </div>
+    </>}
     </>}
   </div>;
 }

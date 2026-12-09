@@ -15,6 +15,7 @@ import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EcotourismRouteImport } from './routes/ecotourism'
+import { Route as EventsRouteImport } from './routes/events'
 import { Route as GambianChefsCookingSustainablyRouteImport } from './routes/gambian-chefs-cooking-sustainably'
 import { Route as GuardiansOfTimeRouteImport } from './routes/guardians-of-time'
 import { Route as HalalGastronomyRouteImport } from './routes/halal-gastronomy'
@@ -92,6 +93,11 @@ const ContactRoute = ContactRouteImport.update({
 const EcotourismRoute = EcotourismRouteImport.update({
   id: '/ecotourism',
   path: '/ecotourism',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EventsRoute = EventsRouteImport.update({
+  id: '/events',
+  path: '/events',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GambianChefsCookingSustainablyRoute =
@@ -347,6 +353,7 @@ export interface FileRoutesByFullPath {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/ecotourism': typeof EcotourismRoute
+  '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
@@ -403,6 +410,7 @@ export interface FileRoutesByTo {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/ecotourism': typeof EcotourismRoute
+  '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
@@ -460,6 +468,7 @@ export interface FileRoutesById {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/ecotourism': typeof EcotourismRoute
+  '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
   '/guardians-of-time': typeof GuardiansOfTimeRoute
   '/halal-gastronomy': typeof HalalGastronomyRoute
@@ -518,6 +527,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/ecotourism'
+    | '/events'
     | '/gambian-chefs-cooking-sustainably'
     | '/guardians-of-time'
     | '/halal-gastronomy'
@@ -574,6 +584,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/ecotourism'
+    | '/events'
     | '/gambian-chefs-cooking-sustainably'
     | '/guardians-of-time'
     | '/halal-gastronomy'
@@ -630,6 +641,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/ecotourism'
+    | '/events'
     | '/gambian-chefs-cooking-sustainably'
     | '/guardians-of-time'
     | '/halal-gastronomy'
@@ -687,6 +699,7 @@ export interface RootRouteChildren {
   ChristianHeritageRoute: typeof ChristianHeritageRoute
   ContactRoute: typeof ContactRoute
   EcotourismRoute: typeof EcotourismRoute
+  EventsRoute: typeof EventsRoute
   GambianChefsCookingSustainablyRoute: typeof GambianChefsCookingSustainablyRoute
   GuardiansOfTimeRoute: typeof GuardiansOfTimeRoute
   HalalGastronomyRoute: typeof HalalGastronomyRoute
@@ -779,6 +792,13 @@ declare module '@tanstack/react-router' {
       path: '/ecotourism'
       fullPath: '/ecotourism'
       preLoaderRoute: typeof EcotourismRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/events': {
+      id: '/events'
+      path: '/events'
+      fullPath: '/events'
+      preLoaderRoute: typeof EventsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/gambian-chefs-cooking-sustainably': {
@@ -1127,6 +1147,7 @@ const rootRouteChildren: RootRouteChildren = {
   ChristianHeritageRoute: ChristianHeritageRoute,
   ContactRoute: ContactRoute,
   EcotourismRoute: EcotourismRoute,
+  EventsRoute: EventsRoute,
   GambianChefsCookingSustainablyRoute: GambianChefsCookingSustainablyRoute,
   GuardiansOfTimeRoute: GuardiansOfTimeRoute,
   HalalGastronomyRoute: HalalGastronomyRoute,
