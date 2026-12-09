@@ -1,3 +1,4 @@
+import historianChair from "@/assets/historian_chair.jpg.asset.json";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowLeft, BookOpen } from "lucide-react";
@@ -49,9 +50,9 @@ function StorySectionPage() {
   const subs = storyTopicCollections(s, tab);
   const [lead, ...rest] = s.paras;
   return <div className={`min-h-screen bg-background st-tone-${idx}`}><SiteHeader />
-    <header className="by-hero"><img src={s.photo.url} alt={s.photo.alt} width={1600} height={700} />
+    <header className={s.slug === "historians-chair" ? "by-hero hc-hero" : "by-hero"}>{s.slug === "historians-chair" ? <><img src={historianChair.url} alt="A Gambian historian seated on a carved chair in a library of books and maps, telling history" width={1792} height={784} /><span className="hc-chair-label">Historic Chair</span></> : <img src={s.photo.url} alt={s.photo.alt} width={1600} height={700} />}
       <div className="by-hero-text"><p>Stories of The Gambia · {String(idx + 1).padStart(2, "0")}</p>{s.slug === "historians-chair" ? <><h1>{s.title}</h1><strong className="hc-hero-sub">Listen to Our History Explained</strong><span>Preserving the voices of the past. Connecting the generations of tomorrow.</span><p className="hc-hero-ask">Who were the people who built the ancient stone circles? What kingdoms once flourished along the River Gambia? How did centuries of trade, migration, resistance and cultural exchange shape the nation we know today?</p><p className="hc-hero-lead">The Historian’s Chair brings together historians, archaeologists, researchers, scholars and custodians of historical knowledge to explore The Gambia’s past, uncover lesser-known histories and offer deeper insights into our shared heritage.</p><a className="hc-jump" href="#hc-title">Start listening ↓</a></> : <><h1>{s.title}</h1><span>{lead}</span></>}</div></header>
-    <p className="ttd-hero-credit by-hero-credit"><a href={s.photo.source} target="_blank" rel="noopener noreferrer">{s.photo.credit}</a></p>
+    {s.slug === "historians-chair" ? <p className="ttd-hero-credit by-hero-credit">Illustration: AI-generated for NaTAA</p> : <p className="ttd-hero-credit by-hero-credit"><a href={s.photo.source} target="_blank" rel="noopener noreferrer">{s.photo.credit}</a></p>}
     <main className="tourism-main by-main">
       <Link to="/stories" className="editorial-back"><ArrowLeft />All Stories of The Gambia</Link>
       {rest.length > 0 && s.slug !== "historians-chair" && <section className="st-intro">{rest.map(p => <p key={p}>{p}</p>)}</section>}
