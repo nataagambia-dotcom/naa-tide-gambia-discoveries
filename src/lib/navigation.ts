@@ -1,4 +1,3 @@
-import { signatureCollection, signaturePhoto } from "@/lib/signature-heritage";
 import halalTravel from "@/assets/halal/friday_family.jpg.asset.json";
 import historicFort from "@/assets/menu/historic-fort.jpg";
 import birdThemes from "@/assets/menu/bird-themes.jpg";
@@ -25,9 +24,9 @@ import airTravel from "@/assets/menu/air-travel.jpg";
 import localTaxi from "@/assets/menu/local-taxi.jpg";
 import digitalPass from "@/assets/menu/digital-pass.jpg";
 
-export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders" | "top-picks";
-export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/top-picks";
-export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath; cta?: string };
+export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders";
+export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia";
+export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath };
 export type NavTab = { label: string; slug: string; tagline: string; intro: string; groups: NavGroup[] };
 
 export const slugify = (s: string) =>
@@ -41,13 +40,12 @@ export const leftTabs: NavTab[] = [
     label: "Explore The Gambia", slug: "explore", intro,
     tagline: "Every Corner Holds a Story. Every Journey Begins with Discovery.",
     groups: [
-      { section: "sites", to: "/tourism-sites", title: "Tourism Sites & Places", image: historicFort, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places"] },
+      { section: "sites", to: "/tourism-sites", title: "Sites & Attractions", image: historicFort, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places"] },
       { section: "themes", to: "/themes", title: "Browse by Themes", image: birdThemes, items: ["Heritage & Culture", "Nature & Wildlife", "Where Nature Breathes", "Guardians of Nature", "Birding", "Bird Directory", "Birding & Photography Hotspots", "Beaches & Coast", "Food & Gastronomy"] },
-      { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets", "Full Numbered List"] },
+      { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
       { section: "regions", to: "/regions", title: "Explore by Region", image: riverAerial, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
       { section: "map", to: "/map", title: "Tourism Map", image: tourismMap, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
-      { section: "wonders", to: "/wonders-of-the-gambia", cta: "Extraordinary discoveries. Timeless treasures.", title: "Wonders of The Gambia", image: signaturePhoto(signatureCollection("stone-circles").heroPhoto).url, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs", "Where Nature Knows No Borders", "The Roofs of The Gambia", "A Nation of Hidden Islands"] },
-      { section: "top-picks", to: "/top-picks", title: "Top Picks & Hotspots", image: restaurantSunset, items: ["Featured Places & Local Hotspots", "Newly Added Services", "Visitor Essentials", "NaTAA Tourism Partners"] },
+      { section: "wonders", to: "/wonders-of-the-gambia", title: "Wonders of The Gambia", image: stoneCircles, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs", "Where Nature Knows No Borders", "The Roofs of The Gambia", "A Nation of Hidden Islands"] },
     ],
   },
   {

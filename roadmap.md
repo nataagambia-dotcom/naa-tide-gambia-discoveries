@@ -201,3 +201,9 @@
 - [x] Show only the selected month's carousel and unify month colours across views.
 - [x] Refine story order, off-season heading, regenerative feature and compact nearby side tool.
 - [x] Check desktop and phone interactions and run relevant tests.
+
+# Explore The Gambia menu redesign
+- [ ] Keep six ordered sections, rename Sites & Attractions, remove Top Picks and the Classification numbered-list filter.
+- [ ] Build the spacious side-introduction layout with clean related photo covers, no numbering, cover copy or AI-placeholder captions.
+- [ ] Soften category writing and add dark hover/open states to main navigation tabs.
+- [ ] Verify desktop and phone navigation, links, layout and regression tests.

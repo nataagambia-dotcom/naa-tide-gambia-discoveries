@@ -1,21 +1,19 @@
-import { sectionByMenuItem } from "@/lib/top-picks";
-import { tourismSites } from "@/lib/tourism";
 import { regionByMenuItem } from "@/lib/regions";
 import { useState } from "react";
-import { ArrowUpRight, Check, X, Languages, Sparkles, Users, Music, Palette, UtensilsCrossed, Landmark, Globe2, Flame, Sprout, Flag, ListOrdered, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Check, X, Languages, Sparkles, Users, Music, Palette, UtensilsCrossed, Landmark, Globe2, Flame, Sprout, Flag, type LucideIcon } from "lucide-react";
 
 const cultureIcons: Record<string, LucideIcon> = { peoples: Languages, intangible: Sparkles, practices: Users, music: Music, craft: Palette, food: UtensilsCrossed, monuments: Landmark, unesco: Globe2, sacred: Flame, roots: Sprout, symbols: Flag };
 import { Button } from "@/components/ui/button";
 import { Link } from "@tanstack/react-router";
 import type { NavTab } from "@/lib/navigation";
-import { collectionByName, heritageCount } from "@/lib/culture";
-import { allThemes, themeByName } from "@/lib/themes";
+import { collectionByName } from "@/lib/culture";
+import { themeByName } from "@/lib/themes";
 import { expCollections, regenerative } from "@/lib/experience";
 import { storyMenuTarget } from "@/lib/stories";
 import { beyondCollections, beyondCover, beyondMenuTarget } from "@/lib/beyond";
 import { ttdByTitle, ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
 import { CardLabels } from "@/components/tourism/CardLabels";
-import { signatureCollection, signaturePhoto, signaturePathByMenuItem } from "@/lib/signature-heritage";
+import { signaturePathByMenuItem } from "@/lib/signature-heritage";
 
 export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; onClose: () => void; idPrefix?: string }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -26,8 +24,12 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
           <p className="menu-eyebrow">NaTAA Gambia</p>
           <h2>{tab.label}</h2>
           <p className="menu-tagline">{tab.tagline}</p>
+          {tab.slug === "explore" && <>
+            <p className="menu-side-intro">Heritage, nature, regions and remarkable journeys — all in one place.</p>
+            <p className="menu-side-signature">NaTAA Gambia<span>The Home of The Gambia’s Tourism Treasures.</span></p>
+          </>}
         </div>
-        <Button variant="ghost" size="icon" onClick={onClose} aria-label="Close dropdown" title="Close dropdown"><X /></Button>
+        <Button variant="ghost" size="icon" className="menu-close" onClick={onClose} aria-label="Close dropdown" title="Close dropdown"><X /></Button>
       </div>
       {tab.slug === "things-to-do" ? <div className="ttd-menu-sections">{ttdSections.map(sec => <div key={sec.slug} className="ttd-menu-section">
         <div className="ttd-menu-head"><h3>{sec.label}</h3><p>{sec.sub}</p></div>
@@ -49,16 +51,15 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
       })}</div> : <div className="photo-menu-grid">
         {tab.groups.map((group, index) => (
           <article className="photo-menu-column" key={group.title}>
-            <div className="menu-column-heading"><span>{String(index + 1).padStart(2, "0")}</span><h3>{group.title}{tab.slug === "explore" && group.section === "sites" && <small className="block text-gold">{tourismSites.length} places to discover</small>}{tab.slug === "culture-heritage" && index === 0 && <small className="block text-gold">{heritageCount} heritage records</small>}</h3></div>
+            <div className="menu-column-heading"><h3>{group.title}</h3></div>
             <figure>
               {(() => {
                 const dest = group.to ?? ( tab.slug === "culture-heritage" && index === 0 ? "/culture-heritage" : tab.slug === "things-to-do" ? "/things-to-do" : tab.slug === "visit" && index === 4 ? "/trip-planner" : tab.slug === "visit" && index === 6 ? "/challenge" : tab.slug === "visit" && index === 7 ? "/halal-travel" : tab.slug === "visit" && index === 8 ? "/retire-in-the-gambia" : tab.slug === "visit" && index === 9 ? "/christian-heritage" : tab.slug === "visit" ? "/visit" : tab.slug === "experience" && index === 2 ? "/experience/smiling-coast" : tab.slug === "experience" ? "/experience" : tab.slug === "beyond" ? "/beyond" : tab.slug === "stories" ? "/stories" : null);
-                const inner = <><img src={group.image} alt={`${group.title} — illustrative placeholder`} width={912} height={736} loading="lazy" /><span className="menu-photo-arrow"><ArrowUpRight /></span>{dest && <span className="menu-photo-cta">{group.cta ?? (tab.slug === "explore" && group.section === "map" ? "See all places on the map" : tab.slug === "explore" && group.section === "top-picks" ? "Eat. Stay. Shop. Relax. Discover." : tab.slug === "explore" && group.section === "regions" ? "Explore all 6 regions" : tab.slug === "explore" && group.section === "classification" ? "Diamond · Platinum · Gold" : tab.slug === "explore" && group.section === "themes" ? `Explore all ${allThemes.length} themes` : tab.slug === "explore" ? `Discover all ${tourismSites.length} places` : tab.slug === "things-to-do" ? "See all Things to Do & See" : tab.slug === "visit" && index === 4 ? "Open your Trip Planner" : tab.slug === "visit" && index === 6 ? "Start your Explorer Passport" : tab.slug === "visit" && index === 7 ? "Your gateway for halal travel" : tab.slug === "visit" && index === 8 ? "Gambia for Life" : tab.slug === "visit" ? "Plan & prepare your visit" : tab.slug === "experience" || tab.slug === "beyond" || tab.slug === "stories" ? "Explore this journey" : `Discover all ${heritageCount} records`)}</span>}</>;
+                const inner = <><img src={group.image} alt={group.title} width={912} height={736} loading="lazy" fetchPriority="low" /><span className="menu-photo-arrow"><ArrowUpRight /></span></>;
                 return dest
                   ? <Button asChild variant="photo"><Link to={dest} onClick={onClose} aria-label={`Open ${group.title}`}>{inner}</Link></Button>
                   : <Button variant="photo" aria-label={`Select ${group.title}`} aria-pressed={selected === group.title} onClick={() => setSelected(group.title)}>{inner}</Button>;
               })()}
-              <figcaption>{group.section === "wonders" ? signaturePhoto(signatureCollection("stone-circles").heroPhoto).credit : "Photo: AI-generated placeholder"}</figcaption>
             </figure>
             <ul className={tab.slug === "culture-heritage" ? "menu-category-list menu-icon-list" : "menu-category-list"}>
               {group.items.map(item => {
@@ -67,7 +68,6 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
                 const theme = tab.slug === "explore" && group.section === "themes" ? themeByName(item) : undefined;
                 const tierSlug = tab.slug === "explore" && group.section === "classification" ? (["gold", "platinum", "diamond"] as const).find(t => item.toLowerCase().startsWith(t)) : undefined;
                 const region = tab.slug === "explore" && group.section === "regions" ? regionByMenuItem(item) : undefined;
-                const tp = tab.slug === "explore" && group.section === "top-picks" ? sectionByMenuItem(item) : undefined;
                 const ttd = tab.slug === "things-to-do" ? ttdByTitle(item) : undefined;
                 if (item === "Birding & Photography Hotspots") return <li key={item}><Button asChild variant="category"><Link to="/birding-hotspots" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 if (item === "Bird Directory") return <li key={item}><Button asChild variant="category"><Link to="/birds" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
@@ -120,14 +120,8 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
                 if (tab.slug === "explore" && group.section === "map") {
                   return <li key={item}><Button asChild variant="category"><Link to="/map" onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
-                if (tp) {
-                  return <li key={item}><Button asChild variant="category"><Link to="/top-picks" search={{ section: tp.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
-                }
                 if (region) {
                   return <li key={item}><Button asChild variant="category"><Link to="/regions/$region" params={{ region: region.slug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
-                }
-                if (tab.slug === "explore" && group.section === "classification" && item === "Full Numbered List") {
-                  return <li key={item} className="menu-category-feature"><Button asChild variant="category"><Link to="/classification/list" onClick={onClose}><span><ListOrdered aria-hidden="true" />{item}</span><ArrowUpRight /></Link></Button></li>;
                 }
                 if (tierSlug) {
                   return <li key={item}><Button asChild variant="category"><Link to="/classification/$tier" params={{ tier: tierSlug }} onClick={onClose}><span>{item}</span><ArrowUpRight /></Link></Button></li>;
