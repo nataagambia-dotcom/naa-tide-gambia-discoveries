@@ -74,3 +74,12 @@ export function availableTypes(sites: Parameters<typeof siteTypes>[0][]) {
   const used = new Set(sites.flatMap(siteTypes));
   return rules.map(([l]) => l).filter(l => used.has(l)).sort((a, b) => a.localeCompare(b, "en"));
 }
+
+const labelCounts = new Map<string, number>();
+/** The most specific of the user's filter labels that a place matches, shown on its card. */
+export function primaryType(site: Parameters<typeof siteTypes>[0], all?: Parameters<typeof siteTypes>[0][]) {
+  const matches = siteTypeLabels.filter(l => siteHasType(site, l));
+  if (!matches.length) return null;
+  if (all) for (const l of matches) if (!labelCounts.has(l)) labelCounts.set(l, all.filter(s => siteHasType(s, l)).length);
+  return matches.sort((x, y) => (labelCounts.get(x) ?? 999) - (labelCounts.get(y) ?? 999))[0];
+}

@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { siteHasType, siteTypeLabels } from "@/lib/site-types";
+import { primaryType, siteHasType, siteTypeLabels } from "@/lib/site-types";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ChevronLeft, ChevronRight, Compass, MapPin, Search, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -67,11 +67,14 @@ function Directory() {
       <button type="button" className="sa-control sa-expand" aria-expanded={expanded} onClick={() => setExpanded(v => !v)}>{expanded ? "Show Less" : `View All Filters (${allTypes.length})`}</button>
     </div>
     <div className="sa-results-heading"><p role="status"><strong>{results.length}</strong> {results.length === 1 ? "place" : "places"}{type ? ` · ${type}` : ""}{filters.region ? ` in ${filters.region}` : ""}</p>{Object.keys(filters).some(k => k !== "page") && <Button variant="ghost" onClick={() => void navigate({ search: {} })}><X />Clear filters</Button>}</div>
-    <div className="sa-grid">{visible.map(site => <Link key={site.key} to="/sites/$siteId" params={{ siteId: site.key }} className="sa-card" aria-label={`Discover ${site.title}`}>
-      <span className="sa-card-img"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /></span>
-      <span className="sa-card-body"><strong>{site.title}</strong><small><MapPin aria-hidden="true" />{site.locality ?? site.region}</small>
-        {site.classification && <span className={`sa-tier ${site.classification.toLowerCase()}`} role="img" aria-label={site.classification} title={site.classification}><Gem /></span>}</span>
-    </Link>)}</div>
+    <div className="sa-grid">{visible.map(site => { const label = type && type !== "All" ? type : primaryType(site, tourismSites); const tone = Math.max(0, siteTypeLabels.indexOf(label ?? "")) % 8; return <Link key={site.key} to="/sites/$siteId" params={{ siteId: site.key }} className="sa-card" aria-label={`Discover ${site.title}`}>
+      <span className="sa-card-img"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} />
+        {label && <span className="sa-type" data-tone={tone}>{label}</span>}
+        <span className="sa-id">{site.registryId ?? site.manuscriptId}</span>
+        {site.classification && <span className={`sa-tier ${site.classification.toLowerCase()}`} role="img" aria-label={site.classification} title={site.classification}><Gem /></span>}
+        <span className="sa-desc"><small><MapPin aria-hidden="true" />{site.locality ?? site.region}</small><em>{site.description}</em></span></span>
+      <span className="sa-card-body"><strong>{site.title}</strong></span>
+    </Link>; })}</div>
     {results.length === 0 && <div className="empty-collection"><Compass /><h2>No places found</h2><p>Try another name or widen your filters.</p><Button variant="outline" onClick={() => void navigate({ search: {} })}>Show all {tourismSites.length} places</Button></div>}
     {page < pages && <SeeMore shown={visible.length} total={results.length} onMore={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })} onAll={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })} />}
   </main></div>;
