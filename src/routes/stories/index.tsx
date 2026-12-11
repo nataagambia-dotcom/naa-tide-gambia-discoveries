@@ -22,7 +22,7 @@ function StoriesIndex() {
       <h1 className="sr-only">Stories of The Gambia</h1>
       <div className="stories-board">
         <img className="stories-board-hero" src={storiesTab?.hero} alt="Stories of The Gambia — Discover the people, memories, traditions and stories that have shaped The Gambia." width={384} height={685} />
-        <div className="stories-board-cards">{storiesTab?.groups.map(g => <Link key={g.title} to="/stories/$section" params={{ section: g.items[0] ?? "historians-chair" }} className="mega-card"><img src={g.image} alt="" width={652} height={248} /><span className="mega-card-title">{g.title}<ChevronRight aria-hidden /></span></Link>)}</div>
+        <div className="stories-board-cards">{storiesTab?.groups.map(g => <Link key={g.title} to="/stories/$section" params={{ section: g.items[0] ?? "historians-chair" }} className="mega-card"><img src={g.image} alt="" width={640} height={360} /><span className="mega-card-title">{g.title}<ChevronRight aria-hidden /></span></Link>)}</div>
       </div>
     </main></div>;
 }

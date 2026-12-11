@@ -20,7 +20,7 @@ function destFor(tab: NavTab, group: NavGroup, index: number): Dest {
 }
 
 function Card({ title, image, children }: { title: string; image?: string | undefined; children?: React.ReactNode }) {
-  return <>{image && <img src={image} alt="" width={640} height={420} loading="eager" fetchPriority="auto" decoding="async" />}<span className="mega-card-title">{title}<ArrowUpRight aria-hidden /></span>{children}</>;
+  return <>{image && <img src={image} alt="" width={640} height={360} loading="eager" fetchPriority="auto" decoding="async" />}<span className="mega-card-title">{title}<ArrowUpRight aria-hidden /></span>{children}</>;
 }
 
 function VisitPlanner({ onClose }: { onClose: () => void }) {
