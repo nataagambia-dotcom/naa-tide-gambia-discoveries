@@ -11,12 +11,15 @@ export const TierSymbol = ({ tier }: { tier: string }) => <svg viewBox="0 0 24 2
 // One card design for every Sites & Attractions listing.
 export function SiteCard({ site, label, tone }: { site: TourismSite; label?: string | null | undefined; tone?: number }) {
   const t = tone ?? Math.max(0, siteTypeLabels.indexOf(label ?? "")) % 8;
-  return <Link to="/sites/$siteId" params={{ siteId: site.key }} className="sa-card" aria-label={`Discover ${site.title}`}>
+  const id = (site.registryId ?? site.manuscriptId ?? "").replace(/^NATAA\s*ID[-:\s]*/i, "");
+  return <Link to="/sites/$siteId" params={{ siteId: site.key }} className="sa-card sa-card--ref" aria-label={`Discover ${site.title}`}>
     <span className="sa-card-img"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} />
-      {label && <span className="sa-type" data-tone={t}>{label}</span>}
       {site.photos[0] && <img className="sa-mark" src={logoAsset.url} alt="" aria-hidden="true" />}</span>
-    <span className="sa-card-body"><span className="sa-id">{site.registryId ?? site.manuscriptId}</span><strong>{site.title}</strong>
-      <small><MapPin aria-hidden="true" />{site.locality ?? site.region}</small><em>{site.description}</em>
-      {site.classification && <span className={`sa-tier ${site.classification.toLowerCase()}`} role="img" aria-label={`${site.classification} classification`} title={site.classification}><TierSymbol tier={site.classification} /></span>}</span>
+    <span className="sa-card-body">
+      <span className="sa-meta">{label ? <span className="sa-type" data-tone={t}>{label}</span> : <span />}{id && <span className="sa-id">NaTAA ID: {id}</span>}</span>
+      <span className="sa-main-row"><span className="sa-text"><strong>{site.title}</strong>
+        <small><MapPin aria-hidden="true" />{site.locality ?? site.region}</small><em>{site.description}</em></span>
+        {site.classification && <span className={`sa-tier ${site.classification.toLowerCase()}`} role="img" aria-label={`${site.classification} classification`} title={site.classification}><TierSymbol tier={site.classification} /></span>}</span>
+    </span>
   </Link>;
 }
