@@ -12494,25 +12494,26 @@
  },
  {
   "number": 189,
-  "title": "Garawol Ancient Islamic Manuscript Archive Site (Garawol)",
+  "title": "Charnum Tenda (Chamen Tenda)",
   "manuscriptId": "NATAA ID-P068",
   "registryId": "NATAA ID-P068",
   "key": "NATAA-ID-P068",
   "classification": "Platinum",
   "region": "Upper River Region",
-  "location": "Upper River Region, The Gambia",
-  "locality": null,
+  "location": "Charnum Tenda · Upper River Region, The Gambia",
+  "locality": "Charnum Tenda",
   "themes": [
    "Heritage & Culture",
-   "Educational Tourism"
+   "Rivers & Wetlands",
+   "Community Tourism"
   ],
-  "description": "Garawol Ancient Islamic Manuscript Archive Site (Garawol) forms part of the regional tourism landscape.",
-  "storyTitle": "Garawol Ancient Islamic Manuscript Archive Site (Garawol) — A closer look",
-  "story": "Garawol's manuscript archive lead points to the region's Islamic scholarly heritage. Any visit must respect preservation and religious restrictions.",
-  "visitorNote": "Confirm access and current conditions with the site custodian or local guide. This is a working research entry; do not advertise public access until verified.",
-  "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
+  "description": "Located along the River Gambia in the Upper River Region, Charnum Tenda (Chamen Tenda) is a traditional river landing tied to historic river transport, local crossings and upcountry trade, capturing the everyday riverside heritage of the upper river corridor.",
+  "storyTitle": "Charnum Tenda — A closer look",
+  "story": "Tenda means a river landing. Here canoes, crossings and upcountry trade shaped daily life long before roads reached the upper river. Ask local boatmen how the landing is used today.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide. Respect working boats and landing users.",
+  "directions": "Travel east through the Upper River Region towards Charnum Tenda; arrange the final approach to the landing with a local guide.",
   "sources": [
-   "Site-specific source not established; see contextual reading below."
+   "NaTAA Gambia owner-supplied profile (2026)."
   ],
   "website": [
    "Not available"
@@ -12524,34 +12525,25 @@
   "reviewRequired": true,
   "photos": [
    {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/A_monograph_of_the_Alcedinidae_%2819838117901%29.jpg/1280px-A_monograph_of_the_Alcedinidae_%2819838117901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Garawol Ancient Islamic Manuscript Archive Site (Garawol) area, The Gambia",
-    "credit": "Photo: Sharpe, Richard Bowdler / Wikimedia Commons (Public domain)",
-    "source": "https://commons.wikimedia.org/wiki/File:A_monograph_of_the_Alcedinidae_(19838117901).jpg",
-    "licenseUrl": ""
-   },
-   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/A_monograph_of_the_Alcedinidae_%2819825923242%29.jpg/1280px-A_monograph_of_the_Alcedinidae_%2819825923242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Garawol Ancient Islamic Manuscript Archive Site (Garawol) area, The Gambia",
-    "credit": "Photo: Sharpe, Richard Bowdler / Wikimedia Commons (Public domain)",
-    "source": "https://commons.wikimedia.org/wiki/File:A_monograph_of_the_Alcedinidae_(19825923242).jpg",
-    "licenseUrl": ""
+    "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+    "alt": "Amazing sunset on The Gambia River",
+    "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   ],
-  "mapQuery": null,
-  "coords": [
-   13.405,
-   -14.14956
-  ],
+  "mapQuery": "Chamen Tenda, Upper River Region, The Gambia",
+  "coords": null,
   "distances": [
-   "386 km · ~5 h 28 min",
-   "332 km · ~5 h 30 min",
-   "371 km · ~5 h 17 min",
-   "389 km · ~5 h 29 min",
-   "99 km · ~1 h 46 min"
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic River Landing"
  },
  {
   "number": 190,
@@ -15017,6 +15009,655 @@
    }
   ],
   "mapQuery": "Sansankoto Island, Western Gambia · region to confirm, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 228,
+  "title": "Kauren River Camp",
+  "manuscriptId": "NATAA ID-G137",
+  "registryId": "NATAA ID-G137",
+  "key": "NATAA-ID-G137",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Kaur · Central River Region, The Gambia",
+  "locality": "Kaur",
+  "themes": [
+   "Nature & Wildlife",
+   "Rivers & Wetlands",
+   "Birding"
+  ],
+  "description": "A room with one of inland Gambia's most breathtaking views. Perched above the River Gambia, this secluded retreat offers sweeping river panoramas, sunrise birdwatching and the chance to experience the countryside at its most peaceful. Established in 2015, it is a destination in its own right — not just somewhere to sleep.",
+  "storyTitle": "Kauren River Camp — A closer look",
+  "story": null,
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Kaur in the Central River Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+    "alt": "Amazing sunset on The Gambia River",
+    "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Kaur, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 229,
+  "title": "Ndemban Village",
+  "manuscriptId": "NATAA ID-G138",
+  "registryId": "NATAA ID-G138",
+  "key": "NATAA-ID-G138",
+  "classification": "Gold",
+  "region": "West Coast Region",
+  "location": "Ndemban · West Coast Region, The Gambia",
+  "locality": "Ndemban",
+  "themes": [
+   "Community Tourism",
+   "Rivers & Wetlands",
+   "Rural Tourism"
+  ],
+  "description": "In Ndemban, the creek is part of everyday life. Meet community members whose knowledge of oyster harvesting, traditional salt production, gardening and local crafts connects the village to its natural surroundings.",
+  "storyTitle": "Ndemban Village — A closer look",
+  "story": "What if a village could teach you more about The Gambia in one afternoon than a week at the beach?",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Ndemban in the West Coast Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/852e720f-f0d6-450b-a8e2-de0b30fd758c/gambia-beyond-fefee005d773.webp",
+    "alt": "This is an image of \"African people at work\" from",
+    "credit": "Photo: Fajola / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambian_women_oyster_havesters.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mapQuery": "Ndemban, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 230,
+  "title": "Kemoto",
+  "manuscriptId": "NATAA ID-G139",
+  "registryId": "NATAA ID-G139",
+  "key": "NATAA-ID-G139",
+  "classification": "Gold",
+  "region": "Lower River Region",
+  "location": "Kemoto · Lower River Region, The Gambia",
+  "locality": "Kemoto",
+  "themes": [
+   "Community Tourism",
+   "Rivers & Wetlands",
+   "Fishing & Angling Tourism"
+  ],
+  "description": "Discover a settlement connected to the river's fishing traditions and the quieter landscapes of Lower River Region. Kemoto offers an opportunity to explore the relationship between the river, local livelihoods and rural community life.",
+  "storyTitle": "Kemoto — A closer look",
+  "story": "Before the river became a destination for travellers, it was already a lifeline for generations.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Kemoto in the Lower River Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/d1ea5ed6-5afa-4535-bfc7-88a49e18f32a/gambia-beyond-3a9ffea082eb.webp",
+    "alt": "Oyster Creek near the Denton Bridge",
+    "credit": "Photo: uploader Atamari has eMail-contact with the photograph „ sachara “ / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Oyster_Creek_near_the_Denton_Bridge-The_Gambia.jpg",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ],
+  "mapQuery": "Kemoto, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 231,
+  "title": "Ballanghar",
+  "manuscriptId": "NATAA ID-G140",
+  "registryId": "NATAA ID-G140",
+  "key": "NATAA-ID-G140",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Ballanghar · Central River Region, The Gambia",
+  "locality": "Ballanghar",
+  "themes": [
+   "Community Tourism",
+   "Rural Tourism",
+   "Heritage & Culture"
+  ],
+  "description": "Ballanghar brings rural settlements into the Gambia Uncharted story. Beyond the familiar highways are communities shaped by farming, local trade and generations of cultural knowledge.",
+  "storyTitle": "Ballanghar — A closer look",
+  "story": "What stories remain untold in the villages travellers pass on their way upriver?",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Ballanghar in the Central River Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/53a7da91-c177-41cb-bb9b-5713ad2719de/gambia-beyond-f21c19663396.webp",
+    "alt": "Baobab trees overlooking Ballanghar Lower Basic School (The Gambia), with a young man perched on the perimeter wall, looking in on a drama group performance.",
+    "credit": "Photo: Katim Seringe Touray / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Baobab_trees_around_Ballanghar_Lower_Basic_School,_The_Gambia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mapQuery": "Ballanghar, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 232,
+  "title": "Kaur Wharf Town",
+  "manuscriptId": "NATAA ID-G141",
+  "registryId": "NATAA ID-G141",
+  "key": "NATAA-ID-G141",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Kaur · Central River Region, The Gambia",
+  "locality": "Kaur",
+  "themes": [
+   "Heritage & Culture",
+   "Rivers & Wetlands"
+  ],
+  "description": "Kaur was an important river trading settlement, associated with the movement of groundnuts and other goods along the River Gambia.",
+  "storyTitle": "Kaur Wharf Town — A closer look",
+  "story": "Imagine standing where the wealth of inland Gambia once began its journey to the Atlantic.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Kaur in the Central River Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+    "alt": "Amazing sunset on The Gambia River",
+    "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Kaur, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 233,
+  "title": "Kuntaur",
+  "manuscriptId": "NATAA ID-G142",
+  "registryId": "NATAA ID-G142",
+  "key": "NATAA-ID-G142",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Kuntaur · Central River Region, The Gambia",
+  "locality": "Kuntaur",
+  "themes": [
+   "Heritage & Culture",
+   "Rivers & Wetlands"
+  ],
+  "description": "Kuntaur holds an extraordinary story of economic change. Once an important groundnut trading centre, its riverfront still evokes an era of commercial boats, agricultural exports and busy waterfront activity.",
+  "storyTitle": "Kuntaur — A closer look",
+  "story": "What happens to a river town when the roads take over the trade once carried by boats?",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Kuntaur in the Central River Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+    "alt": "Amazing sunset on The Gambia River",
+    "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Kuntaur, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 234,
+  "title": "Kudang",
+  "manuscriptId": "NATAA ID-G143",
+  "registryId": "NATAA ID-G143",
+  "key": "NATAA-ID-G143",
+  "classification": "Gold",
+  "region": "Central River Region",
+  "location": "Kudang · Central River Region, The Gambia",
+  "locality": "Kudang",
+  "themes": [
+   "Rural Tourism",
+   "Agritourism",
+   "Heritage & Culture"
+  ],
+  "description": "Kudang introduces travellers to the agricultural landscapes of Central River Region, where seasonal cultivation and village livelihoods are closely connected to the wider river basin.",
+  "storyTitle": "Kudang — A closer look",
+  "story": "The story of the River Gambia is not told by fishermen alone. It is also written in the fields.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Kudang in the Central River Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/a1b4fd38-7d78-4a45-854b-9078d184702e/gambia-beyond-e747643bd139.webp",
+    "alt": "The author of the image writes, \"My first day in the rice fields in the Upper River Region of The Gambia, where I worked from sunrise until sunset with my family to transplant the food that would nourish us for the year to come. We worked until exhaustion, the young and the old, children on break from school and elders on break from prayers. Never have I ever experienced backbreaking work like this for such little reward- a small yield of rice for a family. Such is life in West Africa, and this ",
+    "credit": "Photo: Sheena / Wikimedia Commons (Public domain)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambian_Rice_Fields.jpg",
+    "licenseUrl": ""
+   }
+  ],
+  "mapQuery": "Kudang, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 235,
+  "title": "Perai Tenda",
+  "manuscriptId": "NATAA ID-G144",
+  "registryId": "NATAA ID-G144",
+  "key": "NATAA-ID-G144",
+  "classification": "Gold",
+  "region": "Upper River Region",
+  "location": "Perai Tenda · Upper River Region, The Gambia",
+  "locality": "Perai Tenda",
+  "themes": [
+   "Heritage & Culture",
+   "Rivers & Wetlands"
+  ],
+  "description": "Perai Tenda invites visitors to explore the river heritage of Upper River Region, where historic landing points and local transport connections formed part of the wider trading network around Basse.",
+  "storyTitle": "Perai Tenda — A closer look",
+  "story": "Before the eastern river became a quiet landscape, its landing places connected communities through trade and travel.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Perai Tenda in the Upper River Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/848ad088-ef77-4c88-ab20-1392adb8d482/gambia-beyond-7927af93622b.webp",
+    "alt": "Der Gambia River bei Fatoto",
+    "credit": "Photo: uploader Atamari has eMail-contact with the photograph „ KG “ / Wikimedia Commons (CC BY-SA 2.5)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_097_from_KG.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+   }
+  ],
+  "mapQuery": "Perai Tenda, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 236,
+  "title": "Kanjabina Colonial Boundary Pillar",
+  "manuscriptId": "NATAA ID-G145",
+  "registryId": "NATAA ID-G145",
+  "key": "NATAA-ID-G145",
+  "classification": "Gold",
+  "region": "West Coast Region",
+  "location": "Foni Berefet · West Coast Region, The Gambia",
+  "locality": "Foni Berefet",
+  "themes": [
+   "Heritage & Culture",
+   "Educational Tourism"
+  ],
+  "description": "This is our strongest individually documented heritage attraction: a 120-year-old colonial boundary pillar in Foni Berefet, West Coast Region, providing a rare physical link to the demarcation of the Gambia–Senegal border during the colonial period.",
+  "storyTitle": "Kanjabina Colonial Boundary Pillar — A closer look",
+  "story": "An intact monument from 1904–1905, preserving its original three-part structure.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Foni Berefet in the West Coast Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/42da3d64-a3dc-4847-87bc-967e0dc5880a/gambia-beyond-5a2ab2877f50.webp",
+    "alt": "N4 - Border Senegal Gambia at Soma",
+    "credit": "Photo: Clemens Schmillen / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:N4_-_Border_Senegal_Gambia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mapQuery": "Foni Berefet, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 237,
+  "title": "Fofu Historic Boundary Pillar",
+  "manuscriptId": "NATAA ID-G146",
+  "registryId": "NATAA ID-G146",
+  "key": "NATAA-ID-G146",
+  "classification": "Gold",
+  "region": "West Coast Region",
+  "location": "Fofu · West Coast Region, The Gambia",
+  "locality": "Fofu",
+  "themes": [
+   "Heritage & Culture",
+   "Educational Tourism"
+  ],
+  "description": "At Fofu, in the eastern West Coast Region, NaTAA Gambia records a historic boundary pillar that still stands in partial form. The missing cap is itself part of the story: these monuments are fragile, and their survival depends on recognition and protection.",
+  "storyTitle": "Fofu Historic Boundary Pillar — A closer look",
+  "story": "A surviving colonial pillar with its base and middle section intact, although its cap is missing.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Fofu in the West Coast Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/42da3d64-a3dc-4847-87bc-967e0dc5880a/gambia-beyond-5a2ab2877f50.webp",
+    "alt": "N4 - Border Senegal Gambia at Soma",
+    "credit": "Photo: Clemens Schmillen / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:N4_-_Border_Senegal_Gambia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mapQuery": "Fofu, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 238,
+  "title": "Duassu Fallen Colonial Boundary Pillar",
+  "manuscriptId": "NATAA ID-G147",
+  "registryId": "NATAA ID-G147",
+  "key": "NATAA-ID-G147",
+  "classification": "Gold",
+  "region": "Region not confirmed yet",
+  "location": "Duassu · Region not confirmed yet, The Gambia",
+  "locality": "Duassu",
+  "themes": [
+   "Heritage & Culture",
+   "Educational Tourism"
+  ],
+  "description": "In the Duassu frontier area, a colonial boundary pillar lies fallen — a striking example of how fragile this heritage has become.",
+  "storyTitle": "Duassu Fallen Colonial Boundary Pillar — A closer look",
+  "story": "An uprooted colonial marker, with its base, documented by the NCAC.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Duassu in the area indicated; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/42da3d64-a3dc-4847-87bc-967e0dc5880a/gambia-beyond-5a2ab2877f50.webp",
+    "alt": "N4 - Border Senegal Gambia at Soma",
+    "credit": "Photo: Clemens Schmillen / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:N4_-_Border_Senegal_Gambia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mapQuery": "Duassu, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 239,
+  "title": "Sohm Colonial Boundary Pillar Remains",
+  "manuscriptId": "NATAA ID-G148",
+  "registryId": "NATAA ID-G148",
+  "key": "NATAA-ID-G148",
+  "classification": "Gold",
+  "region": "West Coast Region",
+  "location": "Sohm · West Coast Region, The Gambia",
+  "locality": "Sohm",
+  "themes": [
+   "Heritage & Culture",
+   "Educational Tourism"
+  ],
+  "description": "At Sohm, little more than the original base of a colonial boundary pillar remains. NaTAA Gambia records it as part of the national inventory of frontier heritage — a reminder that not every monument still stands complete, and that documentation itself is a form of preservation.",
+  "storyTitle": "Sohm Colonial Boundary Pillar Remains — A closer look",
+  "story": "Only the original base survives, illustrating how historic boundary monuments can gradually disappear from the landscape.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Sohm in the West Coast Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/42da3d64-a3dc-4847-87bc-967e0dc5880a/gambia-beyond-5a2ab2877f50.webp",
+    "alt": "N4 - Border Senegal Gambia at Soma",
+    "credit": "Photo: Clemens Schmillen / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:N4_-_Border_Senegal_Gambia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mapQuery": "Sohm, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 240,
+  "title": "Dimbaya Old & New Boundary Pillars",
+  "manuscriptId": "NATAA ID-G149",
+  "registryId": "NATAA ID-G149",
+  "key": "NATAA-ID-G149",
+  "classification": "Gold",
+  "region": "West Coast Region",
+  "location": "Dimbaya · West Coast Region, The Gambia",
+  "locality": "Dimbaya",
+  "themes": [
+   "Heritage & Culture",
+   "Educational Tourism"
+  ],
+  "description": "Dimbaya, West Coast Region, is a particularly interesting location: a modern boundary pillar stands beside an original colonial marker, showing more than a century of frontier history in one place.",
+  "storyTitle": "Dimbaya Old & New Boundary Pillars — A closer look",
+  "story": "Where a modern boundary pillar stands beside an original colonial marker.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Dimbaya in the West Coast Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/42da3d64-a3dc-4847-87bc-967e0dc5880a/gambia-beyond-5a2ab2877f50.webp",
+    "alt": "N4 - Border Senegal Gambia at Soma",
+    "credit": "Photo: Clemens Schmillen / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:N4_-_Border_Senegal_Gambia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mapQuery": "Dimbaya, The Gambia",
+  "coords": null,
+  "distances": [
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "hours": null,
+  "passIncluded": true
+ },
+ {
+  "number": 241,
+  "title": "Basori — Le Joola Burial Site",
+  "manuscriptId": "NATAA ID-G150",
+  "registryId": "NATAA ID-G150",
+  "key": "NATAA-ID-G150",
+  "classification": "Gold",
+  "region": "West Coast Region",
+  "location": "Basori, Kombo East · West Coast Region, The Gambia",
+  "locality": "Basori, Kombo East",
+  "themes": [
+   "Heritage & Culture",
+   "Cemetery Tourism"
+  ],
+  "description": "A burial site at Basori in Kombo East where victims of the 2002 Le Joola ferry disaster are remembered. Visit quietly and with respect; burial details are still being confirmed.",
+  "storyTitle": "Basori — Le Joola Burial Site — A closer look",
+  "story": "A place of mourning and remembrance for one of the worst maritime disasters in West Africa.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide. This is a place of mourning: dress modestly and ask before taking photos.",
+  "directions": "Travel to Basori, Kombo East in the West Coast Region; arrange the final approach with a local guide.",
+  "sources": [
+   "NaTAA Gambia owner-supplied entry (2026)."
+  ],
+  "website": [],
+  "furtherReading": [],
+  "reviewRequired": true,
+  "photos": [
+   {
+    "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+    "alt": "Amazing sunset on The Gambia River",
+    "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mapQuery": "Basori, Kombo East, The Gambia",
   "coords": null,
   "distances": [
    null,

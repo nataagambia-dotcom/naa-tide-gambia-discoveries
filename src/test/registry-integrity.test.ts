@@ -14,8 +14,8 @@ import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, registr
   });
 
   it("keeps all six supplied additions in continuous order with their cross-checked permanent IDs", () => {
-    expect(tourismSites).toHaveLength(225);
-    expect(tourismSites.slice(201,207).map(site => [site.number, site.title, site.registryId])).toEqual([
+    expect(tourismSites).toHaveLength(236);
+    expect(tourismSites.filter(site => site.number >= 202 && site.number <= 207).map(site => [site.number, site.title, site.registryId])).toEqual([
       [202, "Niumi Biosphere Reserve", "NATAA ID-D015"],
       [203, "Sare Firasu Hill", "NATAA ID-D016"],
       [204, "Sare Doulde Hill", "NATAA ID-G114"],
@@ -56,5 +56,21 @@ it("protects activated island numbers and IDs from reuse", async () => {
     "Duplicate internal key NATAA-ID-P076: Elephant Island and Another place",
     "Duplicate continuous number 212: Elephant Island and Another place",
   ]));
-  expect([...registryRecords].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 227 }, (_, index) => index + 1));
+  expect([...registryRecords].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 241 }, (_, index) => index + 1));
+});
+
+describe("Owner corrections of December 2026", () => {
+  it("leaves the three repeated slots vacant and sends old names to the surviving place", async () => {
+    const { vacantSlots } = await import("@/lib/tourism");
+    expect(vacantSlots.map(s => [s.number, s.registryId])).toEqual([[126, "NATAA ID-P045"], [136, "NATAA ID-G088"], [184, "NATAA ID-P064"]]);
+    expect(findSite("NATAA-ID-P045")?.title).toBe("Arch 22");
+    expect(matchesSiteQuery(findSite("NATAA-ID-P001")!, "Never Again Memorial")).toBe(true);
+    expect(matchesSiteQuery(findSite("NATAA-ID-P001")!, "126")).toBe(false);
+  });
+  it("replaces Garawol with Charnum Tenda at P068 / #189 and adds the new Gold entries", () => {
+    const c = findSite("NATAA-ID-P068")!;
+    expect([c.title, c.number]).toEqual(["Charnum Tenda (Chamen Tenda)", 189]);
+    expect(findSite("NATAA-ID-G150")?.title).toBe("Basori — Le Joola Burial Site");
+    expect(findSite("NATAA-ID-G137")?.title).toBe("Kauren River Camp");
+  });
 });

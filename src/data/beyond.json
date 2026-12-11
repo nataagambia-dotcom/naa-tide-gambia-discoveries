@@ -487,7 +487,7 @@
    {
     "label": "HIDDEN GEM 15",
     "title": "Kauren River Camp — The Hilltop Above the River",
-    "meta": "Kaur Wharf Town, Lower Saloum District, Central River Region · Separate NaTAA ID not confirmed",
+    "meta": "Kaur Wharf Town, Lower Saloum District, Central River Region",
     "coords": [
      13.7,
      -15.32
@@ -506,7 +506,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "context": "Area photo · River Gambia; Kauren River Camp is not pictured"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G137"
    },
    {
     "label": "HIDDEN GEM 16",
@@ -835,6 +836,10 @@
     "id": "fatoto"
    },
    {
+    "type": "item",
+    "id": "charnum-tenda"
+   },
+   {
     "type": "section",
     "title": "Part B — Border Tourism: Frontier Villages & Historic Borderlands",
     "paras": [
@@ -938,7 +943,8 @@
       "source": "https://commons.wikimedia.org/wiki/File:Gambian_women_oyster_havesters.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G138"
    },
    {
     "label": "RIVERSIDE 2",
@@ -981,7 +987,8 @@
       "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
       "context": "Context photo · Oyster Creek, not Kemoto"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G139"
    },
    {
     "label": "RIVERSIDE 4",
@@ -1002,7 +1009,8 @@
       "source": "https://commons.wikimedia.org/wiki/File:Baobab_trees_around_Ballanghar_Lower_Basic_School,_The_Gambia.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G140"
    },
    {
     "label": "RIVERSIDE 5",
@@ -1024,7 +1032,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "context": "Context photo · River Gambia, not a verified Kaur Wharf view"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G141"
    },
    {
     "label": "RIVERSIDE 6",
@@ -1046,7 +1055,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "context": "Context photo · River Gambia, not a verified Kuntaur view"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G142"
    },
    {
     "label": "RIVERSIDE 7",
@@ -1067,7 +1077,8 @@
       "licenseUrl": "",
       "context": "Context photo · Gambian rice fields, not a verified Kudang view"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G143"
    },
    {
     "label": "RIVERSIDE 8",
@@ -1109,7 +1120,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "context": "Context photo · River Gambia at Fatoto, not Perai Tenda"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G144"
    },
    {
     "label": "RIVERSIDE 10",
@@ -1153,7 +1165,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "context": "Context photo · Gambia–Senegal border, not the named monument or village"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G145"
    },
    {
     "label": "BORDER TOURISM 2",
@@ -1175,7 +1188,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "context": "Context photo · Gambia–Senegal border, not the named monument or village"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G146"
    },
    {
     "label": "BORDER TOURISM 3",
@@ -1197,7 +1211,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "context": "Context photo · Gambia–Senegal border, not the named monument or village"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G147"
    },
    {
     "label": "BORDER TOURISM 4",
@@ -1218,7 +1233,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "context": "Context photo · Gambia–Senegal border, not the named monument or village"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G148"
    },
    {
     "label": "BORDER TOURISM 5",
@@ -1240,7 +1256,8 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "context": "Context photo · Gambia–Senegal border, not the named monument or village"
      }
-    ]
+    ],
+    "siteKey": "NATAA-ID-G149"
    },
    {
     "label": "BORDER TOURISM 6",
@@ -1306,6 +1323,28 @@
      }
     ],
     "siteKey": "NATAA-ID-P071"
+   },
+   {
+    "label": "RIVERSIDE 11",
+    "title": "Charnum Tenda (Chamen Tenda) — Historic River Landing",
+    "meta": "Upper River Region · Historic river landing",
+    "hook": "Where canoes, crossings and upcountry trade still meet the river.",
+    "paras": [
+     "Located along the River Gambia in the Upper River Region, Charnum Tenda (Chamen Tenda) is a traditional river landing tied to historic river transport, local crossings and upcountry trade, capturing the everyday riverside heritage of the upper river corridor."
+    ],
+    "id": "charnum-tenda",
+    "photos": [
+     {
+      "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+      "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amazing_sunset_on_The_Gambia_River_%2823786181802%29.jpg/500px-Amazing_sunset_on_The_Gambia_River_%2823786181802%29.jpg",
+      "alt": "Amazing sunset on The Gambia River",
+      "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "context": "Area photo · River Gambia; Charnum Tenda is not pictured"
+     }
+    ],
+    "siteKey": "NATAA-ID-P068"
    }
   ]
  },
@@ -1459,6 +1498,10 @@
    {
     "type": "item",
     "id": "westfield-roundabout"
+   },
+   {
+    "type": "item",
+    "id": "basori-le-joola-burial-site"
    },
    {
     "type": "p",
@@ -1897,6 +1940,27 @@
      }
     ],
     "siteKey": "NATAA-ID-G034"
+   },
+   {
+    "label": "SITE 16 · REMEMBRANCE",
+    "title": "Basori — Le Joola Burial Site",
+    "meta": "BASORI · KOMBO EAST · WEST COAST REGION · LE JOOLA FERRY DISASTER, 2002",
+    "paras": [
+     "A burial site at Basori in Kombo East where victims of the 2002 Le Joola ferry disaster are remembered. Visit quietly and with respect; burial details are still being confirmed."
+    ],
+    "id": "basori-le-joola-burial-site",
+    "photos": [
+     {
+      "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+      "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Amazing_sunset_on_The_Gambia_River_%2823786181802%29.jpg/500px-Amazing_sunset_on_The_Gambia_River_%2823786181802%29.jpg",
+      "alt": "Amazing sunset on The Gambia River",
+      "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "context": "Area photo · River Gambia; Basori is not pictured"
+     }
+    ],
+    "siteKey": "NATAA-ID-G150"
    }
   ]
  },

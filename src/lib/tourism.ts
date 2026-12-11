@@ -11,6 +11,9 @@ export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "
 export const registryRecords: TourismSite[] = records as TourismSite[];
 export const retiredSites = registryRecords.filter(site => retirementRecords.some(item => item.key === site.key));
 export const tourismSites = registryRecords.filter(site => !retirementRecords.some(item => item.key === site.key));
+/** Retired slots the owner left vacant for recycling: their ID and continuous number stay blank until reassigned. */
+export const vacantKeys = new Set(retirementRecords.filter(item => "vacant" in item && item.vacant).map(item => item.key));
+export const vacantSlots = registryRecords.filter(site => vacantKeys.has(site.key)).map(site => ({ number: site.number, registryId: site.registryId, classification: site.classification }));
 export function canonicalSiteKey(key: string) { return retirementRecords.find(item => item.key === key)?.replacementKey ?? key; }
 export const regions = [...new Set(tourismSites.map(site => site.region))];
 export const themes = [...new Set(tourismSites.flatMap(site => site.themes))].sort();
@@ -21,11 +24,14 @@ export function matchesSiteQuery(site: TourismSite, raw: string | number, extra 
   const q = String(raw ?? "").trim().toLocaleLowerCase();
   if (!q) return true;
   const n = q.replace(/^(no\.?|#)\s*/, "");
-  if (site.key === "NATAA-ID-G062") {
-    const oldEntries = retiredSites.filter(item => canonicalSiteKey(item.key) === site.key);
-    if (/^\d+$/.test(n) && oldEntries.some(item => Number(n) === item.number)) return true;
+  const oldEntries = retiredSites.filter(item => canonicalSiteKey(item.key) === site.key);
+  if (oldEntries.length) {
+    // Vacant slots keep their numbers and IDs free for a future place, so only their old names still lead here.
+    const merged = oldEntries.filter(item => !vacantKeys.has(item.key));
+    if (/^\d+$/.test(n) && merged.some(item => Number(n) === item.number)) return true;
     const alias = idNorm(q);
-    if (alias.length >= 4 && [...oldEntries.flatMap(item => [item.title, item.registryId ?? item.manuscriptId, item.key]), "Lamin Daranka Channel", "Elephant Tree", "silk cotton"].some(value => idNorm(value).includes(alias))) return true;
+    const extras = site.key === "NATAA-ID-G062" ? ["Lamin Daranka Channel", "Elephant Tree", "silk cotton"] : [];
+    if (alias.length >= 4 && [...oldEntries.map(item => item.title), ...merged.flatMap(item => [item.registryId ?? item.manuscriptId ?? "", item.key]), ...extras].some(value => idNorm(value).includes(alias))) return true;
   }
   if (/^\d+$/.test(n)) return Number(n) === Number(site.number);
   const qid = idNorm(q);
