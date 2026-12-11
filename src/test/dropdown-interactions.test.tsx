@@ -19,7 +19,7 @@ describe("Photo dropdown interactions", () => {
       fireEvent.click(trigger);
       expect(trigger.getAttribute("aria-expanded")).toBe("true");
       const panel = screen.getAllByRole("region", { name: `${tab.label} categories` })[0];
-      const first = tab.slug === "beyond" ? "Hidden Gems" : tab.groups[0]?.title;
+      const first = tab.slug === "beyond" ? "Hidden Gems" : tab.slug === "visit" ? "Beginner’s guide" : tab.groups[0]?.title;
       if (!panel || !first) throw new Error("Missing dropdown cards");
       const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage", "things-to-do": "/things-to-do", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories", visit: "/visit" };
       expect(within(panel).getByRole("link", { name: `Open ${first}` }).getAttribute("href")).toBe(destinations[tab.slug]);

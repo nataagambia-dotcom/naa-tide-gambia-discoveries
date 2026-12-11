@@ -4811,3 +4811,36 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
   .mega-menu--explore .mega-card-title { flex: 0 0 auto; min-height: 64px; font-size: clamp(15px, 1.3vw, 22px); justify-content: space-between; padding: 0 22px; }
 }
 @media (min-width: 901px) { .mega-menu--explore .mega-card-title { white-space: nowrap; font-size: clamp(13px, 1.1vw, 20px); gap: 6px; padding: 0 16px; } }
+
+/* Tab menus from the user's design files: image hero + photo cards, all on one screen */
+@media (min-width: 901px) {
+  .mega-menu--culture-heritage, .mega-menu--experience, .mega-menu--beyond, .mega-menu--things-to-do { height: calc(100dvh - var(--header-height, 160px)); overflow: hidden; padding-block: clamp(16px, 3vh, 36px); display: flex; }
+  :is(.mega-menu--culture-heritage, .mega-menu--experience, .mega-menu--beyond, .mega-menu--things-to-do) .mega-layout { flex: 1; min-height: 0; width: 100%; max-width: 1500px; margin-inline: auto; grid-template-columns: auto minmax(0, 1fr); align-items: stretch; height: 100%; }
+  :is(.mega-menu--culture-heritage, .mega-menu--experience, .mega-menu--beyond) .mega-hero-img { height: 100%; max-height: 100%; min-height: 0; width: auto; max-width: 30vw; object-fit: contain; align-self: center; }
+  :is(.mega-menu--culture-heritage, .mega-menu--beyond, .mega-menu--experience) .mega-cards { height: 100%; }
+  :is(.mega-menu--culture-heritage, .mega-menu--beyond) .mega-cards { grid-template-rows: repeat(2, minmax(0, 1fr)); min-height: 0; }
+  .mega-menu--experience .mega-cards { align-self: center; }
+  .mega-menu--things-to-do .mega-layout--full { grid-template-columns: 1fr; }
+  .mega-menu--things-to-do .mega-cards { grid-template-columns: repeat(24, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); min-height: 0; gap: clamp(12px, 1.6vh, 22px) clamp(4px, .5vw, 8px); }
+  .mega-menu--things-to-do .mega-card { grid-column: span 6; margin-inline: clamp(4px, .5vw, 8px); }
+  .mega-menu--things-to-do .mega-card:nth-child(9) { grid-column: 4 / span 6; }
+  .mega-menu--things-to-do .mega-card:nth-child(10) { grid-column: 10 / span 6; }
+  .mega-menu--things-to-do .mega-card:nth-child(11) { grid-column: 16 / span 6; }
+  :is(.mega-menu--culture-heritage, .mega-menu--beyond, .mega-menu--things-to-do) .mega-card { aspect-ratio: auto; min-height: 0; }
+  :is(.mega-menu--culture-heritage, .mega-menu--beyond, .mega-menu--things-to-do) .mega-card img { flex: 1; height: auto; min-height: 0; }
+  :is(.mega-menu--culture-heritage, .mega-menu--experience, .mega-menu--beyond, .mega-menu--things-to-do) .mega-card-title { flex: 0 0 auto; min-height: 58px; white-space: nowrap; font-size: clamp(13px, 1.15vw, 20px); color: #111; }
+}
+.visit-plan { max-width: 1320px; margin: 0 auto; }
+.visit-plan-title { font-size: clamp(30px, 4vw, 52px); font-weight: 800; letter-spacing: -.03em; color: var(--brand-navy); margin: 0 0 8px; }
+.visit-plan-intro { font-size: 18px; color: #59636d; }
+.visit-plan-tabs { display: flex; gap: 12px; overflow-x: auto; padding: 22px 0 24px; }
+.visit-plan-tab { border: 0; border-radius: 999px; background: #f0f1f2; color: #4c5761; padding: 16px 24px; font-weight: 700; font-size: 17px; white-space: nowrap; cursor: pointer; }
+.visit-plan-tab[aria-selected="true"] { background: var(--brand-navy); color: #fff; box-shadow: inset 0 -4px 0 var(--brand-yellow); }
+.visit-plan-back { display: inline-flex; gap: 6px; align-items: center; border: 0; background: none; color: var(--brand-navy); font-weight: 700; cursor: pointer; }
+.visit-plan-back svg { width: 16px; height: 16px; }
+.visit-plan-heading { font-size: 28px; font-weight: 800; margin: 8px 0 22px; color: #111; }
+.visit-plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; animation: mega-in .22s ease-out; }
+.visit-plan-grid .mega-card { border: 0; padding: 0; cursor: pointer; background: #f0f1f2; }
+.visit-plan-grid .mega-card .mega-card-title { color: #111; font-weight: 650; }
+@media (max-width: 850px) { .visit-plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .visit-plan-grid { grid-template-columns: 1fr; } .visit-plan-tab { font-size: 15px; padding: 12px 18px; } }

@@ -1,3 +1,30 @@
+import cultureHero from "@/assets/menu/culture-hero.jpg.asset.json";
+import cLiving from "@/assets/menu/culture-living.jpg.asset.json";
+import cArts from "@/assets/menu/culture-arts.jpg.asset.json";
+import cCulinary from "@/assets/menu/culture-culinary.jpg.asset.json";
+import cHistoric from "@/assets/menu/culture-historic.jpg.asset.json";
+import cRoots from "@/assets/menu/culture-roots.jpg.asset.json";
+import expHero from "@/assets/menu/exp-hero.jpg.asset.json";
+import eCultural from "@/assets/menu/exp-cultural.jpg.asset.json";
+import eRegen from "@/assets/menu/exp-regen.jpg.asset.json";
+import eSmiling from "@/assets/menu/exp-smiling.jpg.asset.json";
+import beyondHero from "@/assets/menu/beyond-hero.jpg.asset.json";
+import bHidden from "@/assets/menu/beyond-hidden.jpg.asset.json";
+import bUncharted from "@/assets/menu/beyond-uncharted.jpg.asset.json";
+import bDark from "@/assets/menu/beyond-dark.jpg.asset.json";
+import bGreen from "@/assets/menu/beyond-green.jpg.asset.json";
+import bNearby from "@/assets/menu/beyond-nearby.jpg.asset.json";
+import t_coast from "@/assets/menu/ttd-coast.jpg.asset.json";
+import t_nature from "@/assets/menu/ttd-nature.jpg.asset.json";
+import t_culture from "@/assets/menu/ttd-culture.jpg.asset.json";
+import t_relax from "@/assets/menu/ttd-relax.jpg.asset.json";
+import t_food from "@/assets/menu/ttd-food.jpg.asset.json";
+import t_sports from "@/assets/menu/ttd-sports.jpg.asset.json";
+import t_family from "@/assets/menu/ttd-family.jpg.asset.json";
+import t_sustainable from "@/assets/menu/ttd-sustainable.jpg.asset.json";
+import t_halal from "@/assets/menu/ttd-halal.jpg.asset.json";
+import t_mice from "@/assets/menu/ttd-mice.jpg.asset.json";
+import t_cruise from "@/assets/menu/ttd-cruise.jpg.asset.json";
 import halalTravel from "@/assets/halal/friday_family.jpg.asset.json";
 import historicFort from "@/assets/menu/historic-fort.jpg";
 import riverAerial from "@/assets/menu/river-aerial.jpg";
@@ -33,7 +60,7 @@ export const exploreMenuHero = exploreGambiaHero.url;
 export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders";
 export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia";
 export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath };
-export type NavTab = { label: string; slug: string; tagline: string; intro: string; groups: NavGroup[] };
+export type NavTab = { label: string; slug: string; tagline: string; intro: string; groups: NavGroup[]; hero?: string };
 
 export const slugify = (s: string) =>
   s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -55,46 +82,54 @@ export const leftTabs: NavTab[] = [
     ],
   },
   {
-    label: "Culture and Heritage", slug: "culture-heritage", intro,
+    label: "Culture and Heritage", slug: "culture-heritage", intro, hero: cultureHero.url,
     tagline: "Heritage carried by generations. Identity lived every day.",
     groups: [
-      { title: "Living Culture", image: musicPeople, items: ["Peoples & Languages", "Intangible Cultural Heritage", "Cultural Practices & Ways of Life", "Music, Dance & Oral Traditions"] },
-      { title: "Arts & Cuisine", image: craftsMarket, items: ["Traditional Arts & Handicrafts", "Culinary Heritage"] },
-      { title: "Monuments & Sacred Sites", image: stoneCircles, items: ["National Monuments & Historic Sites", "UNESCO World Heritage Sites", "Sacred Sites & Spiritual Heritage", "The Land of Ancient Stone Circles"] },
-      { title: "Roots & Identity", image: rootsElder, items: ["Roots, Genealogy & Ancestral Connections", "National Identity & Symbols"] },
+      { title: "Living Culture", image: cLiving.url, items: ["Peoples & Languages", "Intangible Cultural Heritage", "Cultural Practices & Ways of Life", "Music, Dance & Oral Traditions"] },
+      { title: "Arts & Creative Heritage", image: cArts.url, items: ["Traditional Arts & Handicrafts"] },
+      { title: "Culinary Heritage", image: cCulinary.url, items: ["Culinary Heritage"] },
+      { title: "Historic Sites & Monuments", image: cHistoric.url, items: ["National Monuments & Historic Sites", "UNESCO World Heritage Sites", "Sacred Sites & Spiritual Heritage", "The Land of Ancient Stone Circles"] },
+      { title: "Roots & Identity", image: cRoots.url, items: ["Roots, Genealogy & Ancestral Connections", "National Identity & Symbols"] },
     ],
   },
   {
     label: "Things to Do", slug: "things-to-do", intro,
     tagline: "Find your next experience, from the Atlantic coast to the River Gambia and beyond.",
     groups: [
-      { title: "Coast & Water", image: beachCoast, items: ["Beaches & Coastal Leisure", "Water Sports & Marine Activities", "Fishing & Angling", "Cruises & Boat Trips", "Cruise Visitors & Shore Excursions"] },
-      { title: "Nature & Adventure", image: adventureHorse, items: ["Adventure & Outdoor Activities", "Horse Riding & Equestrian Activities", "Birdwatching", "Wildlife Watching", "Sports & Active Recreation", "Backpacking"] },
-      { title: "Markets, Food & Wellness", image: marketFood, items: ["Shopping, Markets & Handicrafts", "Dine", "Local Dining Experiences", "Wellness, Spa & Relaxation", "Spiritual Journey", "MICE and Business"] },
-      { title: "Top Things to Do", image: boatTour, items: ["Guided Tours, Routes & Excursions", "Road Trips & Scenic Routes", "Neighbourhood & Town Walks", "Music, Performing Arts & Live Shows", "Nightlife & After-Dark", "Family-Friendly Activities", "Hands-On Local Experiences", "Romantic Escapes & Getaways", "Sustainable Travel"] },
+      { title: "Coast", image: t_coast.url, items: [] },
+      { title: "Nature & Adventure", image: t_nature.url, items: [] },
+      { title: "Culture", image: t_culture.url, items: [] },
+      { title: "Relaxation", image: t_relax.url, items: [] },
+      { title: "Food & Lifestyle", image: t_food.url, items: [] },
+      { title: "Sports", image: t_sports.url, items: [] },
+      { title: "Family", image: t_family.url, items: [] },
+      { title: "Sustainable Travel", image: t_sustainable.url, items: [] },
+      { title: "Halal Travel", image: t_halal.url, items: [] },
+      { title: "MICE", image: t_mice.url, items: [] },
+      { title: "Cruise Visitors", image: t_cruise.url, items: [] },
     ],
   },
 ];
 
 export const rightTabs: NavTab[] = [
   {
-    label: "Experience The Gambia", slug: "experience", intro,
+    label: "Experience The Gambia", slug: "experience", intro, hero: expHero.url,
     tagline: "Three distinct journeys into living traditions and the warmth of the Smiling Coast.",
     groups: [
-      { title: "Traditional & Cultural", image: traditionalWedding, items: ["Traditional Wedding Ceremonies & Bridal Attire", "Traditional Food & Culinary", "Music, Dance & Performing Arts", "Crafts & Artisan Experiences", "Community Life & Rural", "Religious & Cultural", "Festivals & Celebrations", "Traditional Skills & Knowledge", "Traditional Sports & Recreation"] },
-      { title: "Regenerative Tourism", image: regenerative, items: ["Nature & Wildlife Conservation", "Support Women's Enterprises", "Hands-On Traditional Cooking", "Reviving Heritage", "Environmental Restoration", "Regenerative Agritourism", "Regenerative Volunteerism", "Circular Skillcation"] },
-      { title: "Smiling Coast Experience", image: smilingWelcome, items: ["Warm Welcome", "River Heritage", "Taste of West Africa", "A Year on the Smiling Coast"] },
+      { title: "Cultural Immersive Experiences", image: eCultural.url, items: ["Traditional Wedding Ceremonies & Bridal Attire", "Traditional Food & Culinary", "Music, Dance & Performing Arts", "Crafts & Artisan Experiences", "Community Life & Rural", "Religious & Cultural", "Festivals & Celebrations", "Traditional Skills & Knowledge", "Traditional Sports & Recreation"] },
+      { title: "Regenerative Experiences", image: eRegen.url, items: ["Nature & Wildlife Conservation", "Support Women's Enterprises", "Hands-On Traditional Cooking", "Reviving Heritage", "Environmental Restoration", "Regenerative Agritourism", "Regenerative Volunteerism", "Circular Skillcation"] },
+      { title: "The Smiling Coast Experience", image: eSmiling.url, items: ["Warm Welcome", "River Heritage", "Taste of West Africa", "A Year on the Smiling Coast"] },
     ],
   },
   {
-    label: "Gambia Beyond", slug: "beyond", intro,
+    label: "Gambia Beyond", slug: "beyond", intro, hero: beyondHero.url,
     tagline: "Go further. Discover the places, seasons and stories past the usual routes.",
     groups: [
-      { title: "Hidden Gems", image: hiddenGems, items: ["The Hidden Gems Collection"] },
-      { title: "Gambia Uncharted", image: unchartedVillage, items: ["Traditional Riverside Communities", "Border Tourism: Frontier Villages"] },
-      { title: "Dark Tourism", image: darkHistory, items: ["Journey I — Colonial Shadows", "Journey II — Twenty-Two Years of Fear", "Journey III — Forty Days of Terror"] },
-      { title: "Green Season", image: riverAerial, items: ["Green Landscapes & Countryside", "Seasonal Waterways & Floodplains", "Rice Fields & Agricultural Life", "Wetlands & Nature", "Green Season Birdwatching", "Rural Villages", "Green Season Photography", "Rainy-Season Nature", "Fruit Season & Harvests"] },
-      { title: "Nearby Escapes", image: boatTour, items: ["Little Ghana in Gambia", "Close Cross-Border Escapes", "Southern Senegal Coast & Culture", "Dakar & Surrounds", "Extended Senegal Adventures"] },
+      { title: "Hidden Gems", image: bHidden.url, items: ["The Hidden Gems Collection"] },
+      { title: "Gambia Uncharted", image: bUncharted.url, items: ["Traditional Riverside Communities", "Border Tourism: Frontier Villages"] },
+      { title: "Dark Tourism", image: bDark.url, items: ["Journey I — Colonial Shadows", "Journey II — Twenty-Two Years of Fear", "Journey III — Forty Days of Terror"] },
+      { title: "Green Season Tourism", image: bGreen.url, items: ["Green Landscapes & Countryside", "Seasonal Waterways & Floodplains", "Rice Fields & Agricultural Life", "Wetlands & Nature", "Green Season Birdwatching", "Rural Villages", "Green Season Photography", "Rainy-Season Nature", "Fruit Season & Harvests"] },
+      { title: "Nearby Escapes", image: bNearby.url, items: ["Little Ghana in Gambia", "Close Cross-Border Escapes", "Southern Senegal Coast & Culture", "Dakar & Surrounds", "Extended Senegal Adventures"] },
     ],
   },
   {

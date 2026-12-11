@@ -1,0 +1,1 @@
+- Culture, Things to Do, Experience and Beyond menus use image heroes/cards cropped from the user design files (src/assets/menu); the Visit menu is VisitPlanner driven by ../lib/visit-menu.ts from the user "Plan your trip" file. Why: menus match supplied designs exactly.
