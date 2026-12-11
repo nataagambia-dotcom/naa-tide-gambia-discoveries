@@ -5142,3 +5142,6 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .sa-card-body .sa-tier.gold { color: #c9971c; filter: drop-shadow(0 1px 0 #f6dd84); }
 .sa-card-body .sa-tier.platinum { color: #8f979f; filter: drop-shadow(0 1px 0 #e6e9ec); }
 .sa-card-body .sa-tier.diamond { color: #2bb3c9; filter: drop-shadow(0 1px 0 #bdeef6); }
+.ribbon-grid:has(> .sa-card) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+@media (max-width: 900px) { .ribbon-grid:has(> .sa-card) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) { .ribbon-grid:has(> .sa-card) { grid-template-columns: 1fr; } }
