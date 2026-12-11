@@ -5004,3 +5004,18 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .home-page .hero-v2 .nation-highlight strong { color: var(--brand-navy); font-family: Georgia, serif; font-style: italic; font-weight: 800; border-bottom: 2px solid var(--brand-yellow); padding-bottom: 1px; }
 .home-page .hero-v2 .nation-highlight span:not(.nation-highlight-photo) { color: var(--brand-navy); font-family: Georgia, serif; font-style: italic; font-weight: 700; padding-bottom: 4px; border-bottom: 2px solid var(--brand-red); }
 .home-page .hero-v2 .nation-highlight-symbol .unesco-circle { width: 22px !important; height: 22px !important; padding: 0; stroke: #fff; }
+
+/* Phones and tablets: Explore and Culture keep their blue side picture on top, like the supplied designs. */
+@media (max-width: 1279px) {
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-layout { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-hero-img { display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto; border-radius: 20px; object-fit: contain; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) .mega-cards .mega-card { border-radius: 18px; overflow: hidden; background: #f4f5f7; box-shadow: 0 6px 14px -8px rgb(11 42 74 / .45); }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-cards .mega-card .mega-card-title { color: var(--brand-navy); font-weight: 800; font-size: 15px; }
+  .mega-menu--things-to-do .mega-cards .mega-card .mega-card-title { color: var(--brand-navy); font-weight: 800; font-size: 13px; text-transform: uppercase; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) .mega-card-title svg { display: none; }
+}
+@media (max-width: 700px) {
+  .header-utility-mobile { gap: 8px; padding-inline: 8px; }
+  .header-utility-mobile .header-reco { padding: 5px 10px 5px 8px; font-size: 10.5px; gap: 6px; flex-shrink: 0; }
+  .header-utility-mobile .header-reco-rule { height: 12px; }
+}
