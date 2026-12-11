@@ -53,6 +53,8 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
         <div className="mega-cards">
           {tab.slug === "beyond"
             ? beyondCollections.map(c => <Link key={c.slug} className="mega-card" to="/beyond/$collection" params={{ collection: c.slug }} onClick={onClose} aria-label={`Open ${c.title}`}><Card title={c.title} image={tab.groups.find(g => g.title === c.title)?.image ?? beyondCover(c)?.url} /></Link>)
+            : tab.slug === "stories"
+            ? tab.groups.map(g => <Link key={g.title} className="mega-card" to="/stories/$section" params={{ section: g.items[0] ?? "historians-chair" }} onClick={onClose} aria-label={`Open ${g.title}`}><Card title={g.title} image={g.image} /></Link>)
             : tab.groups.map((g, i) => <Link key={g.title} className="mega-card" to={destFor(tab, g, i)} onClick={onClose} aria-label={`Open ${g.title}`}><Card title={g.title} image={g.image} /></Link>)}
         </div>
       </div>}

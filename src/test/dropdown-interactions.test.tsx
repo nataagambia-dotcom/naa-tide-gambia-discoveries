@@ -21,7 +21,7 @@ describe("Photo dropdown interactions", () => {
       const panel = screen.getAllByRole("region", { name: `${tab.label} categories` })[0];
       const first = tab.slug === "beyond" ? "Hidden Gems" : tab.slug === "visit" ? "Beginner’s guide" : tab.groups[0]?.title;
       if (!panel || !first) throw new Error("Missing dropdown cards");
-      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage", "things-to-do": "/things-to-do", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories", visit: "/visit" };
+      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage", "things-to-do": "/things-to-do", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories/historians-chair", visit: "/visit" };
       expect(within(panel).getByRole("link", { name: `Open ${first}` }).getAttribute("href")).toBe(destinations[tab.slug]);
       expect(within(panel).queryAllByRole("list")).toHaveLength(0);
       fireEvent.click(within(panel).getByRole("button", { name: "Close dropdown" }));
