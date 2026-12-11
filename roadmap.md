@@ -205,12 +205,12 @@
 # Explore The Gambia menu redesign
 - [x] Keep six ordered sections, rename Sites & Attractions, remove Top Picks and the Classification numbered-list filter.
 - [x] Preserve clean related photo covers, no numbering, cover copy or AI-placeholder captions.
-- [ ] Replace the first menu with the uploaded immersive gemstone-card design, without secondary filters or subcategory lists.
+- [x] Replace the first menu with the uploaded immersive gemstone-card design, without secondary filters or subcategory lists.
 
 # Immersive mega menu across all seven tabs
-- [ ] Open every main tab into a full-width, full-viewport white panel beneath the persistent navigation.
-- [ ] Keep the active tab blue with a yellow underline and smooth panel transitions.
-- [ ] Make every photographic card fully clickable to its existing dedicated route; remove secondary filters and subcategory lists.
-- [ ] Preserve approved introductory panels, photography, typography, routes and responsive behaviour.
-- [ ] Remove visible AI-generation credit labels while retaining genuine photographer and licence acknowledgements.
-- [ ] Verify all seven panels and card destinations on desktop, tablet and phone; run regression tests.
+- [x] Open every main tab into a full-width, full-viewport white panel beneath the persistent navigation.
+- [x] Keep the active tab blue with a yellow underline and smooth panel transitions.
+- [x] Make every photographic card fully clickable to its existing dedicated route; remove secondary filters and subcategory lists.
+- [x] Preserve approved introductory panels, photography, typography, routes and responsive behaviour.
+- [ ] Remove remaining AI-generation credit labels stored in place records, island and town photos (homepage, menu, Stories and birding labels done).
+- [x] Verify all seven panels and card destinations on desktop, tablet and phone; run regression tests.

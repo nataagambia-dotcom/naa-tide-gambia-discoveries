@@ -117,7 +117,7 @@ export function HomeStory() {
         <span className="hs-caption">{s.caption}</span>
       </button>)}
     </div>
-    <p className="hw-credit">Photos: AI-generated illustrations for NaTAA Gambia</p>
+    
   </section>;
 }
 
@@ -181,7 +181,7 @@ export function HomeRegenerative() {
       <img src={community.url} alt="Travellers and Gambian families planting trees together in a village community" loading="lazy" width={1344} height={756} />
       <div className="regenerative-feature-copy"><div><h2 id="hg-title">Your visit can make a difference</h2><p>Regenerative travel in The Gambia — restore nature, support local livelihoods and leave a positive legacy.</p></div><span>Explore now <ArrowRight aria-hidden /></span></div>
     </Link>
-    <p className="hw-credit">Image: AI-generated illustration supplied for NaTAA Gambia; not a documented community project.</p>
+    
   </section>;
 }
 

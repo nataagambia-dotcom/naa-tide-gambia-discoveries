@@ -91,9 +91,12 @@ export function SiteHeader() {
     const escape = (event: KeyboardEvent) => {
       if (event.key === "Escape") { setActive(null); setOpen(false); triggerRef.current?.focus(); }
     };
+    const measure = () => document.documentElement.style.setProperty("--header-height", `${headerRef.current?.offsetHeight ?? 160}px`);
+    measure();
+    window.addEventListener("resize", measure);
     document.addEventListener("pointerdown", outside);
     document.addEventListener("keydown", escape);
-    return () => { document.removeEventListener("pointerdown", outside); document.removeEventListener("keydown", escape); };
+    return () => { window.removeEventListener("resize", measure); document.removeEventListener("pointerdown", outside); document.removeEventListener("keydown", escape); };
   }, []);
 
   return (

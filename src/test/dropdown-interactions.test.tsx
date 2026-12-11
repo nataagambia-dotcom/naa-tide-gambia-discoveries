@@ -19,22 +19,11 @@ describe("Photo dropdown interactions", () => {
       fireEvent.click(trigger);
       expect(trigger.getAttribute("aria-expanded")).toBe("true");
       const panel = screen.getAllByRole("region", { name: `${tab.label} categories` })[0];
-      const firstGroup = tab.groups[0];
-      const item = firstGroup?.items[0];
-      if (!panel || !item) throw new Error("Missing dropdown categories");
-      const name = tab.slug === "beyond" ? "Open Hidden Gems" : tab.slug === "things-to-do" ? `Open ${item}` : item;
-      const category = within(panel).queryByRole("button", { name }) ?? within(panel).getByRole("link", { name });
-      if (category.tagName === "A") {
-        const destinations: Record<string, string> = {
-          "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do/beaches-and-coastal-leisure",
-          experience: "/experience/traditional/a", beyond: "/beyond/hidden-gems",
-          stories: "/stories/historians-chair", visit: "/visit",
-        };
-        expect(category.getAttribute("href")).toBe(destinations[tab.slug]);
-      } else {
-        fireEvent.click(category);
-        expect(category.getAttribute("aria-pressed")).toBe("true");
-      }
+      const first = tab.slug === "beyond" ? "Hidden Gems" : tab.groups[0]?.title;
+      if (!panel || !first) throw new Error("Missing dropdown cards");
+      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage", "things-to-do": "/things-to-do", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories", visit: "/visit" };
+      expect(within(panel).getByRole("link", { name: `Open ${first}` }).getAttribute("href")).toBe(destinations[tab.slug]);
+      expect(within(panel).queryAllByRole("list")).toHaveLength(0);
       fireEvent.click(within(panel).getByRole("button", { name: "Close dropdown" }));
       expect(trigger.getAttribute("aria-expanded")).toBe("false");
     });

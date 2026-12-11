@@ -10,6 +10,6 @@ export function ExploreOpening({ children }: { children: ReactNode }) {
         className="explore-cover-image" data-active="true" width={1792} height={1008} fetchPriority="high" />
       {children}
     </div>
-    <figcaption className="explore-cover-caption"><span>Photo: AI-generated illustration of the River Gambia for NaTAA Gambia</span></figcaption>
+    
   </figure>;
 }
