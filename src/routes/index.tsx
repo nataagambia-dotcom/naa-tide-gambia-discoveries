@@ -42,7 +42,7 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { value: `${tourismSites.length}`, label: "Tourism sites", tone: "heritage", to: "/tourism-sites", photo: statSites.url, alt: "Historic stone fort with cannon", source: "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg" },
+  { value: `${Math.floor(tourismSites.length / 10) * 10}+`, label: "Tourism sites", tone: "heritage", to: "/tourism-sites", photo: statSites.url, alt: "Historic stone fort with cannon", source: "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg" },
   { value: "130+", label: "Immersive experiences", tone: "experience", to: "/experience", photo: statExp.url, alt: "Visitor dressed in Gambian attire with local women", source: "https://commons.wikimedia.org/wiki/File:Boat_for_sportfishing_Gambia.jpg" },
   { value: "30+", label: "Living cultures", tone: "culture", to: "/culture-heritage", photo: statCulture.url, alt: "Gambian drummers and dancers", source: "https://commons.wikimedia.org/wiki/File:Jaliba_Mamadou_in_the_Gambia.jpg" },
   { value: "600+", label: "Bird species", tone: "nature", to: "/things-to-do", photo: "/things-to-do/birdwatching.jpg", alt: "Yellow-billed shrike", source: "https://commons.wikimedia.org/wiki/File:Yellow-billed_shrike_%28Corvinella_corvina_corvina%29.jpg" },
@@ -70,7 +70,7 @@ function Index() {
                           <strong>{s.value}</strong><span>{s.label}</span>
                         </Link>
                       </figure>)}
-                      <figure className="nation-highlight"><Link to="/culture-heritage" className="nation-highlight-link"><Landmark className="unesco-circle" aria-hidden /><strong>3</strong><span>UNESCO<br />designations</span></Link></figure>
+                      <figure className="nation-highlight" data-tone="unesco"><Link to="/culture-heritage" className="nation-highlight-link"><span className="nation-highlight-photo nation-highlight-symbol"><Landmark className="unesco-circle" aria-hidden /></span><strong>3</strong><span>UNESCO<br />designations</span></Link></figure>
                     </div>
                   </section>
                 </div>
