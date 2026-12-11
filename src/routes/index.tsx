@@ -19,6 +19,9 @@ import { HomeNewsletter, HomeSocialGallery, HomeSupport } from "@/components/hom
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { tourismSites } from "@/lib/tourism";
 import { HomeDock } from "@/components/home/HomeDock";
+import statSites from "@/assets/menu/culture-historic.jpg.asset.json";
+import statExp from "@/assets/menu/exp-cultural.jpg.asset.json";
+import statCulture from "@/assets/menu/ttd-culture.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   validateSearch: (raw: Record<string, unknown>): { month?: number } => {
@@ -39,9 +42,9 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { value: `${tourismSites.length}`, label: "Tourism sites", tone: "heritage", to: "/tourism-sites", photo: "/things-to-do/neighbourhood-and-town-walks.jpg", alt: "Banjul market", source: "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg" },
-  { value: "130+", label: "Immersive experiences", tone: "experience", to: "/experience", photo: "/things-to-do/water-sports-and-marine-activities.jpg", alt: "Boat excursion in The Gambia", source: "https://commons.wikimedia.org/wiki/File:Boat_for_sportfishing_Gambia.jpg" },
-  { value: "30+", label: "Living cultures", tone: "culture", to: "/culture-heritage", photo: "/things-to-do/music,-performing-arts-and-live-shows.jpg", alt: "Gambian musician Jaliba Mamadou", source: "https://commons.wikimedia.org/wiki/File:Jaliba_Mamadou_in_the_Gambia.jpg" },
+  { value: `${tourismSites.length}`, label: "Tourism sites", tone: "heritage", to: "/tourism-sites", photo: statSites.url, alt: "Historic stone fort with cannon", source: "https://commons.wikimedia.org/wiki/File:That%27s_the_Banjul_market_in_the_Gambia.jpg" },
+  { value: "130+", label: "Immersive experiences", tone: "experience", to: "/experience", photo: statExp.url, alt: "Visitor dressed in Gambian attire with local women", source: "https://commons.wikimedia.org/wiki/File:Boat_for_sportfishing_Gambia.jpg" },
+  { value: "30+", label: "Living cultures", tone: "culture", to: "/culture-heritage", photo: statCulture.url, alt: "Gambian drummers and dancers", source: "https://commons.wikimedia.org/wiki/File:Jaliba_Mamadou_in_the_Gambia.jpg" },
   { value: "600+", label: "Bird species", tone: "nature", to: "/things-to-do", photo: "/things-to-do/birdwatching.jpg", alt: "Yellow-billed shrike", source: "https://commons.wikimedia.org/wiki/File:Yellow-billed_shrike_%28Corvinella_corvina_corvina%29.jpg" },
 ] as const;
 
@@ -63,7 +66,7 @@ function Index() {
                     <div className="nation-highlights-row">
                       {stats.map(s => <figure key={s.value} className="nation-highlight" data-tone={s.tone}>
                         <Link to={s.to} className="nation-highlight-link">
-                          <img src={s.photo} alt={s.alt} width={38} height={38} />
+                          <span className="nation-highlight-photo"><img src={s.photo} alt={s.alt} width={38} height={38} /></span>
                           <strong>{s.value}</strong><span>{s.label}</span>
                         </Link>
                       </figure>)}

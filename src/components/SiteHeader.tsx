@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useRouterState } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
 import { Sparkles, Clock, Globe, Menu, Search, User, X, ChevronDown } from "lucide-react";
 import logo from "@/assets/nataa-logo.png.asset.json";
@@ -78,6 +79,8 @@ export function SiteHeader() {
   const headerRef = useRef<HTMLElement>(null);
   const triggerRef = useRef<HTMLElement | null>(null);
   const activeTab = allTabs.find(tab => tab.slug === active);
+  const pathname = useRouterState({ select: st => st.location.pathname + st.location.searchStr });
+  useEffect(() => { setActive(null); setOpen(false); }, [pathname]);
   const close = () => { setActive(null); triggerRef.current?.focus(); };
   const toggle = (slug: string) => {
     if (document.activeElement instanceof HTMLElement) triggerRef.current = document.activeElement;
