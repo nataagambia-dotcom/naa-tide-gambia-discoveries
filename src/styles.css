@@ -5173,3 +5173,9 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .sa-card--ref .sa-card-body .sa-tier.gold { color: #d9a514; }
 .sa-card--ref .sa-card-body .sa-tier.platinum { color: #8e969e; }
 .sa-card--ref .sa-card-body .sa-tier.diamond { color: #22c3d6; }
+/* Crisp card separation, Australia.com style */
+.sa-grid, .ribbon-grid:has(> .sa-card) { gap: 30px; }
+.sa-card--ref { box-shadow: none; border-radius: 18px; background: #eff0f1; outline: 1px solid transparent; }
+.sa-card--ref:hover { box-shadow: none; background: #e6e8ea; }
+.sa-card--ref .sa-card-img { border-radius: 18px 18px 0 0; overflow: hidden; }
+.sa-card--ref .sa-card-img img:not(.sa-mark) { image-rendering: auto; filter: contrast(1.05) saturate(1.08); }
