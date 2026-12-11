@@ -1,7 +1,5 @@
 import halalTravel from "@/assets/halal/friday_family.jpg.asset.json";
 import historicFort from "@/assets/menu/historic-fort.jpg";
-import birdThemes from "@/assets/menu/bird-themes.jpg";
-import goldClassification from "@/assets/menu/gold-classification.jpg";
 import riverAerial from "@/assets/menu/river-aerial.jpg";
 import tourismMap from "@/assets/menu/tourism-map.jpg";
 import restaurantSunset from "@/assets/menu/restaurant-sunset.jpg";
@@ -23,7 +21,15 @@ import travelEssentials from "@/assets/menu/travel-essentials.jpg";
 import airTravel from "@/assets/menu/air-travel.jpg";
 import localTaxi from "@/assets/menu/local-taxi.jpg";
 import digitalPass from "@/assets/menu/digital-pass.jpg";
+import exploreGambiaHero from "@/assets/menu/explore-gambia-hero.jpg.asset.json";
+import sitesAttractionsCard from "@/assets/menu/sites-attractions-card.jpg.asset.json";
+import browseThemesCard from "@/assets/menu/browse-themes-card.jpg.asset.json";
+import classificationCard from "@/assets/menu/classification-card.jpg.asset.json";
+import exploreRegionCard from "@/assets/menu/explore-region-card.jpg.asset.json";
+import tourismMapCard from "@/assets/menu/tourism-map-card.jpg.asset.json";
+import wondersGambiaCard from "@/assets/menu/wonders-gambia-card.jpg.asset.json";
 
+export const exploreMenuHero = exploreGambiaHero.url;
 export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders";
 export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia";
 export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath };
@@ -40,12 +46,12 @@ export const leftTabs: NavTab[] = [
     label: "Explore The Gambia", slug: "explore", intro,
     tagline: "Every Corner Holds a Story. Every Journey Begins with Discovery.",
     groups: [
-      { section: "sites", to: "/tourism-sites", title: "Sites & Attractions", image: historicFort, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places"] },
-      { section: "themes", to: "/themes", title: "Browse by Themes", image: birdThemes, items: ["Heritage & Culture", "Nature & Wildlife", "Where Nature Breathes", "Guardians of Nature", "Birding", "Bird Directory", "Birding & Photography Hotspots", "Beaches & Coast", "Food & Gastronomy"] },
-      { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: goldClassification, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
-      { section: "regions", to: "/regions", title: "Explore by Region", image: riverAerial, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
-      { section: "map", to: "/map", title: "Tourism Map", image: tourismMap, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
-      { section: "wonders", to: "/wonders-of-the-gambia", title: "Wonders of The Gambia", image: stoneCircles, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs", "Where Nature Knows No Borders", "The Roofs of The Gambia", "A Nation of Hidden Islands"] },
+      { section: "sites", to: "/tourism-sites", title: "Sites & Attractions", image: sitesAttractionsCard.url, items: ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Places"] },
+      { section: "themes", to: "/themes", title: "Browse by Themes", image: browseThemesCard.url, items: ["Heritage & Culture", "Nature & Wildlife", "Where Nature Breathes", "Guardians of Nature", "Birding", "Bird Directory", "Birding & Photography Hotspots", "Beaches & Coast", "Food & Gastronomy"] },
+      { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: classificationCard.url, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
+      { section: "regions", to: "/regions", title: "Explore by Region", image: exploreRegionCard.url, items: ["Greater Banjul", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
+      { section: "map", to: "/map", title: "Tourism Map", image: tourismMapCard.url, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
+      { section: "wonders", to: "/wonders-of-the-gambia", title: "4 Wonders of The Gambia", image: wondersGambiaCard.url, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs", "Where Nature Knows No Borders", "The Roofs of The Gambia", "A Nation of Hidden Islands"] },
     ],
   },
   {

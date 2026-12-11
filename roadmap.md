@@ -203,7 +203,14 @@
 - [x] Check desktop and phone interactions and run relevant tests.
 
 # Explore The Gambia menu redesign
-- [ ] Keep six ordered sections, rename Sites & Attractions, remove Top Picks and the Classification numbered-list filter.
-- [ ] Build the spacious side-introduction layout with clean related photo covers, no numbering, cover copy or AI-placeholder captions.
-- [ ] Soften category writing and add dark hover/open states to main navigation tabs.
-- [ ] Verify desktop and phone navigation, links, layout and regression tests.
+- [x] Keep six ordered sections, rename Sites & Attractions, remove Top Picks and the Classification numbered-list filter.
+- [x] Preserve clean related photo covers, no numbering, cover copy or AI-placeholder captions.
+- [ ] Replace the first menu with the uploaded immersive gemstone-card design, without secondary filters or subcategory lists.
+
+# Immersive mega menu across all seven tabs
+- [ ] Open every main tab into a full-width, full-viewport white panel beneath the persistent navigation.
+- [ ] Keep the active tab blue with a yellow underline and smooth panel transitions.
+- [ ] Make every photographic card fully clickable to its existing dedicated route; remove secondary filters and subcategory lists.
+- [ ] Preserve approved introductory panels, photography, typography, routes and responsive behaviour.
+- [ ] Remove visible AI-generation credit labels while retaining genuine photographer and licence acknowledgements.
+- [ ] Verify all seven panels and card destinations on desktop, tablet and phone; run regression tests.
