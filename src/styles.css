@@ -4773,16 +4773,3 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 @media (max-width: 1100px) { .sa-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .sa-card-body strong { font-size: 16px; } }
 @media (max-width: 900px) { .sa-tools { grid-template-columns: 1fr 1fr; } .sa-search { grid-column: 1 / -1; } .sa-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sa-total strong { font-size: 58px; } .sa-bannerrow { gap: 12px; } }
 @media (max-width: 550px) { .sa-bannerrow { flex-direction: column; align-items: stretch; } .sa-total { border: 0; text-align: right; } .sa-tools { grid-template-columns: 1fr; } .sa-grid { grid-template-columns: 1fr; } .sa-filterbar { flex-wrap: wrap; } .sa-pills { flex-basis: 100%; } .sa-banner { background-size: cover; } .sa-total strong { font-size: 48px; } .sa-main { padding: 14px 16px 40px; } }
-
-/* Explore mega menu fits one screen: no scrolling needed on desktop. */
-@media (min-width: 901px) {
-  .desktop-photo-dropdown { overflow: hidden; height: calc(100dvh - var(--header-height, 160px)); }
-  .mega-menu { height: 100%; padding: 24px 3.4%; }
-  .mega-layout { height: 100%; grid-template-rows: minmax(0, 1fr); align-items: stretch; }
-  .mega-hero-img { height: 100%; width: 100%; object-fit: contain; object-position: top center; }
-  .mega-hero { min-height: 0; height: 100%; }
-  .mega-cards { grid-template-rows: repeat(2, minmax(0, 1fr)); min-height: 0; height: 100%; }
-  .mega-card { aspect-ratio: auto; min-height: 0; }
-  .mega-card img { height: auto; flex: 1; min-height: 0; }
-  .mega-card-title { flex: none; padding: 12px; }
-}

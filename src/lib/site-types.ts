@@ -43,6 +43,11 @@ const rules: [label: string, title: RegExp | null, theme?: string][] = [
   ["Stone Circle", /stone circle/i],
   ["Biosphere Reserve", /biosphere/i],
   ["Hills", /hill/i],
+  ["Sunset Scenic Spot", /sunset|scenic|view|point|cape/i],
+  ["Mystic Cooking Pot", /pot\b|cooking/i],
+  ["Coastal Community", /village|fishing|coast/i, "Beaches & Coast"],
+  ["Maritime Relic", /wreck|anchor|ship|boat|maritime|wharf/i],
+  ["Textile Heritage", /weav|tailor|textile|batik|tie.?dye/i],
   ["Food & Gastronomy", null, "Food & Gastronomy"],
   ["Wellness & Escape", null, "Wellness & Escape"],
 ];
@@ -50,6 +55,19 @@ const rules: [label: string, title: RegExp | null, theme?: string][] = [
 export function siteTypes(site: Pick<TourismSite, "title" | "themes"> & { categoryLabel?: string }) {
   const text = `${site.title} ${site.categoryLabel ?? ""}`;
   return rules.filter(([, re, theme]) => (re?.test(text) ?? false) || (theme ? site.themes.includes(theme) : false)).map(([l]) => l);
+}
+
+/** The user's 73 filter labels, exactly as supplied. */
+export const siteTypeLabels: string[] = ["Historic Sites", "Heritage Landmarks", "Museums", "Natural Attractions", "Sacred Site", "UNESCO", "Island", "Arts & Craft", "Historic Market", "Nature & Wildlife", "Historic Mosque", "Historic Church", "Historic School", "Creeks", "Rivers", "Historic Cemetery", "Market", "Tropical Gardens", "Coastal Beach", "Forest Park", "Recreational Centre", "Women’s Garden", "Birding", "Sports Centre", "Mosque", "Major Hub", "Mangrove", "Tomb", "Craft Market", "Town Centre", "Livestock Market", "Fishing Area", "Reptile Farm", "Sunset Scenic Spot", "Lagoon", "Crocodile Pool", "Wetland", "Eco-Community Reserve", "Agritourism", "Bee Farm", "Fish Processing Centre", "Sacred Tree", "Mystic Cooking Pot", "Coastal Community", "Roots", "Monument", "Historic Fort", "Maritime Relic", "National Park", "Textile Heritage", "Historic Weekly Market", "River Crossing", "Sunday Bazaar", "Historic Islamic Centre", "Riverside Village", "Historic Town", "Rural Lumo Market", "Niumi Heritage Village", "Sacred Groves", "Memorial Obelisk", "Craft Studio Janjanbureh", "Stone Circle", "Historic Baobab Plaza", "Riverside Market", "Border Village", "Ancient Islamic Manuscript", "Trading Post", "Fruit Market", "Niumi Kingdom", "UNESCO Biosphere Reserve", "Hill – National High Point", "Hill – Geographical Landmark", "Rocky Hillside – Historical Landscape"];
+const renamed: Record<string, string> = { "Historic Mosque": "Mosque", "Historic Church": "Church", "Historic Cemetery": "Cemetery", "Tropical Gardens": "Gardens", "Women’s Garden": "Gardens", "UNESCO Biosphere Reserve": "Biosphere Reserve", "Hill – National High Point": "Hills", "Hill – Geographical Landmark": "Hills", "Rocky Hillside – Historical Landscape": "Hills", "Historic Market": "Market", "Craft Market": "Market", "Livestock Market": "Market", "Riverside Market": "Market", "Fruit Market": "Market", "Sunday Bazaar": "Market", "Historic Weekly Market": "Market", "Rural Lumo Market": "Market", "Historic Baobab Plaza": "Sacred Tree", "Sacred Groves": "Forest Park", "Memorial Obelisk": "Monument", "Niumi Kingdom": "Niumi", "Niumi Heritage Village": "Niumi", "Recreational Centre": "Sports Centre", "Major Hub": "Town Centre", "Craft Studio Janjanbureh": "Arts & Craft" };
+const stop = new Set(["historic", "centre", "the", "and", "area", "site"]);
+/** True when a place belongs under one of the user's labels: shared rule first, else keywords from the label itself. */
+export function siteHasType(site: Parameters<typeof siteTypes>[0], label: string) {
+  const r = renamed[label] ?? label;
+  if (siteTypes(site).includes(r)) return true;
+  const words = r.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 3 && !stop.has(w));
+  const text = `${site.title} ${site.categoryLabel ?? ""}`.toLowerCase();
+  return words.length > 0 && words.every(w => text.includes(w.replace(/s$/, "")));
 }
 
 export function availableTypes(sites: Parameters<typeof siteTypes>[0][]) {

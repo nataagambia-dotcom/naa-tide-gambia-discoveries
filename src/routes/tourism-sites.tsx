@@ -1,10 +1,10 @@
 import { useRef, useState } from "react";
-import { availableTypes, siteTypes } from "@/lib/site-types";
+import { siteHasType, siteTypeLabels } from "@/lib/site-types";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ChevronLeft, ChevronRight, Compass, MapPin, Search, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
-import bannerImg from "@/assets/menu/sites-attractions-card.jpg.asset.json";
+import bannerImg from "@/assets/menu/sites-attractions-banner.webp.asset.json";
 import { SeeMore } from "@/components/SeeMore";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
 import { filterSites, regions, themes, tourismSites, type SiteFilters } from "@/lib/tourism";
@@ -28,7 +28,7 @@ export const Route = createFileRoute("/tourism-sites")({
   component: Directory,
 });
 
-const allTypes = availableTypes(tourismSites);
+const allTypes = [...siteTypeLabels].sort((a, b) => a.localeCompare(b, "en"));
 const Gem = () => <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M3 9 7 4h10l4 5-9 12L3 9Z M3 9h18 M7 4l2 5 3 12 3-12 2-5 M9 9l3-5 3 5" /></svg>;
 
 function Directory() {
@@ -37,7 +37,7 @@ function Directory() {
   const pillRef = useRef<HTMLDivElement>(null);
   const [expanded, setExpanded] = useState(false);
   const { type, ...siteFilters } = filters;
-  const results = filterSites(siteFilters).filter(s => !type || siteTypes(s).includes(type));
+  const results = filterSites(siteFilters).filter(s => !type || siteHasType(s, type));
   const pages = Math.max(1, Math.ceil(results.length / 24));
   const page = Math.min(filters.page ?? 1, pages);
   const visible = results.slice(0, page * 24);
