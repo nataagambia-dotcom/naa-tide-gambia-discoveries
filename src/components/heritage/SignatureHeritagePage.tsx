@@ -1,3 +1,6 @@
+import { SiteCard } from "@/components/tourism/SiteCard";
+import { primaryType } from "@/lib/site-types";
+import { tourismSites } from "@/lib/tourism";
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, BookOpen, ChevronDown, ExternalLink, Landmark, MapPin, Navigation, ShieldCheck, TreePine } from "lucide-react";
@@ -33,13 +36,13 @@ function ItemAction({ item }: { item: SignatureItem }) {
 
 function ItemCard({ item, collection }: { item: SignatureItem; collection: SignatureCollection }) {
   const site = item.siteKey ? findSite(item.siteKey) : undefined;
+  if (site) return <div className="sa-card-wrap"><SiteCard site={site} label={site.categoryLabel ?? primaryType(site, tourismSites)} /><ItemAction item={item} /></div>;
   return <article className="signature-card">
     <div className="signature-card-media">
       <Photo photo={signaturePhoto(item.photo)} collectionImage={collection.theme === "tree"} />
-      <CardLabels label={item.label} {...(site ? { site } : {})} />
+      <CardLabels label={item.label} />
     </div>
     <div className="signature-card-body">
-      {site && <p className="signature-registry-id">{site.registryId ?? site.manuscriptId}</p>}
       <h3>{item.title}</h3>
       <p className="signature-location"><MapPin aria-hidden />{item.location}</p>
       <p>{item.description}</p>

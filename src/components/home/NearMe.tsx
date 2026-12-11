@@ -1,9 +1,11 @@
+import { SiteCard } from "@/components/tourism/SiteCard";
+import { primaryType } from "@/lib/site-types";
+import { tourismSites } from "@/lib/tourism";
 import { useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Car, Footprints, LocateFixed, MapPin, Navigation, Route as RouteIcon, X } from "lucide-react";
 import { mapPlaces, distanceKm } from "@/lib/tourism-map";
 import { towns } from "@/lib/discover";
-import { CardLabels } from "@/components/tourism/CardLabels";
 
 type Origin = { label: string; at: [number, number] };
 const ROAD_FACTOR = 1.3; // straight line to approximate road distance
@@ -60,19 +62,14 @@ export function NearMe({ dock = false }: { dock?: boolean }) {
           <p className="near-me-from">Closest to <strong>{origin.label}</strong> · distances and times are estimates</p>
           <ol className="near-me-list">
             {results.map(r => <li key={r.site.key}>
-              <Link to="/sites/$siteId" params={{ siteId: r.site.key }} className="near-me-item" onClick={() => setOpen(false)}>
-                {r.site.photos[0] ? <img src={r.site.photos[0].url} alt={r.site.photos[0].alt} /> : <span className="near-me-noimg"><MapPin /></span>}
+              <div className="near-me-card" onClick={() => setOpen(false)}><SiteCard site={r.site} label={r.site.categoryLabel ?? primaryType(r.site, tourismSites)} /></div>
                 <span className="near-me-body">
-                  <CardLabels site={r.site} />
-                  <strong>{r.site.title}</strong>
-                  <small>{r.site.manuscriptId} · {r.site.classification} · {r.site.locality}</small>
                   <span className="near-me-metrics">
                     <span><RouteIcon aria-hidden />{r.km < 1 ? `${Math.round(r.km * 1000)} m` : `${r.km.toFixed(1)} km`}</span>
                     <span><Car aria-hidden />{fmtTime(r.drive)}</span>
                     {r.km <= 5 && <span><Footprints aria-hidden />{fmtTime(r.walk)}</span>}
                   </span>
                 </span>
-              </Link>
               <a className="near-me-dir" href={`https://www.google.com/maps/dir/?api=1&origin=${origin.at[0]},${origin.at[1]}&destination=${r.lat},${r.lng}`} target="_blank" rel="noopener noreferrer">Directions</a>
             </li>)}
           </ol>

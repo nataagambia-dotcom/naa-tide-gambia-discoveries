@@ -1,14 +1,15 @@
+import { SiteCard } from "@/components/tourism/SiteCard";
+import { primaryType } from "@/lib/site-types";
 import { Link } from "@tanstack/react-router";
 import { MapPin, Navigation, ExternalLink } from "lucide-react";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { ClassificationBadge } from "@/components/tourism/ClassificationBadge";
 import { PassIndicator } from "@/components/tourism/PassIndicator";
-import { mapsUrl, type TourismSite } from "@/lib/tourism";
+import { mapsUrl, tourismSites, type TourismSite } from "@/lib/tourism";
 
 /** Shows a place's key dossier details in place, so visitors stay on the page they are reading. */
 export function SitePreviewDialog({ site }: { site: TourismSite }) {
-  const photo = site.photos[0];
   const mapQuery = site.coords ? site.coords.join(",") : site.mapQuery ?? `${site.title}, ${site.location}`;
   const highlights = site.description.split(/(?<=[.!?])\s+/).filter(Boolean).slice(0, 3);
   return <Dialog>
@@ -19,7 +20,7 @@ export function SitePreviewDialog({ site }: { site: TourismSite }) {
         <DialogTitle className="site-preview-title">{site.title}</DialogTitle>
         <DialogDescription className="dossier-location"><MapPin aria-hidden="true" />{site.location}</DialogDescription>
       </DialogHeader>
-      {photo && <figure className="by-photo"><img src={photo.url} alt={photo.alt} width={900} height={600} loading="lazy" /><figcaption><a href={photo.source} target="_blank" rel="noopener noreferrer">{photo.credit}</a></figcaption></figure>}
+      <SiteCard site={site} label={site.categoryLabel ?? primaryType(site, tourismSites)} />
       <PassIndicator included={site.passIncluded} />
       <p>{site.description}</p>
       <div><h3 className="site-preview-h">Highlights</h3><ul className="highlight-list">{highlights.map(h => <li key={h}>{h}</li>)}</ul></div>

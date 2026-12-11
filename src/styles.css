@@ -5185,3 +5185,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .tmap-card .tmap-card-actions { margin-top: 10px; }
 .tmap-card-close { z-index: 3; }
 @media (max-width: 760px) { .tmap-card { width: auto; max-height: 70vh; overflow-y: auto; } }
+/* New place card inside What's near me, heritage collections and place previews */
+.near-me-list li:has(.near-me-card) { flex-direction: column; align-items: stretch; }
+.near-me-card .sa-card, .sa-card-wrap .sa-card, .site-preview .sa-card { width: 100%; max-width: none; }
+.sa-card-wrap { display: flex; flex-direction: column; gap: .6rem; }
