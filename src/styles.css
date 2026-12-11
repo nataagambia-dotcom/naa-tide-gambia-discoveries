@@ -5039,3 +5039,33 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
   .home-page .hero-v2 .nation-highlight strong { font-size: 14px; }
   .home-page .hero-v2 .nation-highlight span:not(.nation-highlight-photo):not(.unesco-mark) { font-size: 8px; }
 }
+
+/* Windows laptops and desktops: cards keep a real photo and a full title bar; nothing is squashed or cut. */
+@media (min-width: 1280px) {
+  :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) { overflow-y: auto; align-items: flex-start; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) {
+    --menu-h: calc(100dvh - var(--header-height, 186px) - 56px);
+    --card-w: clamp(210px, min(calc((var(--menu-h) - 24px - 128px) / 2 * 16 / 9), calc((94vw - var(--hero-w) - 3 * 24px) / 3)), 380px);
+    --hero-w: clamp(260px, 23vw, 380px);
+  }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-layout { height: auto; width: auto; max-width: none; grid-template-columns: var(--hero-w) auto; justify-content: center; align-items: center; margin: auto; gap: 28px; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-hero-img { display: block; width: 100%; height: auto; max-height: calc(2 * (var(--card-w) * 9 / 16 + 64px) + 24px); object-fit: contain; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-cards { grid-template-columns: repeat(3, var(--card-w)); max-width: none; width: auto; gap: 24px; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) .mega-cards .mega-card,
+  .mega-menu--things-to-do .ttd-top-cards .mega-card { aspect-ratio: auto; height: auto; border-radius: 22px; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) .mega-cards .mega-card img,
+  .mega-menu--things-to-do .ttd-top-cards .mega-card img { height: auto; aspect-ratio: 16 / 9; }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-cards .mega-card-title { flex: none; height: 64px; min-height: 64px; padding: 6px 14px; font-size: clamp(15px, 1.15vw, 19px); line-height: 1.2; overflow: visible; }
+
+  .mega-menu--things-to-do { --ttd-w: clamp(160px, min(calc((100dvh - var(--header-height, 186px) - 350px) / 2.06), 20vw), 300px); }
+  .mega-menu--things-to-do .mega-layout--full { height: auto; width: auto; max-width: none; margin: auto; justify-items: center; gap: 18px; }
+  .mega-menu--things-to-do .mega-cards { grid-template-columns: repeat(8, calc(var(--ttd-w) / 2 + 10px)); max-width: none; width: auto; gap: 16px 0; }
+  .mega-menu--things-to-do .mega-cards .mega-card { grid-column: span 2; width: auto; margin: 0 10px; }
+  .mega-menu--things-to-do .mega-cards .mega-card:nth-child(9) { grid-column: 2 / span 2; }
+  .mega-menu--things-to-do .mega-cards .mega-card:nth-child(10) { grid-column: 4 / span 2; }
+  .mega-menu--things-to-do .mega-cards .mega-card:nth-child(11) { grid-column: 6 / span 2; }
+  .mega-menu--things-to-do .mega-cards .mega-card-title { flex: none; height: 46px; min-height: 46px; padding: 4px 10px; font-size: clamp(13px, 1vw, 16px); line-height: 1.15; }
+  .mega-menu--things-to-do .ttd-top { width: calc(4 * var(--ttd-w) + 80px); padding: 12px 28px 18px; }
+  .mega-menu--things-to-do .ttd-top-title::before, .mega-menu--things-to-do .ttd-top-title::after { width: clamp(60px, 14vw, 260px); }
+  .mega-menu--things-to-do .ttd-top-cards .mega-card-title { flex: none; height: 42px; min-height: 42px; font-size: clamp(10px, .8vw, 13px); line-height: 1.15; }
+}
