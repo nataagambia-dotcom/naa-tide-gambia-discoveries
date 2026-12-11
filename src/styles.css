@@ -4723,3 +4723,66 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 @media (max-width: 900px) { .mega-layout { grid-template-columns: 1fr; } .mega-hero-img { max-width: 400px; } .mega-hero { min-height: 0; } .mega-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 500px) { .mega-cards { grid-template-columns: 1fr; } .mega-menu { padding: 24px 4px; } }
 @media (prefers-reduced-motion: reduce) { .mega-menu, .mega-card { animation: none; transition: none; } }
+
+/* Sites & Attractions directory — per the user's gemstones design file. */
+.sa-main { padding: 18px 3.4% 56px; }
+.sa-back { display: inline-flex; align-items: center; gap: 6px; color: var(--brand-navy); font-weight: 700; margin-bottom: 12px; }
+.sa-back svg { width: 16px; height: 16px; }
+.sa-bannerrow { display: flex; align-items: center; gap: 32px; }
+.sa-banner { flex: 1; min-width: 0; min-height: 190px; border-radius: 24px; padding: 24px 3.4%; color: #fff; background: linear-gradient(90deg, #064d83 0%, #075a92 36%, transparent 80%), var(--sa-img) right center / auto 100% no-repeat, #075a92; }
+.sa-banner h1 { font-size: clamp(28px, 3vw, 48px); font-weight: 800; letter-spacing: -.03em; margin: 4px 0; }
+.sa-banner p { margin: 0; max-width: 530px; font-style: italic; }
+.sa-banner .sa-eyebrow { color: #ffdc00; font-weight: 800; font-style: normal; }
+.sa-rule { display: block; width: 95px; height: 7px; border-radius: 8px; background: #ffdc00; margin-top: 14px; }
+.sa-total { border-left: 1px solid #9aa8ad; padding: 0 24px; text-align: center; white-space: nowrap; }
+.sa-total strong { display: block; color: #398435; font: bold 84px Georgia, serif; line-height: 1; }
+.sa-total span { color: #5d646b; font-weight: 600; }
+.sa-tools { display: grid; grid-template-columns: 3fr 1fr 1fr 1fr; gap: 12px; align-items: end; margin: 26px 0 22px; }
+.sa-tools label { display: grid; gap: 5px; font-size: 13px; color: #626b73; }
+.sa-tools select, .sa-search-box { width: 100%; min-width: 0; height: 50px; border: 1px solid #e0e3e5; border-radius: 15px; padding: 0 15px; background: #fff; color: #171717; font: inherit; }
+.sa-search-box { display: flex; align-items: center; gap: 8px; }
+.sa-search-box svg { width: 18px; height: 18px; color: #626b73; flex: none; }
+.sa-search-box input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; }
+.sa-filterbar { display: flex; align-items: center; gap: 10px; }
+.sa-pills { flex: 1; min-width: 0; display: flex; gap: 9px; overflow-x: auto; scrollbar-width: none; }
+.sa-pills::-webkit-scrollbar { display: none; }
+.sa-filterbar.expanded { align-items: flex-start; }
+.sa-filterbar.expanded .sa-pills { flex-wrap: wrap; overflow: visible; }
+.sa-pill { flex: none; white-space: nowrap; border-radius: 999px; background: #f0f1f2; color: #171717; padding: 12px 19px; font-size: 15px; font-weight: 700; transition: background .15s; }
+.sa-pill:hover { background: #e0e4e6; }
+.sa-pill.selected { background: #064d83; color: #fff; }
+.sa-control { flex: none; display: grid; place-items: center; border-radius: 30px; background: #064d83; color: #fff; padding: 12px 16px; font-weight: 700; }
+.sa-control svg { width: 18px; height: 18px; }
+.sa-expand { background: #fff; color: #064d83; border: 1px solid #064d83; }
+.sa-results-heading { display: flex; justify-content: space-between; align-items: center; margin: 28px 0 16px; color: #5e6872; }
+.sa-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.sa-card { display: block; overflow: hidden; border-radius: 24px; background: #f0f1f2; color: #111; transition: background .15s, transform .15s; }
+.sa-card:hover { background: #e0e4e6; transform: translateY(-2px); }
+.sa-card-img figure { margin: 0; }
+.sa-card-img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.sa-card-img figcaption { font-size: 10px; color: #7a838c; padding: 3px 16px 0; }
+.sa-card-body { position: relative; display: grid; gap: 7px; padding: 14px 58px 16px 16px; min-height: 84px; align-content: center; }
+.sa-card-body strong { font-size: 18px; line-height: 1.2; }
+.sa-card-body small { display: flex; align-items: center; gap: 5px; color: #5e6872; font-size: 15px; }
+.sa-card-body small svg { width: 16px; height: 16px; flex: none; }
+.sa-tier { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; border: 1px solid rgba(0,0,0,.08); }
+.sa-tier svg { width: 23px; height: 23px; }
+.sa-tier.diamond { background: #91dceb; color: #003b50; }
+.sa-tier.platinum { background: #a5abb2; color: #28323c; }
+.sa-tier.gold { background: #d4af37; color: #624000; }
+@media (max-width: 1100px) { .sa-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .sa-card-body strong { font-size: 16px; } }
+@media (max-width: 900px) { .sa-tools { grid-template-columns: 1fr 1fr; } .sa-search { grid-column: 1 / -1; } .sa-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sa-total strong { font-size: 58px; } .sa-bannerrow { gap: 12px; } }
+@media (max-width: 550px) { .sa-bannerrow { flex-direction: column; align-items: stretch; } .sa-total { border: 0; text-align: right; } .sa-tools { grid-template-columns: 1fr; } .sa-grid { grid-template-columns: 1fr; } .sa-filterbar { flex-wrap: wrap; } .sa-pills { flex-basis: 100%; } .sa-banner { background-size: cover; } .sa-total strong { font-size: 48px; } .sa-main { padding: 14px 16px 40px; } }
+
+/* Explore mega menu fits one screen: no scrolling needed on desktop. */
+@media (min-width: 901px) {
+  .desktop-photo-dropdown { overflow: hidden; height: calc(100dvh - var(--header-height, 160px)); }
+  .mega-menu { height: 100%; padding: 24px 3.4%; }
+  .mega-layout { height: 100%; grid-template-rows: minmax(0, 1fr); align-items: stretch; }
+  .mega-hero-img { height: 100%; width: 100%; object-fit: contain; object-position: top center; }
+  .mega-hero { min-height: 0; height: 100%; }
+  .mega-cards { grid-template-rows: repeat(2, minmax(0, 1fr)); min-height: 0; height: 100%; }
+  .mega-card { aspect-ratio: auto; min-height: 0; }
+  .mega-card img { height: auto; flex: 1; min-height: 0; }
+  .mega-card-title { flex: none; padding: 12px; }
+}

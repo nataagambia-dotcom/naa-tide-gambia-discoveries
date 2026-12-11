@@ -1,16 +1,17 @@
-import { CardLabels } from "@/components/tourism/CardLabels";
+import { useRef, useState } from "react";
+import { availableTypes, siteTypes } from "@/lib/site-types";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Compass, MapPin, Search, X } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Compass, MapPin, Search, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import bannerImg from "@/assets/menu/sites-attractions-card.jpg.asset.json";
 import { SeeMore } from "@/components/SeeMore";
 import { SitePhoto } from "@/components/tourism/SitePhoto";
-import { TripPlannerButton } from "@/components/tourism/TripPlannerButton";
 import { filterSites, regions, themes, tourismSites, type SiteFilters } from "@/lib/tourism";
 
 export const Route = createFileRoute("/tourism-sites")({
-  validateSearch: (raw: Record<string, unknown>): SiteFilters => ({
+  validateSearch: (raw: Record<string, unknown>): SiteFilters & { type?: string } => ({
+    ...(typeof raw["type"] === "string" && raw["type"] ? { type: raw["type"] } : {}),
     ...(raw["q"] !== undefined && raw["q"] !== "" ? { q: String(raw["q"]) } : {}),
     ...(typeof raw["region"] === "string" && regions.includes(raw["region"]) ? { region: raw["region"] } : {}),
     ...(typeof raw["theme"] === "string" && themes.includes(raw["theme"]) ? { theme: raw["theme"] } : {}),
@@ -27,39 +28,51 @@ export const Route = createFileRoute("/tourism-sites")({
   component: Directory,
 });
 
+const allTypes = availableTypes(tourismSites);
+const Gem = () => <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" aria-hidden="true"><path d="M3 9 7 4h10l4 5-9 12L3 9Z M3 9h18 M7 4l2 5 3 12 3-12 2-5 M9 9l3-5 3 5" /></svg>;
+
 function Directory() {
   const filters = Route.useSearch();
   const navigate = Route.useNavigate();
-  const results = filterSites(filters);
+  const pillRef = useRef<HTMLDivElement>(null);
+  const [expanded, setExpanded] = useState(false);
+  const { type, ...siteFilters } = filters;
+  const results = filterSites(siteFilters).filter(s => !type || siteTypes(s).includes(type));
   const pages = Math.max(1, Math.ceil(results.length / 24));
   const page = Math.min(filters.page ?? 1, pages);
   const visible = results.slice(0, page * 24);
-  const update = (key: "q" | "region" | "classification" | "theme", value: string) => {
+  const update = (key: "q" | "region" | "classification" | "theme" | "type", value: string) => {
     const next = { ...filters }; delete next.page;
     if (value) next[key] = value; else delete next[key];
-    void navigate({ search: next, replace: key === "q" });
+    void navigate({ search: next, replace: key === "q", resetScroll: false });
   };
-  return <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main">
-    <div className="directory-intro">
-      <Link to="/" className="editorial-back"><ArrowLeft />Explore The Gambia</Link>
-      <p className="section-number">01 / Explore The Gambia</p>
-      <div className="directory-title-row"><div><h1>Tourism Sites & Places</h1><p className="directory-lede">The Home of The Gambia’s Tourism Treasures</p></div><div className="collection-count"><strong>{tourismSites.length}</strong><span>places to discover</span></div></div>
-      <p className="directory-copy">From the capital to the river’s eastern reaches, find the places, stories and landscapes that draw you into The Gambia.</p>
-      
+  const scroll = (d: number) => pillRef.current?.scrollBy({ left: d, behavior: "smooth" });
+  return <div className="min-h-screen bg-background"><SiteHeader /><main className="sa-main">
+    <Link to="/" className="sa-back"><ArrowLeft />Explore The Gambia</Link>
+    <div className="sa-bannerrow">
+      <div className="sa-banner" style={{ ["--sa-img" as string]: `url(${bannerImg.url})` }}><p className="sa-eyebrow">EXPLORE THE GAMBIA</p><h1>Sites &amp; Attractions</h1><p>Discover historic sites, heritage landmarks, natural attractions and unique places across The Gambia.</p><span className="sa-rule" /></div>
+      <div className="sa-total"><strong>{tourismSites.length}</strong><span>places to discover</span></div>
     </div>
-    <section aria-label="Find a place" className="directory-filters">
-      <label className="search-field"><Search aria-hidden="true" /><Input aria-label="Search places" placeholder="Search a place, locality or NaTAA ID" value={filters.q ?? ""} onChange={e => update("q", e.target.value)} /></label>
-      <label><span>Region</span><select aria-label="Filter by region" value={filters.region ?? ""} onChange={e => update("region", e.target.value)}><option value="">All regions</option>{regions.map(region => <option key={region}>{region}</option>)}</select></label>
-      <label><span>Classification</span><select aria-label="Filter by classification" value={filters.classification ?? ""} onChange={e => update("classification", e.target.value)}><option value="">All classifications</option>{["Diamond", "Platinum", "Gold"].map(tier => <option key={tier}>{tier}</option>)}</select></label>
-      <label><span>Theme</span><select aria-label="Filter by theme" value={filters.theme ?? ""} onChange={e => update("theme", e.target.value)}><option value="">All themes</option>{themes.map(theme => <option key={theme}>{theme}</option>)}</select></label>
+    <section aria-label="Find a place" className="sa-tools">
+      <label className="sa-search"><span>&nbsp;</span><span className="sa-search-box"><Search aria-hidden="true" /><input type="search" aria-label="Search places" placeholder="Search a place, locality or NaTAA ID" value={filters.q ?? ""} onChange={e => update("q", e.target.value)} /></span></label>
+      <label><span>Region</span><select aria-label="Filter by region" value={filters.region ?? ""} onChange={e => update("region", e.target.value)}><option value="">All regions</option>{regions.map(r => <option key={r}>{r}</option>)}</select></label>
+      <label><span>Classification</span><select aria-label="Filter by classification" value={filters.classification ?? ""} onChange={e => update("classification", e.target.value)}><option value="">All classifications</option>{["Gold", "Platinum", "Diamond"].map(t => <option key={t}>{t}</option>)}</select></label>
+      <label><span>Theme</span><select aria-label="Filter by theme" value={filters.theme ?? ""} onChange={e => update("theme", e.target.value)}><option value="">All themes</option>{themes.map(t => <option key={t}>{t}</option>)}</select></label>
     </section>
-    <div className="results-heading"><p role="status"><strong>{results.length}</strong> {results.length === 1 ? "place" : "places"}{filters.region ? ` in ${filters.region}` : " in the collection"}</p>{Object.keys(filters).some(k => k !== "page") && <Button variant="ghost" onClick={() => void navigate({ search: {} })}><X />Clear filters</Button>}</div>
-    <div className="site-grid">{visible.map(site => <article key={site.key} className="site-card">
-      <Link to="/sites/$siteId" params={{ siteId: site.key }} className="site-card-media" aria-label={`Discover ${site.title}`}><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><CardLabels site={site} /><span className="pass-dot" data-included={site.passIncluded} title="Part of the Discovery Visitor Pass" /></Link>
-      <div className="site-card-content"><p className="site-category">{site.categoryLabel ?? site.themes[0]}</p><h2><Link to="/sites/$siteId" params={{ siteId: site.key }}>{site.title}</Link></h2><p className="site-card-description">{site.description}</p><p className="site-card-location"><MapPin />{site.locality ?? site.region}</p><div className="site-card-bottom"><span>{site.registryId ?? site.manuscriptId}</span><TripPlannerButton siteKey={site.key} compact /><Link to="/sites/$siteId" params={{ siteId: site.key }} aria-label={`Read about ${site.title}`}><ArrowRight /></Link></div></div>
-    </article>)}</div>
+    <div className={`sa-filterbar${expanded ? " expanded" : ""}`}>
+      <div className="sa-pills" ref={pillRef} role="group" aria-label="Type of place">
+        {["All", ...allTypes].map(t => { const on = (type ?? "All") === t; return <button key={t} type="button" className={`sa-pill${on ? " selected" : ""}`} aria-pressed={on} onClick={() => update("type", t === "All" ? "" : t)}>{t}</button>; })}
+      </div>
+      {!expanded && <><button type="button" className="sa-control" aria-label="Previous filters" onClick={() => scroll(-450)}><ChevronLeft /></button><button type="button" className="sa-control" aria-label="Next filters" onClick={() => scroll(450)}><ChevronRight /></button></>}
+      <button type="button" className="sa-control sa-expand" aria-expanded={expanded} onClick={() => setExpanded(v => !v)}>{expanded ? "Show Less" : `View All Filters (${allTypes.length})`}</button>
+    </div>
+    <div className="sa-results-heading"><p role="status"><strong>{results.length}</strong> {results.length === 1 ? "place" : "places"}{type ? ` · ${type}` : ""}{filters.region ? ` in ${filters.region}` : ""}</p>{Object.keys(filters).some(k => k !== "page") && <Button variant="ghost" onClick={() => void navigate({ search: {} })}><X />Clear filters</Button>}</div>
+    <div className="sa-grid">{visible.map(site => <Link key={site.key} to="/sites/$siteId" params={{ siteId: site.key }} className="sa-card" aria-label={`Discover ${site.title}`}>
+      <span className="sa-card-img"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /></span>
+      <span className="sa-card-body"><strong>{site.title}</strong><small><MapPin aria-hidden="true" />{site.locality ?? site.region}</small>
+        {site.classification && <span className={`sa-tier ${site.classification.toLowerCase()}`} role="img" aria-label={site.classification} title={site.classification}><Gem /></span>}</span>
+    </Link>)}</div>
     {results.length === 0 && <div className="empty-collection"><Compass /><h2>No places found</h2><p>Try another name or widen your filters.</p><Button variant="outline" onClick={() => void navigate({ search: {} })}>Show all {tourismSites.length} places</Button></div>}
     {page < pages && <SeeMore shown={visible.length} total={results.length} onMore={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })} onAll={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })} />}
-    <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;
 }
