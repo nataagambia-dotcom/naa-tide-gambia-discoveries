@@ -4,6 +4,7 @@ import { visitAccommodation, visitDest as visitMenuDest, visitImage, visitSectio
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { exploreMenuHero, type NavGroup, type NavTab } from "@/lib/navigation";
+import { topThingsToDo } from "@/lib/navigation";
 import { beyondCollections, beyondCover } from "@/lib/beyond";
 
 type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
@@ -13,7 +14,7 @@ const visitDest: Record<number, Dest> = { 4: "/trip-planner", 6: "/challenge", 7
 function destFor(tab: NavTab, group: NavGroup, index: number): Dest {
   if (group.to) return group.to;
   if (tab.slug === "culture-heritage") return "/culture-heritage";
-  if (tab.slug === "things-to-do") return group.title === "Halal Travel" ? "/halal-travel" : group.title === "Sustainable Travel" ? "/sustainable-tourism" : "/things-to-do";
+  if (tab.slug === "things-to-do") return group.title === "Halal Travel" ? "/halal-travel" : group.title === "Sustainable Tourism" ? "/sustainable-tourism" : "/things-to-do";
   if (tab.slug === "experience") return index === 2 ? "/experience/smiling-coast" : "/experience";
   if (tab.slug === "stories") return "/stories";
   return visitDest[index] ?? "/visit";
@@ -57,6 +58,7 @@ export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; o
             ? tab.groups.map(g => <Link key={g.title} className="mega-card" to="/stories/$section" params={{ section: g.items[0] ?? "historians-chair" }} onClick={onClose} aria-label={`Open ${g.title}`}><Card title={g.title} image={g.image} /></Link>)
             : tab.groups.map((g, i) => <Link key={g.title} className="mega-card" to={destFor(tab, g, i)} onClick={onClose} aria-label={`Open ${g.title}`}><Card title={g.title} image={g.image} /></Link>)}
         </div>
+        {tab.slug === "things-to-do" && <div className="ttd-top"><h3 className="ttd-top-title">Top Things to Do</h3><div className="ttd-top-cards">{topThingsToDo.map(t => <Link key={t.title} className="mega-card" to="/things-to-do" onClick={onClose} aria-label={`Open ${t.title}`}><Card title={t.title} image={t.image} /></Link>)}</div></div>}
       </div>}
     </section>
   );

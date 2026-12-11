@@ -4866,15 +4866,19 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
   }
   .mega-menu--experience .mega-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .mega-menu--things-to-do .mega-layout--full { grid-template-columns: 1fr; max-width: 1180px; }
+  .mega-menu--things-to-do .mega-layout--full { align-content: center; grid-template-rows: auto auto; height: auto; gap: clamp(10px, 1.4vh, 18px); max-width: 1240px; }
   .mega-menu--things-to-do .mega-cards {
-    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-columns: repeat(24, minmax(0, 1fr));
     grid-template-rows: none;
-    max-width: min(100%, calc((100dvh - var(--header-height, 160px) - 88px) * 1.55));
+    max-width: min(100%, calc((100dvh - var(--header-height, 160px) - 290px) * 2.6));
+    gap: clamp(8px, 1.2vh, 16px) clamp(12px, 1.5vw, 22px);
   }
-  .mega-menu--things-to-do .mega-card { grid-column: span 3; }
-  .mega-menu--things-to-do .mega-card:nth-child(9) { grid-column: 2 / span 3; }
-  .mega-menu--things-to-do .mega-card:nth-child(10),
-  .mega-menu--things-to-do .mega-card:nth-child(11) { grid-column: auto / span 3; }
+  .mega-menu--things-to-do .mega-cards .mega-card { grid-column: span 6; aspect-ratio: 2 / 1.08; }
+  .mega-menu--things-to-do .mega-cards .mega-card:nth-child(9) { grid-column: 4 / span 6; }
+  .mega-menu--things-to-do .mega-cards .mega-card img { height: 68%; }
+  .mega-menu--things-to-do .mega-cards .mega-card-title { text-transform: uppercase; font-weight: 800; font-size: clamp(13px, 1.15vw, 19px); color: var(--brand-navy); }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-card-title { font-weight: 800; font-size: clamp(15px, 1.35vw, 22px); color: var(--brand-navy); }
+  :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) .mega-card { box-shadow: 0 8px 18px -8px color-mix(in oklab, var(--brand-navy) 35%, transparent); }
 }
 .visit-plan { max-width: 1320px; margin: 0 auto; }
 .visit-plan-title { font-size: clamp(30px, 4vw, 52px); font-weight: 800; letter-spacing: -.03em; color: var(--brand-navy); margin: 0 0 8px; }
@@ -4969,3 +4973,16 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
   .home-page .hero-v2 .nation-highlight-photo { width: 30px; height: 30px; }
   .home-page .hero-v2 .nation-highlight-symbol .unesco-circle { width: 17px; height: 17px; }
 }
+
+/* Things to Do: "Top Things to Do" sunset band beneath the category grid. */
+.ttd-top { position: relative; border-radius: 40px; padding: 14px clamp(14px, 4vw, 110px) 18px; background: linear-gradient(180deg, #f4b3a6 0%, #f7c9a0 38%, #7fb6d6 70%, #2f7fb0 100%); }
+.ttd-top-title { width: fit-content; margin: 0 auto 12px; padding: 4px 34px; border-radius: 999px; background: var(--brand-navy); color: var(--primary-foreground); font-weight: 800; font-size: clamp(20px, 2vw, 32px); box-shadow: 0 0 0 0 transparent; position: relative; }
+.ttd-top-title::before, .ttd-top-title::after { content: ""; position: absolute; top: 50%; width: clamp(60px, 22vw, 360px); height: 5px; background: var(--brand-yellow); }
+.ttd-top-title::before { right: 100%; } .ttd-top-title::after { left: 100%; }
+.ttd-top-cards { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(8px, 1vw, 14px); }
+.ttd-top-cards .mega-card { aspect-ratio: 1.6 / 1; border: 3px solid #fff; background: #fff; }
+.ttd-top-cards .mega-card img { height: 62%; object-fit: cover; }
+.ttd-top-cards .mega-card-title { text-transform: uppercase; font-weight: 800; font-size: clamp(11px, .95vw, 15px); color: var(--brand-navy); padding: 4px 6px; min-height: 0; }
+.ttd-top-cards .mega-card-title svg { display: none; }
+@media (max-width: 1279px) { .ttd-top-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ttd-top { margin-top: 16px; } .ttd-top-title::before, .ttd-top-title::after { display: none; } }
+@media (max-width: 600px) { .ttd-top-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ttd-top { border-radius: 24px; } }

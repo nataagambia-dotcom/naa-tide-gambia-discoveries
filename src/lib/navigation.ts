@@ -1,3 +1,9 @@
+import tt0 from "@/assets/menu/ttd-top-road-trips.jpg.asset.json";
+import tt1 from "@/assets/menu/ttd-top-town-walk.jpg.asset.json";
+import tt2 from "@/assets/menu/ttd-top-boat-trips.jpg.asset.json";
+import tt3 from "@/assets/menu/ttd-top-performing-arts.jpg.asset.json";
+import tt4 from "@/assets/menu/ttd-top-nightlife.jpg.asset.json";
+import tt5 from "@/assets/menu/ttd-top-romantic-escapes.jpg.asset.json";
 import storiesHero from "@/assets/menu/stories-hero.jpg.asset.json";
 import sChair from "@/assets/menu/stories-chair.jpg.asset.json";
 import sTales from "@/assets/menu/stories-tales.jpg.asset.json";
@@ -101,14 +107,14 @@ export const leftTabs: NavTab[] = [
     label: "Things to Do", slug: "things-to-do", intro,
     tagline: "Find your next experience, from the Atlantic coast to the River Gambia and beyond.",
     groups: [
-      { title: "Coast", image: t_coast.url, items: [] },
-      { title: "Nature & Adventure", image: t_nature.url, items: [] },
+      { title: "Beach & Coast", image: t_coast.url, items: [] },
+      { title: "Nature & Wildlife", image: t_nature.url, items: [] },
       { title: "Culture", image: t_culture.url, items: [] },
-      { title: "Relaxation", image: t_relax.url, items: [] },
-      { title: "Food & Lifestyle", image: t_food.url, items: [] },
+      { title: "Wellness & Spa", image: t_relax.url, items: [] },
+      { title: "Dine", image: t_food.url, items: [] },
       { title: "Sports", image: t_sports.url, items: [] },
-      { title: "Family", image: t_family.url, items: [] },
-      { title: "Sustainable Travel", image: t_sustainable.url, items: [] },
+      { title: "Family Activities", image: t_family.url, items: [] },
+      { title: "Sustainable Tourism", image: t_sustainable.url, items: [] },
       { title: "Halal Travel", image: t_halal.url, items: [] },
       { title: "MICE", image: t_mice.url, items: [] },
       { title: "Cruise Visitors", image: t_cruise.url, items: [] },
@@ -167,3 +173,12 @@ export const visitTab: NavTab = {
 };
 
 export const allTabs = [...leftTabs, ...rightTabs, visitTab];
+
+export const topThingsToDo = [
+  { title: "Road Trips", image: tt0.url },
+  { title: "Neighbourhood & Town Walk", image: tt1.url },
+  { title: "Cruises & Boat Trips", image: tt2.url },
+  { title: "Performing Arts Live Show", image: tt3.url },
+  { title: "Nightlife", image: tt4.url },
+  { title: "Romantic Escapes & Getaways", image: tt5.url },
+];
