@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { useRouterState } from "@tanstack/react-router";
 
 const AssistantPanel = lazy(() => import("./AssistantPanel"));
 
@@ -7,6 +8,8 @@ export function AssistantWidget() {
   const [open, setOpen] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const launcher = useRef<HTMLButtonElement>(null);
+  const pathname = useRouterState({ select: st => st.location.pathname });
+  useEffect(() => { setOpen(false); }, [pathname]);
 
   useEffect(() => {
     const openFromPage = () => {
