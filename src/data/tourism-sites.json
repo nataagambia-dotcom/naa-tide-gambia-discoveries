@@ -271,7 +271,8 @@
    "232 km · ~3 h 45 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Heritage Landmarks"
  },
  {
   "number": 5,
@@ -469,7 +470,8 @@
    "233 km · ~3 h 46 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Market"
  },
  {
   "number": 8,
@@ -524,7 +526,8 @@
    "232 km · ~3 h 45 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Craft Market"
  },
  {
   "number": 9,
@@ -591,7 +594,8 @@
    "232 km · ~3 h 45 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "River Crossing"
  },
  {
   "number": 10,
@@ -727,7 +731,8 @@
    "232 km · ~3 h 45 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  },
  {
   "number": 12,
@@ -2548,7 +2553,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Market"
  },
  {
   "number": 39,
@@ -2819,7 +2825,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Birding"
  },
  {
   "number": 43,
@@ -3090,7 +3097,8 @@
    "300 km · ~3 h 55 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Sports Centre"
  },
  {
   "number": 47,
@@ -3162,7 +3170,7 @@
  },
  {
   "number": 48,
-  "title": "Westfield Junction Monument (Serekunda)",
+  "title": "Westfield",
   "manuscriptId": "NATAA ID-P020",
   "registryId": "NATAA ID-P020",
   "key": "NATAA-ID-P020",
@@ -3174,8 +3182,8 @@
    "Heritage & Culture",
    "Educational Tourism"
   ],
-  "description": "Westfield Junction Monument (Serekunda) forms part of the regional tourism landscape.",
-  "storyTitle": "Westfield Junction Monument (Serekunda) — A closer look",
+  "description": "Westfield forms part of the regional tourism landscape.",
+  "storyTitle": "Westfield — A closer look",
   "story": "Westfield is a crossroads in the everyday movement of Greater Banjul. The monument's identity and history need confirmation before interpretation; the junction itself illustrates how the urban network links Serekunda with surrounding districts.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. This is a working research entry; do not advertise public access until verified.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
@@ -3193,7 +3201,7 @@
   "photos": [
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Serekunda_0001_%281%29.jpg/1280px-Serekunda_0001_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Westfield Junction Monument (Serekunda), The Gambia",
+    "alt": "Westfield, The Gambia",
     "credit": "Photo: fiskhandlarn / Wikimedia Commons (CC BY-SA 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Serekunda_0001_(1).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
@@ -3212,7 +3220,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Monument"
  },
  {
   "number": 49,
@@ -3280,7 +3289,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Craft Market"
  },
  {
   "number": 50,
@@ -3349,7 +3359,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Birding"
  },
  {
   "number": 51,
@@ -3620,7 +3631,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Coastal Beach"
  },
  {
   "number": 55,
@@ -3689,7 +3701,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Craft Market"
  },
  {
   "number": 56,
@@ -3756,7 +3769,8 @@
    "297 km · ~3 h 53 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Major Hub"
  },
  {
   "number": 57,
@@ -3877,7 +3891,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Town Centre"
  },
  {
   "number": 59,
@@ -4081,7 +4096,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Livestock Market"
  },
  {
   "number": 62,
@@ -4149,7 +4165,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Coastal Beach"
  },
  {
   "number": 63,
@@ -4353,7 +4370,8 @@
    "300 km · ~3 h 59 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Birding"
  },
  {
   "number": 66,
@@ -4532,7 +4550,7 @@
  },
  {
   "number": 69,
-  "title": "Sanyang Overlooking Point",
+  "title": "Sanyang Ocean Sunset Spot",
   "manuscriptId": "NATAA ID-G044",
   "registryId": "NATAA ID-G044",
   "key": "NATAA-ID-G044",
@@ -4543,8 +4561,8 @@
   "themes": [
    "Community Tourism"
   ],
-  "description": "Sanyang Overlooking Point forms part of the regional tourism landscape.",
-  "storyTitle": "Sanyang Overlooking Point — A closer look",
+  "description": "Sanyang Ocean Sunset Spot forms part of the regional tourism landscape.",
+  "storyTitle": "Sanyang Ocean Sunset Spot — A closer look",
   "story": "The overlooking point is intended to capture Sanyang's coast from a higher vantage. The view, rather than an invented monument, is the attraction.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
@@ -4562,21 +4580,21 @@
   "photos": [
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Sanyang Overlooking Point area, The Gambia",
+    "alt": "Sanyang Ocean Sunset Spot area, The Gambia",
     "credit": "Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
    },
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ECHO_Gambia_Editable_A4_Landscape.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Sanyang Overlooking Point area, The Gambia",
+    "alt": "Sanyang Ocean Sunset Spot area, The Gambia",
     "credit": "Photo: ERCC - Emergency Response Coordination Centre / Wikimedia Commons (Public domain)",
     "source": "https://commons.wikimedia.org/wiki/File:ECHO_Gambia_Editable_A4_Landscape.png",
     "licenseUrl": ""
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Landscape_at_the_outskirts_of_Bakau_Gambia.jpg/1280px-Landscape_at_the_outskirts_of_Bakau_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Sanyang Overlooking Point area, The Gambia",
+    "alt": "Sanyang Ocean Sunset Spot area, The Gambia",
     "credit": "Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
     "source": "https://commons.wikimedia.org/wiki/File:Landscape_at_the_outskirts_of_Bakau_Gambia.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
@@ -4595,7 +4613,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Sunset Scenic Spot"
  },
  {
   "number": 70,
@@ -4718,7 +4737,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Wetland"
  },
  {
   "number": 72,
@@ -4826,7 +4846,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Sacred Site"
  },
  {
   "number": 74,
@@ -5237,7 +5258,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Market"
  },
  {
   "number": 80,
@@ -5440,7 +5462,8 @@
    "300 km · ~4 h 12 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Rivers"
  },
  {
   "number": 83,
@@ -5507,7 +5530,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Agritourism"
  },
  {
   "number": 84,
@@ -5643,7 +5667,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Birding"
  },
  {
   "number": 86,
@@ -6080,7 +6105,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Craft Market"
  },
  {
   "number": 93,
@@ -6149,7 +6175,8 @@
    "225 km · ~3 h 10 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Creeks"
  },
  {
   "number": 94,
@@ -6445,7 +6472,8 @@
    "258 km · ~3 h 36 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Coastal Community"
  },
  {
   "number": 99,
@@ -6582,7 +6610,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  },
  {
   "number": 101,
@@ -6848,7 +6877,7 @@
   "manuscriptId": "NATAA ID-D001",
   "registryId": "NATAA ID-D001",
   "key": "NATAA-ID-D001",
-  "categoryLabel": "Islands",
+  "categoryLabel": "UNESCO",
   "classification": "Diamond",
   "region": "North Bank Region",
   "location": "North Bank Region, The Gambia",
@@ -7322,7 +7351,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Heritage Landmarks"
  },
  {
   "number": 112,
@@ -7448,7 +7478,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Mangrove"
  },
  {
   "number": 114,
@@ -7516,7 +7547,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Textile Heritage"
  },
  {
   "number": 115,
@@ -7584,7 +7616,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Craft Market"
  },
  {
   "number": 116,
@@ -7652,7 +7685,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Rural Lumo Market"
  },
  {
   "number": 117,
@@ -7856,7 +7890,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Sunday Bazaar"
  },
  {
   "number": 120,
@@ -7925,7 +7960,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Birding"
  },
  {
   "number": 121,
@@ -8062,7 +8098,8 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Riverside Village"
  },
  {
   "number": 123,
@@ -8448,7 +8485,7 @@
  },
  {
   "number": 129,
-  "title": "Kerewan Bridge & Mini-Tamala Creek",
+  "title": "Kerewan Bridge & Mini Miniyang Creek",
   "manuscriptId": "NATAA ID-G082",
   "registryId": "NATAA ID-G082",
   "key": "NATAA-ID-G082",
@@ -8462,7 +8499,7 @@
    "Ecotourism"
   ],
   "description": "Kerewan's bridge and creek connect road travel with the region's tidal waterways.",
-  "storyTitle": "Kerewan Bridge & Mini-Tamala Creek — A closer look",
+  "storyTitle": "Kerewan Bridge & Mini Miniyang Creek — A closer look",
   "story": "The Kerewan crossing reveals how smaller creeks shape transport and settlement in the North Bank. Observe the water and surrounding vegetation from a safe place.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
@@ -8480,21 +8517,21 @@
   "photos": [
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Kerewan Bridge & Mini-Tamala Creek area, The Gambia",
+    "alt": "Kerewan Bridge & Mini Miniyang Creek area, The Gambia",
     "credit": "Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gambia_%28463327432%29.jpg/1280px-Gambia_%28463327432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Kerewan Bridge & Mini-Tamala Creek area, The Gambia",
+    "alt": "Kerewan Bridge & Mini Miniyang Creek area, The Gambia",
     "credit": "Photo: Greg Walters from Eaton, United States / Wikimedia Commons (CC BY 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_(463327432).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Abuko_Nature_Reserve%2C_Gambia_-_December_2013.jpg/1280px-Abuko_Nature_Reserve%2C_Gambia_-_December_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Kerewan Bridge & Mini-Tamala Creek area, The Gambia",
+    "alt": "Kerewan Bridge & Mini Miniyang Creek area, The Gambia",
     "credit": "Photo: Theinfamousfinatic / Wikimedia Commons (CC BY-SA 3.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Abuko_Nature_Reserve,_Gambia_-_December_2013.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
@@ -8703,7 +8740,8 @@
    "150 km · ~2 h 4 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Town Centre"
  },
  {
   "number": 133,
@@ -8771,26 +8809,27 @@
    "150 km · ~2 h 4 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Market"
  },
  {
   "number": 134,
-  "title": "Tubabkollon",
+  "title": "Tubabkolong (Tuba Kolong)",
   "manuscriptId": "NATAA ID-G086",
   "registryId": "NATAA ID-G086",
   "key": "NATAA-ID-G086",
   "classification": "Gold",
-  "region": "Lower River Region",
-  "location": "Lower River Region, The Gambia",
-  "locality": null,
+  "region": "North Bank Region",
+  "location": "Upper Niumi · North Bank Region, The Gambia",
+  "locality": "Upper Niumi",
   "themes": [
    "Community Tourism"
   ],
-  "description": "Tubabkollon forms part of the regional tourism landscape.",
-  "storyTitle": "Tubabkollon — A closer look",
-  "story": "Tubabkollon is an intriguing name in the register, but the physical feature and its story need identification. Ask local custodians about the name, setting and historical associations before presenting it as a visitor destination.",
+  "description": "Located in Upper Niumi in the North Bank Region, Tubakolong (also spelled Tuba Kolong) is a rural heritage site linked to 19th-century Niumi history and oral memory around a historic well, offering a quiet, off-the-path stop for travellers interested in deeper Gambian history rather than mainstream tourist sights.",
+  "storyTitle": "Tubabkolong (Tuba Kolong) — A closer look",
+  "story": "Why it matters historically: the name Tubab Kolong (linked to the Mandinka phrase for “white man’s well”) is tied to a well and 19th-century conflicts in Niumi, most notably the 1866 battle and surrounding clashes during the Soninke–Marabout wars and colonial intervention.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. This is a working research entry; do not advertise public access until verified.",
-  "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
+  "directions": "Travel to Upper Niumi in the North Bank Region; arrange the final approach to the well site with a local guide.",
   "sources": [
    "Site-specific source not established; see contextual reading below."
   ],
@@ -8805,31 +8844,28 @@
   "photos": [
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Gambia_-_interior_landscape.jpg/1280px-Gambia_-_interior_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Tubabkollon area, The Gambia",
+    "alt": "Tubabkolong (Tuba Kolong) area, The Gambia",
     "credit": "Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_-_interior_landscape.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
    },
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ECHO_Gambia_Editable_A4_Landscape.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Tubabkollon area, The Gambia",
+    "alt": "Tubabkolong (Tuba Kolong) area, The Gambia",
     "credit": "Photo: ERCC - Emergency Response Coordination Centre / Wikimedia Commons (Public domain)",
     "source": "https://commons.wikimedia.org/wiki/File:ECHO_Gambia_Editable_A4_Landscape.png",
     "licenseUrl": ""
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Landscape_at_the_outskirts_of_Bakau_Gambia.jpg/1280px-Landscape_at_the_outskirts_of_Bakau_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Tubabkollon area, The Gambia",
+    "alt": "Tubabkolong (Tuba Kolong) area, The Gambia",
     "credit": "Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl)",
     "source": "https://commons.wikimedia.org/wiki/File:Landscape_at_the_outskirts_of_Bakau_Gambia.jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
    }
   ],
-  "mapQuery": null,
-  "coords": [
-   13.44979,
-   -15.85992
-  ],
+  "mapQuery": "Tubakolong, North Bank Region, The Gambia",
+  "coords": null,
   "distances": [
    "147 km · ~2 h 31 min",
    "157 km · ~2 h 34 min",
@@ -8838,7 +8874,8 @@
    "166 km · ~2 h 43 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  },
  {
   "number": 135,
@@ -8907,7 +8944,8 @@
    "166 km · ~2 h 43 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Wetland"
  },
  {
   "number": 136,
@@ -8953,7 +8991,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  },
  {
   "number": 137,
@@ -9022,7 +9061,8 @@
    "156 km · ~2 h 10 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Wetland"
  },
  {
   "number": 138,
@@ -9349,7 +9389,8 @@
    "139 km · ~2 h 1 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Wetland"
  },
  {
   "number": 143,
@@ -9417,7 +9458,8 @@
    "150 km · ~2 h 4 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Weekly Market"
  },
  {
   "number": 144,
@@ -9486,7 +9528,8 @@
    "150 km · ~2 h 4 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Birding"
  },
  {
   "number": 145,
@@ -9951,7 +9994,7 @@
  },
  {
   "number": 152,
-  "title": "Mungo Park Memorial",
+  "title": "Mungo Park Memorial Obelisk",
   "manuscriptId": "NATAA ID-P054",
   "registryId": "NATAA ID-P054",
   "key": "NATAA-ID-P054",
@@ -9964,8 +10007,8 @@
    "Rivers & Wetlands",
    "Ecotourism"
   ],
-  "description": "Mungo Park Memorial forms part of the regional tourism landscape.",
-  "storyTitle": "Mungo Park Memorial — A closer look",
+  "description": "Mungo Park Memorial Obelisk forms part of the regional tourism landscape.",
+  "storyTitle": "Mungo Park Memorial Obelisk — A closer look",
   "story": "The memorial recalls Scottish explorer Mungo Park and the European expeditions along the River Gambia. His journeys began in the 1790s and were made possible by African knowledge and assistance.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
@@ -9983,14 +10026,14 @@
   "photos": [
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mungo_Park_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Mungo Park Memorial, The Gambia",
+    "alt": "Mungo Park Memorial Obelisk, The Gambia",
     "credit": "Photo: Unknown / Wikimedia Commons (Public domain)",
     "source": "https://commons.wikimedia.org/wiki/File:Mungo_Park_portrait.jpg",
     "licenseUrl": ""
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_African_sketch-book_%281873%29_%2814594935977%29.jpg/1280px-The_African_sketch-book_%281873%29_%2814594935977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Mungo Park Memorial, The Gambia",
+    "alt": "Mungo Park Memorial Obelisk, The Gambia",
     "credit": "Photo: Internet Archive Book Images / Wikimedia Commons (No restrictions)",
     "source": "https://commons.wikimedia.org/wiki/File:The_African_sketch-book_(1873)_(14594935977).jpg",
     "licenseUrl": "https://www.flickr.com/commons/usage/"
@@ -10009,11 +10052,12 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Memorial Obelisk"
  },
  {
   "number": 153,
-  "title": "Armitage Senior Secondary School Historic Campus",
+  "title": "Armitage Historic High School",
   "manuscriptId": "NATAA ID-P055",
   "registryId": "NATAA ID-P055",
   "key": "NATAA-ID-P055",
@@ -10026,7 +10070,7 @@
    "Educational Tourism"
   ],
   "description": "Armitage's historic campus reflects the development of education in the former Georgetown; visits require school permission.",
-  "storyTitle": "Armitage Senior Secondary School Historic Campus — A closer look",
+  "storyTitle": "Armitage Historic High School — A closer look",
   "story": "Armitage School was established in the colonial period and became an important institution in Gambian secondary education. Its island setting connects the campus with Georgetown's administrative history. Arrange any heritage visit with the school and respect students' privacy.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
@@ -10044,21 +10088,21 @@
   "photos": [
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/James_Island%2C_Gambia_%284129326118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Armitage Senior Secondary School Historic Campus area, The Gambia",
+    "alt": "Armitage Historic High School area, The Gambia",
     "credit": "Photo: Leonora (Ellie) Enking from East Preston, United Kingdom / Wikimedia Commons (CC BY-SA 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:James_Island,_Gambia_(4129326118).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/HMNZS_Gambia_%2848%29_underway_c1945.jpg/1280px-HMNZS_Gambia_%2848%29_underway_c1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Armitage Senior Secondary School Historic Campus area, The Gambia",
+    "alt": "Armitage Historic High School area, The Gambia",
     "credit": "Photo: U.S. Navy / Wikimedia Commons (Public domain)",
     "source": "https://commons.wikimedia.org/wiki/File:HMNZS_Gambia_(48)_underway_c1945.jpg",
     "licenseUrl": ""
    },
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sketch_to_illustrate_Paper_on_the_supposed_junction_of_the_Gambia_and_Casamanza_Rivers_-_DPLA_-_4d31d58c051a45dff52453131f147aee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Armitage Senior Secondary School Historic Campus area, The Gambia",
+    "alt": "Armitage Historic High School area, The Gambia",
     "credit": "Photo: Royal Geographical Society (Great Britain) / Wikimedia Commons (Public domain)",
     "source": "https://commons.wikimedia.org/wiki/File:Sketch_to_illustrate_Paper_on_the_supposed_junction_of_the_Gambia_and_Casamanza_Rivers_-_DPLA_-_4d31d58c051a45dff52453131f147aee.jpg",
     "licenseUrl": ""
@@ -10077,7 +10121,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic School"
  },
  {
   "number": 154,
@@ -10282,7 +10327,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Monument"
  },
  {
   "number": 157,
@@ -11297,7 +11343,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Wetland"
  },
  {
   "number": 172,
@@ -11364,7 +11411,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Agritourism"
  },
  {
   "number": 173,
@@ -11433,7 +11481,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Riverside Village"
  },
  {
   "number": 174,
@@ -11502,7 +11551,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Riverside Village"
  },
  {
   "number": 175,
@@ -11638,7 +11688,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Wetland"
  },
  {
   "number": 177,
@@ -11843,7 +11894,8 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Livestock Market"
  },
  {
   "number": 180,
@@ -13062,7 +13114,8 @@
    "294 km · ~3 h 51 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Fruit Market"
  },
  {
   "visitorNote": "Towering silk cotton tree on the Kachikally premises. Vast buttress roots. Steps from the Sacred Crocodile Pool and museum. Respect the site as a place of local meaning; ask before photographing people. Its exact age and size require verification.",
@@ -13390,7 +13443,7 @@
   "region": "Upper River Region",
   "location": "Sare Doulde area, eastern Gambia",
   "locality": "Sare Doulde · Upper River Region",
-  "categoryLabel": "Hill · Geographical Landmark",
+  "categoryLabel": "Hill – Geographical Landmark",
   "themes": [
    "Nature & Wildlife",
    "Adventure & Outdoor",
@@ -13462,7 +13515,7 @@
   "region": "Upper River Region",
   "location": "Sare Bala area, northeastern Gambian frontier",
   "locality": "Sare Bala · Upper River Region",
-  "categoryLabel": "Hill · Geographical Landmark",
+  "categoryLabel": "Hill – Geographical Landmark",
   "themes": [
    "Nature & Wildlife",
    "Adventure & Outdoor",
@@ -13534,7 +13587,7 @@
   "region": "Upper River Region",
   "location": "Sare Bissou area, eastern Gambia",
   "locality": "Sare Bissou · Upper River Region",
-  "categoryLabel": "Hill · Geographical Landmark",
+  "categoryLabel": "Hill – Geographical Landmark",
   "themes": [
    "Nature & Wildlife",
    "Adventure & Outdoor",
@@ -13606,7 +13659,7 @@
   "region": "Upper River Region",
   "location": "Reported at Nyakoi Madina, Wuli West",
   "locality": "Nyakoi Madina · Wuli West",
-  "categoryLabel": "Rocky Hillside · Historical Landscape",
+  "categoryLabel": "Rocky Hillside – Historical Landscape",
   "themes": [
    "Nature & Wildlife",
    "Heritage & Culture",
@@ -15022,7 +15075,7 @@
    "Rivers & Wetlands",
    "Fishing & Angling Tourism"
   ],
-  "description": "Discover a settlement connected to the river's fishing traditions and the quieter landscapes of Lower River Region. Kemoto offers an opportunity to explore the relationship between the river, local livelihoods and rural community life.",
+  "description": "Tucked along the southern bank of the River Gambia in the Lower River Region, Kemoto offers a quiet riverbank setting with open water views, birdlife and an unhurried glimpse into everyday village life near Kiang West. Discover a settlement connected to the river's fishing traditions and the quieter landscapes of Lower River Region. Kemoto offers an opportunity to explore the relationship between the river, local livelihoods and rural community life.",
   "storyTitle": "Kemoto — A closer look",
   "story": "Before the river became a destination for travellers, it was already a lifeline for generations.",
   "visitorNote": "Confirm access and current conditions with the community or a local guide.",
@@ -15052,7 +15105,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Riverside Village"
  },
  {
   "number": 230,
@@ -15069,7 +15123,7 @@
    "Rural Tourism",
    "Heritage & Culture"
   ],
-  "description": "Ballanghar brings rural settlements into the Gambia Uncharted story. Beyond the familiar highways are communities shaped by farming, local trade and generations of cultural knowledge.",
+  "description": "Located in the Lower Saloum area of the Central River Region, Ballanghar is a historic cluster of settlements tied to the southern frontier of the former Saloum kingdom, offering an authentic look at deep-rooted upcountry history and rural Gambian life surrounded by riverine and forest-park countryside. While the area may not boast a single monument or museum complex, its significance lies in its deep-rooted settlement history, multi-village character and upcountry heritage. Ballanghar brings rural settlements into the Gambia Uncharted story. Beyond the familiar highways are communities shaped by farming, local trade and generations of cultural knowledge.",
   "storyTitle": "Ballanghar — A closer look",
   "story": "What stories remain untold in the villages travellers pass on their way upriver?",
   "visitorNote": "Confirm access and current conditions with the community or a local guide.",
@@ -15099,7 +15153,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Town"
  },
  {
   "number": 231,
@@ -15115,7 +15170,7 @@
    "Heritage & Culture",
    "Rivers & Wetlands"
   ],
-  "description": "Kaur was an important river trading settlement, associated with the movement of groundnuts and other goods along the River Gambia.",
+  "description": "Set along the River Gambia in the Central River Region, Wharf Town is the riverside quarter of four-part Kauur, inviting travellers to slow down along the water, take in historic river-trade surroundings and stay past dusk for wide, low-glare skies ideal for stargazing. Kaur was an important river trading settlement, associated with the movement of groundnuts and other goods along the River Gambia.",
   "storyTitle": "Kaur Wharf Town — A closer look",
   "story": "Imagine standing where the wealth of inland Gambia once began its journey to the Atlantic.",
   "visitorNote": "Confirm access and current conditions with the community or a local guide.",
@@ -15145,7 +15200,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Town"
  },
  {
   "number": 232,
@@ -15191,7 +15247,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Town"
  },
  {
   "number": 233,
@@ -15284,7 +15341,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Trading Post"
  },
  {
   "number": 235,
@@ -15330,7 +15388,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  },
  {
   "number": 236,
@@ -15376,7 +15435,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  },
  {
   "number": 237,
@@ -15422,7 +15482,8 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  },
  {
   "number": 238,
@@ -15468,6 +15529,7 @@
    null
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Sites"
  }
 ]

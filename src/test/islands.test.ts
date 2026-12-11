@@ -98,7 +98,9 @@ describe("Owner-approved new island registrations", () => {
     expect(filterSites({ q: "Daranka Mangrove Creek" }).map(site => site.key)).toContain("NATAA-ID-G062");
   });
   it("labels registered collection places Islands without changing classifications", () => {
-    expect(islands.every(island => island.site?.categoryLabel === "Islands")).toBe(true);
+    // Owner instruction: Kunta Kinteh Island is labelled UNESCO, not Islands.
+    expect(islands.filter(island => island.site?.key !== "NATAA-ID-D001").every(island => island.site?.categoryLabel === "Islands")).toBe(true);
+    expect(findSite("NATAA-ID-D001")?.categoryLabel).toBe("UNESCO");
     expect(findSite("NATAA-ID-D001")?.classification).toBe("Diamond");
   });
   it.each([["Bathurst", "dog-island", 150], ["birds", "pelican-island", 300], ["riverboats", "elephant-island", 329]])("finds the supplied %s chapter at its timestamp", (query, slug, seconds) => {

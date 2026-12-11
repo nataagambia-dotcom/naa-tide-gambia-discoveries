@@ -74,3 +74,4 @@ use the editor.
 - The Roofs of The Gambia lives at /wonders/roofs-of-the-gambia and references permanent site keys; shared academic citations live in src/lib/further-reading.ts and render through FurtherReading. Why: one research-aware collection without duplicating registry profiles.
 - Hidden Islands uses src/data/islands.json and /wonders/hidden-islands; resolve registry metadata from existing site keys, leave unmatched IDs unassigned, and keep discovery hearts session-only. Why: manuscript discoveries must not silently register or duplicate places.
 - Sites type pills: src/lib/site-types.ts rules, URL `type`, non-empty only. Why: no asset-type field.
+- Site card labels: an owner-checked `categoryLabel` on a tourism record always wins over keyword inference in src/lib/site-types.ts. Why: academic accuracy (a market must never read as riverside).
