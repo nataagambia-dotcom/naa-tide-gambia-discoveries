@@ -62,7 +62,7 @@ function Index() {
                 <div className="home-discovery-tools">
                   <DiscoverySearch />
                   <section className="nation-highlights" aria-label="Highlights of The Gambia">
-                    <p className="nation-highlights-intro">One nation. Endless discoveries.</p>
+                    <p className="nation-highlights-intro">One Nation. Endless Discoveries.</p><span className="nation-highlights-wave" aria-hidden />
                     <div className="nation-highlights-row">
                       {stats.map(s => <figure key={s.value} className="nation-highlight" data-tone={s.tone}>
                         <Link to={s.to} className="nation-highlight-link">
