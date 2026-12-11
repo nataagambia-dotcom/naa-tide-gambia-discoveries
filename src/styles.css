@@ -5179,3 +5179,9 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .sa-card--ref:hover { box-shadow: none; background: #e6e8ea; }
 .sa-card--ref .sa-card-img { border-radius: 18px 18px 0 0; overflow: hidden; }
 .sa-card--ref .sa-card-img img:not(.sa-mark) { image-rendering: auto; filter: contrast(1.05) saturate(1.08); }
+/* Map popup uses the shared place card */
+.tmap-card { width: 340px; padding: 10px; border-top: 0; }
+.tmap-card .sa-card { box-shadow: none; }
+.tmap-card .tmap-card-actions { margin-top: 10px; }
+.tmap-card-close { z-index: 3; }
+@media (max-width: 760px) { .tmap-card { width: auto; max-height: 70vh; overflow-y: auto; } }
