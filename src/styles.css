@@ -4859,3 +4859,18 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .stories-board .mega-card img { width: 100%; aspect-ratio: 652/248; object-fit: cover; }
 @media (max-width: 760px) { .stories-board, .stories-board-cards { grid-template-columns: 1fr; } }
 .mega-menu--stories .mega-card-title { flex: 0 0 72px; min-height: 72px; }
+
+/* Side tools never sit over open menus */
+body:has(.mega-menu, #mobile-menu) :is(.home-dock, .nataa-assistant) { display: none; }
+/* Phone/tablet menus: no tall side panel, compact cards so tabs don't get pushed apart */
+@media (max-width: 900px) {
+  .mega-menu .mega-hero-img, .mega-menu .mega-hero { display: none; }
+  .mega-menu .mega-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .mega-menu .mega-card img { aspect-ratio: 16/10; height: auto; }
+  .mega-menu .mega-card-title { font-size: 14px; min-height: 48px; white-space: normal; text-align: center; }
+}
+@media (max-width: 900px) {
+  .mega-menu .mega-cards .mega-card { aspect-ratio: auto; height: auto; min-height: 0; display: flex; flex-direction: column; }
+  .mega-menu .mega-cards .mega-card img { flex: 0 0 auto; width: 100%; aspect-ratio: 16/10; height: auto; object-fit: cover; }
+  .mega-menu .mega-cards .mega-card .mega-card-title { flex: 0 0 auto; min-height: 48px; padding: 8px; }
+}
