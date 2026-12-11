@@ -4898,3 +4898,7 @@ body:has(.mega-menu, #mobile-menu) :is(.home-dock, .nataa-assistant) { display: 
 .home-page .hero-v2 .home-discovery-tools { margin-left: 0 !important; margin-right: auto !important; align-items: flex-start; justify-items: start; }
 .home-page .hero-v2 .home-discovery-tools .discovery-search-wrap, .home-page .hero-v2 .nation-highlights { margin-left: 0; margin-right: auto; }
 .home-page .hero-v2 .nation-highlights-intro { text-align: left; padding-left: 4px; }
+
+/* An open menu covers the whole screen below the header; the page behind never shows or scrolls. */
+.desktop-photo-dropdown, #mobile-menu { background: var(--card); height: calc(100dvh - var(--header-height, 160px)); max-height: calc(100dvh - var(--header-height, 160px)); overflow-y: auto; overscroll-behavior: contain; }
+html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdown, #mobile-menu) { overflow: hidden; }
