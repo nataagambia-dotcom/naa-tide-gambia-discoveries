@@ -5189,3 +5189,17 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .near-me-list li:has(.near-me-card) { flex-direction: column; align-items: stretch; }
 .near-me-card .sa-card, .sa-card-wrap .sa-card, .site-preview .sa-card { width: 100%; max-width: none; }
 .sa-card-wrap { display: flex; flex-direction: column; gap: .6rem; }
+/* New style everywhere: tier medal badge, pastel category pills, large place cards in stories */
+.registry-badge.registry-badge--new, .card-labels .registry-badge.registry-badge--new { background: #eff0f1; color: #1d2329; box-shadow: none; border-radius: 999px; padding: 4px 12px 4px 6px; gap: 6px; font-family: "DM Sans", system-ui, sans-serif; font-size: 12px; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.registry-badge--new svg, .card-labels .registry-badge--new svg { width: 22px; height: 22px; }
+.registry-badge--new[data-tier="gold"] svg { color: #d9a514; }
+.registry-badge--new[data-tier="platinum"] svg { color: #8e969e; }
+.registry-badge--new[data-tier="diamond"] svg { color: #22c3d6; }
+.category-label, .card-labels .category-label { border-radius: 999px; padding: 4px 12px; font-family: "DM Sans", system-ui, sans-serif; font-size: 12.5px; font-weight: 600; box-shadow: none; background: color-mix(in oklab, var(--category-colour) 38%, white); color: color-mix(in oklab, var(--category-colour) 55%, black); }
+.category-label.category-label-unesco { letter-spacing: .06em; }
+.by-item-media--card .sa-card { width: 100%; }
+.by-item-media--card .sa-card--ref .sa-card-body strong { font-size: clamp(22px, 2vw, 28px); }
+.by-item-media--card .sa-card--ref .sa-card-body em { -webkit-line-clamp: 4; font-size: 15px; }
+.roof-grid.ribbon-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+@media (max-width: 900px) { .roof-grid.ribbon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) { .roof-grid.ribbon-grid { grid-template-columns: 1fr; } }

@@ -1,9 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, CheckCircle2, Mountain, Ruler, ScanLine } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Ruler, ScanLine } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
-import { CardLabels } from "@/components/tourism/CardLabels";
-import { SitePhoto } from "@/components/tourism/SitePhoto";
+import { SiteCard } from "@/components/tourism/SiteCard";
 import { FurtherReadingSection } from "@/components/tourism/FurtherReading";
 import { findSite, type TourismSite } from "@/lib/tourism";
 import { highpointReadings, redRockReading } from "@/lib/further-reading";
@@ -40,10 +39,7 @@ function RoofsPage() {
 
     <section className="roof-facts" aria-label="The science behind the national highpoint"><article><Ruler aria-hidden="true" /><strong>50.905 m</strong><span>Highest measured natural point</span></article><article><ScanLine aria-hidden="true" /><strong>18 Dec 2021</strong><span>Ground survey at Sare Firasu</span></article><article><CheckCircle2 aria-hidden="true" /><strong>2025</strong><span>Peer-reviewed findings published</span></article></section>
 
-    <section id="hill-profiles" className="signature-collection roof-collection mx-auto max-w-7xl" aria-labelledby="hill-profiles-title"><div className="signature-section-heading"><p className="signature-eyebrow">Five geographical landmarks</p><h2 id="hill-profiles-title">Meet The Gambia’s hills</h2><p>Each profile distinguishes documented measurements from working references, historical reports and questions still open to research.</p></div><div className="roof-grid">{roofSites.map((site, index) => <article className="roof-card" key={site.key}>
-      <Link to="/sites/$siteId" params={{ siteId: site.key }} className="roof-card-media" aria-label={`Discover ${site.title}`}><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><CardLabels site={site} {...(site.categoryLabel ? { label: site.categoryLabel } : {})} /></Link>
-      <div className="roof-card-body"><p className="wonders-number">{String(index + 1).padStart(2, "0")} · {site.registryId}</p><h3>{site.title}</h3><p className="roof-kind"><Mountain aria-hidden="true" />{site.categoryLabel}</p><p>{site.description}</p><Button asChild variant="ghost" className="signature-text-link"><Link to="/sites/$siteId" params={{ siteId: site.key }}>Open full profile <ArrowRight /></Link></Button></div>
-    </article>)}</div></section>
+    <section id="hill-profiles" className="signature-collection roof-collection mx-auto max-w-7xl" aria-labelledby="hill-profiles-title"><div className="signature-section-heading"><p className="signature-eyebrow">Five geographical landmarks</p><h2 id="hill-profiles-title">Meet The Gambia’s hills</h2><p>Each profile distinguishes documented measurements from working references, historical reports and questions still open to research.</p></div><div className="roof-grid ribbon-grid">{roofSites.map(site => <div className="sa-card-wrap" key={site.key}><SiteCard site={site} label={site.categoryLabel} /><Button asChild variant="ghost" className="signature-text-link"><Link to="/sites/$siteId" params={{ siteId: site.key }}>Open full profile <ArrowRight /></Link></Button></div>)}</div></section>
 
     <section className="roof-research-note"><div><p className="signature-eyebrow">Read the landscape carefully</p><h2>A highpoint is a measurement.<br />A place is a story.</h2></div><div><p>Sare Firasu’s elevation and coordinates are supported by modern survey research. The working elevations and exact survey references for Sare Doulde, Sare Bala and Sare Bissou are not presented as confirmed figures.</p><p>Red Rock’s reported 53 metres belongs to an older geographical account. Its suspected location near Nyakoi Madina remains a historical and journalistic investigation—not a replacement for the measured national highpoint.</p></div></section>
 

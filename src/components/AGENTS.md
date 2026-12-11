@@ -1,2 +1,3 @@
 - Culture, Things to Do, Experience and Beyond menus use image heroes/cards cropped from the user design files (src/assets/menu); the Visit menu is VisitPlanner driven by ../lib/visit-menu.ts from the user "Plan your trip" file. Why: menus match supplied designs exactly.
 - All site listings render SiteCard (src/components/tourism/SiteCard.tsx); RibbonCard delegates to it. Why: one Sites & Attractions card design everywhere.
+- ClassificationBadge renders the SiteCard TierSymbol medal; registered places inside stories (Gambia Beyond items, Roofs) render SiteCard instead of photo overlays. Why: one new card style across the site.

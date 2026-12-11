@@ -3,7 +3,7 @@ import { ArrowDown, ArrowRight, Bird, Compass, Landmark, Leaf, Users, Waves } fr
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { CardLabels } from "@/components/tourism/CardLabels";
-import { riverSignificance, riverWonderSite, wonders, wondersHeroPhoto } from "@/lib/wonders";
+import { riverSignificance, wonders, wondersHeroPhoto } from "@/lib/wonders";
 
 export const Route = createFileRoute("/wonders-of-the-gambia")({
   head: () => ({
@@ -67,7 +67,7 @@ function WondersPage() {
                   <Link {...destination} aria-label={`Open ${wonder.title}`}><img src={photo.url} alt={photo.alt} width={1280} height={850} loading="lazy" /></Link>
                   <figcaption>{photo.source ? <a href={photo.source} target="_blank" rel="noopener noreferrer">Photo: {photo.credit}</a> : photo.credit}</figcaption>
                 </figure>
-                <CardLabels label={wonder.label} {...(wonder.id === "river" && riverWonderSite ? { site: riverWonderSite } : {})} />
+                <CardLabels label={wonder.label} />
               </div>
               <div className="signature-card-body">
                 <p className="wonders-number">0{index + 1}</p>

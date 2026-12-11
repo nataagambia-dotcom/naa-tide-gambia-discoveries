@@ -5,10 +5,11 @@ import { ArrowLeft, Clock, MapPin, Navigation, ExternalLink } from "lucide-react
 import { z } from "zod";
 import { SiteHeader } from "@/components/SiteHeader";
 import { beyondChapters, beyondCollections, beyondCover, findBeyond, type BeyondBlock, type BeyondItem, type BeyondPhoto } from "@/lib/beyond";
-import { findSite } from "@/lib/tourism";
+import { findSite, tourismSites } from "@/lib/tourism";
+import { SiteCard } from "@/components/tourism/SiteCard";
+import { primaryType } from "@/lib/site-types";
 import { Button } from "@/components/ui/button";
 import { SeeMore } from "@/components/SeeMore";
-import { ClassificationBadge } from "@/components/tourism/ClassificationBadge";
 import { SitePreviewDialog } from "@/components/beyond/SitePreviewDialog";
 import { escapeChapters, escapeDestinations, escapeGroups, escapeMapLink } from "@/lib/nearby-escapes";
 
@@ -47,11 +48,10 @@ function ItemCard({ it, n }: { it: BeyondItem; n: number }) {
   const destinationHref = escapeMapLink(it.id);
   const mapHref = destinationHref ?? (it.coords ? `https://www.google.com/maps/search/?api=1&query=${it.coords[0]},${it.coords[1]}` : undefined);
   return <article id={it.id} className="by-item">
-    {it.photos[0] && <div className="by-item-media"><Photo p={it.photos[0]} eager={n < 2} /><CardLabels label={it.label || "Gambia Beyond"} {...(site ? { site } : {})} /></div>}
+    {site ? <div className="by-item-media by-item-media--card"><SiteCard site={site} label={site.categoryLabel ?? primaryType(site, tourismSites)} /></div> : it.photos[0] && <div className="by-item-media"><Photo p={it.photos[0]} eager={n < 2} /><CardLabels label={it.label || "Gambia Beyond"} /></div>}
     <div className="by-item-body">
       <p className="by-label">{it.label}</p>
       <h3>{it.title}</h3>
-      {site && <p className="by-item-tier"><ClassificationBadge classification={site.classification} /><span>{site.registryId ?? site.manuscriptId}</span></p>}
       {meta && <p className="by-meta"><MapPin aria-hidden="true" />{meta}</p>}
       {site && <SitePreviewDialog site={site} />}
       {it.time && <p className="by-time"><Clock aria-hidden="true" />{it.time}</p>}
