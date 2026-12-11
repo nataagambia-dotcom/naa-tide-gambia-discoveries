@@ -7,7 +7,7 @@ vi.mock("@tanstack/react-router", () => ({ Link: ({ children, to, params, onClic
   let href = to ?? "/";
   for (const [key, value] of Object.entries(params ?? {})) href = href.replace(`$${key}`, value);
   return <a href={href} onClick={onClick} aria-label={label}>{children}</a>;
-} }));
+}, useRouterState: () => "/" }));
 afterEach(cleanup);
 
 describe("Photo dropdown interactions", () => {
