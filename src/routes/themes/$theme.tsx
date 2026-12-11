@@ -4,7 +4,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SeeMore } from "@/components/SeeMore";
-import { SitePhoto } from "@/components/tourism/SitePhoto";
+import { SiteCard } from "@/components/tourism/SiteCard";
 import { NatureCollectionLinks } from "@/components/nature/NatureCollectionLinks";
 import { EcoLabel } from "@/components/EcoLabel";
 import { allThemes, categorySites, findTheme, foodGuide, themeLook, type ThemeCategory, type ThemePhoto } from "@/lib/themes";
@@ -31,10 +31,7 @@ function CategoryBlock({ category, id }: { category: ThemeCategory; id: string }
   const shown = all ? sites : sites.slice(0, 8);
   return <section id={id} className="theme-category">
     <div className="theme-category-head"><h2>{category.name}</h2><span>{sites.length} places</span></div>
-    <div className="theme-site-grid">{shown.map(site => <Link key={site.key} to="/sites/$siteId" params={{ siteId: site.key }} className="theme-site">
-      <div className="theme-site-media"><SitePhoto title={site.title} creditLinked={false} {...(site.photos[0] ? { photo: site.photos[0] } : {})} /><CardLabels label={category.name} site={site} /></div>
-      <strong>{site.title}</strong><small>{site.locality ?? site.region}</small>
-    </Link>)}</div>
+    <div className="theme-site-grid ribbon-grid">{shown.map(site => <SiteCard key={site.key} site={site} label={category.name} />)}</div>
     {sites.length > 8 && !all && <SeeMore shown={shown.length} total={sites.length} onMore={() => setAll(true)} />}
   </section>;
 }
