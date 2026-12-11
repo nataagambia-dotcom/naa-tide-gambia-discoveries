@@ -4961,3 +4961,11 @@ body:has(.mega-menu, #mobile-menu) :is(.home-dock, .nataa-assistant) { display: 
 /* An open menu covers the whole screen below the header; the page behind never shows or scrolls. */
 .desktop-photo-dropdown, #mobile-menu { background: var(--card); height: calc(100dvh - var(--header-height, 160px)); max-height: calc(100dvh - var(--header-height, 160px)); overflow-y: auto; overscroll-behavior: contain; }
 html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdown, #mobile-menu) { overflow: hidden; }
+
+/* Highlight photos: small but clearly visible */
+.home-page .hero-v2 .nation-highlight-photo { width: 36px; height: 36px; border-width: 2px; }
+.home-page .hero-v2 .nation-highlight-symbol .unesco-circle { width: 20px; height: 20px; }
+@media (max-width: 700px) {
+  .home-page .hero-v2 .nation-highlight-photo { width: 30px; height: 30px; }
+  .home-page .hero-v2 .nation-highlight-symbol .unesco-circle { width: 17px; height: 17px; }
+}
