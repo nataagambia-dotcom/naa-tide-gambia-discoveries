@@ -569,11 +569,6 @@
   "lat": 13.3364032,
   "lng": -16.3823647
  },
- "NATAA-ID-P045": {
-  "type": "Monument / historic structure",
-  "lat": 13.46034,
-  "lng": -16.58243
- },
  "NATAA-ID-P046": {
   "type": "Monument / historic structure",
   "lat": 13.3174662,
@@ -618,11 +613,6 @@
   "type": "Physical identity requires review",
   "lat": 13.3911458,
   "lng": -15.8696403
- },
- "NATAA-ID-G088": {
-  "type": "Physical identity requires review",
-  "lat": 13.4,
-  "lng": -15.9333
  },
  "NATAA-ID-G089": {
   "type": "Physical identity requires review",
@@ -693,11 +683,6 @@
   "type": "Religious / sacred place",
   "lat": 13.5404,
   "lng": -14.7637
- },
- "NATAA-ID-P064": {
-  "type": "Monument / historic structure",
-  "lat": 13.55,
-  "lng": -14.56667
  },
  "NATAA-ID-P055": {
   "type": "Physical identity requires review",

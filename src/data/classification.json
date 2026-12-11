@@ -128,7 +128,6 @@
   "NATAA-ID-P015",
   "NATAA-ID-P016",
   "NATAA-ID-P018",
-  "NATAA-ID-P018",
   "NATAA-ID-P019",
   "NATAA-ID-P020",
   "NATAA-ID-P021",
@@ -205,10 +204,7 @@
   "NATAA-ID-G144",
   "NATAA-ID-G145",
   "NATAA-ID-G146",
-  "NATAA-ID-G147",
-  "NATAA-ID-G148",
-  "NATAA-ID-G149",
-  "NATAA-ID-G150"
+  "NATAA-ID-G147"
  ],
  "types": {
   "NATAA-ID-G001": "Market / trading place",
@@ -298,7 +294,7 @@
   "NATAA-ID-G085": "Village / town / settlement",
   "NATAA-ID-G086": "Market / trading place",
   "NATAA-ID-G087": "Other attractions",
-  "NATAA-ID-G088": "Other attractions",
+  "NATAA-ID-G088": "Monument / historic structure",
   "NATAA-ID-G089": "Other attractions",
   "NATAA-ID-G090": "Other attractions",
   "NATAA-ID-G091": "Water / coastal / wetland landscape",
@@ -365,7 +361,7 @@
   "NATAA-ID-P042": "Other attractions",
   "NATAA-ID-P043": "Other attractions",
   "NATAA-ID-P044": "Monument / historic structure",
-  "NATAA-ID-P045": "Monument / historic structure",
+  "NATAA-ID-P045": "Village / town / settlement",
   "NATAA-ID-P046": "Village / town / settlement",
   "NATAA-ID-P047": "Religious / sacred place",
   "NATAA-ID-P048": "Museum / archive",
@@ -384,7 +380,7 @@
   "NATAA-ID-P061": "Other attractions",
   "NATAA-ID-P062": "Village / town / settlement",
   "NATAA-ID-P063": "Monument / historic structure",
-  "NATAA-ID-P064": "Water / coastal / wetland landscape",
+  "NATAA-ID-P064": "Religious / sacred place",
   "NATAA-ID-P065": "Village / town / settlement",
   "NATAA-ID-P066": "Other attractions",
   "NATAA-ID-P067": "Museum / archive",
@@ -426,16 +422,13 @@
   "NATAA-ID-G137": "Other attractions",
   "NATAA-ID-G138": "Village / town / settlement",
   "NATAA-ID-G139": "Village / town / settlement",
-  "NATAA-ID-G140": "Village / town / settlement",
-  "NATAA-ID-G141": "Market / trading place",
+  "NATAA-ID-G140": "Market / trading place",
+  "NATAA-ID-G141": "Village / town / settlement",
   "NATAA-ID-G142": "Village / town / settlement",
-  "NATAA-ID-G143": "Village / town / settlement",
-  "NATAA-ID-G144": "Market / trading place",
+  "NATAA-ID-G143": "Market / trading place",
+  "NATAA-ID-G144": "Monument / historic structure",
   "NATAA-ID-G145": "Monument / historic structure",
   "NATAA-ID-G146": "Monument / historic structure",
-  "NATAA-ID-G147": "Monument / historic structure",
-  "NATAA-ID-G148": "Monument / historic structure",
-  "NATAA-ID-G149": "Monument / historic structure",
-  "NATAA-ID-G150": "Religious / sacred place"
+  "NATAA-ID-G147": "Monument / historic structure"
  }
 }

@@ -7,7 +7,7 @@ describe("tourism map", () => {
     expect(filterPlaces({ q }).some(place => place.site.key === "NATAA-ID-P006")).toBe(true);
   });
   it("retains existing map places without inventing pins for unverified island locations", () => {
-    expect(mapPlaces.map(place => place.site.key).sort()).toEqual(tourismSites.filter(site => site.number <= 207).map(site => site.key).sort());
+    expect(mapPlaces.map(place => place.site.key).sort()).toEqual(tourismSites.filter(site => site.number <= 207 && !["NATAA-ID-P045", "NATAA-ID-P064", "NATAA-ID-G088"].includes(site.key)).map(site => site.key).sort());
     expect(tourismSites.filter(site => site.number >= 208).every(site => site.coords === null)).toBe(true);
   });
   it("filters by classification", () => {

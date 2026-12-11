@@ -8,23 +8,5 @@
   "key": "NATAA-ID-G120",
   "replacementKey": "NATAA-ID-G062",
   "reason": "Lamin Island is included in the combined Lamin Lodge destination, not a separate visitor destination."
- },
- {
-  "key": "NATAA-ID-P045",
-  "replacementKey": "NATAA-ID-P001",
-  "reason": "Never Again Memorial is Arch 22 (P001). P045 and list number 126 are vacant and kept for a future Platinum place.",
-  "vacant": true
- },
- {
-  "key": "NATAA-ID-P064",
-  "replacementKey": "NATAA-ID-P054",
-  "reason": "Duplicate of Mungo Park Memorial (P054). P064 and list number 184 are vacant and kept for a future place.",
-  "vacant": true
- },
- {
-  "key": "NATAA-ID-G088",
-  "replacementKey": "NATAA-ID-G087",
-  "reason": "Jali Bolon repeats Jarin Bolon (G087). G088 and list number 136 are vacant and kept for a future place.",
-  "vacant": true
  }
 ]

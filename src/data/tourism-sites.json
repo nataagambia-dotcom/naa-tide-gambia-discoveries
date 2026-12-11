@@ -8270,68 +8270,47 @@
  },
  {
   "number": 126,
-  "title": "Never Again Memorial",
+  "title": "Ndemban Village",
   "manuscriptId": "NATAA ID-P045",
   "registryId": "NATAA ID-P045",
   "key": "NATAA-ID-P045",
   "classification": "Platinum",
-  "region": "North Bank Region",
-  "location": "North Bank Region, The Gambia",
-  "locality": null,
+  "region": "West Coast Region",
+  "location": "Ndemban · West Coast Region, The Gambia",
+  "locality": "Ndemban",
   "themes": [
-   "Heritage & Culture",
-   "Educational Tourism"
+   "Community Tourism",
+   "Rivers & Wetlands",
+   "Rural Tourism"
   ],
-  "description": "The Never Again Memorial invites reflection on enslavement and the responsibility to remember its victims.",
-  "storyTitle": "Never Again Memorial — A closer look",
-  "story": "The memorial asks visitors to remember the victims of enslavement and the consequences of treating people as commodities. Its meaning is best understood alongside the island and museum. Confirm its exact location and inscription before publishing a detailed interpretation.",
-  "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
-  "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
+  "description": "In Ndemban, the creek is part of everyday life. Meet community members whose knowledge of oyster harvesting, traditional salt production, gardening and local crafts connects the village to its natural surroundings.",
+  "storyTitle": "Ndemban Village — A closer look",
+  "story": "What if a village could teach you more about The Gambia in one afternoon than a week at the beach?",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Ndemban in the West Coast Region; arrange the final approach with a local guide.",
   "sources": [
-   "Site-specific source not established; see contextual reading below."
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
   ],
-  "website": [
-   "Not available"
-  ],
-  "furtherReading": [
-   "Context: Hughes & Perfect · Historical Dictionary of The Gambia (2008)",
-   "Context: Hughes & Perfect · A Political History of The Gambia, 1816·1994"
-  ],
+  "website": [],
+  "furtherReading": [],
   "reviewRequired": true,
   "photos": [
    {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1280px-Gambia_banjul_arch22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Never Again Memorial, The Gambia",
-    "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Gambia_banjul_arch22.JPG",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-   },
-   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Gambia_Banjul_0004.jpg/1280px-Gambia_Banjul_0004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Never Again Memorial, The Gambia",
-    "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Gambia_Banjul_0004.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-   },
-   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gambia_%26_Senegal_2009_%283687300074%29.jpg/1280px-Gambia_%26_Senegal_2009_%283687300074%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Never Again Memorial, The Gambia",
-    "credit": "Photo: Niels Broekzitter from Piershil, The Netherlands / Wikimedia Commons (CC BY 2.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Gambia_%26_Senegal_2009_(3687300074).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    "url": "/__l5e/assets-v1/852e720f-f0d6-450b-a8e2-de0b30fd758c/gambia-beyond-fefee005d773.webp",
+    "alt": "This is an image of \"African people at work\" from",
+    "credit": "Photo: Fajola / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambian_women_oyster_havesters.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   ],
-  "mapQuery": null,
-  "coords": [
-   13.47313,
-   -16.13344
-  ],
+  "mapQuery": "Ndemban, The Gambia",
+  "coords": null,
   "distances": [
-   "75 km · ~2 h 1 min",
-   "57 km · ~1 h 45 min",
-   "86 km · ~2 h 9 min",
-   "72 km · ~1 h 57 min",
-   "185 km · ~2 h 23 min"
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   "hours": null,
   "passIncluded": true
@@ -8932,69 +8911,46 @@
  },
  {
   "number": 136,
-  "title": "Jali Bolon",
+  "title": "Dimbaya Old & New Boundary Pillars",
   "manuscriptId": "NATAA ID-G088",
   "registryId": "NATAA ID-G088",
   "key": "NATAA-ID-G088",
   "classification": "Gold",
-  "region": "Lower River Region",
-  "location": "Lower River Region, The Gambia",
-  "locality": null,
+  "region": "West Coast Region",
+  "location": "Dimbaya · West Coast Region, The Gambia",
+  "locality": "Dimbaya",
   "themes": [
-   "Nature & Wildlife",
-   "Rivers & Wetlands",
-   "Ecotourism"
+   "Heritage & Culture",
+   "Educational Tourism"
   ],
-  "description": "Jali Bolon connects the Kiang landscape with tidal or riverine habitats; arrange local guidance.",
-  "storyTitle": "Jali Bolon — A closer look",
-  "story": "Jali Bolon connects the surrounding landscape to the wider river system. Its potential visitor appeal lies in the quiet water, vegetation and local use. A field visit should establish safe access and the habitat's distinctive features.",
-  "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
-  "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
+  "description": "Dimbaya, West Coast Region, is a particularly interesting location: a modern boundary pillar stands beside an original colonial marker, showing more than a century of frontier history in one place.",
+  "storyTitle": "Dimbaya Old & New Boundary Pillars — A closer look",
+  "story": "Where a modern boundary pillar stands beside an original colonial marker.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
+  "directions": "Travel to Dimbaya in the West Coast Region; arrange the final approach with a local guide.",
   "sources": [
-   "Site-specific source not established; see contextual reading below."
+   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
   ],
-  "website": [
-   "Not available"
-  ],
-  "furtherReading": [
-   "Context: The Gambia Official Country Guide",
-   "Context: Access Gambia · Tourist Attractions and Excursions"
-  ],
+  "website": [],
+  "furtherReading": [],
   "reviewRequired": true,
   "photos": [
    {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gambia_%289380876071%29.jpg/1280px-Gambia_%289380876071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Jali Bolon area, The Gambia",
-    "credit": "Photo: Wolfgang Weigelt from Berlin, Germany / Wikimedia Commons (CC BY 2.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(9380876071).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-   },
-   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gambia_%28463327432%29.jpg/1280px-Gambia_%28463327432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Jali Bolon area, The Gambia",
-    "credit": "Photo: Greg Walters from Eaton, United States / Wikimedia Commons (CC BY 2.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(463327432).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-   },
-   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Abuko_Nature_Reserve%2C_Gambia_-_December_2013.jpg/1280px-Abuko_Nature_Reserve%2C_Gambia_-_December_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Jali Bolon area, The Gambia",
-    "credit": "Photo: Theinfamousfinatic / Wikimedia Commons (CC BY-SA 3.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Abuko_Nature_Reserve,_Gambia_-_December_2013.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    "url": "/__l5e/assets-v1/42da3d64-a3dc-4847-87bc-967e0dc5880a/gambia-beyond-5a2ab2877f50.webp",
+    "alt": "N4 - Border Senegal Gambia at Soma",
+    "credit": "Photo: Clemens Schmillen / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:N4_-_Border_Senegal_Gambia.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   ],
-  "mapQuery": null,
-  "coords": [
-   13.39783,
-   -15.72633
-  ],
+  "mapQuery": "Dimbaya, The Gambia",
+  "coords": null,
   "distances": [
-   "150 km · ~2 h 8 min",
-   "160 km · ~2 h 11 min",
-   "135 km · ~1 h 56 min",
-   "153 km · ~2 h 8 min",
-   "150 km · ~2 h 4 min"
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   "hours": null,
   "passIncluded": true
@@ -12158,62 +12114,46 @@
  },
  {
   "number": 184,
-  "title": "Mungo Park Memorial (Karantaba)",
+  "title": "Basori — Le Joola Burial Site",
   "manuscriptId": "NATAA ID-P064",
   "registryId": "NATAA ID-P064",
   "key": "NATAA-ID-P064",
   "classification": "Platinum",
-  "region": "Upper River Region",
-  "location": "Upper River Region, The Gambia",
-  "locality": null,
+  "region": "West Coast Region",
+  "location": "Basori, Kombo East · West Coast Region, The Gambia",
+  "locality": "Basori, Kombo East",
   "themes": [
-   "Nature & Wildlife",
-   "Rivers & Wetlands",
-   "Ecotourism"
+   "Heritage & Culture",
+   "Cemetery Tourism"
   ],
-  "description": "Mungo Park Memorial (Karantaba) forms part of the regional tourism landscape.",
-  "storyTitle": "Mungo Park Memorial (Karantaba) — A closer look",
-  "story": "The Karantaba memorial recalls Mungo Park's association with the River Gambia and his inland expeditions. Confirm its exact inscription and location, and reconcile the separate Central River memorial entry. Include the African guides and communities who made such journeys possible.",
-  "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
-  "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
+  "description": "A burial site at Basori in Kombo East where victims of the 2002 Le Joola ferry disaster are remembered. Visit quietly and with respect; burial details are still being confirmed.",
+  "storyTitle": "Basori — Le Joola Burial Site — A closer look",
+  "story": "A place of mourning and remembrance for one of the worst maritime disasters in West Africa.",
+  "visitorNote": "Confirm access and current conditions with the community or a local guide. This is a place of mourning: dress modestly and ask before taking photos.",
+  "directions": "Travel to Basori, Kombo East in the West Coast Region; arrange the final approach with a local guide.",
   "sources": [
-   "Site-specific source not established; see contextual reading below."
+   "NaTAA Gambia owner-supplied entry (2026)."
   ],
-  "website": [
-   "Not available"
-  ],
-  "furtherReading": [
-   "Context: Hughes & Perfect · Historical Dictionary of The Gambia (2008)",
-   "Context: Hughes & Perfect · A Political History of The Gambia, 1816·1994"
-  ],
+  "website": [],
+  "furtherReading": [],
   "reviewRequired": true,
   "photos": [
    {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mungo_Park_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Mungo Park Memorial (Karantaba), The Gambia",
-    "credit": "Photo: Unknown / Wikimedia Commons (Public domain)",
-    "source": "https://commons.wikimedia.org/wiki/File:Mungo_Park_portrait.jpg",
-    "licenseUrl": ""
-   },
-   {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/The_African_sketch-book_%281873%29_%2814594935977%29.jpg/1280px-The_African_sketch-book_%281873%29_%2814594935977%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Mungo Park Memorial (Karantaba), The Gambia",
-    "credit": "Photo: Internet Archive Book Images / Wikimedia Commons (No restrictions)",
-    "source": "https://commons.wikimedia.org/wiki/File:The_African_sketch-book_(1873)_(14594935977).jpg",
-    "licenseUrl": "https://www.flickr.com/commons/usage/"
+    "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
+    "alt": "Amazing sunset on The Gambia River",
+    "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   ],
-  "mapQuery": null,
-  "coords": [
-   13.405,
-   -14.14956
-  ],
+  "mapQuery": "Basori, Kombo East, The Gambia",
+  "coords": null,
   "distances": [
-   "386 km · ~5 h 28 min",
-   "332 km · ~5 h 30 min",
-   "371 km · ~5 h 17 min",
-   "389 km · ~5 h 29 min",
-   "99 km · ~1 h 46 min"
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   "hours": null,
   "passIncluded": true
@@ -15069,57 +15009,10 @@
  },
  {
   "number": 229,
-  "title": "Ndemban Village",
+  "title": "Kemoto",
   "manuscriptId": "NATAA ID-G138",
   "registryId": "NATAA ID-G138",
   "key": "NATAA-ID-G138",
-  "classification": "Gold",
-  "region": "West Coast Region",
-  "location": "Ndemban · West Coast Region, The Gambia",
-  "locality": "Ndemban",
-  "themes": [
-   "Community Tourism",
-   "Rivers & Wetlands",
-   "Rural Tourism"
-  ],
-  "description": "In Ndemban, the creek is part of everyday life. Meet community members whose knowledge of oyster harvesting, traditional salt production, gardening and local crafts connects the village to its natural surroundings.",
-  "storyTitle": "Ndemban Village — A closer look",
-  "story": "What if a village could teach you more about The Gambia in one afternoon than a week at the beach?",
-  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
-  "directions": "Travel to Ndemban in the West Coast Region; arrange the final approach with a local guide.",
-  "sources": [
-   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
-  ],
-  "website": [],
-  "furtherReading": [],
-  "reviewRequired": true,
-  "photos": [
-   {
-    "url": "/__l5e/assets-v1/852e720f-f0d6-450b-a8e2-de0b30fd758c/gambia-beyond-fefee005d773.webp",
-    "alt": "This is an image of \"African people at work\" from",
-    "credit": "Photo: Fajola / Wikimedia Commons (CC BY-SA 4.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Gambian_women_oyster_havesters.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
-  ],
-  "mapQuery": "Ndemban, The Gambia",
-  "coords": null,
-  "distances": [
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "hours": null,
-  "passIncluded": true
- },
- {
-  "number": 230,
-  "title": "Kemoto",
-  "manuscriptId": "NATAA ID-G139",
-  "registryId": "NATAA ID-G139",
-  "key": "NATAA-ID-G139",
   "classification": "Gold",
   "region": "Lower River Region",
   "location": "Kemoto · Lower River Region, The Gambia",
@@ -15162,11 +15055,11 @@
   "passIncluded": true
  },
  {
-  "number": 231,
+  "number": 230,
   "title": "Ballanghar",
-  "manuscriptId": "NATAA ID-G140",
-  "registryId": "NATAA ID-G140",
-  "key": "NATAA-ID-G140",
+  "manuscriptId": "NATAA ID-G139",
+  "registryId": "NATAA ID-G139",
+  "key": "NATAA-ID-G139",
   "classification": "Gold",
   "region": "Central River Region",
   "location": "Ballanghar · Central River Region, The Gambia",
@@ -15209,11 +15102,11 @@
   "passIncluded": true
  },
  {
-  "number": 232,
+  "number": 231,
   "title": "Kaur Wharf Town",
-  "manuscriptId": "NATAA ID-G141",
-  "registryId": "NATAA ID-G141",
-  "key": "NATAA-ID-G141",
+  "manuscriptId": "NATAA ID-G140",
+  "registryId": "NATAA ID-G140",
+  "key": "NATAA-ID-G140",
   "classification": "Gold",
   "region": "Central River Region",
   "location": "Kaur · Central River Region, The Gambia",
@@ -15255,11 +15148,11 @@
   "passIncluded": true
  },
  {
-  "number": 233,
+  "number": 232,
   "title": "Kuntaur",
-  "manuscriptId": "NATAA ID-G142",
-  "registryId": "NATAA ID-G142",
-  "key": "NATAA-ID-G142",
+  "manuscriptId": "NATAA ID-G141",
+  "registryId": "NATAA ID-G141",
+  "key": "NATAA-ID-G141",
   "classification": "Gold",
   "region": "Central River Region",
   "location": "Kuntaur · Central River Region, The Gambia",
@@ -15301,11 +15194,11 @@
   "passIncluded": true
  },
  {
-  "number": 234,
+  "number": 233,
   "title": "Kudang",
-  "manuscriptId": "NATAA ID-G143",
-  "registryId": "NATAA ID-G143",
-  "key": "NATAA-ID-G143",
+  "manuscriptId": "NATAA ID-G142",
+  "registryId": "NATAA ID-G142",
+  "key": "NATAA-ID-G142",
   "classification": "Gold",
   "region": "Central River Region",
   "location": "Kudang · Central River Region, The Gambia",
@@ -15348,11 +15241,11 @@
   "passIncluded": true
  },
  {
-  "number": 235,
+  "number": 234,
   "title": "Perai Tenda",
-  "manuscriptId": "NATAA ID-G144",
-  "registryId": "NATAA ID-G144",
-  "key": "NATAA-ID-G144",
+  "manuscriptId": "NATAA ID-G143",
+  "registryId": "NATAA ID-G143",
+  "key": "NATAA-ID-G143",
   "classification": "Gold",
   "region": "Upper River Region",
   "location": "Perai Tenda · Upper River Region, The Gambia",
@@ -15394,11 +15287,11 @@
   "passIncluded": true
  },
  {
-  "number": 236,
+  "number": 235,
   "title": "Kanjabina Colonial Boundary Pillar",
-  "manuscriptId": "NATAA ID-G145",
-  "registryId": "NATAA ID-G145",
-  "key": "NATAA-ID-G145",
+  "manuscriptId": "NATAA ID-G144",
+  "registryId": "NATAA ID-G144",
+  "key": "NATAA-ID-G144",
   "classification": "Gold",
   "region": "West Coast Region",
   "location": "Foni Berefet · West Coast Region, The Gambia",
@@ -15440,11 +15333,11 @@
   "passIncluded": true
  },
  {
-  "number": 237,
+  "number": 236,
   "title": "Fofu Historic Boundary Pillar",
-  "manuscriptId": "NATAA ID-G146",
-  "registryId": "NATAA ID-G146",
-  "key": "NATAA-ID-G146",
+  "manuscriptId": "NATAA ID-G145",
+  "registryId": "NATAA ID-G145",
+  "key": "NATAA-ID-G145",
   "classification": "Gold",
   "region": "West Coast Region",
   "location": "Fofu · West Coast Region, The Gambia",
@@ -15486,11 +15379,11 @@
   "passIncluded": true
  },
  {
-  "number": 238,
+  "number": 237,
   "title": "Duassu Fallen Colonial Boundary Pillar",
-  "manuscriptId": "NATAA ID-G147",
-  "registryId": "NATAA ID-G147",
-  "key": "NATAA-ID-G147",
+  "manuscriptId": "NATAA ID-G146",
+  "registryId": "NATAA ID-G146",
+  "key": "NATAA-ID-G146",
   "classification": "Gold",
   "region": "Region not confirmed yet",
   "location": "Duassu · Region not confirmed yet, The Gambia",
@@ -15532,11 +15425,11 @@
   "passIncluded": true
  },
  {
-  "number": 239,
+  "number": 238,
   "title": "Sohm Colonial Boundary Pillar Remains",
-  "manuscriptId": "NATAA ID-G148",
-  "registryId": "NATAA ID-G148",
-  "key": "NATAA-ID-G148",
+  "manuscriptId": "NATAA ID-G147",
+  "registryId": "NATAA ID-G147",
+  "key": "NATAA-ID-G147",
   "classification": "Gold",
   "region": "West Coast Region",
   "location": "Sohm · West Coast Region, The Gambia",
@@ -15566,98 +15459,6 @@
    }
   ],
   "mapQuery": "Sohm, The Gambia",
-  "coords": null,
-  "distances": [
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "hours": null,
-  "passIncluded": true
- },
- {
-  "number": 240,
-  "title": "Dimbaya Old & New Boundary Pillars",
-  "manuscriptId": "NATAA ID-G149",
-  "registryId": "NATAA ID-G149",
-  "key": "NATAA-ID-G149",
-  "classification": "Gold",
-  "region": "West Coast Region",
-  "location": "Dimbaya · West Coast Region, The Gambia",
-  "locality": "Dimbaya",
-  "themes": [
-   "Heritage & Culture",
-   "Educational Tourism"
-  ],
-  "description": "Dimbaya, West Coast Region, is a particularly interesting location: a modern boundary pillar stands beside an original colonial marker, showing more than a century of frontier history in one place.",
-  "storyTitle": "Dimbaya Old & New Boundary Pillars — A closer look",
-  "story": "Where a modern boundary pillar stands beside an original colonial marker.",
-  "visitorNote": "Confirm access and current conditions with the community or a local guide.",
-  "directions": "Travel to Dimbaya in the West Coast Region; arrange the final approach with a local guide.",
-  "sources": [
-   "NaTAA Gambia Beyond manuscript · Gambia Uncharted"
-  ],
-  "website": [],
-  "furtherReading": [],
-  "reviewRequired": true,
-  "photos": [
-   {
-    "url": "/__l5e/assets-v1/42da3d64-a3dc-4847-87bc-967e0dc5880a/gambia-beyond-5a2ab2877f50.webp",
-    "alt": "N4 - Border Senegal Gambia at Soma",
-    "credit": "Photo: Clemens Schmillen / Wikimedia Commons (CC BY-SA 4.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:N4_-_Border_Senegal_Gambia.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
-  ],
-  "mapQuery": "Dimbaya, The Gambia",
-  "coords": null,
-  "distances": [
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "hours": null,
-  "passIncluded": true
- },
- {
-  "number": 241,
-  "title": "Basori — Le Joola Burial Site",
-  "manuscriptId": "NATAA ID-G150",
-  "registryId": "NATAA ID-G150",
-  "key": "NATAA-ID-G150",
-  "classification": "Gold",
-  "region": "West Coast Region",
-  "location": "Basori, Kombo East · West Coast Region, The Gambia",
-  "locality": "Basori, Kombo East",
-  "themes": [
-   "Heritage & Culture",
-   "Cemetery Tourism"
-  ],
-  "description": "A burial site at Basori in Kombo East where victims of the 2002 Le Joola ferry disaster are remembered. Visit quietly and with respect; burial details are still being confirmed.",
-  "storyTitle": "Basori — Le Joola Burial Site — A closer look",
-  "story": "A place of mourning and remembrance for one of the worst maritime disasters in West Africa.",
-  "visitorNote": "Confirm access and current conditions with the community or a local guide. This is a place of mourning: dress modestly and ask before taking photos.",
-  "directions": "Travel to Basori, Kombo East in the West Coast Region; arrange the final approach with a local guide.",
-  "sources": [
-   "NaTAA Gambia owner-supplied entry (2026)."
-  ],
-  "website": [],
-  "furtherReading": [],
-  "reviewRequired": true,
-  "photos": [
-   {
-    "url": "/__l5e/assets-v1/1bbc1ec9-5bc0-4dc2-afd2-b0d133db0610/gambia-beyond-45cca57d3597.webp",
-    "alt": "Amazing sunset on The Gambia River",
-    "credit": "Photo: Tjeerd Wiersma from Amsterdam, The Netherlands / Wikimedia Commons (CC BY 2.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Amazing_sunset_on_The_Gambia_River_(23786181802).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-   }
-  ],
-  "mapQuery": "Basori, Kombo East, The Gambia",
   "coords": null,
   "distances": [
    null,

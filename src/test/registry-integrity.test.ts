@@ -56,21 +56,17 @@ it("protects activated island numbers and IDs from reuse", async () => {
     "Duplicate internal key NATAA-ID-P076: Elephant Island and Another place",
     "Duplicate continuous number 212: Elephant Island and Another place",
   ]));
-  expect([...registryRecords].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 241 }, (_, index) => index + 1));
+  expect([...registryRecords].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 238 }, (_, index) => index + 1));
 });
 
 describe("Owner corrections of December 2026", () => {
-  it("leaves the three repeated slots vacant and sends old names to the surviving place", async () => {
-    const { vacantSlots } = await import("@/lib/tourism");
-    expect(vacantSlots.map(s => [s.number, s.registryId])).toEqual([[126, "NATAA ID-P045"], [136, "NATAA ID-G088"], [184, "NATAA ID-P064"]]);
-    expect(findSite("NATAA-ID-P045")?.title).toBe("Arch 22");
+  it("fills the recycled slots and keeps Never Again Memorial searchable as Arch 22", () => {
+    expect([findSite("NATAA-ID-P045"), findSite("NATAA-ID-P064"), findSite("NATAA-ID-G088")].map(s => [s?.number, s?.title, s?.classification])).toEqual([
+      [126, "Ndemban Village", "Platinum"], [184, "Basori — Le Joola Burial Site", "Platinum"], [136, "Dimbaya Old & New Boundary Pillars", "Gold"]]);
     expect(matchesSiteQuery(findSite("NATAA-ID-P001")!, "Never Again Memorial")).toBe(true);
-    expect(matchesSiteQuery(findSite("NATAA-ID-P001")!, "126")).toBe(false);
   });
-  it("replaces Garawol with Charnum Tenda at P068 / #189 and adds the new Gold entries", () => {
-    const c = findSite("NATAA-ID-P068")!;
-    expect([c.title, c.number]).toEqual(["Charnum Tenda (Chamen Tenda)", 189]);
-    expect(findSite("NATAA-ID-G150")?.title).toBe("Basori — Le Joola Burial Site");
-    expect(findSite("NATAA-ID-G137")?.title).toBe("Kauren River Camp");
+  it("replaces Garawol with Charnum Tenda at P068 / #189", () => {
+    expect([findSite("NATAA-ID-P068")!.title, findSite("NATAA-ID-P068")!.number]).toEqual(["Charnum Tenda (Chamen Tenda)", 189]);
+    expect(findSite("NATAA-ID-G147")?.number).toBe(238);
   });
 });

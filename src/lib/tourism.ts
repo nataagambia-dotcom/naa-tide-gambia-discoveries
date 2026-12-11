@@ -36,6 +36,7 @@ export function matchesSiteQuery(site: TourismSite, raw: string | number, extra 
   if (/^\d+$/.test(n)) return Number(n) === Number(site.number);
   const qid = idNorm(q);
   if (qid.length >= 4 && [site.registryId, site.manuscriptId, site.key].some(id => id && idNorm(id).includes(qid))) return true;
+  if (site.key === "NATAA-ID-P001" && qid.length >= 4 && idNorm("Never Again Memorial").includes(qid)) return true;
   if (site.key === "NATAA-ID-P006" && qid && ["Banjul", "Banjul Island", "Bathurst", "Bathurst Town Centre and colonial era buildings", "St Mary's Island", "St Mary Island", "Saint Mary's Island"].some(alias => idNorm(alias).includes(qid))) return true;
   return `${site.title} ${site.location} ${site.region} ${extra}`.toLocaleLowerCase().includes(q);
 }
