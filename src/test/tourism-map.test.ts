@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { distanceKm, filterPlaces, mapPlaces } from "@/lib/tourism-map";
+import { distanceKm, filterPlaces, mapDiscoveryThemes, mapPlaces, mapThemeOptions } from "@/lib/tourism-map";
 import { tourismSites } from "@/lib/tourism";
 
 describe("tourism map", () => {
@@ -12,6 +12,17 @@ describe("tourism map", () => {
   });
   it("filters by classification", () => {
     expect(filterPlaces({ tier: "Diamond" }).every(p => p.site.classification === "Diamond")).toBe(true);
+  });
+  it("offers four discovery moods with real mapped places", () => {
+    expect(mapDiscoveryThemes).toHaveLength(4);
+    for (const theme of mapDiscoveryThemes) {
+      expect(theme.count).toBeGreaterThan(0);
+      expect(filterPlaces({ theme: theme.slug })).toHaveLength(theme.count);
+    }
+  });
+  it("uses accurate non-empty counts in the detailed theme filter", () => {
+    expect(mapThemeOptions.every(theme => theme.count > 0)).toBe(true);
+    for (const theme of mapThemeOptions) expect(filterPlaces({ theme: theme.slug })).toHaveLength(theme.count);
   });
   it("measures distance Banjul to Janjanbureh roughly", () => {
     const d = distanceKm([13.4549, -16.579], [13.5357, -14.7656]);

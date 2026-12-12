@@ -24,6 +24,16 @@ export const mapPlaces: MapPlace[] = tourismSites.flatMap(site => {
 
 export const mapTypes = [...new Set(mapPlaces.map(p => p.type))].sort((a, b) => a === "Other places" ? 1 : b === "Other places" ? -1 : a.localeCompare(b));
 
+/** Only offer themes with mapped places, and count the same records the filter returns. */
+export const mapThemeOptions = mapThemes.map(theme => ({
+  slug: theme.slug,
+  name: theme.name,
+  count: mapPlaces.filter(place => theme.keys.has(place.site.key)).length,
+})).filter(theme => theme.count > 0);
+
+/** Four broad, non-empty starting points for visitors who do not want to use the detailed filters. */
+export const mapDiscoveryThemes = ["heritage-culture", "beaches-coast", "nature-wildlife", "rivers-wetlands"].map(slug => mapThemeOptions.find(theme => theme.slug === slug)!);
+
 export function distanceKm(a: [number, number], b: [number, number]) {
   const r = (d: number) => (d * Math.PI) / 180;
   const dLat = r(b[0] - a[0]), dLng = r(b[1] - a[1]);
