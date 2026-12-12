@@ -1,10 +1,10 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Clock, MapPin, Share2, Route as RouteIcon, X, Copy, Instagram, Facebook } from "lucide-react";
+import { Clock, MapPin, Share2, Route as RouteIcon, X, Copy, Instagram, Facebook, Grid2X2, LocateFixed } from "lucide-react";
 import "./HomeDock.css";
 import { NearMe } from "./NearMe";
 
-type Panel = "time" | "map" | "share" | "plan";
+type Panel = "time" | "map" | "share" | "plan" | "near";
 const cities = [
   ["Los Angeles", "America/Los_Angeles"], ["New York", "America/New_York"], ["Toronto", "America/Toronto"],
   ["São Paulo", "America/Sao_Paulo"], ["London", "Europe/London"], ["Paris", "Europe/Paris"], ["Berlin", "Europe/Berlin"],
@@ -32,11 +32,22 @@ function diffLabel(min: number) {
 }
 
 export function HomeDock() {
+  const [expanded, setExpanded] = useState(false);
   const [open, setOpen] = useState<Panel | null>(null);
   const [now, setNow] = useState<Date | null>(null);
   const [copied, setCopied] = useState(false);
+  const tools = useRef<HTMLDivElement>(null);
   useEffect(() => { setNow(new Date()); const t = window.setInterval(() => setNow(new Date()), 1000); return () => window.clearInterval(t); }, []);
-  useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(null); }; window.addEventListener("keydown", k); return () => window.removeEventListener("keydown", k); }, []);
+  useEffect(() => {
+    const close = () => { setExpanded(false); setOpen(null); };
+    const keydown = (event: KeyboardEvent) => { if (event.key === "Escape") close(); };
+    const pointerDown = (event: PointerEvent) => {
+      if (event.target instanceof Node && !tools.current?.contains(event.target)) close();
+    };
+    window.addEventListener("keydown", keydown);
+    window.addEventListener("pointerdown", pointerDown);
+    return () => { window.removeEventListener("keydown", keydown); window.removeEventListener("pointerdown", pointerDown); };
+  }, []);
 
   const url = typeof window === "undefined" ? "https://nataagambia.com" : window.location.origin;
   const text = "Discover The Gambia with NaTAA — Come. Experience. Belong.";
@@ -50,11 +61,16 @@ export function HomeDock() {
     { id: "plan", label: "Plan your trip", icon: <RouteIcon /> },
   ];
 
-  return <>
+  return <div className="home-dock-shell" ref={tools}>
     <nav className="home-dock" aria-label="Quick tools">
-      {items.map(i => <button key={i.id} type="button" aria-label={i.label} title={i.label} aria-expanded={open === i.id} data-active={open === i.id} onClick={() => setOpen(c => c === i.id ? null : i.id)}>{i.icon}</button>)}<NearMe dock />
+      <button type="button" className="home-dock-toggle" aria-label="Open or close Quick Tools" aria-expanded={expanded} onClick={() => { setExpanded(value => !value); setOpen(null); }}>{expanded ? <X /> : <Grid2X2 />}</button>
+      {expanded && <div className="home-dock-menu">
+        {items.map(i => <button key={i.id} type="button" className="home-dock-item" aria-label={i.label} title={i.label} aria-expanded={open === i.id} data-active={open === i.id} onClick={() => { setOpen(current => current === i.id ? null : i.id); setExpanded(false); }}><span className="home-dock-label">{i.label}</span><span className="home-dock-symbol">{i.icon}</span></button>)}
+        <button type="button" className="home-dock-item" aria-label="What's near me" title="What's near me" aria-expanded={open === "near"} data-active={open === "near"} onClick={() => { setOpen("near"); setExpanded(false); }}><span className="home-dock-label">What’s near me?</span><span className="home-dock-symbol"><LocateFixed /></span></button>
+      </div>}
     </nav>
-    {open && <div className="home-dock-panel" role="dialog" aria-label={items.find(i => i.id === open)?.label}>
+    <NearMe trigger={false} open={open === "near"} onOpenChange={value => setOpen(value ? "near" : null)} />
+    {open && open !== "near" && <div className="home-dock-panel" role="dialog" aria-label={items.find(i => i.id === open)?.label}>
       <button type="button" className="home-dock-close" aria-label="Close" onClick={() => setOpen(null)}><X /></button>
       {open === "time" && now && <div>
         <p className="hd-kicker">Local time in The Gambia</p>
@@ -98,5 +114,5 @@ export function HomeDock() {
         <div className="hd-actions"><Link to="/trip-planner" className="hd-btn">Open my trip planner</Link><Link to="/let-us-choose" className="hd-btn hd-btn-ghost">Get recommendations</Link><Link to="/visit" className="hd-btn hd-btn-ghost">Travel essentials</Link></div>
       </div>}
     </div>}
-  </>;
+  </div>;
 }

@@ -26,8 +26,20 @@ export function nearestExperiences(at: [number, number], limit = 8) {
   return matches.sort((a, b) => a.km - b.km).filter(r => { if (seen.has(r.experience.id)) return false; seen.add(r.experience.id); return true; }).slice(0, limit);
 }
 
-export function NearMe({ dock = false }: { dock?: boolean }) {
-  const [open, setOpen] = useState(false);
+type NearMeProps = {
+  dock?: boolean;
+  trigger?: boolean;
+  open?: boolean;
+  onOpenChange?: (open: boolean) => void;
+};
+
+export function NearMe({ dock = false, trigger = true, open: controlledOpen, onOpenChange }: NearMeProps) {
+  const [uncontrolledOpen, setUncontrolledOpen] = useState(false);
+  const open = controlledOpen ?? uncontrolledOpen;
+  const setOpen = (value: boolean) => {
+    if (controlledOpen === undefined) setUncontrolledOpen(value);
+    onOpenChange?.(value);
+  };
   const [origin, setOrigin] = useState<Origin | null>({ label: "Banjul · choose your location for accurate nearby results", at: [13.45535, -16.575646] });
   const [status, setStatus] = useState<string | null>(null);
   const results = useMemo(() => origin ? nearestPlaces(origin.at) : [], [origin]);
@@ -41,7 +53,7 @@ export function NearMe({ dock = false }: { dock?: boolean }) {
       { enableHighAccuracy: true, timeout: 10000 });
   };
   return <>
-    <button type="button" aria-label="What's near me" className={dock ? "near-me-dock-btn" : "near-me-btn"} onClick={() => setOpen(true)}><LocateFixed aria-hidden />{!dock && "What's near me"}</button>
+    {trigger && <button type="button" aria-label="What's near me" className={dock ? "near-me-dock-btn" : "near-me-btn"} onClick={() => setOpen(true)}><LocateFixed aria-hidden />{!dock && "What's near me"}</button>}
     {open && <div className="near-me-overlay" role="dialog" aria-modal="true" aria-label="What's near me" onClick={e => { if (e.target === e.currentTarget) setOpen(false); }}>
       <div className="near-me-panel">
         <header className="near-me-head">

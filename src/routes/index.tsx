@@ -77,6 +77,7 @@ function Index() {
               </div>
 
             </div>
+            <HomeDock />
             <a href="#welcome" className="home-scroll-cue" aria-label="Scroll to welcome"><span>Scroll</span><ChevronDown className="size-7" aria-hidden /></a>
         </ExploreOpening>
 
@@ -109,7 +110,6 @@ function Index() {
       <ImageCredits entries={stats.map(s => ({ label: s.alt, source: s.source, credit: "Original photograph and licence details at source" }))} />
       <HomeTicker />
       <HomeFooter />
-      <HomeDock />
     </div>
   );
 }
