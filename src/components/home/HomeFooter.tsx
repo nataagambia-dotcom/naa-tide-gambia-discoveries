@@ -187,6 +187,7 @@ export function HomeFooter() {
           © {new Date().getFullYear()} <strong>NaTAA Gambia.</strong> All rights reserved.
         </p>
         <span>Let’s Go2 Gambia · Come. Experience. Belong.</span>
+        <span className="hf-app-soon"><strong>NaTAA Gambia App</strong> — Coming Soon</span>
         <a href="#top">
           Back to top <ArrowUp aria-hidden="true" />
         </a>
