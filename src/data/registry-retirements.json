@@ -8,5 +8,10 @@
   "key": "NATAA-ID-G120",
   "replacementKey": "NATAA-ID-G062",
   "reason": "Lamin Island is included in the combined Lamin Lodge destination, not a separate visitor destination."
+ },
+ {
+  "key": "NATAA-ID-G034",
+  "replacementKey": "NATAA-ID-P020",
+  "reason": "Westfield roundabout duplicates Westfield; one visitor destination retains P020 and the retired ID and number remain protected."
  }
 ]

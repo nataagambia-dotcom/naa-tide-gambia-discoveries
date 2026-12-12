@@ -215,3 +215,8 @@
 - [x] Preserve approved introductory panels, photography, typography, routes and responsive behaviour.
 - [ ] Remove remaining AI-generation credit labels stored in place records, island and town photos (homepage, menu, Stories and birding labels done).
 - [x] Verify all seven panels and card destinations on desktop, tablet and phone; run regression tests.
+
+# Westfield duplicate correction
+- [x] Consolidate Westfield under P020, preserving retired G034 identity and aliases.
+- [x] Update linked theme, region and Beyond collections without duplicate memberships.
+- [x] Verify directory, map, old dossier links and registry tests.
