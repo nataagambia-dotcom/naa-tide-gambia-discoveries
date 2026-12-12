@@ -1,12 +1,13 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, MapPin, Search, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Search, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { SeeMore } from "@/components/SeeMore";
 import { RibbonCard } from "@/components/tourism/RibbonCard";
 import { siteType } from "@/lib/classification";
-import { filterRegion, findRegion, regions, regionSites, type RegionFilters } from "@/lib/regions";
+import { RegionStay } from "@/components/tourism/RegionStay";
+import { filterRegion, findRegion, regionCover, regions, regionSites, type RegionFilters } from "@/lib/regions";
 
 const BATCH = 24;
 const TIERS = ["diamond", "platinum", "gold"] as const;
@@ -42,15 +43,24 @@ function RegionPage() {
     void navigate({ search: next, replace: key === "q", resetScroll: false });
   };
   const idx = regions.indexOf(region);
-  return <div className="min-h-screen bg-background"><SiteHeader />
-    <header className="region-hero" data-region={region.slug}><div className="tier-hero-inner">
-      <Link to="/regions" className="theme-back"><ArrowLeft />All regions</Link>
-      <p className="region-num region-num--big">{region.number}</p>
-      <h1>{region.name}</h1><p className="region-hero-tag">{region.tagline}</p><p className="tier-hero-desc">{region.intro}</p>
-      <div className="region-experience"><strong>What to experience</strong><p>{region.experience}</p></div>
-      <p className="tier-hero-count"><strong>{all.length}</strong> places to discover</p>
-    </div></header>
-    <main className="tourism-main">
+  const next = regions[(idx + 1) % regions.length] ?? region;
+  const hero = regionCover(region);
+  const nextPhoto = regionCover(next);
+  const highlights = all.slice(0, 3);
+  return <div className="min-h-screen rg-page" data-region={region.slug}><SiteHeader />
+    <main className="rg-main rg-region">
+      <Link to="/regions" className="rg-back"><ArrowLeft />All regions</Link>
+      {hero && <figure className="rg-hero"><img src={hero.url} alt={hero.alt} /><figcaption>{hero.credit}</figcaption></figure>}
+      <p className="rg-eyebrow rg-accent">DISCOVER THE GAMBIA · REGION {region.number}</p>
+      <h1 className="rg-h1 rg-accent">{region.name}</h1>
+      <h2 className="rg-tag rg-accent">{region.tagline}</h2>
+      <p className="rg-lede">{region.intro}</p>
+      <div className="rg-pills"><a href="#rg-list">{all.length} places to discover ↓</a><a href={`https://www.google.com/maps/search/${encodeURIComponent(region.name + ", The Gambia")}`} target="_blank" rel="noreferrer">Explore regional map ↗</a></div>
+      {highlights.length > 0 && <><h2 className="rg-h2">Regional highlights</h2><p className="rg-lede">{region.experience}</p>
+        <div className="rg-highlights">{highlights.map(s => <Link key={s.key} to="/sites/$siteId" params={{ siteId: s.key }} className="rg-hl">
+          <span className="rg-tagpill">{siteType(s)}</span><h3>{s.title}</h3><p>{s.description}</p><span className="rg-discover">Discover this place →</span>
+        </Link>)}</div></>}
+      <h2 className="rg-h2" id="rg-list">Sites &amp; Attractions</h2>
       <div className="tier-tools">
         <label className="search-field"><Search aria-hidden="true" /><Input aria-label={`Search places in ${region.name}`} placeholder="Search a place, town or NaTAA ID" value={filters.q ?? ""} onChange={e => set("q", e.target.value)} /></label>
         <div className="tier-type-pills" role="group" aria-label="Filter by classification">
@@ -62,7 +72,11 @@ function RegionPage() {
       <div className="ribbon-grid">{visible.map(site => <RibbonCard key={site.key} site={site} type={siteType(site)} />)}</div>
       {results.length === 0 && <div className="empty-collection"><h2>No places found</h2><p>Try another name or classification.</p></div>}
       {page < pages && <SeeMore shown={visible.length} total={results.length} onMore={() => void navigate({ search: { ...filters, page: page + 1 }, resetScroll: false })} onAll={() => void navigate({ search: { ...filters, page: pages }, resetScroll: false })} />}
-      <nav className="region-switch" aria-label="Other regions">{regions.filter(r => r !== region).map(r => <Link key={r.slug} to="/regions/$region" params={{ region: r.slug }} data-region={r.slug}><MapPin aria-hidden="true" />{r.name}<ArrowRight /></Link>)}</nav>
-      {idx >= 0 && <p className="collection-signoff">Come. Experience. Belong.</p>}
+      <h2 className="rg-h2">Discover the next region</h2>
+      <Link to="/regions/$region" params={{ region: next.slug }} className="rg-next" data-region={next.slug}>
+        {nextPhoto && <img src={nextPhoto.url} alt={nextPhoto.alt} loading="lazy" />}
+        <div><small>CONTINUE YOUR DISCOVERY</small><h3>{next.name}</h3><p>{next.tagline}</p><strong>Discover region <ArrowRight /></strong>{nextPhoto && <span className="rg-credit">{nextPhoto.credit}</span>}</div>
+      </Link>
+      <RegionStay regionName={region.name} />
     </main></div>;
 }

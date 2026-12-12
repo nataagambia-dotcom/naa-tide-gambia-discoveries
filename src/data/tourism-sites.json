@@ -7292,7 +7292,7 @@
  },
  {
   "number": 111,
-  "title": "Historic Barra Point Lighthouse",
+  "title": "Barra Point Lighthouse",
   "manuscriptId": "NATAA ID-P039",
   "registryId": "NATAA ID-P039",
   "key": "NATAA-ID-P039",
@@ -7305,8 +7305,8 @@
    "Educational Tourism"
   ],
   "description": "A navigation light was first established at Barra Point in 1863; the metal skeletal lighthouse tower standing today dates to 1893. This maritime landmark is distinct from Fort Bullen.",
-  "storyTitle": "Historic Barra Point Lighthouse — A closer look",
-  "story": "Barra Point’s lighthouse tells a story of maritime navigation and safety at the mouth of the River Gambia.",
+  "storyTitle": "Barra Point Lighthouse — A 133-Year-Old Landmark Still Guiding Ships Today",
+  "story": "A 133-year-old landmark still guiding ships today at the mouth of the River Gambia.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
@@ -7359,6 +7359,7 @@
   "passIncluded": true,
   "categoryLabel": "Heritage Landmarks",
   "searchAliases": [
+   "Historic Barra Point Lighthouse",
    "Historic Barra Point Lighthouse (fortbullen)"
   ],
   "storySections": [
