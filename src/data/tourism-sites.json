@@ -531,7 +531,7 @@
  },
  {
   "number": 9,
-  "title": "Banjul ferry waterfront",
+  "title": "Banjul Waterfront & Ferry Pier",
   "manuscriptId": "NATAA ID-G002",
   "registryId": "NATAA ID-G002",
   "key": "NATAA-ID-G002",
@@ -542,43 +542,44 @@
   "themes": [
    "Community Tourism"
   ],
-  "description": "Watch the river become a highway as passengers and vehicles move towards Barra. This waterfront is a window into the daily life of a country divided by water.",
-  "storyTitle": "Banjul ferry waterfront — A closer look",
-  "story": "Watch the ferry approach from Barra and you will understand why this waterfront is so important. The water separates two banks but the boats connect families, traders and travellers. Observe from a permitted public area, away from vehicle queues and port operations.",
+  "description": "Where the River Gambia widens into the Atlantic at the edge of Banjul, this bustling waterfront pier serves as the classic crossing to Barra, blending ocean breezes, harbor movement, and the everyday rhythm of river passage and people across.",
+  "storyTitle": "Banjul Waterfront & Ferry Pier — A closer look",
+  "story": "The waterfront and ferry pier are one destination: a place to watch the river crossing and begin the journey from Banjul to Barra. Ocean breezes, arriving boats, passengers and traders bring the river passage to life. Observe from permitted public areas, keep clear of vehicle queues and port operations, and allow time for changes to ferry services.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to central Banjul by taxi or public transport; confirm the exact approach locally.",
   "sources": [
-   "Site-specific source not established; see contextual reading below."
+   "Site-specific source not established; see contextual reading below.",
+   "Access Gambia · Tourist Attractions and Excursions"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
-   "Context: The Gambia Official Country Guide",
-   "Context: Access Gambia · Tourist Attractions and Excursions"
+   "The Gambia Official Country Guide",
+   "Access Gambia · Tourist Attractions and Excursions"
   ],
   "reviewRequired": true,
   "photos": [
    {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Banjul%2C_The_Gambia_%28ASTER%29.jpg/1280px-Banjul%2C_The_Gambia_%28ASTER%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Banjul ferry waterfront, The Gambia",
-    "credit": "Photo: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Sci / Wikimedia Commons (Public domain)",
-    "source": "https://commons.wikimedia.org/wiki/File:Banjul,_The_Gambia_(ASTER).jpg",
-    "licenseUrl": ""
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gambia_%28462833158%29.jpg/1280px-Gambia_%28462833158%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Banjul Waterfront & Ferry Pier, The Gambia",
+    "credit": "Photo: Greg Walters from Eaton, United States / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(462833158).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Banjul_Gambia_%282346356098%29.jpg/1280px-Banjul_Gambia_%282346356098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Banjul ferry waterfront, The Gambia",
-    "credit": "Photo: Bart van Poll from All over Europe, Netherlands / Wikimedia Commons (CC BY-SA 2.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Banjul_Gambia_(2346356098).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Gambia_%28462810719%29.jpg/1280px-Gambia_%28462810719%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Banjul Waterfront & Ferry Pier, The Gambia",
+    "credit": "Photo: Greg Walters from Eaton, United States / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_(462810719).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Sunrise_at_the_Gambia_River_in_Banjul%2C_the_Gambia_-_2010.jpg/1280px-Sunrise_at_the_Gambia_River_in_Banjul%2C_the_Gambia_-_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Banjul ferry waterfront, The Gambia",
-    "credit": "Photo: Forbes Johnston / Wikimedia Commons (CC BY 4.0)",
-    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_at_the_Gambia_River_in_Banjul,_the_Gambia_-_2010.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gambia_%26_Senegal_2009_%283687527180%29.jpg/1280px-Gambia_%26_Senegal_2009_%283687527180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Banjul Waterfront & Ferry Pier, The Gambia",
+    "credit": "Photo: Niels Broekzitter from Piershil, The Netherlands / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_%26_Senegal_2009_(3687527180).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   ],
   "mapQuery": null,
@@ -595,7 +596,11 @@
   ],
   "hours": null,
   "passIncluded": true,
-  "categoryLabel": "River Crossing"
+  "categoryLabel": "River Crossing",
+  "heroIntro": "Gateway to the historic town of Barra",
+  "searchAliases": [
+   "Banjul ferry waterfront"
+  ]
  },
  {
   "number": 10,
@@ -1444,21 +1449,21 @@
   "photos": [
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gambia_%28462833158%29.jpg/1280px-Gambia_%28462833158%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Banjul Ferry Terminal, The Gambia",
+    "alt": "Banjul Waterfront & Ferry Pier, The Gambia",
     "credit": "Photo: Greg Walters from Eaton, United States / Wikimedia Commons (CC BY 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_(462833158).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Gambia_%28462810719%29.jpg/1280px-Gambia_%28462810719%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Banjul Ferry Terminal, The Gambia",
+    "alt": "Banjul Waterfront & Ferry Pier, The Gambia",
     "credit": "Photo: Greg Walters from Eaton, United States / Wikimedia Commons (CC BY 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_(462810719).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Gambia_%26_Senegal_2009_%283687527180%29.jpg/1280px-Gambia_%26_Senegal_2009_%283687527180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Banjul Ferry Terminal, The Gambia",
+    "alt": "Banjul Waterfront & Ferry Pier, The Gambia",
     "credit": "Photo: Niels Broekzitter from Piershil, The Netherlands / Wikimedia Commons (CC BY 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:Gambia_%26_Senegal_2009_(3687527180).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
@@ -7287,7 +7292,7 @@
  },
  {
   "number": 111,
-  "title": "Historic Barra Point Lighthouse (fortbullen)",
+  "title": "Historic Barra Point Lighthouse",
   "manuscriptId": "NATAA ID-P039",
   "registryId": "NATAA ID-P039",
   "key": "NATAA-ID-P039",
@@ -7299,9 +7304,9 @@
    "Heritage & Culture",
    "Educational Tourism"
   ],
-  "description": "Historic Barra Point Lighthouse (fortbullen) forms part of the regional tourism landscape.",
-  "storyTitle": "Historic Barra Point Lighthouse (fortbullen) — A closer look",
-  "story": "A lighthouse tells the story of navigation: how vessels found their way towards the river mouth. View only from permitted areas.",
+  "description": "A navigation light was first established at Barra Point in 1863; the metal skeletal lighthouse tower standing today dates to 1893. This maritime landmark is distinct from Fort Bullen.",
+  "storyTitle": "Historic Barra Point Lighthouse — A closer look",
+  "story": "Barra Point’s lighthouse tells a story of maritime navigation and safety at the mouth of the River Gambia.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
@@ -7318,21 +7323,21 @@
   "photos": [
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/James_Island%2C_Gambia_%284129326118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Historic Barra Point Lighthouse (fortbullen) area, The Gambia",
+    "alt": "Historic Barra Point Lighthouse, The Gambia",
     "credit": "Photo: Leonora (Ellie) Enking from East Preston, United Kingdom / Wikimedia Commons (CC BY-SA 2.0)",
     "source": "https://commons.wikimedia.org/wiki/File:James_Island,_Gambia_(4129326118).jpg",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    },
    {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/HMNZS_Gambia_%2848%29_underway_c1945.jpg/1280px-HMNZS_Gambia_%2848%29_underway_c1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Historic Barra Point Lighthouse (fortbullen) area, The Gambia",
+    "alt": "Historic Barra Point Lighthouse, The Gambia",
     "credit": "Photo: U.S. Navy / Wikimedia Commons (Public domain)",
     "source": "https://commons.wikimedia.org/wiki/File:HMNZS_Gambia_(48)_underway_c1945.jpg",
     "licenseUrl": ""
    },
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Sketch_to_illustrate_Paper_on_the_supposed_junction_of_the_Gambia_and_Casamanza_Rivers_-_DPLA_-_4d31d58c051a45dff52453131f147aee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "alt": "Historic Barra Point Lighthouse (fortbullen) area, The Gambia",
+    "alt": "Historic Barra Point Lighthouse, The Gambia",
     "credit": "Photo: Royal Geographical Society (Great Britain) / Wikimedia Commons (Public domain)",
     "source": "https://commons.wikimedia.org/wiki/File:Sketch_to_illustrate_Paper_on_the_supposed_junction_of_the_Gambia_and_Casamanza_Rivers_-_DPLA_-_4d31d58c051a45dff52453131f147aee.jpg",
     "licenseUrl": ""
@@ -7352,7 +7357,26 @@
   ],
   "hours": null,
   "passIncluded": true,
-  "categoryLabel": "Heritage Landmarks"
+  "categoryLabel": "Heritage Landmarks",
+  "searchAliases": [
+   "Historic Barra Point Lighthouse (fortbullen)"
+  ],
+  "storySections": [
+   {
+    "title": "Built & Established",
+    "paragraphs": [
+     "A navigation light was first established at Barra Point in 1863 during the British colonial administration of The Gambia. Originally displayed from a port flagpole, the light was intended to guide vessels safely across the sandbars and into the River Gambia, reducing the risk of shipwrecks at the river mouth.",
+     "The metal skeletal lighthouse tower standing today dates to 1893, making it 133 years old as of 2026, while the site's navigational legacy spans 163 years."
+    ]
+   },
+   {
+    "title": "Connection to Slavery",
+    "paragraphs": [
+     "Whether Barra Point has any wider historical association with slavery remains a subject for historians to ascertain. However, based on NaTAA Gambia’s findings to date, no direct connection between the lighthouse and the transatlantic slave trade has been established.",
+     "The original navigation light of 1863 and the subsequent lighthouse structure were established for maritime navigation and safety, decades after Britain abolished its slave trade in 1807."
+    ]
+   }
+  ]
  },
  {
   "number": 112,
@@ -8366,10 +8390,10 @@
    "Heritage & Culture",
    "Educational Tourism"
   ],
-  "description": "Fort James ruins on Kunta Kinteh Island reveal the military and commercial history of the river; this is a component of the island site.",
+  "description": "Fort James Ruins refers to the surviving walls and remains of the fort building on Kunta Kinteh Island; Kunta Kinteh Island refers to the whole island. Make time to land and explore the ruins with a local guide, rather than simply passing the island by boat.",
   "storyTitle": "Fort James Ruins — A closer look",
-  "story": "Fort James is the ruined fort on Kunta Kinteh Island, not a separate island. Its walls reflect repeated struggles for control of river trade. Retain the sub-site only if NaTAA explicitly permits nested physical assets; otherwise reconcile it with the island entry.",
-  "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
+  "story": "Kunta Kinteh Island and Fort James Ruins are two distinct visitor experiences within the same setting. The island is the wider destination; Fort James Ruins is the historic building and its surviving remains. Passing the island on the river, or visiting the island without seeing the fort remains, does not mean you have visited Fort James Ruins. We encourage every tourist to make time to see the ruins themselves with a local guide, where access and conditions permit, and discover the history held in the surviving walls.",
+  "visitorNote": "Ask your local guide to include a visit to the fort ruins, not just a boat trip past Kunta Kinteh Island. Respect permitted access and fragile masonry; do not climb the surviving walls.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
    "UNESCO · Kunta Kinteh Island and Related Sites"
@@ -9926,21 +9950,21 @@
  },
  {
   "number": 151,
-  "title": "Janjanbureh Methodist Church Ruins",
+  "title": "Historic Methodist Church, Janjanbureh",
   "manuscriptId": "NATAA ID-P053",
   "registryId": "NATAA ID-P053",
   "key": "NATAA-ID-P053",
   "classification": "Platinum",
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
-  "locality": null,
+  "locality": "Janjanbureh",
   "themes": [
    "Heritage & Culture",
    "Religious Tourism"
   ],
-  "description": "Janjanbureh Methodist Church Ruins forms part of the regional tourism landscape.",
-  "storyTitle": "Janjanbureh Methodist Church Ruins — A closer look",
-  "story": "The Methodist ruins offer a tangible reminder of missionary activity in the former Georgetown. Look for surviving masonry and the building's relationship to the historic town. Confirm whether these remains are distinct from the active or historic church entry.",
+  "description": "The historic Methodist church and its surviving remains form one heritage destination in Janjanbureh, reflecting the town’s missionary and educational history.",
+  "storyTitle": "Historic Methodist Church, Janjanbureh — A closer look",
+  "story": "Previously listed separately as Janjanbureh Methodist Church Ruins and Historic Methodist Church, Janjanbureh, this is one visitor destination. Discover its place in the history of the former Georgetown and look at the surviving building fabric with a local guide. Confirm current access and any congregation activities before visiting.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
@@ -9990,7 +10014,11 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Churches",
+  "searchAliases": [
+   "Janjanbureh Methodist Church Ruins"
+  ]
  },
  {
   "number": 152,

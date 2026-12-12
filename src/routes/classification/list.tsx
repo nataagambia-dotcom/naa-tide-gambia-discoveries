@@ -34,7 +34,7 @@ function NumberedList() {
       {q && <button type="button" aria-label="Clear search" onClick={() => setQ("")}><X /></button>}
     </div>
     <p className="numbered-count" aria-live="polite">{rows.length} of {tourismSites.length} places</p>
-    {vacantSlots.length > 0 && <p className="directory-copy">Vacant, kept for future places: {vacantSlots.map(slot => `#${slot.number} (${slot.registryId})`).join(", ")}.</p>}
+    {vacantSlots.length > 0 && <p className="directory-copy">Vacant, kept for future places: {vacantSlots.map(slot => `#${slot.number} (${slot.registryId} · ${slot.classification})`).join(", ")}.</p>}
     {retiredSites.some(site => !vacantKeys.has(site.key)) && <p className="directory-copy">List numbers {retiredSites.filter(site => !vacantKeys.has(site.key)).map(site => site.number).sort((a, b) => a - b).join(" and ")} are retired from separate listings. Their permanent IDs and numbers remain protected; searches and old links lead to the combined destination.</p>}
     {registryReservations.length > 0 && <p className="directory-copy">Reserved identities awaiting registration: {registryReservations.map(item => `${item.name} (${item.registryId}, list number ${item.number})`).join("; ")}.</p>}
     <ol className="numbered-list">

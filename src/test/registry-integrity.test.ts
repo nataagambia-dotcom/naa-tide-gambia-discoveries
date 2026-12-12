@@ -14,7 +14,7 @@ import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, registr
   });
 
   it("keeps all six supplied additions in continuous order with their cross-checked permanent IDs", () => {
-    expect(tourismSites).toHaveLength(235);
+    expect(tourismSites).toHaveLength(233);
     expect(tourismSites.filter(site => site.number >= 202 && site.number <= 207).map(site => [site.number, site.title, site.registryId])).toEqual([
       [202, "Niumi Biosphere Reserve", "NATAA ID-D015"],
       [203, "Sare Firasu Hill", "NATAA ID-D016"],

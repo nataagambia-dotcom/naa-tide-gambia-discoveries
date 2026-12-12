@@ -220,3 +220,7 @@
 - [x] Consolidate Westfield under P020, preserving retired G034 identity and aliases.
 - [x] Update linked theme, region and Beyond collections without duplicate memberships.
 - [x] Verify directory, map, old dossier links and registry tests.
+
+# Approved duplicate corrections
+- [x] Clarify separate island/fort visits, merge the church and ferry duplicates, leave #159 and #22 vacant, and update lighthouse history.
+- [x] Verify profiles, collections, searches, old links and the vacant-number list.

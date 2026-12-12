@@ -35,6 +35,7 @@ export function matchesSiteQuery(site: TourismSite, raw: string | number, extra 
   }
   if (/^\d+$/.test(n)) return Number(n) === Number(site.number);
   const qid = idNorm(q);
+  if (qid && site.searchAliases?.some(alias => idNorm(alias).includes(qid))) return true;
   if (qid.length >= 4 && [site.registryId, site.manuscriptId, site.key].some(id => id && idNorm(id).includes(qid))) return true;
   if (site.key === "NATAA-ID-P001" && qid.length >= 4 && idNorm("Never Again Memorial").includes(qid)) return true;
   if (site.key === "NATAA-ID-P020" && qid && ["Westfield Junction", "Westfield Roundabout"].some(alias => idNorm(alias).includes(qid))) return true;

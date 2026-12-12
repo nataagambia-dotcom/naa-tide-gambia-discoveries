@@ -13,5 +13,17 @@
   "key": "NATAA-ID-G034",
   "replacementKey": "NATAA-ID-P020",
   "reason": "Westfield roundabout duplicates Westfield; one visitor destination retains P020 and the retired ID and number remain protected."
+ },
+ {
+  "key": "NATAA-ID-P060",
+  "replacementKey": "NATAA-ID-P053",
+  "vacant": true,
+  "reason": "Owner confirmed one Methodist church destination; leave #159 / P060 vacant for a future owner-approved Platinum place."
+ },
+ {
+  "key": "NATAA-ID-G010",
+  "replacementKey": "NATAA-ID-G002",
+  "vacant": true,
+  "reason": "Owner consolidated Banjul Waterfront & Ferry Pier; leave #22 / G010 vacant for a future owner-approved Gold place."
  }
 ]
