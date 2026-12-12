@@ -559,22 +559,28 @@ body { font-family: var(--font-sans); }
 .menu-icon-list .menu-category-control:hover svg.menu-big-icon { color: var(--brand-red); }
 
 /* Themes */
-.theme-grid { display: grid; gap: 26px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 275px), 1fr)); margin-top: 32px; }
-.theme-card { border-radius: 8px; overflow: hidden; background: var(--card); border: 1px solid var(--border); display: flex; flex-direction: column; }
-.theme-card:hover { border-color: var(--theme); box-shadow: var(--shadow-elegant); }
+.theme-grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 285px), 1fr)); margin-top: 32px; }
+.theme-card { border-radius: 18px; overflow: hidden; background: color-mix(in oklab, var(--theme) 14%, var(--card)); border: 1px solid color-mix(in oklab, var(--theme) 30%, var(--border)); border-top: 5px solid var(--theme); display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.theme-card:hover, .theme-card:focus-within { border-color: var(--theme); transform: translateY(-4px); box-shadow: 0 16px 32px -18px color-mix(in oklab, var(--theme) 65%, transparent); }
 .theme-card-link { display: flex; flex-direction: column; color: inherit; flex: 1; }
 .theme-card-link:focus-visible { outline: 3px solid var(--theme); outline-offset: -3px; }
 .theme-card figure { position: relative; aspect-ratio: 16 / 10; background: color-mix(in oklab, var(--theme) 12%, var(--card)); margin: 0; }
 .theme-card figure img { width: 100%; height: 100%; object-fit: cover; }
 .theme-icon { flex: none; width: 40px; height: 40px; border-radius: 6px; display: grid; place-items: center; background: color-mix(in oklab, var(--theme) 9%, var(--card)); color: var(--theme); }
 .theme-icon svg { width: 25px; height: 25px; }
-.theme-num { position: absolute; top: 14px; left: 14px; background: var(--theme); color: var(--category-label-foreground); font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 4px; font-variant-numeric: tabular-nums; }
-.theme-card-body { padding: 20px 22px 16px; display: flex; flex-direction: column; flex: 1; }
-.theme-card-heading { display: flex; align-items: center; gap: 12px; min-height: 56px; }
-.theme-card-body h2 { font-family: var(--font-sans); font-weight: 600; font-size: 18px; letter-spacing: 0; color: var(--foreground); line-height: 1.4; overflow-wrap: anywhere; }
-.theme-card-body p { font-size: 13px; color: var(--muted-foreground); margin: 12px 0 18px; line-height: 1.65; min-height: 43px; }
-.theme-count { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: auto; padding-top: 13px; border-top: 1px solid var(--border); font-size: 12px; font-weight: 600; color: var(--theme); }
-.theme-count svg { width: 17px; height: 17px; flex: none; }
+.theme-card .theme-icon { position: absolute; top: -28px; right: 22px; width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; background: var(--theme); color: var(--category-label-foreground); border: 4px solid var(--card); box-shadow: 0 6px 15px -8px var(--theme); }
+.theme-card .theme-icon svg { width: 27px; height: 27px; }
+.theme-num { position: absolute; top: 14px; left: 14px; background: var(--theme); color: var(--category-label-foreground); font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 7px 12px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.theme-card-body { position: relative; padding: 38px 22px 22px; display: flex; flex-direction: column; flex: 1; background: linear-gradient(145deg, color-mix(in oklab, var(--theme) 17%, var(--card)), color-mix(in oklab, var(--theme) 5%, var(--card))); }
+.theme-card-heading { display: flex; align-items: center; min-height: 56px; }
+.theme-card-body h2 { font-family: var(--font-sans); font-weight: 750; font-size: 22px; letter-spacing: -.025em; color: var(--foreground); line-height: 1.25; overflow-wrap: anywhere; }
+.theme-card-body p { font-size: 14px; color: var(--foreground); margin: 12px 0 24px; line-height: 1.65; }
+.theme-count { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: auto; padding-top: 16px; border-top: 1px solid color-mix(in oklab, var(--theme) 25%, transparent); font-size: 12px; font-weight: 700; color: var(--theme); }
+.theme-count > span { background: color-mix(in oklab, var(--theme) 10%, var(--card)); padding: 7px 11px; border-radius: 999px; }
+.theme-count svg { width: 32px; height: 32px; padding: 8px; border-radius: 50%; background: var(--theme); color: var(--category-label-foreground); flex: none; transition: transform .2s; }
+.theme-card:hover .theme-count svg { transform: translateX(3px); }
+.theme-card > .theme-credit { margin: 0; padding: 10px 16px; background: var(--card); font-size: 10px; line-height: 1.5; overflow-wrap: anywhere; }
+@media (prefers-reduced-motion: reduce) { .theme-card, .theme-count svg { transition: none; } .theme-card:hover, .theme-card:focus-within, .theme-card:hover .theme-count svg { transform: none; } }
 .labelled-media, .food-card > figure, .st-card > figure { position: relative; min-width: 0; }
 .card-labels { position: absolute; inset: 12px 12px auto; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; column-gap: 14px; z-index: 2; pointer-events: none; }
 .card-labels .category-label { position: static; display: inline-flex; max-width: 100%; margin: 0; padding: 6px 10px; border-radius: 4px; background: var(--category-colour); color: var(--category-label-foreground); font-family: var(--font-sans); font-size: 11px; font-weight: 600; line-height: 1.4; letter-spacing: 0; text-transform: none; text-shadow: none; overflow-wrap: anywhere; }

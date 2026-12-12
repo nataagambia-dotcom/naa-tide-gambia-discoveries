@@ -44,6 +44,7 @@ use the editor.
 - Trip planner selections live in browser storage (src/lib/trip-planner.ts) until the user's own Supabase is connected. Why: no backend yet.
 - Long lists use "See more options / See all" (page param = batches shown), never page-by-page Previous/Next. Why: user finds paging through pages tedious.
 - Theme accents use semantic travel-theme CSS tokens; CardLabels shares visual category aliases and tier pairing without changing source tags or classifications. Why: discovery cards stay consistent without altering registry identities or filters.
+- Theme gateway cards use their existing travel-theme token for tinted panels, rim, numbered tag and static icon; scope presentation to theme cards. Why: distinctive gateways must not recolour site classifications or change catalogue membership.
 - Classification pages (src/lib/classification.ts) order sites by the user's master list and use shared CardLabels corner positioning. Why: classification and theme stay separated consistently across cards.
 - Tourism map theme filter uses the 27 themes (src/data/themes.json, by slug), not manuscript theme tags. Why: user correction.
 - Trip planner page lives at /trip-planner; experiences are stored as 'ttd:<slug>' keys beside site keys in the same browser list. Why: one list for sites and experiences until Supabase is connected.
