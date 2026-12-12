@@ -4,9 +4,10 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteCard } from "@/components/tourism/SiteCard";
 import { NearMe } from "@/components/home/NearMe";
 import { towns } from "@/lib/discover";
-import { mapsUrl } from "@/lib/tourism";
+import { mapsUrl, tourismSites } from "@/lib/tourism";
+import { primaryType } from "@/lib/site-types";
 import { toggleTrip, useTripPlanner } from "@/lib/trip-planner";
-import { buildItinerary, type PlannerPreferences } from "@/lib/smart-planner";
+import { buildItinerary, moodThemeSlugs, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
 import { companionPhotos, quickPhotos } from "./planner-photos";
 
 const groups = [
@@ -19,7 +20,6 @@ const titles = ["Who are you exploring with?", "Where are you right now?", "How 
 const subtitles = ["Every adventure is different. Tell us who is coming along.", "Help us find experiences that make sense for your journey.", "Make every moment count, at your own pace.", "Choose the experiences that speak to you."];
 const stages = ["Travel Companions", "Location", "Time", "Mood", "Your Adventure Starts!"];
 const durationFor = ["2 hours", "2 hours", "Half a day", "Full day", "Weekend", "3 days", "7 days", "10 days", "Full day"];
-const moodThemes: string[][] = [["adventure-tourism"], ["wellness-escape", "beaches-coast"], ["heritage-culture"], ["nature-wildlife", "birding"], ["beaches-coast"], ["food-gastronomy"], ["beaches-coast", "rivers-wetlands"], ["nature-wildlife", "educational-tourism"], ["religious-spiritual-travel"], ["rural-tourism", "community-tourism"], ["festivals-events-tourism"], ["responsible-tourism"], ["sustainable-tourism", "ecotourism"], [], []];
 const QUICK = [
   { title: "Where to Go", sub: "Let us help you discover where to go and what to experience.", href: "#smart-travel-planner" },
   { title: "Experienced Guides & Tour Operators", sub: "Let our local experts take you there.", search: { section: "essentials", cat: "Tour Guides & Tour Operators" } },
@@ -27,11 +27,12 @@ const QUICK = [
   { title: "Getting Around", sub: "Reliable drivers all round the clock", search: { section: "essentials", cat: "Transport & Mobility" } },
   { title: "NaTAA Partner Services", sub: "Tourism services for all your travel needs.", search: { section: "partners" } },
 ];
-const base: PlannerPreferences = { status: "", company: "", duration: "Full day", mood: "", themes: [], origin: [13.4404292, -16.7155661], startPlace: "Kololi", transport: "Private car / taxi", pace: "Balanced", time: "09:00", date: "", budget: "Flexible", needs: [], country: "" };
+const base: PlannerPreferences = { status: "", company: "", duration: "Full day", mood: "", faith: "", themes: [], origin: [13.4404292, -16.7155661], startPlace: "Kololi", transport: "Private car / taxi", pace: "Balanced", time: "09:00", date: "", budget: "Flexible", needs: [], country: "" };
 
 export function SmartPlanner() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<number[][]>([[], [], [], []]);
+  const [faith, setFaith] = useState<FaithPreference>("");
   const [town, setTown] = useState("");
   const [custom, setCustom] = useState("");
   const [overrides, setOverrides] = useState<Record<string, number>>({});
@@ -43,6 +44,9 @@ export function SmartPlanner() {
     const t = towns.find((x) => x.name.toLowerCase() === town.trim().toLowerCase());
     const time = answers[2]?.[0];
     const moods = answers[3] ?? [];
+    const selectedMoods = moods
+      .map((m) => groups[3]?.[m])
+      .filter((mood): mood is string => Boolean(mood));
     const customHours = Number.parseFloat(custom);
     let duration = time === undefined ? "Full day" : durationFor[time] ?? "Full day";
     if (time === 8 && customHours) duration = customHours <= 2 ? "2 hours" : customHours <= 5 ? "Half a day" : "Full day";
@@ -51,22 +55,36 @@ export function SmartPlanner() {
       company: groups[0]?.[answers[0]?.[0] ?? -1] ?? "",
       status: groups[1]?.[answers[1]?.[0] ?? -1] ?? "",
       duration,
-      themes: [...new Set(moods.flatMap((m) => moodThemes[m] ?? []))],
+      mood: selectedMoods.join("|"),
+      faith,
+      themes: [...new Set(selectedMoods.flatMap((mood) => moodThemeSlugs[mood] ?? []))],
       ...(t ? { origin: [t.lat, t.lng] as [number, number], startPlace: t.name } : {}),
     };
-  }, [answers, town, custom]);
+  }, [answers, town, custom, faith]);
   const stops = useMemo(() => (step === 4 ? buildItinerary(prefs, 0, [], overrides).flatMap((d) => d.stops) : []), [step, prefs, overrides]);
   const pending = stops.filter((s) => !visited.includes(s.site.key));
   const done = stops.filter((s) => visited.includes(s.site.key));
   const remaining = pending.reduce((a, s) => a + s.minutes, 0);
+  const faithRequired = answers[3]?.includes(8) ?? false;
 
-  const choose = (i: number) =>
+  const choose = (i: number) => {
+    if (step === 3 && i === 8 && (answers[3]?.includes(i) ?? false)) setFaith("");
     setAnswers((old) => old.map((a, n) => (n !== step ? a : step === 3 ? (a.includes(i) ? a.filter((x) => x !== i) : [...a, i]) : [i])));
+  };
   const next = () => {
+    if (step === 3 && faithRequired && !faith) return;
     setStep((s) => s + 1);
     if (step === 3) requestAnimationFrame(() => document.getElementById("smart-travel-planner")?.scrollIntoView({ behavior: "smooth" }));
   };
-  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setTown(""); setCustom(""); setOverrides({}); setVisited([]); };
+  const skip = () => {
+    setAnswers((old) => old.map((a, n) => (n === step ? [] : a)));
+    if (step === 3) {
+      setFaith("");
+      requestAnimationFrame(() => document.getElementById("smart-travel-planner")?.scrollIntoView({ behavior: "smooth" }));
+    }
+    setStep((s) => s + 1);
+  };
+  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setTown(""); setCustom(""); setOverrides({}); setVisited([]); };
 
   return (
     <div className="np-page">
@@ -101,12 +119,24 @@ export function SmartPlanner() {
                 return <button key={x} className={`np-tile ${sel ? "selected" : ""}`} aria-pressed={sel} onClick={() => choose(i)}>{photo && <img src={photo} alt="" />}<strong>{x}</strong></button>;
               })}
             </div>
+            {step === 3 && faithRequired && (
+              <fieldset className="np-faith">
+                <legend>Which religion do you practice?</legend>
+                <p>Choose one so we can match your faith recommendations.</p>
+                <div className="np-faith-options">
+                  {(["Muslim", "Christian"] as const).map((option) => (
+                    <button key={option} type="button" className={`np-faith-option ${faith === option ? "selected" : ""}`} aria-pressed={faith === option} onClick={() => setFaith(option)}>{option}</button>
+                  ))}
+                </div>
+                {!faith && <p role="status">Select Muslim or Christian to continue.</p>}
+              </fieldset>
+            )}
             {step === 1 && <label className="np-field">Current town or region (optional)<input type="text" list="np-towns" placeholder="e.g. Banjul" value={town} onChange={(e) => setTown(e.target.value)} /><datalist id="np-towns">{towns.map((t) => <option key={t.slug} value={t.name} />)}</datalist></label>}
             {step === 2 && answers[2]?.includes(8) && <label className="np-field">Your available time<input type="text" placeholder="e.g. 5 hours" value={custom} onChange={(e) => setCustom(e.target.value)} /></label>}
             <div className="np-nav">
               {step > 0 && <button className="np-btn" onClick={() => setStep((s) => s - 1)}>Back</button>}
-              <button className="np-btn" onClick={() => { setAnswers((o) => o.map((a, n) => (n === step ? [] : a))); next(); }}>Skip this question</button>
-              <button className="np-btn primary" onClick={next}>{step === 3 ? "Discover my adventure" : "Continue"}</button>
+              <button className="np-btn" onClick={skip}>Skip this question</button>
+              <button className="np-btn primary" onClick={next} disabled={step === 3 && faithRequired && !faith}>{step === 3 ? "Discover my adventure" : "Continue"}</button>
             </div>
           </section>
         ) : (
@@ -118,7 +148,7 @@ export function SmartPlanner() {
               <p>Congratulations! You’re ready to discover The Gambia.</p>
               <p>Your time. Your interests. Your Gambia.</p>
             </div>
-            <p>{answers.map((a, i) => a.map((j) => groups[i]?.[j]).join(", ")).filter(Boolean).join(" · ")}{town && ` · Starting near ${prefs.startPlace}`}</p>
+            <p>{answers.map((a, i) => a.map((j) => groups[i]?.[j]).join(", ")).filter(Boolean).join(" · ")}{prefs.faith && ` · ${prefs.faith} faith sites`}{town && ` · Starting near ${prefs.startPlace}`}</p>
             <p><b>{done.length} of {stops.length} places explored</b></p>
             <progress className="np-bar" max={stops.length || 1} value={done.length} />
             {stops.length === 0 && <p>No NaTAA places fit these choices. Try more time or another mood.</p>}
@@ -129,10 +159,10 @@ export function SmartPlanner() {
                 <article key={s.site.key} className={`np-result ${j === 0 ? "next-stop" : ""}`}>
                   {j === 0 && <div className="status">YOUR NEXT STOP</div>}
                   <div className="np-result-body">
-                    <Link to="/sites/$siteId" params={{ siteId: s.site.key }} className="np-result-card"><SiteCard site={s.site} label={s.site.categoryLabel} /></Link>
+                    <div className="np-result-card"><SiteCard site={s.site} label={primaryType(s.site, tourismSites)} /></div>
                     <div>
                       <p className="note">≈ {s.travel} min transfer · {s.km.toFixed(1)} km</p>
-                      <label>Time at this place: <b>{s.minutes} min</b><input type="range" min={15} max={180} step={15} value={s.minutes} onChange={(e) => setOverrides((o) => ({ ...o, [s.site.key]: Number(e.target.value) }))} /></label>
+                      <label>Time to spend at this place: <b>{s.minutes} min</b><input type="range" min={15} max={180} step={15} value={s.minutes} onChange={(e) => setOverrides((o) => ({ ...o, [s.site.key]: Number(e.target.value) }))} /></label>
                       <div className="visit-actions">
                         <button className="np-btn primary" onClick={() => setVisited((v) => [...v, s.site.key])}>✓ Already Visited</button>
                         <button className="np-btn" onClick={() => toggleTrip(s.site.key)}>{inTrip ? "✓ In my trip" : "+ Add to my trip"}</button>

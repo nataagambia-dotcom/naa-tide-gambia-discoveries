@@ -5242,6 +5242,14 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .np-tile.selected::after{content:'✓';position:absolute;right:12px;top:12px;background:#087347;color:#fff;border-radius:50%;padding:5px 10px}
 .np-field{display:grid;gap:6px}
 .np-field input{padding:12px;border:1px solid #ccd3da;border-radius:10px;font:inherit;width:100%}
+.np-faith{margin:24px 0;padding:22px;border:2px solid #e8bc19;border-radius:18px;background:#f7faf8}
+.np-faith legend{padding:0 8px;color:#103c70;font-size:20px;font-weight:700}
+.np-faith p{margin:0 0 14px}
+.np-faith-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.np-faith-option{border:2px solid #073e78;border-radius:14px;padding:16px;background:#fff;color:#073e78;font:inherit;font-size:18px;font-weight:700;cursor:pointer}
+.np-faith-option.selected{border-color:#087347;background:#087347;color:#fff}
+.np-faith-option:focus-visible{outline:3px solid #e8bc19;outline-offset:3px}
+.np-btn:disabled{cursor:not-allowed;opacity:.5}
 .np-nav{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap;margin:30px 0}
 .np-celebrate{position:relative;overflow:hidden;text-align:center;padding:32px 16px;margin:12px 0 24px;border:1px solid #eadca5;border-radius:20px;background:linear-gradient(120deg,#fff,#fff9e6,#fff);color:#103c70}
 .np-celebrate h1{margin:8px 0;font-size:clamp(23px,3vw,32px);font-weight:700}

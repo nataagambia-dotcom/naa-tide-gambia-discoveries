@@ -68,3 +68,4 @@ use the editor.
 - Hidden Islands uses src/data/islands.json and /wonders/hidden-islands; resolve registry metadata from existing site keys, leave unmatched IDs unassigned, and keep discovery hearts session-only. Why: manuscript discoveries must not silently register or duplicate places.
 - Sites type pills: src/lib/site-types.ts rules, URL `type`, non-empty only; a record's `categoryLabel` overrides inference. Why: labels must be academically exact.
 - Data-file rules (themes, regions, top picks, map pins, things-to-do, news) live in src/data/AGENTS.md.
+- Planner interests combine curated theme keys with explicit site tags; Spiritual Discovery requires Muslim or Christian and uses only explicitly identified records. Why: prevent unrelated or empty recommendations.

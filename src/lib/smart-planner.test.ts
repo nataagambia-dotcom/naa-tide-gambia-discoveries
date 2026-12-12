@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import {
   buildItinerary,
+  faithForSite,
+  matchesPlannerMood,
   transferMinutes,
   tripLength,
   type PlannerPreferences,
@@ -10,6 +12,7 @@ const p: PlannerPreferences = {
   company: "Family Trip",
   duration: "Full day",
   mood: "",
+  faith: "",
   themes: [],
   origin: [13.4404292, -16.7155661],
   startPlace: "Kololi",
@@ -57,5 +60,78 @@ describe("personal travel planning", () => {
       .find((s) => s.site.key === first.site.key);
     expect(updated?.minutes).toBe(120);
     expect(updated?.leave).toBe((updated?.arrive ?? 0) + 120);
+  });
+  it("offers more than three places on a full-day balanced plan", () => {
+    const stops = buildItinerary(p).flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThan(3);
+    expect(stops.length).toBeLessThanOrEqual(6);
+  });
+  it("uses adventure-tagged places instead of falling back to the whole registry", () => {
+    const stops = buildItinerary({
+      ...p,
+      mood: "Adventure & Discovery",
+      themes: ["adventure-tourism"],
+    }).flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThan(0);
+    for (const stop of stops) expect(stop.site.themes).toContain("Adventure & Outdoor");
+  });
+  it("requires a faith choice before recommending spiritual places", () => {
+    const stops = buildItinerary({
+      ...p,
+      mood: "Spiritual Discovery",
+      themes: ["religious-spiritual-travel"],
+    }).flatMap((day) => day.stops);
+    expect(stops).toEqual([]);
+  });
+  it("recommends only explicitly identified Muslim places for Muslim faith travel", () => {
+    const stops = buildItinerary({
+      ...p,
+      duration: "10 days",
+      mood: "Spiritual Discovery",
+      faith: "Muslim",
+      themes: ["religious-spiritual-travel"],
+    }).flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThan(0);
+    expect(stops.map((stop) => stop.site.key)).toContain("NATAA-ID-G007");
+    for (const stop of stops) expect(faithForSite(stop.site)).toBe("Muslim");
+  });
+  it("recommends only explicitly identified Christian places for Christian faith travel", () => {
+    const stops = buildItinerary({
+      ...p,
+      duration: "10 days",
+      mood: "Spiritual Discovery",
+      faith: "Christian",
+      themes: ["religious-spiritual-travel"],
+    }).flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThan(0);
+    expect(stops.map((stop) => stop.site.key)).toContain("NATAA-ID-P013");
+    for (const stop of stops) expect(faithForSite(stop.site)).toBe("Christian");
+  });
+  it("uses explicit border connections for cross-border recommendations", () => {
+    const stops = buildItinerary({
+      ...p,
+      duration: "10 days",
+      mood: "Cross-border Experiences",
+      themes: [],
+    }).flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThan(0);
+    expect(stops.map((stop) => stop.site.key)).toContain("NATAA-ID-G055");
+    for (const stop of stops) {
+      const text = `${stop.site.title} ${stop.site.categoryLabel ?? ""} ${stop.site.description}`;
+      expect(text).toMatch(/cross.border|borderland|border village|frontier|boundary pillar|senegal/i);
+    }
+  });
+  it("keeps every result connected to at least one selected interest", () => {
+    const selected = ["Culture & Heritage", "Beach & Coastal Leisure"];
+    const stops = buildItinerary({
+      ...p,
+      duration: "3 days",
+      mood: selected.join("|"),
+      themes: ["heritage-culture", "beaches-coast"],
+    }).flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThan(0);
+    for (const stop of stops) {
+      expect(selected.some((mood) => matchesPlannerMood(stop.site, mood))).toBe(true);
+    }
   });
 });

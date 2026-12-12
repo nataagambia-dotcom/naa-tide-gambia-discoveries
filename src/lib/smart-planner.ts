@@ -12,11 +12,13 @@ export const durations = [
   "7 days",
   "10 days",
 ];
+export type FaithPreference = "" | "Muslim" | "Christian";
 export type PlannerPreferences = {
   status: string;
   company: string;
   duration: string;
   mood: string;
+  faith: FaithPreference;
   themes: string[];
   origin: [number, number];
   startPlace: string;
@@ -62,16 +64,71 @@ export function visitMinutes(site: TourismSite) {
   if (/beach|forest|national park|reserve/i.test(site.title)) return 90;
   return 60;
 }
-const moods: Record<string, RegExp> = {
-  "Relax & recharge": /beach|wellness|coast/,
-  Romance: /beach|river|wellness/,
-  Adventure: /outdoor|nature|water|wildlife/,
-  "Learn & discover": /heritage|educational|museum/,
-  "Connect with locals": /community|village|market|arts/,
-  "Faith & reflection": /spiritual|christian|mosque|church/,
-  "Family fun": /nature|beach|educational/,
-  "Team bonding": /outdoor|community|sports/,
+export const moodThemeSlugs: Record<string, string[]> = {
+  "Adventure & Discovery": ["adventure-tourism"],
+  "Relaxation & Escape": ["wellness-escape", "beaches-coast"],
+  "Culture & Heritage": ["heritage-culture"],
+  "Nature & Wildlife": ["nature-wildlife", "birding"],
+  "Beach & Coastal Leisure": ["beaches-coast"],
+  "Food & Local Flavours": ["food-gastronomy"],
+  "Romantic Getaway": ["beaches-coast", "rivers-wetlands"],
+  "Family Fun": ["nature-wildlife", "educational-tourism"],
+  "Spiritual Discovery": ["religious-spiritual-travel"],
+  "Rural & Community Experiences": ["rural-tourism", "community-tourism"],
+  "Entertainment & Nightlife": ["festivals-events-tourism"],
+  "Regenerative Experiences": ["responsible-tourism"],
+  "Sustainable Travel": ["sustainable-tourism", "ecotourism"],
+  "Cross-border Experiences": [],
+  "Surprise Me": [],
 };
+const moodSiteThemes: Record<string, string[]> = {
+  "Adventure & Discovery": ["Adventure & Outdoor"],
+  "Relaxation & Escape": ["Wellness & Escape", "Wellness Escape", "Beaches & Coast"],
+  "Culture & Heritage": ["Heritage & Culture"],
+  "Nature & Wildlife": ["Nature & Wildlife", "Birding"],
+  "Beach & Coastal Leisure": ["Beaches & Coast"],
+  "Food & Local Flavours": ["Food & Gastronomy"],
+  "Romantic Getaway": ["Beaches & Coast", "Rivers & Wetlands", "Wellness & Escape", "Wellness Escape"],
+  "Family Fun": ["Nature & Wildlife", "Educational Tourism", "Beaches & Coast"],
+  "Rural & Community Experiences": ["Rural Tourism", "Community Tourism", "Village & Community"],
+  "Regenerative Experiences": ["Sustainable Tourism", "Ecotourism"],
+  "Sustainable Travel": ["Sustainable Tourism", "Ecotourism"],
+};
+const curatedKeys = new Map(
+  allThemes.map((theme) => [
+    theme.slug,
+    new Set(theme.categories.flatMap((category) => category.siteKeys)),
+  ]),
+);
+
+/** Faith recommendations require an explicit Muslim or Christian identity in the registry record. */
+export function faithForSite(site: TourismSite): FaithPreference {
+  const title = site.title.toLowerCase();
+  const christianTitle = /christian|church|cathedral|chapel|catholic|anglican|methodist/.test(title);
+  const muslimTitle = /muslim|islam|mosque/.test(title);
+  if (christianTitle !== muslimTitle) return christianTitle ? "Christian" : "Muslim";
+  if (!site.themes.includes("Religious Tourism")) return "";
+  const body = `${site.description} ${site.story}`.toLowerCase();
+  const christian = /christian|church|cathedral|chapel|catholic|anglican|methodist/.test(body);
+  const muslim = /muslim|islam|mosque/.test(body);
+  return christian === muslim ? "" : christian ? "Christian" : "Muslim";
+}
+
+export function matchesPlannerMood(
+  site: TourismSite,
+  mood: string,
+  faith: FaithPreference = "",
+) {
+  if (mood === "Spiritual Discovery") return Boolean(faith) && faithForSite(site) === faith;
+  if (mood === "Surprise Me") return true;
+  if (mood === "Cross-border Experiences") {
+    const text = `${site.title} ${site.categoryLabel ?? ""} ${site.description}`;
+    return /cross.border|borderland|border village|frontier|boundary pillar|senegal/i.test(text);
+  }
+  const curated = (moodThemeSlugs[mood] ?? []).some((slug) => curatedKeys.get(slug)?.has(site.key));
+  const tagged = (moodSiteThemes[mood] ?? []).some((theme) => site.themes.includes(theme));
+  return curated || tagged;
+}
 export function buildItinerary(
   p: PlannerPreferences,
   seed = 0,
@@ -86,16 +143,17 @@ export function buildItinerary(
       .filter((t) => p.themes.includes(t.slug))
       .flatMap((t) => t.categories.flatMap((c) => c.siteKeys)),
   );
+  const selectedMoods = p.mood.split("|").filter(Boolean);
+  const matchesInterests = (site: TourismSite) =>
+    selectedMoods.length
+      ? selectedMoods.some((mood) => matchesPlannerMood(site, mood, p.faith))
+      : !p.themes.length || selectedKeys.has(site.key);
   const pool = mapPlaces.filter(
-    ({ site }) =>
-      !site.reviewRequired &&
-      !removed.includes(site.key) &&
-      (!p.themes.length || selectedKeys.has(site.key)) &&
-      (p.mood !== "Explore hidden gems" || site.classification === "Gold"),
+    ({ site }) => !removed.includes(site.key) && matchesInterests(site),
   );
   const used = new Set<string>();
   let position = p.origin;
-  const maxStops = p.pace === "Easy-going" ? 2 : p.pace === "Packed with discoveries" ? 5 : 3;
+  const maxStops = p.pace === "Easy-going" ? 4 : p.pace === "Packed with discoveries" ? 8 : 6;
   return Array.from({ length: length.days }, (_, d) => {
     let cursor = begin;
     const end = Math.min(begin + length.minutes, 24 * 60);
@@ -112,7 +170,9 @@ export function buildItinerary(
           );
           const breakBefore = stops.length === 2 ? 45 : 0;
           const text = `${x.site.title} ${x.site.themes.join(" ")}`.toLowerCase();
-          const moodScore = moods[p.mood]?.test(text) ? 25 : 0;
+          const interestScore = selectedMoods.filter((mood) =>
+            matchesPlannerMood(x.site, mood, p.faith),
+          ).length * 35;
           const familyScore =
             /kids|family|school|parents/i.test(p.company) && /educational|nature|beach/.test(text)
               ? 15
@@ -124,7 +184,7 @@ export function buildItinerary(
             travel,
             minutes,
             breakBefore,
-            score: km - moodScore - familyScore - variety,
+            score: km - interestScore - familyScore - variety,
           };
         })
         .filter((x) => cursor + x.travel + x.minutes + x.breakBefore <= end)
