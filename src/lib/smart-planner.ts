@@ -13,12 +13,27 @@ export const durations = [
   "10 days",
 ];
 export type FaithPreference = "" | "Muslim" | "Christian";
+export type FaithInterestOption = { id: string; label: string; description: string };
+export const faithInterestOptions: Record<Exclude<FaithPreference, "">, FaithInterestOption[]> = {
+  Muslim: [
+    { id: "islamic-heritage", label: "Mosques & Islamic heritage", description: "Mosques, Islamic learning and places of Muslim remembrance." },
+    { id: "halal-food", label: "Halal food & local flavours", description: "Add a food-market stop and consult the Halal Gastronomy guide." },
+    { id: "halal-culture", label: "Modest fashion & local crafts", description: "Discover tailors, textiles, markets and Gambian artisan traditions." },
+    { id: "faith-reflection", label: "Coast, river & reflection", description: "Add peaceful coastal, riverside and wellness settings to your journey." },
+  ],
+  Christian: [
+    { id: "christian-worship", label: "Churches & cathedrals", description: "Focus on churches, cathedrals, chapels and the cathedral quarter." },
+    { id: "christian-heritage", label: "Christian heritage & missions", description: "Explore churches, mission history and Christian-linked settlements." },
+    { id: "christian-remembrance", label: "Sacred history & remembrance", description: "Include Christian cemeteries, memorials and historic ruins." },
+  ],
+};
 export type PlannerPreferences = {
   status: string;
   company: string;
   duration: string;
   mood: string;
   faith: FaithPreference;
+  faithInterests: string[];
   themes: string[];
   origin: [number, number];
   startPlace: string;
@@ -101,25 +116,52 @@ const curatedKeys = new Map(
   ]),
 );
 
-/** Faith recommendations require an explicit Muslim or Christian identity in the registry record. */
+const christianEvidence = /christian|church|cathedral|chapel|catholic|anglican|methodist|missionar|wesleyan/;
+const muslimEvidence = /muslim|islam|mosque|islamic|qur'?an/;
+
+/** Faith recommendations require explicit Muslim or Christian evidence in the registry record. */
 export function faithForSite(site: TourismSite): FaithPreference {
   const title = site.title.toLowerCase();
-  const christianTitle = /christian|church|cathedral|chapel|catholic|anglican|methodist/.test(title);
-  const muslimTitle = /muslim|islam|mosque/.test(title);
+  const christianTitle = christianEvidence.test(title);
+  const muslimTitle = muslimEvidence.test(title);
   if (christianTitle !== muslimTitle) return christianTitle ? "Christian" : "Muslim";
-  if (!site.themes.includes("Religious Tourism")) return "";
   const body = `${site.description} ${site.story}`.toLowerCase();
-  const christian = /christian|church|cathedral|chapel|catholic|anglican|methodist/.test(body);
-  const muslim = /muslim|islam|mosque/.test(body);
+  const christian = christianEvidence.test(body);
+  const muslim = muslimEvidence.test(body);
   return christian === muslim ? "" : christian ? "Christian" : "Muslim";
+}
+
+/** Optional faith interests either narrow religious records or add clearly labelled halal-travel themes. */
+export function matchesFaithInterest(site: TourismSite, faith: Exclude<FaithPreference, "">, interest: string) {
+  const explicitFaith = faithForSite(site) === faith;
+  if (interest === "islamic-heritage" || interest === "christian-heritage") return explicitFaith;
+  if (interest === "christian-worship") {
+    return explicitFaith && /church|cathedral|chapel/i.test(site.title);
+  }
+  if (interest === "christian-remembrance") {
+    return explicitFaith && (site.themes.includes("Cemetery Tourism") || /cemetery|memorial|ruins/i.test(site.title));
+  }
+  if (faith === "Muslim" && interest === "halal-food") return site.themes.includes("Food & Gastronomy");
+  if (faith === "Muslim" && interest === "halal-culture") return site.themes.includes("Arts & Craft");
+  if (faith === "Muslim" && interest === "faith-reflection") {
+    return ["Beaches & Coast", "Rivers & Wetlands", "Wellness & Escape", "Wellness Escape"]
+      .some((theme) => site.themes.includes(theme));
+  }
+  return false;
 }
 
 export function matchesPlannerMood(
   site: TourismSite,
   mood: string,
   faith: FaithPreference = "",
+  faithInterests: string[] = [],
 ) {
-  if (mood === "Spiritual Discovery") return Boolean(faith) && faithForSite(site) === faith;
+  if (mood === "Spiritual Discovery") {
+    if (!faith) return false;
+    return faithInterests.length
+      ? faithInterests.some((interest) => matchesFaithInterest(site, faith, interest))
+      : faithForSite(site) === faith;
+  }
   if (mood === "Surprise Me") return true;
   if (mood === "Cross-border Experiences") {
     const text = `${site.title} ${site.categoryLabel ?? ""} ${site.description}`;
@@ -146,7 +188,7 @@ export function buildItinerary(
   const selectedMoods = p.mood.split("|").filter(Boolean);
   const matchesInterests = (site: TourismSite) =>
     selectedMoods.length
-      ? selectedMoods.some((mood) => matchesPlannerMood(site, mood, p.faith))
+      ? selectedMoods.some((mood) => matchesPlannerMood(site, mood, p.faith, p.faithInterests))
       : !p.themes.length || selectedKeys.has(site.key);
   const pool = mapPlaces.filter(
     ({ site }) => !removed.includes(site.key) && matchesInterests(site),
@@ -171,7 +213,7 @@ export function buildItinerary(
           const breakBefore = stops.length === 2 ? 45 : 0;
           const text = `${x.site.title} ${x.site.themes.join(" ")}`.toLowerCase();
           const interestScore = selectedMoods.filter((mood) =>
-            matchesPlannerMood(x.site, mood, p.faith),
+            matchesPlannerMood(x.site, mood, p.faith, p.faithInterests),
           ).length * 35;
           const familyScore =
             /kids|family|school|parents/i.test(p.company) && /educational|nature|beach/.test(text)

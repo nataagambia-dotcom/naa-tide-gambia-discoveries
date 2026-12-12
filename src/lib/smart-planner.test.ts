@@ -13,6 +13,7 @@ const p: PlannerPreferences = {
   duration: "Full day",
   mood: "",
   faith: "",
+  faithInterests: [],
   themes: [],
   origin: [13.4404292, -16.7155661],
   startPlace: "Kololi",
@@ -106,6 +107,51 @@ describe("personal travel planning", () => {
     expect(stops.length).toBeGreaterThan(0);
     expect(stops.map((stop) => stop.site.key)).toContain("NATAA-ID-P013");
     for (const stop of stops) expect(faithForSite(stop.site)).toBe("Christian");
+  });
+  it("includes explicitly documented faith heritage beyond the Religious Tourism tag", () => {
+    const christian = buildItinerary({
+      ...p,
+      duration: "10 days",
+      mood: "Spiritual Discovery",
+      faith: "Christian",
+    }).flatMap((day) => day.stops).map((stop) => stop.site.key);
+    const muslim = buildItinerary({
+      ...p,
+      duration: "10 days",
+      mood: "Spiritual Discovery",
+      faith: "Muslim",
+    }).flatMap((day) => day.stops).map((stop) => stop.site.key);
+    expect(christian).toEqual(expect.arrayContaining([
+      "NATAA-ID-P016",
+      "NATAA-ID-P031",
+      "NATAA-ID-P042",
+      "NATAA-ID-P050",
+    ]));
+    expect(muslim).toEqual(expect.arrayContaining(["NATAA-ID-P015", "NATAA-ID-P040"]));
+  });
+  it("adds only the selected halal-travel interest to a Muslim plan", () => {
+    const stops = buildItinerary({
+      ...p,
+      duration: "3 days",
+      mood: "Spiritual Discovery",
+      faith: "Muslim",
+      faithInterests: ["halal-culture"],
+    }).flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThan(0);
+    for (const stop of stops) expect(stop.site.themes).toContain("Arts & Craft");
+  });
+  it("varies the order of faith recommendations for different visitors", () => {
+    const preferences: PlannerPreferences = {
+      ...p,
+      mood: "Spiritual Discovery",
+      faith: "Christian",
+      origin: [13.44102, -16.56275],
+      startPlace: "Banjul",
+    };
+    const keysFor = (seed: number) => buildItinerary(preferences, seed)
+      .flatMap((day) => day.stops)
+      .map((stop) => stop.site.key);
+    expect(keysFor(11)).not.toEqual(keysFor(97));
   });
   it("uses explicit border connections for cross-border recommendations", () => {
     const stops = buildItinerary({

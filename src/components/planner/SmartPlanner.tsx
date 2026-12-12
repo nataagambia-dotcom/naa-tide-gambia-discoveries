@@ -7,7 +7,7 @@ import { towns } from "@/lib/discover";
 import { mapsUrl, tourismSites } from "@/lib/tourism";
 import { primaryType } from "@/lib/site-types";
 import { toggleTrip, useTripPlanner } from "@/lib/trip-planner";
-import { buildItinerary, moodThemeSlugs, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
+import { buildItinerary, faithInterestOptions, moodThemeSlugs, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
 import { companionPhotos, quickPhotos } from "./planner-photos";
 
 const groups = [
@@ -27,12 +27,20 @@ const QUICK = [
   { title: "Getting Around", sub: "Reliable drivers all round the clock", search: { section: "essentials", cat: "Transport & Mobility" } },
   { title: "NaTAA Partner Services", sub: "Tourism services for all your travel needs.", search: { section: "partners" } },
 ];
-const base: PlannerPreferences = { status: "", company: "", duration: "Full day", mood: "", faith: "", themes: [], origin: [13.4404292, -16.7155661], startPlace: "Kololi", transport: "Private car / taxi", pace: "Balanced", time: "09:00", date: "", budget: "Flexible", needs: [], country: "" };
+const base: PlannerPreferences = { status: "", company: "", duration: "Full day", mood: "", faith: "", faithInterests: [], themes: [], origin: [13.4404292, -16.7155661], startPlace: "Kololi", transport: "Private car / taxi", pace: "Balanced", time: "09:00", date: "", budget: "Flexible", needs: [], country: "" };
+
+function newRecommendationSeed() {
+  const values = new Uint32Array(1);
+  crypto.getRandomValues(values);
+  return values[0] ?? 1;
+}
 
 export function SmartPlanner() {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<number[][]>([[], [], [], []]);
   const [faith, setFaith] = useState<FaithPreference>("");
+  const [faithInterests, setFaithInterests] = useState<string[]>([]);
+  const [recommendationSeed, setRecommendationSeed] = useState(0);
   const [town, setTown] = useState("");
   const [custom, setCustom] = useState("");
   const [overrides, setOverrides] = useState<Record<string, number>>({});
@@ -57,22 +65,34 @@ export function SmartPlanner() {
       duration,
       mood: selectedMoods.join("|"),
       faith,
+      faithInterests,
       themes: [...new Set(selectedMoods.flatMap((mood) => moodThemeSlugs[mood] ?? []))],
       ...(t ? { origin: [t.lat, t.lng] as [number, number], startPlace: t.name } : {}),
     };
-  }, [answers, town, custom, faith]);
-  const stops = useMemo(() => (step === 4 ? buildItinerary(prefs, 0, [], overrides).flatMap((d) => d.stops) : []), [step, prefs, overrides]);
+  }, [answers, town, custom, faith, faithInterests]);
+  const stops = useMemo(() => (step === 4 ? buildItinerary(prefs, recommendationSeed, [], overrides).flatMap((d) => d.stops) : []), [step, prefs, recommendationSeed, overrides]);
   const pending = stops.filter((s) => !visited.includes(s.site.key));
   const done = stops.filter((s) => visited.includes(s.site.key));
   const remaining = pending.reduce((a, s) => a + s.minutes, 0);
   const faithRequired = answers[3]?.includes(8) ?? false;
 
   const choose = (i: number) => {
-    if (step === 3 && i === 8 && (answers[3]?.includes(i) ?? false)) setFaith("");
+    if (step === 3 && i === 8 && (answers[3]?.includes(i) ?? false)) {
+      setFaith("");
+      setFaithInterests([]);
+    }
     setAnswers((old) => old.map((a, n) => (n !== step ? a : step === 3 ? (a.includes(i) ? a.filter((x) => x !== i) : [...a, i]) : [i])));
+  };
+  const selectFaith = (option: FaithPreference) => {
+    setFaith(option);
+    setFaithInterests([]);
+  };
+  const toggleFaithInterest = (id: string) => {
+    setFaithInterests((selected) => selected.includes(id) ? selected.filter((item) => item !== id) : [...selected, id]);
   };
   const next = () => {
     if (step === 3 && faithRequired && !faith) return;
+    if (step === 3) setRecommendationSeed(newRecommendationSeed());
     setStep((s) => s + 1);
     if (step === 3) requestAnimationFrame(() => document.getElementById("smart-travel-planner")?.scrollIntoView({ behavior: "smooth" }));
   };
@@ -80,11 +100,12 @@ export function SmartPlanner() {
     setAnswers((old) => old.map((a, n) => (n === step ? [] : a)));
     if (step === 3) {
       setFaith("");
+      setFaithInterests([]);
       requestAnimationFrame(() => document.getElementById("smart-travel-planner")?.scrollIntoView({ behavior: "smooth" }));
     }
     setStep((s) => s + 1);
   };
-  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setTown(""); setCustom(""); setOverrides({}); setVisited([]); };
+  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setFaithInterests([]); setRecommendationSeed(0); setTown(""); setCustom(""); setOverrides({}); setVisited([]); };
 
   return (
     <div className="np-page">
@@ -120,16 +141,36 @@ export function SmartPlanner() {
               })}
             </div>
             {step === 3 && faithRequired && (
-              <fieldset className="np-faith">
-                <legend>Which religion do you practice?</legend>
-                <p>Choose one so we can match your faith recommendations.</p>
-                <div className="np-faith-options">
-                  {(["Muslim", "Christian"] as const).map((option) => (
-                    <button key={option} type="button" className={`np-faith-option ${faith === option ? "selected" : ""}`} aria-pressed={faith === option} onClick={() => setFaith(option)}>{option}</button>
-                  ))}
-                </div>
-                {!faith && <p role="status">Select Muslim or Christian to continue.</p>}
-              </fieldset>
+              <>
+                <fieldset className="np-faith">
+                  <legend>Which religion do you practice?</legend>
+                  <p>Choose one so we can match your faith recommendations.</p>
+                  <div className="np-faith-options">
+                    {(["Muslim", "Christian"] as const).map((option) => (
+                      <button key={option} type="button" className={`np-faith-option ${faith === option ? "selected" : ""}`} aria-pressed={faith === option} onClick={() => selectFaith(option)}>{option}</button>
+                    ))}
+                  </div>
+                  {!faith && <p role="status">Select Muslim or Christian to continue.</p>}
+                </fieldset>
+                {faith && (
+                  <fieldset className="np-faith np-faith-interests">
+                    <legend>What would you like to explore?</legend>
+                    <p>Choose one or more, or leave blank for a varied mix of {faith} faith places.</p>
+                    <div className="np-faith-interest-grid">
+                      {faithInterestOptions[faith].map((option) => {
+                        const selected = faithInterests.includes(option.id);
+                        return (
+                          <button key={option.id} type="button" className={`np-faith-interest ${selected ? "selected" : ""}`} aria-pressed={selected} onClick={() => toggleFaithInterest(option.id)}>
+                            <strong>{option.label}</strong>
+                            <span>{option.description}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                    {faith === "Muslim" && <p className="np-faith-note">Food, craft and coast suggestions are halal-travel inspiration, not certification. Confirm ingredients, preparation and facilities directly with each provider.</p>}
+                  </fieldset>
+                )}
+              </>
             )}
             {step === 1 && <label className="np-field">Current town or region (optional)<input type="text" list="np-towns" placeholder="e.g. Banjul" value={town} onChange={(e) => setTown(e.target.value)} /><datalist id="np-towns">{towns.map((t) => <option key={t.slug} value={t.name} />)}</datalist></label>}
             {step === 2 && answers[2]?.includes(8) && <label className="np-field">Your available time<input type="text" placeholder="e.g. 5 hours" value={custom} onChange={(e) => setCustom(e.target.value)} /></label>}
@@ -148,9 +189,23 @@ export function SmartPlanner() {
               <p>Congratulations! You’re ready to discover The Gambia.</p>
               <p>Your time. Your interests. Your Gambia.</p>
             </div>
-            <p>{answers.map((a, i) => a.map((j) => groups[i]?.[j]).join(", ")).filter(Boolean).join(" · ")}{prefs.faith && ` · ${prefs.faith} faith sites`}{town && ` · Starting near ${prefs.startPlace}`}</p>
+            <p>{answers.map((a, i) => a.map((j) => groups[i]?.[j]).join(", ")).filter(Boolean).join(" · ")}{prefs.faith && ` · ${prefs.faith} faith travel`}{prefs.faith && prefs.faithInterests.length > 0 && ` · ${faithInterestOptions[prefs.faith].filter((option) => prefs.faithInterests.includes(option.id)).map((option) => option.label).join(", ")}`}{town && ` · Starting near ${prefs.startPlace}`}</p>
             <p><b>{done.length} of {stops.length} places explored</b></p>
             <progress className="np-bar" max={stops.length || 1} value={done.length} />
+            {prefs.faith && (
+              <aside className="np-faith-guides" aria-label="Faith travel guides">
+                <div>
+                  <h2>Continue your {prefs.faith} journey</h2>
+                  <p>Explore the complete NaTAA guides for more places, practical advice and faith-travel inspiration.</p>
+                </div>
+                <div className="np-faith-guide-links">
+                  <Link className="np-btn" to="/themes/$theme" params={{ theme: "religious-spiritual-travel" }}>Religious &amp; Spiritual Travel</Link>
+                  {prefs.faith === "Muslim" ? (
+                    <><Link className="np-btn" to="/halal-travel">Halal Travel</Link><Link className="np-btn" to="/halal-gastronomy">Halal Gastronomy</Link></>
+                  ) : <Link className="np-btn" to="/christian-heritage">Christian Heritage &amp; Churches</Link>}
+                </div>
+              </aside>
+            )}
             {stops.length === 0 && <p>No NaTAA places fit these choices. Try more time or another mood.</p>}
             {stops.length > 0 && pending.length === 0 && <><h2>Adventure complete!</h2><p>You have explored every place on this itinerary.</p></>}
             {pending.map((s, j) => {
@@ -178,7 +233,7 @@ export function SmartPlanner() {
             <p className="note">Travel times are estimates. Confirm opening hours and transport before you go.</p>
             {done.length > 0 && <h2>Places you’ve explored</h2>}
             {done.map((s) => <article key={s.site.key} className="np-result completed"><div className="status">✓ Already visited</div><h3>{s.site.title}</h3><p>{s.site.location}</p></article>)}
-            <div className="np-nav"><button className="np-btn" onClick={() => setStep(3)}>Back</button><Link className="np-btn primary" to="/trip-planner">Open my trip planner</Link></div>
+            <div className="np-nav"><button className="np-btn" onClick={() => setStep(3)}>Back</button><button className="np-btn" onClick={() => { setRecommendationSeed(newRecommendationSeed()); setVisited([]); }}>Shuffle recommendations</button><Link className="np-btn primary" to="/trip-planner">Open my trip planner</Link></div>
           </section>
         )}
         <footer className="np-foot">Come. Experience. Belong.</footer>
