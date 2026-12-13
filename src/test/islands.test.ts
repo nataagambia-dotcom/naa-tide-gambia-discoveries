@@ -25,7 +25,7 @@ describe("Hidden Islands registry integrity", () => {
   it.each([
     ["Banjul", "P006", 6], ["Bijol", "G063", 90], ["Jinack", "G070", 109],
     ["Dog Island", "G081", 128], ["Kunta Kinteh", "D001", 105],
-    ["Baboon", "G105", 180], ["Janjanbureh", "P050", 148],
+    ["Baboon", "G105", 240], ["Janjanbureh", "P050", 148],
   ])("resolves %s against the master instead of submitted IDs", (name, id, number) => {
     const island = islands.find(item => item.name.includes(String(name)));
     expect(island?.site?.key).toBe(`NATAA-ID-${id}`);

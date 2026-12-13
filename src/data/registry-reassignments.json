@@ -1,0 +1,112 @@
+[
+ {
+  "key": "NATAA-ID-G012",
+  "previousName": "Abuko Nature Reserve",
+  "number": 30,
+  "registryId": "NATAA ID-G012",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-P077",
+  "newNumber": 239,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-G105",
+  "previousName": "River Gambia National Park (Baboon Islands)",
+  "number": 180,
+  "registryId": "NATAA ID-G105",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-P078",
+  "newNumber": 240,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-G072",
+  "previousName": "Niumi National Park",
+  "number": 112,
+  "registryId": "NATAA ID-G072",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-P079",
+  "newNumber": 241,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-G083",
+  "previousName": "Kiang West National Park",
+  "number": 130,
+  "registryId": "NATAA ID-G083",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-P080",
+  "newNumber": 242,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-G093",
+  "previousName": "Bao Bolong Wetland Reserve",
+  "number": 142,
+  "registryId": "NATAA ID-G093",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-P081",
+  "newNumber": 243,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-G042",
+  "previousName": "Tanji River (Karinti) Bird Reserve",
+  "number": 65,
+  "registryId": "NATAA ID-G042",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-P082",
+  "newNumber": 244,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-G006",
+  "previousName": "Tanbi Wetland Complex",
+  "number": 16,
+  "registryId": "NATAA ID-G006",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-P083",
+  "newNumber": 245,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-G111",
+  "previousName": "Kachikally Crocodile Pool",
+  "number": 28,
+  "registryId": "NATAA ID-G111",
+  "classification": "Gold",
+  "newRegistryId": "NATAA ID-D017",
+  "newNumber": 246,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-P030",
+  "previousName": "Fort Bullen",
+  "number": 99,
+  "registryId": "NATAA ID-P030",
+  "classification": "Platinum",
+  "newRegistryId": "NATAA ID-D018",
+  "newNumber": 247,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-P031",
+  "previousName": "Historic Riverside Settlement of Albreda",
+  "number": 100,
+  "registryId": "NATAA ID-P031",
+  "classification": "Platinum",
+  "newRegistryId": "NATAA ID-D019",
+  "newNumber": 248,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ },
+ {
+  "key": "NATAA-ID-P032",
+  "previousName": "Historic Village of Juffureh",
+  "number": 101,
+  "registryId": "NATAA ID-P032",
+  "classification": "Platinum",
+  "newRegistryId": "NATAA ID-D020",
+  "newNumber": 249,
+  "reason": "Owner-approved reclassification: previous ID and number remain empty for a future owner-approved place of the original tier."
+ }
+]

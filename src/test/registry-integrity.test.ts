@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, registryRecords, tourismSites } from "@/lib/tourism";
+import { findRegistryIssues, findSite, matchesSiteQuery, registryIssues, registryRecords, tourismSites, vacantSlots } from "@/lib/tourism";
 
  describe("Permanent tourism registry identities", () => {
   it.each(["Banjul", "Bathurst", "St. Mary’s Island", "St Mary's Island", "St. Mary Island", "Saint Mary's Island", "Banjul Island"])("finds the same permanent capital entry for %s", query => {
@@ -56,7 +56,7 @@ it("protects activated island numbers and IDs from reuse", async () => {
     "Duplicate internal key NATAA-ID-P076: Elephant Island and Another place",
     "Duplicate continuous number 212: Elephant Island and Another place",
   ]));
-  expect([...registryRecords].sort((a,b) => a.number-b.number).map(site => site.number)).toEqual(Array.from({ length: 238 }, (_, index) => index + 1));
+  expect([...registryRecords.map(site => site.number), ...vacantSlots.filter(slot => ![22, 159].includes(slot.number)).map(slot => slot.number)].sort((a,b) => a-b)).toEqual(Array.from({ length: 249 }, (_, index) => index + 1));
 });
 
 describe("Owner corrections of December 2026", () => {

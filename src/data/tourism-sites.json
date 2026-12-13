@@ -1014,10 +1014,10 @@
   "passIncluded": true
  },
  {
-  "number": 16,
+  "number": 245,
   "title": "Tanbi Wetland Complex",
   "manuscriptId": "NATAA ID-G006",
-  "registryId": "NATAA ID-G006",
+  "registryId": "NATAA ID-P083",
   "key": "NATAA-ID-G006",
   "classification": "Platinum",
   "region": "Banjul",
@@ -1873,10 +1873,10 @@
   "passIncluded": true
  },
  {
-  "number": 28,
+  "number": 246,
   "title": "Kachikally Crocodile Pool",
   "manuscriptId": "NATAA ID-P016",
-  "registryId": "NATAA ID-G111",
+  "registryId": "NATAA ID-D017",
   "key": "NATAA-ID-G111",
   "classification": "Diamond",
   "region": "Kanifing Municipality",
@@ -2085,10 +2085,10 @@
   "passIncluded": true
  },
  {
-  "number": 30,
+  "number": 239,
   "title": "Abuko Nature Reserve",
   "manuscriptId": "NATAA ID-G012",
-  "registryId": "NATAA ID-G012",
+  "registryId": "NATAA ID-P077",
   "key": "NATAA-ID-G012",
   "classification": "Platinum",
   "region": "West Coast Region",
@@ -4490,10 +4490,10 @@
   "passIncluded": true
  },
  {
-  "number": 65,
+  "number": 244,
   "title": "Tanji River (Karinti) Bird Reserve",
   "manuscriptId": "NATAA ID-G042",
-  "registryId": "NATAA ID-G042",
+  "registryId": "NATAA ID-P082",
   "key": "NATAA-ID-G042",
   "classification": "Platinum",
   "region": "West Coast Region",
@@ -6714,10 +6714,10 @@
   "categoryLabel": "Coastal Community"
  },
  {
-  "number": 99,
+  "number": 247,
   "title": "Fort Bullen",
   "manuscriptId": "NATAA ID-P030",
-  "registryId": "NATAA ID-P030",
+  "registryId": "NATAA ID-D018",
   "key": "NATAA-ID-P030",
   "classification": "Diamond",
   "region": "North Bank Region",
@@ -6859,10 +6859,10 @@
   ]
  },
  {
-  "number": 100,
+  "number": 248,
   "title": "Historic Riverside Settlement of Albreda",
   "manuscriptId": "NATAA ID-P031",
-  "registryId": "NATAA ID-P031",
+  "registryId": "NATAA ID-D019",
   "key": "NATAA-ID-P031",
   "classification": "Diamond",
   "region": "North Bank Region",
@@ -7005,10 +7005,10 @@
   ]
  },
  {
-  "number": 101,
+  "number": 249,
   "title": "Historic Village of Juffureh",
   "manuscriptId": "NATAA ID-P032",
-  "registryId": "NATAA ID-P032",
+  "registryId": "NATAA ID-D020",
   "key": "NATAA-ID-P032",
   "classification": "Diamond",
   "region": "North Bank Region",
@@ -7844,10 +7844,10 @@
   ]
  },
  {
-  "number": 112,
+  "number": 241,
   "title": "Niumi National Park",
   "manuscriptId": "NATAA ID-G072",
-  "registryId": "NATAA ID-G072",
+  "registryId": "NATAA ID-P079",
   "key": "NATAA-ID-G072",
   "classification": "Platinum",
   "region": "North Bank Region",
@@ -9097,10 +9097,10 @@
   "passIncluded": true
  },
  {
-  "number": 130,
+  "number": 242,
   "title": "Kiang West National Park",
   "manuscriptId": "NATAA ID-G083",
-  "registryId": "NATAA ID-G083",
+  "registryId": "NATAA ID-P080",
   "key": "NATAA-ID-G083",
   "classification": "Platinum",
   "region": "Lower River Region",
@@ -9914,10 +9914,10 @@
   "passIncluded": true
  },
  {
-  "number": 142,
+  "number": 243,
   "title": "Bao Bolong Wetland Reserve",
   "manuscriptId": "NATAA ID-G093",
-  "registryId": "NATAA ID-G093",
+  "registryId": "NATAA ID-P081",
   "key": "NATAA-ID-G093",
   "classification": "Platinum",
   "region": "North Bank Region",
@@ -12546,10 +12546,10 @@
   "categoryLabel": "Livestock Market"
  },
  {
-  "number": 180,
+  "number": 240,
   "title": "River Gambia National Park (Baboon Islands)",
   "manuscriptId": "NATAA ID-G105",
-  "registryId": "NATAA ID-G105",
+  "registryId": "NATAA ID-P078",
   "key": "NATAA-ID-G105",
   "categoryLabel": "Islands",
   "classification": "Platinum",

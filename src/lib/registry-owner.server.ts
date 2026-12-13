@@ -1,6 +1,7 @@
 import { useSession, setResponseHeader } from "@tanstack/react-start/server";
 import records from "@/data/tourism-sites.json";
 import retirements from "@/data/registry-retirements.json";
+import reassignments from "@/data/registry-reassignments.json";
 
 export async function passwordMatches(candidate: string, expected: string | undefined) {
   if (!expected || !candidate) return false;
@@ -43,13 +44,15 @@ export async function readOwnerRegister() {
   const session = await ownerSession();
   const version = await credentialVersion();
   if (!session?.data.owner || !version || session.data.credentialVersion !== version) return { unlocked: false as const, slots: [] };
-  const slots = retirements.map(item => {
+  const slots = [...retirements.map(item => {
     const previous = records.find(site => site.key === item.key);
     if (!previous) throw new Error("Missing permanent retirement record");
     const reusable = "vacant" in item && item.vacant === true;
     return { number: previous.number, registryId: previous.registryId, previousName: previous.title,
       classification: previous.classification, reusable, reason: item.reason,
       replacementName: records.find(site => site.key === item.replacementKey)?.title ?? "" };
-  }).sort((a, b) => a.number - b.number);
+  }), ...reassignments.map(item => ({ number: item.number, registryId: item.registryId, previousName: item.previousName,
+    classification: item.classification, reusable: true, reason: item.reason,
+    replacementName: `${item.previousName} · ${item.newRegistryId} · #${item.newNumber}` }))].sort((a, b) => a.number - b.number);
   return { unlocked: true as const, slots };
 }

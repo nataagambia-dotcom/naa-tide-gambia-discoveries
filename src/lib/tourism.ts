@@ -1,6 +1,7 @@
 import records from "@/data/tourism-sites.json";
 import reservationRecords from "@/data/registry-reservations.json";
 import retirementRecords from "@/data/registry-retirements.json";
+import reassignments from "@/data/registry-reassignments.json";
 
 type RegistryReservation = { name: string; number: number; registryId: string; key: string; classification: string; reason: string };
 const reservations: RegistryReservation[] = reservationRecords;
@@ -14,8 +15,11 @@ export const retiredSites = registryRecords.filter(site => retirementRecords.som
 export const tourismSites = registryRecords.filter(site => !retirementRecords.some(item => item.key === site.key));
 /** Retired slots the owner left vacant for recycling: their ID and continuous number stay blank until reassigned. */
 export const vacantKeys = new Set(retirementRecords.filter(item => "vacant" in item && item.vacant).map(item => item.key));
-export const vacantSlots = registryRecords.filter(site => vacantKeys.has(site.key)).map(site => ({ number: site.number, registryId: site.registryId, classification: site.classification }));
-export function canonicalSiteKey(key: string) { return retirementRecords.find(item => item.key === key)?.replacementKey ?? key; }
+export const vacantSlots = [...registryRecords.filter(site => vacantKeys.has(site.key)).map(site => ({ number: site.number, registryId: site.registryId, classification: site.classification })), ...reassignments.map(({ number, registryId, classification }) => ({ number, registryId, classification }))].sort((a, b) => a.number - b.number);
+export function canonicalSiteKey(key: string) {
+  const stableKey = reassignments.find(item => item.newRegistryId.replace("NATAA ID-", "NATAA-ID-") === key)?.key ?? key;
+  return retirementRecords.find(item => item.key === stableKey)?.replacementKey ?? stableKey;
+}
 export const regions = [...new Set(tourismSites.map(site => site.region))];
 export const themes = [...new Set(tourismSites.flatMap(site => site.themes))].sort();
 export type SiteFilters = { q?: string; region?: string; classification?: string; theme?: string; page?: number };
@@ -36,8 +40,9 @@ export function matchesSiteQuery(site: TourismSite, raw: string | number, extra 
   }
   if (/^\d+$/.test(n)) return Number(n) === Number(site.number);
   const qid = idNorm(q);
+  const reassigned = reassignments.some(item => item.key === site.key);
   if (qid && site.searchAliases?.some(alias => idNorm(alias).includes(qid))) return true;
-  if (qid.length >= 4 && [site.registryId, site.manuscriptId, site.key].some(id => id && idNorm(id).includes(qid))) return true;
+  if (qid.length >= 4 && (reassigned ? [site.registryId] : [site.registryId, site.manuscriptId, site.key]).some(id => id && idNorm(id).includes(qid))) return true;
   if (site.key === "NATAA-ID-P001" && qid.length >= 4 && idNorm("Never Again Memorial").includes(qid)) return true;
   if (site.key === "NATAA-ID-P020" && qid && ["Westfield Junction", "Westfield Roundabout"].some(alias => idNorm(alias).includes(qid))) return true;
   if (site.key === "NATAA-ID-P006" && qid && ["Banjul", "Banjul Island", "Bathurst", "Bathurst Town Centre and colonial era buildings", "St Mary's Island", "St Mary Island", "Saint Mary's Island"].some(alias => idNorm(alias).includes(qid))) return true;
@@ -74,7 +79,7 @@ export function findRegistryIssues(sites: RegistryIdentity[]) {
   return issues;
 }
 export const registryReservations = reservations;
-export const registryIssues = findRegistryIssues([...registryRecords, ...reservations.map(item => ({ ...item, title: item.name }))]);
+export const registryIssues = findRegistryIssues([...registryRecords, ...reservations.map(item => ({ ...item, title: item.name })), ...reassignments.map(item => ({ title: item.previousName, key: `reserved:${item.registryId}`, registryId: item.registryId, number: item.number }))]);
 export const hubs = ["Kololi / Senegambia strip", "Banjul city centre", "Banjul International Airport", "Kotu", "Janjanbureh"];
 export function mapsUrl(site: TourismSite, origin?: string) {
   const destination = site.mapQuery ?? `${site.title}, ${site.location}`;

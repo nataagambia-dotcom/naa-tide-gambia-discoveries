@@ -52,5 +52,5 @@ function OwnerRegistry() {
   </main>;
 }
 function Slot({ slot }: { slot: Awaited<ReturnType<typeof getOwnerRegister>>["slots"][number] }) {
-  return <article className="owner-slot" data-reusable={slot.reusable}><div className="owner-slot-top"><strong>#{slot.number}</strong><span>{slot.reusable ? "Empty · Reserved" : "Retired · Protected"}</span></div><h3>{slot.registryId}</h3><dl><dt>Required classification</dt><dd>{slot.classification}</dd><dt>Previous entry</dt><dd>{slot.previousName}</dd><dt>Consolidated into</dt><dd>{slot.replacementName}</dd></dl><p>{slot.reason}</p></article>;
+  return <article className="owner-slot" data-reusable={slot.reusable}><div className="owner-slot-top"><strong>#{slot.number}</strong><span>{slot.reusable ? "Empty · Reserved" : "Retired · Protected"}</span></div><h3>{slot.registryId}</h3><dl><dt>Required classification</dt><dd>{slot.classification}</dd><dt>Previous entry</dt><dd>{slot.previousName}</dd><dt>Current profile</dt><dd>{slot.replacementName}</dd></dl><p>{slot.reason}</p></article>;
 }

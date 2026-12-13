@@ -243,4 +243,5 @@
 - [x] Match the uploaded classification design on the landing, tier collections, numbered list and framework, using real registry entries.
 
 # Reclassified registry identities
-- [ ] Reassign the seven upgraded Platinum and four newly Diamond identities and reserve their previous slots; waiting for the owner to approve next-unused allocation or supply new identities. Niumi D015 is excluded.
+- [x] Reassign seven upgraded Platinum and four newly Diamond places to P077–P083 / D017–D020 and list numbers 239–249; reserve the eleven old slots and preserve existing links and saved selections. Niumi D015 is unchanged.
+- [x] Verify all eleven updated dossiers, new/old searches, saved trip and visited credit, and thirteen reusable slots behind owner access; all 313 tests pass.

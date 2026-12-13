@@ -5,31 +5,31 @@ import { findRegion, regionSites } from "@/lib/regions";
 import { findSite } from "@/lib/tourism";
 
 const platinum = [
-  ["NATAA-ID-G012", "NATAA ID-G012", 30],
-  ["NATAA-ID-G105", "NATAA ID-G105", 180],
-  ["NATAA-ID-G072", "NATAA ID-G072", 112],
-  ["NATAA-ID-G083", "NATAA ID-G083", 130],
-  ["NATAA-ID-G093", "NATAA ID-G093", 142],
-  ["NATAA-ID-G042", "NATAA ID-G042", 65],
-  ["NATAA-ID-G006", "NATAA ID-G006", 16],
+  ["NATAA-ID-G012", "NATAA ID-P077", 239],
+  ["NATAA-ID-G105", "NATAA ID-P078", 240],
+  ["NATAA-ID-G072", "NATAA ID-P079", 241],
+  ["NATAA-ID-G083", "NATAA ID-P080", 242],
+  ["NATAA-ID-G093", "NATAA ID-P081", 243],
+  ["NATAA-ID-G042", "NATAA ID-P082", 244],
+  ["NATAA-ID-G006", "NATAA ID-P083", 245],
 ] as const;
 
 const diamond = [
-  ["NATAA-ID-G111", "NATAA ID-G111", 28],
+  ["NATAA-ID-G111", "NATAA ID-D017", 246],
   ["NATAA-ID-D015", "NATAA ID-D015", 202],
-  ["NATAA-ID-P030", "NATAA ID-P030", 99],
-  ["NATAA-ID-P031", "NATAA ID-P031", 100],
-  ["NATAA-ID-P032", "NATAA ID-P032", 101],
+  ["NATAA-ID-P030", "NATAA ID-D018", 247],
+  ["NATAA-ID-P031", "NATAA ID-D019", 248],
+  ["NATAA-ID-P032", "NATAA ID-D020", 249],
 ] as const;
 
 describe("National heritage and conservation classifications", () => {
-  it.each(platinum)("keeps %s in Platinum without changing its permanent identity", (key, registryId, number) => {
+  it.each(platinum)("keeps %s in Platinum with its owner-approved current identity", (key, registryId, number) => {
     const site = findSite(key);
     expect([site?.registryId, site?.number, site?.classification]).toEqual([registryId, number, "Platinum"]);
     expect(tierSites(findTier("platinum")!).some(item => item.key === key)).toBe(true);
   });
 
-  it.each(diamond)("keeps %s in Diamond without changing its permanent identity", (key, registryId, number) => {
+  it.each(diamond)("keeps %s in Diamond with its owner-approved current identity", (key, registryId, number) => {
     const site = findSite(key);
     expect([site?.registryId, site?.number, site?.classification]).toEqual([registryId, number, "Diamond"]);
     expect(tierSites(findTier("diamond")!).some(item => item.key === key)).toBe(true);

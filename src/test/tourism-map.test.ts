@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { distanceKm, filterPlaces, mapDiscoveryThemes, mapPlaces, mapThemeOptions } from "@/lib/tourism-map";
+import reassignments from "@/data/registry-reassignments.json";
 import { tourismSites } from "@/lib/tourism";
 
 describe("tourism map", () => {
@@ -7,8 +8,8 @@ describe("tourism map", () => {
     expect(filterPlaces({ q }).some(place => place.site.key === "NATAA-ID-P006")).toBe(true);
   });
   it("retains existing map places without inventing pins for unverified island locations", () => {
-    expect(mapPlaces.map(place => place.site.key).sort()).toEqual(tourismSites.filter(site => site.number <= 207 && !["NATAA-ID-P045", "NATAA-ID-P064", "NATAA-ID-G088", "NATAA-ID-G086"].includes(site.key)).map(site => site.key).sort());
-    expect(tourismSites.filter(site => site.number >= 208).every(site => site.coords === null)).toBe(true);
+    expect(mapPlaces.map(place => place.site.key).sort()).toEqual(tourismSites.filter(site => (site.number <= 207 || reassignments.some(item => item.key === site.key)) && !["NATAA-ID-P045", "NATAA-ID-P064", "NATAA-ID-G088", "NATAA-ID-G086"].includes(site.key)).map(site => site.key).sort());
+    expect(tourismSites.filter(site => site.number >= 208 && site.number <= 238).every(site => site.coords === null)).toBe(true);
   });
   it("filters by classification", () => {
     expect(filterPlaces({ tier: "Diamond" }).every(p => p.site.classification === "Diamond")).toBe(true);
