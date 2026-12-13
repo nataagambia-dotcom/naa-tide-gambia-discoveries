@@ -44,16 +44,17 @@ function VisitPlanner({ onClose }: { onClose: () => void }) {
 
 function CultureMenu({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
   return <div className="culture-menu-layout">
-    <div className="culture-menu-heading">
-      <h2>{tab.label}</h2>
-      <p>{tab.tagline}</p>
-      <svg className="culture-menu-flourish" viewBox="0 0 240 64" aria-hidden="true">
-        <path className="flourish-red" d="M2 38 C80 44 133 2 238 8" />
-        <path className="flourish-blue" d="M2 46 C82 50 139 12 238 18" />
-        <path className="flourish-green" d="M2 54 C88 56 143 24 238 29" />
-        <path className="flourish-gold" d="M2 60 C91 62 151 36 238 40" />
-      </svg>
-    </div>
+    <h2 className="sr-only">{tab.label}</h2>
+    {tab.hero && <img
+      className="culture-menu-hero"
+      src={tab.hero}
+      alt="Culture & Heritage — Heritage carried by generations. Identity lived every day. Discover The Gambia’s rich cultural heritage, historic sites, diverse communities, crafts, cuisine and enduring traditions. People. Heritage. Culture."
+      width={435}
+      height={505}
+      loading="eager"
+      fetchPriority="high"
+      decoding="async"
+    />}
     <div className="mega-cards culture-menu-grid">
       {collections.map(collection => {
         const image = cultureMenuImages[collection.slug] ?? collectionPhoto(collection.slug)?.url;
