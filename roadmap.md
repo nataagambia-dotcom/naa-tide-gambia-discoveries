@@ -236,3 +236,8 @@
 - [x] Preserve permanent identities and existing media/maps; correct Bao Bolong’s regional membership.
 - [x] Keep Albreda P031 and Juffureh P032 as separate places and make both existing profiles Diamond (owner clarification).
 - [x] Test classification collections/totals and verify updated dossiers on desktop and phone.
+
+# Private vacant-slot register
+- [x] Audit empty numbers and distinguish reusable slots from protected retirements.
+- [ ] Add an owner-only page with previous names, IDs, numbers, tier and vacancy status; waiting for the owner’s private-access choice.
+- [ ] Confirm whether the uploaded classification HTML should also change public pages; waiting for the owner’s scope choice.
