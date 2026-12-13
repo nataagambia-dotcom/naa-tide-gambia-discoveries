@@ -6,7 +6,8 @@ type RegistryReservation = { name: string; number: number; registryId: string; k
 const reservations: RegistryReservation[] = reservationRecords;
 
 export type SitePhoto = { url: string; alt: string; credit: string; source: string; licenseUrl: string };
-export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string; visitLength?: string; bestTime?: string; entryCost?: string };
+export type SiteStorySection = { title: string; paragraphs: string[]; subsections?: { title: string; paragraphs: string[] }[] };
+export type TourismSite = Omit<(typeof records)[number], "photos" | "coords" | "distances" | "hours" | "passIncluded" | "storySections"> & { photos: SitePhoto[]; coords: [number, number] | null; distances: (string | null)[]; hours: string | null; passIncluded: boolean; categoryLabel?: string; visitLength?: string; bestTime?: string; entryCost?: string; storySections?: SiteStorySection[] };
 // Keep retired records in the permanent ledger, but never count them as active attractions.
 export const registryRecords: TourismSite[] = records as TourismSite[];
 export const retiredSites = registryRecords.filter(site => retirementRecords.some(item => item.key === site.key));

@@ -230,3 +230,9 @@
 - [x] Keep the stay section off the overview and rebuild it with real credited photo cards on individual region pages.
 - [x] Upgrade regional covers while retaining KMC’s crocodile photograph.
 - [x] Run membership tests and verify desktop and phone layouts.
+
+# National heritage & conservation profiles
+- [x] Update ten unambiguous profiles with the supplied Platinum/Diamond classifications, full educational sections and authoritative sources.
+- [x] Preserve permanent identities and existing media/maps; correct Bao Bolong’s regional membership.
+- [x] Keep Albreda P031 and Juffureh P032 as separate places and make both existing profiles Diamond (owner clarification).
+- [x] Test classification collections/totals and verify updated dossiers on desktop and phone.

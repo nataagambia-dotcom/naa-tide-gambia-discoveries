@@ -1015,13 +1015,13 @@
  },
  {
   "number": 16,
-  "title": "Tanbi Mangrove Wetland Eco-Zone",
+  "title": "Tanbi Wetland Complex",
   "manuscriptId": "NATAA ID-G006",
   "registryId": "NATAA ID-G006",
   "key": "NATAA-ID-G006",
-  "classification": "Gold",
+  "classification": "Platinum",
   "region": "Banjul",
-  "location": "Banjul · Greater Banjul & Capital District, The Gambia",
+  "location": "Banjul · Greater Banjul wetland landscape, The Gambia",
   "locality": "Banjul",
   "themes": [
    "Nature & Wildlife",
@@ -1029,20 +1029,24 @@
    "Ecotourism"
   ],
   "description": "Mangrove roots shelter aquatic life and birds beside the capital. The Tanbi Wetland Complex is a Ramsar wetland of international importance.",
-  "storyTitle": "Tanbi Mangrove Wetland Eco-Zone — A closer look",
+  "storyTitle": "Urban Mangrove Shield & Ramsar Site",
   "story": "At low tide the mangrove roots become visible; at high tide the channels fill again. This rhythm sustains fish nurseries, birds and shellfish livelihoods. Tanbi is a Ramsar wetland, making a guided visit an opportunity to understand conservation beside a busy capital.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to central Banjul by taxi or public transport; confirm the exact approach locally.",
   "sources": [
    "Ramsar · Annotated List of Wetlands of International Importance: Gambia",
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Ramsar Sites Information Service · Wetland designation records"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "Ramsar · Annotated List of Wetlands of International Importance: Gambia",
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Ramsar Sites Information Service · Wetland designation records"
   ],
   "reviewRequired": false,
   "photos": [
@@ -1081,7 +1085,58 @@
    "232 km · ~3 h 45 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "searchAliases": [
+   "Tanbi Mangrove Wetland Eco-Zone"
+  ],
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Official establishment: 2001.",
+     "Ramsar Site Number: 1657.",
+     "Geographical context: Greater Banjul Area; registry region: Banjul.",
+     "Area reported in the 2021 government inventory: 6,034 hectares.",
+     "Principal ecosystems: Mangrove forests, tidal channels, mudflats and estuarine wetlands.",
+     "Associated livelihoods: Oyster harvesting and fisheries.",
+     "Managing institution: Department of Parks and Wildlife Management (DPWM)."
+    ]
+   },
+   {
+    "title": "Historical & Conservation Significance",
+    "paragraphs": [
+     "Tanbi Wetland Complex encompasses extensive mangrove and estuarine ecosystems surrounding the southern mouth of the River Gambia.",
+     "Situated alongside the country’s principal urban settlements, the wetland complex represents a distinctive relationship between natural ecosystems, urban development and community livelihoods.",
+     "Its protection in 2001 marked an important step in recognising the environmental value of wetlands within the Greater Banjul Area.",
+     "Its subsequent Ramsar recognition established its importance within international wetland conservation."
+    ],
+    "subsections": [
+     {
+      "title": "The Urban Mangrove Shield",
+      "paragraphs": [
+       "Tanbi’s mangrove ecosystems contribute to coastal stability, biodiversity protection, carbon storage and the reduction of exposure to coastal flooding.",
+       "Its tidal waterways support fisheries and provide important habitats for aquatic organisms and birds."
+      ]
+     },
+     {
+      "title": "Traditional Oyster Harvesting & Community Heritage",
+      "paragraphs": [
+       "Tanbi is also closely associated with traditional oyster-harvesting livelihoods, particularly the economic activities of women in surrounding communities.",
+       "These practices demonstrate the interconnected relationship between environmental conservation, indigenous knowledge, community livelihoods and sustainable natural-resource management."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Platinum",
+    "paragraphs": [
+     "Tanbi Wetland Complex represents an important component of The Gambia’s natural, ecological and community heritage.",
+     "Its internationally recognised wetlands, environmental protection functions and contribution to traditional livelihoods establish its national significance beyond conventional tourism activity.",
+     "Its Platinum classification recognises both its conservation legacy and its continuing relationship with Gambian society. This is NaTAA’s independent editorial classification, separate from the Ramsar designation.",
+     "Educational relevance: Urban ecology, mangrove conservation, climate resilience, women’s livelihoods, sustainable fisheries and wetland biodiversity."
+    ]
+   }
+  ]
  },
  {
   "number": 17,
@@ -1819,11 +1874,11 @@
  },
  {
   "number": 28,
-  "title": "Kachikally Sacred Crocodile Pool",
+  "title": "Kachikally Crocodile Pool",
   "manuscriptId": "NATAA ID-P016",
   "registryId": "NATAA ID-G111",
   "key": "NATAA-ID-G111",
-  "classification": "Gold",
+  "classification": "Diamond",
   "region": "Kanifing Municipality",
   "location": "Bakau · Kanifing Municipality, The Gambia",
   "locality": "Bakau",
@@ -1834,20 +1889,22 @@
    "Educational Tourism"
   ],
   "description": "Behind the streets of Bakau lies a green sanctuary where crocodiles rest beside waters that have drawn generations of Gambians seeking blessings. Kachikally is both a living spiritual heritage site and a remarkable encounter with wildlife. Its spring-fed pool, shaded by vegetation and often covered with floating water lettuce, is cared for by the Bojang family. The National Centre for Arts and Culture records a tradition linking the pool to a mysterious woman named Katchikally and the ancestors of its custodians. People have long visited to seek fertility, protection, good fortune and peace. These practices are expressions of faith and cultural identity, not medical treatments. The neighbouring ethnographic museum adds another dimension to a visit, introducing the material culture of The Gambia.",
-  "storyTitle": "The Woman, the Well and the Guardians of Bakau",
+  "storyTitle": "How Kachikally Uniquely Expresses Gambian Identity",
   "story": "In the Bojang family’s oral tradition, a woman approached their ancestor Ncooping Bojang asking for help: her child had fallen into a well. His sons Tambaasi and Jaali rescued the child. The woman then revealed that the emergency had been a test of their kindness. Known as Katchikally, she was understood to be a spirit who entrusted the family with the blessed waters. The story continues with two crocodiles brought to the pool at her instruction. Over generations, their descendants became part of the sanctuary’s identity. Families seeking blessings bring kola nuts, and custodians may offer prayers and ritual washing. Another strand of the tradition links Kachikally to Folongko in Kartong, whose presiding spirit is said to be her daughter. The connection reveals a wider landscape of spiritual heritage beyond Bakau. Today, the pool brings together visitors, worshippers and custodians. Its story is not simply about crocodiles: it is about generosity, responsibility and the continuity of a family’s guardianship. Listen to the custodians, respect private ceremonies and discover why this quiet place holds such a powerful meaning for many Gambians.",
   "visitorNote": "Visit the pool and neighbouring museum in Bakau. Follow staff instructions; keep a safe distance from crocodiles and do not touch or feed them. Ask permission before photographing ceremonies.",
   "directions": "Take a taxi to Kachikally in Bakau Old Town. Google Maps.",
   "sources": [
    "Kachikally · official website",
-   "NCAC · Sacred Sites"
+   "NCAC · Sacred Sites",
+   "National Centre for Arts and Culture · Sacred Sites"
   ],
   "website": [
    "Kachikally · official website"
   ],
   "furtherReading": [
    "Ceesay & Ceesay · Conservation at Katchikally Sacred Crocodile Pool (ICCROM)",
-   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)"
+   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)",
+   "National Centre for Arts and Culture · Sacred Sites"
   ],
   "reviewRequired": false,
   "photos": [
@@ -1879,7 +1936,84 @@
    "300 km · ~3 h 55 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "searchAliases": [
+   "Kachikally Sacred Crocodile Pool"
+  ],
+  "storySections": [
+   {
+    "title": "Key cultural and geographical facts",
+    "paragraphs": [
+     "Location: Bakau, Kanifing Municipal Council.",
+     "Asset type: Sacred cultural site and crocodile pool.",
+     "Traditional custodians: Bojang family of Bakau.",
+     "Cultural significance: Ancestral traditions, spiritual beliefs and customary stewardship.",
+     "Wildlife: Nile crocodiles.",
+     "Associated attraction: Kachikally Museum.",
+     "Distinction: One of The Gambia’s three traditionally recognised sacred crocodile pools."
+    ]
+   },
+   {
+    "title": "National Identity & Distinction",
+    "paragraphs": [
+     "While sacred crocodile pools exist elsewhere in West Africa, Kachikally is distinctively Gambian in how ancestral lineage, Mandinka spiritual memory, coastal urban life and customary human–wildlife relationships intersect within a single place."
+    ],
+    "subsections": [
+     {
+      "title": "1. Generational Bojang Lineage & Bakau Custodianship",
+      "paragraphs": [
+       "Kachikally is not a conventional state-managed wildlife park or commercial zoo.",
+       "Its traditional stewardship by generations of the Bojang family of Bakau anchors ancestral reverence, oral history and community governance within a living coastal settlement.",
+       "According to oral traditions documented by the National Centre for Arts and Culture, the custodianship originated through an encounter between the ancestral Bojang family and a spiritual figure known as Katchikally.",
+       "The tradition connects the pool’s sacred identity with kindness, community responsibility and ancestral stewardship."
+      ]
+     },
+     {
+      "title": "2. Living Fertility & Healing Traditions",
+      "paragraphs": [
+       "Unlike historical ruins that primarily commemorate the past, Kachikally remains associated with living spiritual practices.",
+       "Traditional ceremonies connected with fertility, blessings, protection and spiritual wellbeing demonstrate the continuity of ancestral cultural beliefs within contemporary Gambian society.",
+       "Offerings, prayers and ritual washing form part of the site’s documented customary traditions.",
+       "These practices should be understood as cultural and spiritual beliefs, not scientifically established medical treatments."
+      ]
+     },
+     {
+      "title": "3. Human–Wildlife Coexistence in the Heart of Bakau",
+      "paragraphs": [
+       "Situated within an urban coastal community rather than a remote wilderness reserve, Kachikally illustrates a distinctive relationship between human settlement, wildlife, spirituality and traditional environmental stewardship.",
+       "The sacred Nile crocodiles form an integral part of the site’s identity.",
+       "Their cultural significance demonstrates how customary beliefs can influence the protection and treatment of wildlife.",
+       "Visitors must respect the site’s sacred character and follow appropriate wildlife safety guidance."
+      ]
+     },
+     {
+      "title": "4. An Internationally Recognisable Emblem of The Gambia",
+      "paragraphs": [
+       "Kachikally has become one of the country’s best-known cultural tourism landmarks.",
+       "Its combination of wildlife, spirituality, oral history and community custodianship provides an internationally distinctive expression of Gambian living heritage.",
+       "The associated museum further contributes to the interpretation and preservation of Gambian cultural knowledge."
+      ]
+     },
+     {
+      "title": "5. The Wider Sacred Crocodile Pool Tradition",
+      "paragraphs": [
+       "Kachikally belongs to a wider Gambian tradition of sacred crocodile pools that also includes Folongko in Kartong and the sacred pool at Berending.",
+       "These sites demonstrate the geographical diversity and continuity of customary spiritual traditions within The Gambia."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Diamond",
+    "paragraphs": [
+     "Kachikally’s exceptional significance lies not simply in the presence of crocodiles, but in the convergence of ancestral lineage, living spiritual traditions, customary stewardship, wildlife and national tourism identity.",
+     "It embodies a distinctive expression of Gambian cultural continuity that extends beyond conventional tourism activity.",
+     "Its disappearance would represent the loss of an irreplaceable expression of The Gambia’s living cultural heritage.",
+     "Its Diamond classification is NaTAA’s independent editorial assessment of national identity and distinction, not an official cultural or conservation designation.",
+     "Educational relevance: Oral history, traditional beliefs, anthropology, customary governance, community heritage and human–wildlife relationships."
+    ]
+   }
+  ]
  },
  {
   "number": 29,
@@ -1956,27 +2090,31 @@
   "manuscriptId": "NATAA ID-G012",
   "registryId": "NATAA ID-G012",
   "key": "NATAA-ID-G012",
-  "classification": "Gold",
+  "classification": "Platinum",
   "region": "West Coast Region",
-  "location": "Abuko · West Coast Region, The Gambia",
-  "locality": "Abuko",
+  "location": "Near Lamin · West Coast Region, The Gambia",
+  "locality": "Near Lamin",
   "themes": [
    "Community Tourism"
   ],
   "description": "Step into a pocket of forest and wetland habitat, known for monkeys and birdlife. Abuko is in West Coast Region, despite its placement in the supplied Kanifing sequence.",
-  "storyTitle": "Abuko Nature Reserve — A closer look",
+  "storyTitle": "The Birthplace of Gambian Conservation",
   "story": "Step from the road into a pocket of forest where shaded paths and pools support a remarkable range of wildlife. Abuko became a protected reserve in 1968; look for monkeys and birds without feeding them. Its location is in West Coast Region, despite its placement in the older Kanifing register.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Food and Agriculture Organization of the United Nations · The Gambia Country Report"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "Ministry of Environment · Information on Protected Areas in The Gambia",
-   "The Gambia Official Country Guide"
+   "The Gambia Official Country Guide",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Food and Agriculture Organization of the United Nations · The Gambia Country Report"
   ],
   "reviewRequired": false,
   "photos": [
@@ -2015,7 +2153,50 @@
    "287 km · ~3 h 45 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Conservation origins: 1916.",
+     "Official establishment: 1968.",
+     "Historical extension: 1978.",
+     "Location: Near Lamin, West Coast Region, near KMC.",
+     "Historical protected area: Approximately 105–106 hectares.",
+     "Area reported in the 2021 government inventory: 134 hectares.",
+     "Managing institution: Department of Parks and Wildlife Management (DPWM).",
+     "Distinction: The Gambia’s first nature reserve."
+    ]
+   },
+   {
+    "title": "Historical & Conservation Significance",
+    "paragraphs": [
+     "Abuko occupies a foundational position in the history of environmental conservation in The Gambia.",
+     "Its conservation origins date back to 1916, when the area surrounding Lamin Stream was protected as a freshwater catchment serving Bathurst, now Banjul.",
+     "In 1968, Abuko was officially established as a nature reserve, marking a transition from the protection of freshwater resources to organised wildlife and biodiversity conservation.",
+     "Its original protected area of approximately 77 hectares was extended in 1978 by a further 29 hectares. Later government inventories report a larger protected area."
+    ],
+    "subsections": [
+     {
+      "title": "Ecological Characteristics",
+      "paragraphs": [
+       "The reserve contains a combination of freshwater pools, evergreen gallery forest, woodland, grassland and Guinea savannah.",
+       "The transition between these habitats provides an important opportunity to understand the relationship between freshwater resources, vegetation and wildlife.",
+       "Its relatively compact geographical area makes Abuko particularly valuable for environmental education and the study of biodiversity."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Platinum",
+    "paragraphs": [
+     "Abuko is not simply a wildlife attraction. It represents the birthplace of institutional nature conservation in The Gambia.",
+     "Its historical origins, pioneering protected-area status and contribution to biodiversity preservation make it an important part of the country’s environmental history and natural heritage.",
+     "Its Platinum classification recognises its enduring national conservation legacy. This is NaTAA’s independent editorial classification, not an official protected-area rating.",
+     "Educational relevance: Environmental history, freshwater conservation, forest ecosystems, biodiversity and the development of protected areas."
+    ]
+   }
+  ]
  },
  {
   "number": 31,
@@ -4310,11 +4491,11 @@
  },
  {
   "number": 65,
-  "title": "Tanji Bird Reserve",
+  "title": "Tanji River (Karinti) Bird Reserve",
   "manuscriptId": "NATAA ID-G042",
   "registryId": "NATAA ID-G042",
   "key": "NATAA-ID-G042",
-  "classification": "Gold",
+  "classification": "Platinum",
   "region": "West Coast Region",
   "location": "West Coast Region, The Gambia",
   "locality": null,
@@ -4324,19 +4505,21 @@
    "Ecotourism"
   ],
   "description": "Coastal woodland, scrub and wetlands make Tanji a rewarding birding landscape.",
-  "storyTitle": "Tanji Bird Reserve — A closer look",
+  "storyTitle": "Atlantic Flyway & Offshore Turtle Sanctuary",
   "story": "The reserve protects coastal habitats where birds depend on the meeting of land and sea. A guided visit can reveal shorebirds, coastal vegetation and the importance of undisturbed resting areas. The offshore Bijol Islands are a separate physical feature.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "Ministry of Environment · Information on Protected Areas in The Gambia",
-   "The Gambia Official Country Guide"
+   "The Gambia Official Country Guide",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)"
   ],
   "reviewRequired": false,
   "photos": [
@@ -4376,7 +4559,57 @@
   ],
   "hours": null,
   "passIncluded": true,
-  "categoryLabel": "Birding"
+  "categoryLabel": "Birding",
+  "searchAliases": [
+   "Tanji Bird Reserve"
+  ],
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Official establishment: 1993.",
+     "Region: West Coast Region.",
+     "Protected area: 612 hectares.",
+     "Principal geographical features: Tanji estuary, coastal lagoons, sand dunes and Bijol Islands.",
+     "International ecological context: East Atlantic migratory bird flyway.",
+     "Managing institution: Department of Parks and Wildlife Management (DPWM)."
+    ]
+   },
+   {
+    "title": "Historical & Conservation Significance",
+    "paragraphs": [
+     "Tanji River Bird Reserve was established in 1993 to protect an important combination of coastal, estuarine and offshore ecosystems.",
+     "Its protected landscape includes coastal lagoons, sand dunes, woodland, the Tanji River estuary and the offshore Bijol Islands.",
+     "The reserve’s geographical position along the Atlantic coastline gives it considerable importance within the migratory routes connecting Europe and Africa.",
+     "It represents a significant milestone in the protection of Gambian coastal biodiversity."
+    ],
+    "subsections": [
+     {
+      "title": "Atlantic Flyway & Marine Conservation",
+      "paragraphs": [
+       "The reserve provides important feeding, resting and breeding habitats for numerous resident and migratory bird species.",
+       "Its offshore island environments contribute to marine and coastal biodiversity protection, including habitats associated with sea turtle nesting.",
+       "The relationship between its terrestrial, estuarine and marine environments makes Tanji particularly valuable for understanding the interconnected nature of coastal ecosystems."
+      ]
+     },
+     {
+      "title": "Related asset: Bijol Islands",
+      "paragraphs": [
+       "The Bijol Islands retain their existing separate G063 profile. They are geographically related to the reserve’s offshore ecosystems, but are not merged with the G042 reserve record."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Platinum",
+    "paragraphs": [
+     "Tanji River Bird Reserve preserves an important part of The Gambia’s coastal and marine ecological heritage.",
+     "Its contribution to migratory bird protection, offshore habitat conservation and marine biodiversity establishes its significance beyond conventional birdwatching and recreational tourism.",
+     "Its Platinum classification recognises its national conservation heritage and international ecological connections. This is NaTAA’s independent editorial classification, not an official protected-area rating.",
+     "Educational relevance: Bird migration, coastal ecosystems, marine conservation, sea turtles, island habitats and international biodiversity protection."
+    ]
+   }
+  ]
  },
  {
   "number": 66,
@@ -6486,28 +6719,32 @@
   "manuscriptId": "NATAA ID-P030",
   "registryId": "NATAA ID-P030",
   "key": "NATAA-ID-P030",
-  "classification": "Platinum",
+  "classification": "Diamond",
   "region": "North Bank Region",
-  "location": "North Bank Region, The Gambia",
-  "locality": null,
+  "location": "Barra · North Bank Region, The Gambia",
+  "locality": "Barra",
   "themes": [
    "Heritage & Culture",
    "Educational Tourism"
   ],
   "description": "Built in 1826 to combat the slave trade, Fort Bullen guarded the river mouth opposite Banjul and later served military purposes during World War II.",
-  "storyTitle": "Fort Bullen — A closer look",
+  "storyTitle": "The Fortress Built to Suppress the Transatlantic Slave Trade",
   "story": "Built in 1826 to suppress illegal slave trading, Fort Bullen faces the Six-Gun Battery across the river mouth. Its walls later served a military purpose during the Second World War. Stand beside the fort and consider how the same strategic location served very different conflicts.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
-   "UNESCO · Kunta Kinteh Island and Related Sites"
+   "UNESCO · Kunta Kinteh Island and Related Sites",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites (2003 inscription)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites: Maps and component sites"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "UNESCO · Kunta Kinteh Island: nomination and evaluation documents",
-   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)"
+   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites (2003 inscription)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites: Maps and component sites"
   ],
   "reviewRequired": false,
   "photos": [
@@ -6547,7 +6784,79 @@
   ],
   "hours": null,
   "passIncluded": true,
-  "categoryLabel": "Historic Fort"
+  "categoryLabel": "Historic Fort",
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Location: Barra, North Bank Region.",
+     "Construction date recorded by UNESCO: 1826.",
+     "Historical context: British abolition of the slave trade in 1807.",
+     "Related structure: Six-Gun Battery, Banjul, constructed in 1816.",
+     "National Monument protection: 1995.",
+     "UNESCO World Heritage inscription: 2003, as part of Kunta Kinteh Island and Related Sites.",
+     "Heritage custodian: National Centre for Arts and Culture (NCAC).",
+     "Later historical use: Second World War, 1939–1945."
+    ]
+   },
+   {
+    "title": "National Identity & Distinction",
+    "paragraphs": [
+     "Fort Bullen occupies an exceptional position in the history of The Gambia, West Africa and the international movement against the transatlantic slave trade.",
+     "Located at Barra near the mouth of the River Gambia, the fortress was constructed during a period when Britain sought to enforce its prohibition of the slave trade."
+    ],
+    "subsections": [
+     {
+      "title": "1. A Fortress With a Distinctive Historical Purpose",
+      "paragraphs": [
+       "Unlike many European coastal fortifications in West Africa, which facilitated or controlled commerce involving enslaved Africans, Fort Bullen was constructed specifically to help suppress the prohibited slave trade.",
+       "Together with the Six-Gun Battery on the opposite bank, it formed part of Britain’s efforts to control maritime activity at the entrance to the River Gambia.",
+       "This distinctive historical purpose gives Fort Bullen considerable international significance."
+      ]
+     },
+     {
+      "title": "2. The Abolition of the Slave Trade",
+      "paragraphs": [
+       "The British Slave Trade Act of 1807 prohibited British participation in the slave trade, although slavery itself and illegal trafficking continued.",
+       "Fort Bullen illustrates the subsequent efforts to enforce abolition.",
+       "Its history also demonstrates how anti-slave-trade enforcement became intertwined with European political influence and the expansion of British colonial control."
+      ]
+     },
+     {
+      "title": "3. Strategic Geographical Importance",
+      "paragraphs": [
+       "Fort Bullen’s location at the entrance to the River Gambia reflects the historical importance of the river as a commercial, political and maritime corridor.",
+       "Its relationship with the Six-Gun Battery illustrates the strategic importance of controlling access between the Atlantic Ocean and the river’s interior."
+      ]
+     },
+     {
+      "title": "4. Second World War Heritage",
+      "paragraphs": [
+       "Fort Bullen was reused during the Second World War as a military observation and defensive site.",
+       "This later chapter connects Gambian history with wider twentieth-century international conflict and maritime security."
+      ]
+     },
+     {
+      "title": "5. National & International Heritage Recognition",
+      "paragraphs": [
+       "Fort Bullen received national legal protection in 1995.",
+       "In 2003, it became part of the UNESCO World Heritage property known today as Kunta Kinteh Island and Related Sites.",
+       "Its inclusion reflects its contribution to the historical record of African–European encounters, the transatlantic slave trade and abolition."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Diamond",
+    "paragraphs": [
+     "Fort Bullen represents an exceptional physical testimony to the history of slave-trade abolition, maritime control, colonial expansion and international conflict.",
+     "Its distinctive historical purpose separates it from many other European-built fortifications in West Africa.",
+     "Its national legal protection, UNESCO recognition and connection to a major chapter of global human history establish its exceptional contribution to The Gambia’s historical identity.",
+     "Its Diamond classification recognises this irreplaceable national and international heritage significance. Diamond is NaTAA’s independent editorial classification, separate from UNESCO World Heritage status.",
+     "Educational relevance: Transatlantic slave trade, abolition, colonial history, maritime geography, military history and the Second World War."
+    ]
+   }
+  ]
  },
  {
   "number": 100,
@@ -6555,29 +6864,33 @@
   "manuscriptId": "NATAA ID-P031",
   "registryId": "NATAA ID-P031",
   "key": "NATAA-ID-P031",
-  "classification": "Platinum",
+  "classification": "Diamond",
   "region": "North Bank Region",
-  "location": "North Bank Region, The Gambia",
-  "locality": null,
+  "location": "Albreda · North Bank Region, The Gambia",
+  "locality": "Albreda",
   "themes": [
    "Nature & Wildlife",
    "Rivers & Wetlands",
    "Ecotourism"
   ],
   "description": "Albreda's riverside buildings and monuments recall centuries of trade and European-African encounters.",
-  "storyTitle": "Historic Riverside Settlement of Albreda — A closer look",
+  "storyTitle": "Albreda — Where Gambian History Meets the Memory of the African Diaspora",
   "story": "Albreda's riverfront preserves a remarkable concentration of trading and colonial heritage. Its chapel remains and CFAO building are UNESCO components; the village itself provides their living setting. Walk with a guide who can distinguish the buildings' histories from local traditions.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
-   "UNESCO · Kunta Kinteh Island and Related Sites"
+   "UNESCO · Kunta Kinteh Island and Related Sites",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites (2003 inscription)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites: Maps and component sites"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "UNESCO · Kunta Kinteh Island: nomination and evaluation documents",
-   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)"
+   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites (2003 inscription)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites: Maps and component sites"
   ],
   "reviewRequired": false,
   "photos": [
@@ -6617,7 +6930,79 @@
   ],
   "hours": null,
   "passIncluded": true,
-  "categoryLabel": "Historic Sites"
+  "categoryLabel": "Historic Sites",
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Location: Albreda, North Bank Region.",
+     "Historical landscape: Niumi.",
+     "Historical context: African–European encounters, international commerce and the transatlantic slave trade.",
+     "National Monument protection for significant historic buildings: 1995.",
+     "UNESCO World Heritage inscription: 2003, with individual monuments forming components of Kunta Kinteh Island and Related Sites.",
+     "Heritage custodian for protected monuments: National Centre for Arts and Culture (NCAC).",
+     "Related cultural landscape: Juffureh, Alex Haley’s Roots and African diaspora heritage."
+    ]
+   },
+   {
+    "title": "National Identity & Distinction",
+    "paragraphs": [
+     "Albreda and Juffureh form an interconnected historical and cultural landscape along the River Gambia, while remaining separate places and separate NaTAA registry profiles.",
+     "Their significance extends across centuries of African–European encounters, commercial exchange, political relationships, the transatlantic slave trade, colonial expansion and African diaspora memory.",
+     "Albreda provides a physical connection between Gambian local history and wider global historical experiences through its own historic buildings, archaeological remains and living community."
+    ],
+    "subsections": [
+     {
+      "title": "1. Historic African–European Encounters",
+      "paragraphs": [
+       "The settlements formed part of a wider riverine trading landscape in which African communities, local rulers, merchants and European commercial interests interacted.",
+       "Their historical buildings and archaeological remains preserve evidence of these encounters and the changing commercial and political relationships along the River Gambia."
+      ]
+     },
+     {
+      "title": "2. Albreda’s Historic Trading Heritage",
+      "paragraphs": [
+       "Albreda contains significant physical remains associated with European commercial activity and early overseas contact.",
+       "These include the remains of a Portuguese chapel and the CFAO Building, a former colonial trading warehouse.",
+       "These structures illustrate different phases of commercial, religious and colonial activity within the region."
+      ]
+     },
+     {
+      "title": "3. The Physical Heritage of the Wider Historic Enclave",
+      "paragraphs": [
+       "Important components of the wider historical landscape include the remains of the Portuguese Chapel and CFAO Building in Albreda, the Maurel Frères Building in Juffureh, the archaeological remains of San Domingo, and related museums, historical interpretation and community heritage.",
+       "The nearby Kunta Kinteh Island remains a separate but closely interconnected heritage asset. Juffureh also retains its own separate P032 profile."
+      ]
+     },
+     {
+      "title": "4. UNESCO World Heritage & National Protection",
+      "paragraphs": [
+       "Significant historic buildings within the Albreda–Juffureh landscape received national legal protection in 1995.",
+       "Several individual monuments within this wider landscape form components of the UNESCO World Heritage property inscribed in 2003.",
+       "The designation recognises their contribution to understanding African–European encounters, the transatlantic slave trade and its historical memory.",
+       "The entire modern settlements should not automatically be presented as falling within the UNESCO-inscribed property boundaries."
+      ]
+     },
+     {
+      "title": "5. Living Community & Diaspora Connection",
+      "paragraphs": [
+       "Unlike abandoned archaeological sites, Albreda remains a living community.",
+       "Its contemporary significance includes local custodianship, cultural interpretation, heritage education and encounters between Gambian communities and visitors seeking to understand African diaspora history.",
+       "This living dimension gives Albreda an important place within The Gambia’s cultural identity and the wider historic landscape it shares with Juffureh."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Diamond",
+    "paragraphs": [
+     "Albreda represents an exceptional convergence of Gambian history, African–European encounters, the transatlantic slave trade, African diaspora memory and living community heritage.",
+     "Its internationally recognised monuments, trading heritage and role within the wider Albreda–Juffureh historical landscape establish its significance beyond conventional heritage tourism.",
+     "Its Diamond classification recognises Albreda’s distinctive contribution to The Gambia’s national identity and global historical memory. This is NaTAA’s independent editorial classification, separate from UNESCO World Heritage status.",
+     "Educational relevance: African history, transatlantic slave trade, colonial commerce, genealogy, African diaspora studies, literature, historical interpretation and cultural identity."
+    ]
+   }
+  ]
  },
  {
   "number": 101,
@@ -6625,28 +7010,32 @@
   "manuscriptId": "NATAA ID-P032",
   "registryId": "NATAA ID-P032",
   "key": "NATAA-ID-P032",
-  "classification": "Platinum",
+  "classification": "Diamond",
   "region": "North Bank Region",
-  "location": "North Bank Region, The Gambia",
-  "locality": null,
+  "location": "Juffureh · North Bank Region, The Gambia",
+  "locality": "Juffureh",
   "themes": [
    "Heritage & Culture",
    "Educational Tourism"
   ],
   "description": "Juffureh is closely associated with the story of Kunta Kinteh and the global Roots narrative, connecting family history with the Atlantic slave trade.",
-  "storyTitle": "Historic Village of Juffureh — A closer look",
+  "storyTitle": "Juffureh — Where Gambian History Meets the Memory of the African Diaspora",
   "story": "Juffureh became internationally known through Alex Haley's Roots and its association with Kunta Kinteh. The village is also a living community with a history beyond the novel. A respectful visit should distinguish family oral history, literary narrative and documentary evidence.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
-   "UNESCO · Kunta Kinteh Island and Related Sites"
+   "UNESCO · Kunta Kinteh Island and Related Sites",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites (2003 inscription)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites: Maps and component sites"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "UNESCO · Kunta Kinteh Island: nomination and evaluation documents",
-   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)"
+   "Hughes & Perfect · Historical Dictionary of The Gambia (2008)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites (2003 inscription)",
+   "UNESCO World Heritage Centre · Kunta Kinteh Island and Related Sites: Maps and component sites"
   ],
   "reviewRequired": false,
   "photos": [
@@ -6685,7 +7074,80 @@
    "185 km · ~2 h 23 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Location: Juffureh, North Bank Region.",
+     "Historical landscape: Niumi.",
+     "Historical context: African–European encounters, international commerce and the transatlantic slave trade.",
+     "National Monument protection for significant historic buildings in the wider landscape: 1995.",
+     "UNESCO World Heritage inscription: 2003, with individual monuments forming components of Kunta Kinteh Island and Related Sites.",
+     "Heritage custodian for protected monuments: National Centre for Arts and Culture (NCAC).",
+     "International cultural association: Alex Haley’s Roots and African diaspora heritage."
+    ]
+   },
+   {
+    "title": "National Identity & Distinction",
+    "paragraphs": [
+     "Albreda and Juffureh form an interconnected historical and cultural landscape along the River Gambia, while remaining separate places and separate NaTAA registry profiles.",
+     "Their significance extends across centuries of African–European encounters, commercial exchange, political relationships, the transatlantic slave trade, colonial expansion and African diaspora memory.",
+     "Juffureh provides a physical connection between Gambian local history and wider global historical experiences through its living community, historic fabric and international association with Roots."
+    ],
+    "subsections": [
+     {
+      "title": "1. Historic African–European Encounters",
+      "paragraphs": [
+       "The settlements formed part of a wider riverine trading landscape in which African communities, local rulers, merchants and European commercial interests interacted.",
+       "Their historical buildings and archaeological remains preserve evidence of these encounters and the changing commercial and political relationships along the River Gambia."
+      ]
+     },
+     {
+      "title": "2. Juffureh & the Global Legacy of Roots",
+      "paragraphs": [
+       "Juffureh gained considerable international recognition through Alex Haley’s 1976 book Roots and its subsequent television adaptation.",
+       "The work popularised the story of Kunta Kinte and introduced generations of international audiences to Gambian history and the experiences of enslaved Africans and their descendants.",
+       "For many African diaspora visitors, Juffureh has become a symbolic destination associated with ancestry, remembrance and cultural reconnection.",
+       "The literary narrative and its international cultural influence should be distinguished from independently established genealogical and historical evidence."
+      ]
+     },
+     {
+      "title": "3. The Physical Heritage of the Wider Historic Enclave",
+      "paragraphs": [
+       "Important components of the wider historical landscape include the Maurel Frères Building in Juffureh, the archaeological remains of San Domingo, the remains of the Portuguese Chapel and CFAO Building in Albreda, and related museums, historical interpretation and community heritage.",
+       "The nearby Kunta Kinteh Island remains a separate but closely interconnected heritage asset. Albreda also retains its own separate P031 profile."
+      ]
+     },
+     {
+      "title": "4. UNESCO World Heritage & National Protection",
+      "paragraphs": [
+       "Significant historic buildings within the Albreda–Juffureh landscape received national legal protection in 1995.",
+       "Several individual monuments within this wider landscape form components of the UNESCO World Heritage property inscribed in 2003.",
+       "The designation recognises their contribution to understanding African–European encounters, the transatlantic slave trade and its historical memory.",
+       "The entire modern settlements should not automatically be presented as falling within the UNESCO-inscribed property boundaries."
+      ]
+     },
+     {
+      "title": "5. Living Community & Diaspora Connection",
+      "paragraphs": [
+       "Unlike abandoned archaeological sites, Juffureh remains a living community.",
+       "Its contemporary significance includes local custodianship, cultural interpretation, heritage education and encounters between Gambian communities and visitors seeking to understand African diaspora history.",
+       "This living dimension gives Juffureh an important place within The Gambia’s cultural identity and in experiences of ancestral reconnection."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Diamond",
+    "paragraphs": [
+     "Juffureh represents an exceptional convergence of Gambian history, African–European encounters, the transatlantic slave trade, African diaspora memory and living community heritage.",
+     "Its internationally recognised monuments, association with Roots and role in ancestral remembrance and reconnection establish its significance beyond conventional heritage tourism.",
+     "Its Diamond classification recognises Juffureh’s distinctive contribution to The Gambia’s national identity and global historical memory. This is NaTAA’s independent editorial classification, separate from UNESCO World Heritage status.",
+     "Educational relevance: African history, transatlantic slave trade, colonial commerce, genealogy, African diaspora studies, literature, historical interpretation and cultural identity."
+    ]
+   }
+  ]
  },
  {
   "number": 102,
@@ -7387,7 +7849,7 @@
   "manuscriptId": "NATAA ID-G072",
   "registryId": "NATAA ID-G072",
   "key": "NATAA-ID-G072",
-  "classification": "Gold",
+  "classification": "Platinum",
   "region": "North Bank Region",
   "location": "North Bank Region, The Gambia",
   "locality": null,
@@ -7397,20 +7859,26 @@
    "Ecotourism"
   ],
   "description": "Niumi National Park protects coastal and estuarine habitats, including mangroves and wildlife-rich landscapes.",
-  "storyTitle": "Niumi National Park — A closer look",
+  "storyTitle": "Transboundary Delta Protection",
   "story": "Niumi National Park protects a landscape of coastal and estuarine habitats near the Senegal border. Its mangroves, dunes and wetlands offer a contrast to the capital across the river. A guided visit helps explain why this landscape matters to migratory birds and coastal ecology.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
    "Ramsar · Annotated List of Wetlands of International Importance: Gambia",
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Ramsar Sites Information Service · Wetland designation records",
+   "UNESCO · Niumi Biosphere Reserve · Man and the Biosphere Programme (2024)"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "Ramsar · Annotated List of Wetlands of International Importance: Gambia",
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Ramsar Sites Information Service · Wetland designation records",
+   "UNESCO · Niumi Biosphere Reserve · Man and the Biosphere Programme (2024)"
   ],
   "reviewRequired": false,
   "photos": [
@@ -7435,7 +7903,56 @@
    "232 km · ~3 h 3 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Official establishment: 1986.",
+     "Region: North Bank Region.",
+     "Historical reported area: 4,940 hectares.",
+     "Area reported in the 2021 government inventory: 7,758 hectares.",
+     "Principal geographical features: Jinack Island, coastal wetlands, mangroves and tidal mudflats.",
+     "International conservation context: Ramsar wetland protection and the wider Niumi Biosphere Reserve.",
+     "Managing institution: Department of Parks and Wildlife Management (DPWM)."
+    ]
+   },
+   {
+    "title": "Historical & Conservation Significance",
+    "paragraphs": [
+     "Niumi National Park was established in 1986 to safeguard important coastal and estuarine ecosystems along The Gambia’s northern Atlantic coastline and its border with Senegal.",
+     "Its landscape includes coastal beaches, mangrove forests, tidal channels, mudflats and the distinctive island environment of Jinack.",
+     "The park forms part of a wider ecological landscape connected to Senegal’s Saloum Delta.",
+     "This geographical relationship demonstrates that ecosystems, migratory wildlife and coastal environmental processes extend beyond national political boundaries.",
+     "In 2024, the wider Niumi landscape received international recognition through UNESCO’s Man and the Biosphere Programme."
+    ],
+    "subsections": [
+     {
+      "title": "Ecological Characteristics",
+      "paragraphs": [
+       "Niumi’s coastal wetlands provide habitats for resident and migratory birds, aquatic species and marine biodiversity.",
+       "Its mangrove ecosystems support fisheries, shoreline stability and the ecological productivity of surrounding coastal waters.",
+       "The park also illustrates the relationship between biodiversity conservation, coastal communities and sustainable natural-resource management."
+      ]
+     },
+     {
+      "title": "Related asset: Niumi Biosphere Reserve — Diamond",
+      "paragraphs": [
+       "Niumi National Park and Niumi Biosphere Reserve remain separate registry entries because they have different geographical scopes and conservation designations. The national park is G072; the much wider biosphere reserve is D015."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Platinum",
+    "paragraphs": [
+     "Niumi National Park represents a major chapter in The Gambia’s coastal conservation history.",
+     "Its transboundary ecological importance, protected coastal habitats and contribution to regional biodiversity conservation establish its significance as a national natural heritage asset.",
+     "Its Platinum classification recognises its enduring ecological and conservation legacy. This is NaTAA’s independent editorial classification, not an official protected-area or UNESCO rating.",
+     "Educational relevance: Coastal geography, mangrove ecosystems, migratory birds, transboundary conservation, marine biodiversity and coastal resilience."
+    ]
+   }
+  ]
  },
  {
   "number": 113,
@@ -8585,7 +9102,7 @@
   "manuscriptId": "NATAA ID-G083",
   "registryId": "NATAA ID-G083",
   "key": "NATAA-ID-G083",
-  "classification": "Gold",
+  "classification": "Platinum",
   "region": "Lower River Region",
   "location": "Lower River Region, The Gambia",
   "locality": null,
@@ -8595,19 +9112,23 @@
    "Ecotourism"
   ],
   "description": "Kiang West National Park protects woodland, savanna and riverine habitats, offering a rewarding nature experience away from the coast.",
-  "storyTitle": "Kiang West National Park — A closer look",
+  "storyTitle": "The Country’s Largest Terrestrial Park",
   "story": "Kiang West National Park offers a landscape of woodland, savannah and riverine habitats. A guided visit can reveal the relationship between wildlife and the seasonal environment. Its location makes it a major nature stop in the Lower River Region.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Food and Agriculture Organization of the United Nations · The Gambia Country Report"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "Ministry of Environment · Information on Protected Areas in The Gambia",
-   "The Gambia Official Country Guide"
+   "The Gambia Official Country Guide",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Food and Agriculture Organization of the United Nations · The Gambia Country Report"
   ],
   "reviewRequired": false,
   "photos": [
@@ -8646,7 +9167,51 @@
    "185 km · ~2 h 56 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Official establishment: 1987.",
+     "Region: Lower River Region.",
+     "Historical reported area: 11,526 hectares.",
+     "Area reported in the 2021 government inventory: 23,621 hectares.",
+     "Recorded bird diversity: More than 250 species.",
+     "Principal ecosystems: Guinea savannah, dry deciduous woodland, mangrove creeks and tidal flats.",
+     "Managing institution: Department of Parks and Wildlife Management (DPWM).",
+     "Distinction: The largest terrestrial national park in the 2021 government inventory."
+    ]
+   },
+   {
+    "title": "Historical & Conservation Significance",
+    "paragraphs": [
+     "Established in 1987, Kiang West National Park represents one of The Gambia’s most important commitments to terrestrial biodiversity conservation.",
+     "It occupies an extensive landscape along the southern bank of the River Gambia, protecting woodland, savannah, tidal waterways and other natural habitats.",
+     "Its establishment formed part of national efforts to safeguard biodiversity amid historical forest clearance, agricultural expansion and habitat transformation.",
+     "The park’s extensive geographical area makes it particularly important for preserving ecological processes and wildlife habitats at landscape scale."
+    ],
+    "subsections": [
+     {
+      "title": "Ecological Characteristics",
+      "paragraphs": [
+       "Kiang West contains extensive Guinea savannah and dry deciduous woodland, together with mangrove creeks and tidal flats.",
+       "Its diverse habitats support wildlife including sitatunga, bushbuck, hyenas, marsh mongooses, African clawless otters and other mammals.",
+       "The mangrove and aquatic environments also provide habitats for species such as the West African manatee and Nile crocodile.",
+       "Government conservation documentation records more than 250 bird species, making the park an important destination for ornithological research and birdwatching."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Platinum",
+    "paragraphs": [
+     "As The Gambia’s largest terrestrial national park according to the 2021 government inventory, Kiang West safeguards an extensive and nationally significant portion of the country’s natural heritage.",
+     "Its size, biodiversity, historical conservation significance and contribution to protecting Gambian savannah and woodland ecosystems establish its importance beyond conventional tourism activity.",
+     "Its Platinum classification recognises its enduring role in the country’s environmental heritage and biodiversity conservation. This is NaTAA’s independent editorial classification, not an official protected-area rating.",
+     "Educational relevance: Savannah ecology, woodland ecosystems, habitat loss, mammal conservation, ornithology and protected-area management."
+    ]
+   }
+  ]
  },
  {
   "number": 131,
@@ -9354,30 +9919,36 @@
   "manuscriptId": "NATAA ID-G093",
   "registryId": "NATAA ID-G093",
   "key": "NATAA-ID-G093",
-  "classification": "Gold",
-  "region": "Lower River Region",
-  "location": "North bank of River Gambia · North Bank Region, The Gambia (register placement under review)",
+  "classification": "Platinum",
+  "region": "North Bank Region",
+  "location": "North bank of River Gambia · North Bank Region, The Gambia",
   "locality": "North bank of River Gambia",
   "themes": [
    "Nature & Wildlife",
    "Rivers & Wetlands",
    "Ecotourism"
   ],
-  "description": "Bao Bolong Wetland Reserve forms part of the regional tourism landscape.",
-  "storyTitle": "Bao Bolong Wetland Reserve — A closer look",
-  "story": "Bao Bolong is a Ramsar wetland on the north bank, opposite the Lower River landscape. Its mangroves and tidal channels support wildlife and birding. Correct the regional assignment and keep the physical reserve separate from canoe activities.",
+  "description": "Bao Bolong Wetland Reserve protects six major tidal tributaries, mangrove forests, salt marshes and mudflats on the north bank of the River Gambia, opposite Kiang West National Park. Established in 1993, it became The Gambia’s first Ramsar-designated wetland in 1996.",
+  "storyTitle": "The Gambia’s First Ramsar Wetland",
+  "story": "Bao Bolong is a Ramsar wetland on the north bank, opposite Kiang West National Park. Its mangroves and tidal channels support wildlife, birding, fisheries and community livelihoods. The physical reserve remains separate from canoe activities and from Kiang West on the opposite bank.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
    "Ramsar · Annotated List of Wetlands of International Importance: Gambia",
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Ramsar Sites Information Service · Wetland designation records",
+   "Food and Agriculture Organization of the United Nations · The Gambia Country Report"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "Ramsar · Annotated List of Wetlands of International Importance: Gambia",
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Ramsar Sites Information Service · Wetland designation records",
+   "Food and Agriculture Organization of the United Nations · The Gambia Country Report"
   ],
   "reviewRequired": false,
   "photos": [
@@ -9417,7 +9988,53 @@
   ],
   "hours": null,
   "passIncluded": true,
-  "categoryLabel": "Wetland"
+  "categoryLabel": "Wetland",
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Official establishment: 1993.",
+     "Ramsar designation: 1996.",
+     "Region: North Bank Region.",
+     "Historical reported area: Approximately 22,000 hectares.",
+     "Area reported in the 2021 government inventory: 29,650 hectares.",
+     "Geographical composition: Six major tidal tributaries.",
+     "Location: Opposite Kiang West National Park.",
+     "Managing institution: Department of Parks and Wildlife Management (DPWM).",
+     "Distinction: The Gambia’s first Ramsar-designated wetland."
+    ]
+   },
+   {
+    "title": "Historical & Conservation Significance",
+    "paragraphs": [
+     "Bao Bolong Wetland Reserve protects an extensive system of tidal waterways and wetland habitats along the northern bank of the River Gambia.",
+     "The word bolong refers to a tributary or tidal waterway in local geographical terminology.",
+     "The reserve encompasses six major waterways within the landscape between Salikenne and Katchang.",
+     "In 1996, Bao Bolong became The Gambia’s first wetland designated under the Ramsar Convention on Wetlands.",
+     "This designation marked a significant milestone in the country’s participation in international environmental conservation.",
+     "A detailed ecological, environmental and socioeconomic assessment undertaken in 1997 contributed to subsequent conservation management planning."
+    ],
+    "subsections": [
+     {
+      "title": "Ecological Characteristics",
+      "paragraphs": [
+       "Bao Bolong contains extensive mangrove forests, tidal channels, salt marshes, mudflats and other wetland habitats.",
+       "These ecosystems provide feeding, breeding and resting grounds for numerous aquatic and terrestrial species, including resident and migratory birds.",
+       "The reserve also demonstrates the ecological relationship between the River Gambia, seasonal water systems, surrounding settlements and community livelihoods."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Platinum",
+    "paragraphs": [
+     "Bao Bolong represents a defining chapter in The Gambia’s wetland conservation history.",
+     "Its pioneering Ramsar designation, extensive wetland ecosystems and contribution to international environmental protection establish its enduring national significance.",
+     "Its Platinum classification recognises its position within the country’s natural heritage and international conservation legacy. This is NaTAA’s independent editorial classification, separate from the Ramsar designation.",
+     "Educational relevance: Wetland ecology, Ramsar Convention, mangrove forests, migratory birds, hydrology and sustainable resource management."
+    ]
+   }
+  ]
  },
  {
   "number": 143,
@@ -11930,12 +12547,12 @@
  },
  {
   "number": 180,
-  "title": "Baboon Islands Chimpanzee Rehabilitation Project",
+  "title": "River Gambia National Park (Baboon Islands)",
   "manuscriptId": "NATAA ID-G105",
   "registryId": "NATAA ID-G105",
   "key": "NATAA-ID-G105",
   "categoryLabel": "Islands",
-  "classification": "Gold",
+  "classification": "Platinum",
   "region": "Central River Region",
   "location": "Central River Region, The Gambia",
   "locality": null,
@@ -11945,19 +12562,23 @@
    "Ecotourism"
   ],
   "description": "The Baboon Islands are home to a chimpanzee rehabilitation project in River Gambia National Park. Observe from authorised boats; landing and close contact are restricted.",
-  "storyTitle": "Baboon Islands Chimpanzee Rehabilitation Project — A closer look",
+  "storyTitle": "Chimpanzee Rehabilitation & River Sanctuary",
   "story": "The Baboon Islands are associated with the Chimpanzee Rehabilitation Project in River Gambia National Park. Chimpanzees are observed from boats under conservation rules, not approached on the islands. The project offers a chance to learn about rehabilitation and the protection of primates.",
   "visitorNote": "Confirm access and current conditions with the site custodian or local guide. Respect local rules, private property and the site’s environment.",
   "directions": "Travel to the named locality in the region indicated above; arrange the final approach with a local guide or custodian.",
   "sources": [
-   "Ministry of Environment · Information on Protected Areas in The Gambia"
+   "Ministry of Environment · Information on Protected Areas in The Gambia",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Chimpanzee Rehabilitation Project · River Gambia National Park"
   ],
   "website": [
    "Not available"
   ],
   "furtherReading": [
    "Ministry of Environment · Information on Protected Areas in The Gambia",
-   "The Gambia Official Country Guide"
+   "The Gambia Official Country Guide",
+   "Ministry of Environment, Climate Change and Natural Resources · Protected Areas in The Gambia (2021 inventory)",
+   "Chimpanzee Rehabilitation Project · River Gambia National Park"
   ],
   "reviewRequired": false,
   "photos": [
@@ -11996,7 +12617,55 @@
    "5 km · ~8 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "searchAliases": [
+   "Baboon Islands Chimpanzee Rehabilitation Project"
+  ],
+  "storySections": [
+   {
+    "title": "Key historical and geographical facts",
+    "paragraphs": [
+     "Official establishment: 1978.",
+     "Chimpanzee Rehabilitation Project established on the islands: 1979.",
+     "Region: Central River Region.",
+     "Geographical composition: Five river islands.",
+     "Area reported in the 2021 government inventory: 589 hectares.",
+     "Principal ecosystems: Gallery forest, wetlands and savannah.",
+     "Managing institution: DPWM, working with the Chimpanzee Rehabilitation Project.",
+     "Distinction: Home to a pioneering West African chimpanzee rehabilitation programme."
+    ]
+   },
+   {
+    "title": "Historical & Conservation Significance",
+    "paragraphs": [
+     "River Gambia National Park, commonly known as the Baboon Islands, encompasses five forested islands within the River Gambia.",
+     "Its establishment in 1978 formed part of the country’s developing wildlife conservation framework during the post-independence period.",
+     "In 1979, chimpanzee rehabilitation activities were established on the islands, associated with the pioneering conservation work of Stella Brewer and Janis Carter.",
+     "The initiative provided protected habitats for chimpanzees rescued from captivity, orphaned through hunting or affected by human exploitation.",
+     "The rehabilitation programme subsequently developed into a long-running conservation initiative of international importance."
+    ],
+    "subsections": [
+     {
+      "title": "Ecological Characteristics",
+      "paragraphs": [
+       "The islands contain gallery forests, swamp habitats and areas of savannah.",
+       "The surrounding river ecosystem provides an important refuge for hippopotamuses and other river-dependent wildlife.",
+       "The chimpanzees inhabit protected island environments where conservation management, supplementary feeding and scientific monitoring contribute to their welfare.",
+       "The park also demonstrates how geographical isolation can support wildlife protection and habitat conservation."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Platinum",
+    "paragraphs": [
+     "River Gambia National Park preserves an exceptional chapter in Gambian and West African primate conservation history.",
+     "Its contribution to chimpanzee rehabilitation, wildlife protection, scientific research and international conservation cooperation gives it national significance beyond conventional wildlife tourism.",
+     "Its Platinum classification recognises the park’s historical, ecological and scientific heritage. This is NaTAA’s independent editorial classification, not an official protected-area rating.",
+     "Educational relevance: Primate conservation, wildlife rehabilitation, river ecosystems, endangered species, environmental ethics and scientific research."
+    ]
+   }
+  ]
  },
  {
   "number": 181,
@@ -13331,20 +14000,22 @@
    "Adventure & Outdoor"
   ],
   "description": "Discover The Gambia’s first UNESCO-designated Biosphere Reserve, recognised in 2024. Niumi encompasses approximately 193,665 hectares of coastal and riverine mangroves, savannah woodlands, tropical forests, wetlands and marine environments. Adjoining Senegal’s Delta de Saloum, it is a living landscape where biodiversity, cultural heritage, fishing, agriculture and traditional livelihoods remain closely connected. This is an extensive reserve with many communities and attractions, not a single visitor entrance. UNESCO reports more than 500 bird species, an estimated 80 mammal species and approximately 70 fish species in the reserve.",
-  "storyTitle": "Where Nature Knows No Borders — Discover the Niumi Biosphere Reserve",
+  "storyTitle": "The Gambia’s First UNESCO Biosphere Reserve",
   "story": "Nature recognises no national boundaries. Rivers flow, birds migrate and ecosystems flourish across borders drawn by people. In Niumi, that interconnected world becomes beautifully apparent: the Atlantic Ocean, the River Gambia and the Delta de Saloum form a shared landscape of nature, memory and community life. Come for the wildlife and stay for a deeper understanding of how conservation and livelihoods can share a common future.",
   "visitorNote": "Allow one to three days for the wider reserve. Guided mangrove, birdwatching, heritage and community visits are recommended. Admission, accessibility and arrangements vary by individual attraction and community.",
   "directions": "From Banjul, cross the River Gambia to Barra and continue through the North Bank Region towards your selected destination within the reserve. Access arrangements depend on the particular community, protected area or heritage site being visited.",
   "sources": [
    "UNESCO (2024) · UNESCO designates 11 new biosphere reserves · Institutional announcement",
-   "UNESCO Man and the Biosphere Programme · World Network of Biosphere Reserves"
+   "UNESCO Man and the Biosphere Programme · World Network of Biosphere Reserves",
+   "UNESCO · Niumi Biosphere Reserve · Man and the Biosphere Programme (2024)"
   ],
   "website": [
    "https://www.unesco.org/en/articles/unesco-designates-11-new-biosphere-reserves-1"
   ],
   "furtherReading": [
    "UNESCO (2024) · UNESCO designates 11 new biosphere reserves · Institutional announcement · https://www.unesco.org/en/articles/unesco-designates-11-new-biosphere-reserves-1",
-   "UNESCO Man and the Biosphere Programme · World Network of Biosphere Reserves · Institutional directory · https://www.unesco.org/en/mab/list"
+   "UNESCO Man and the Biosphere Programme · World Network of Biosphere Reserves · Institutional directory · https://www.unesco.org/en/mab/list",
+   "UNESCO · Niumi Biosphere Reserve · Man and the Biosphere Programme (2024)"
   ],
   "reviewRequired": false,
   "photos": [
@@ -13386,7 +14057,81 @@
   "passIncluded": true,
   "visitLength": "One to three days",
   "bestTime": "Year-round; November–April generally offers drier conditions",
-  "entryCost": "Varies according to individual attractions"
+  "entryCost": "Varies according to individual attractions",
+  "storySections": [
+   {
+    "title": "Key geographical and international facts",
+    "paragraphs": [
+     "UNESCO designation: 2024.",
+     "Programme: UNESCO Man and the Biosphere Programme (MAB).",
+     "Geographical area: 193,665 hectares, equivalent to 1,936.65 square kilometres.",
+     "Population reported by UNESCO: Approximately 178,000.",
+     "Communities: Approximately 150 villages, across six districts.",
+     "International ecological connection: Senegal’s Delta de Saloum Biosphere Reserve.",
+     "Distinction: The first UNESCO Biosphere Reserve designated in The Gambia."
+    ]
+   },
+   {
+    "title": "National Identity & Distinction",
+    "paragraphs": [
+     "Niumi Biosphere Reserve represents a landmark achievement in the international recognition of The Gambia’s ecological heritage and sustainable development potential.",
+     "Designated in 2024, it encompasses an extensive landscape stretching along the northern bank of the River Gambia and adjoining Senegal’s Saloum Delta.",
+     "Its geographical scope extends considerably beyond the boundaries of Niumi National Park."
+    ],
+    "subsections": [
+     {
+      "title": "1. Exceptional Geographical & Ecological Diversity",
+      "paragraphs": [
+       "The biosphere reserve incorporates coastal and riverine mangroves, gallery forests, savannah woodland, grasslands, wetlands and aquatic ecosystems.",
+       "Its landscapes include important mangrove forests and other habitats that support ecological processes extending across national borders."
+      ]
+     },
+     {
+      "title": "2. A Landscape of Exceptional Biodiversity",
+      "paragraphs": [
+       "UNESCO reports estimated biodiversity figures of approximately 80 mammal species, more than 500 bird species and around 70 fish species within the reserve.",
+       "These figures illustrate its considerable ecological significance and potential value for scientific research, environmental education and conservation."
+      ]
+     },
+     {
+      "title": "3. Conservation, Communities & Sustainable Development",
+      "paragraphs": [
+       "Unlike a strictly protected wildlife reserve, a biosphere reserve recognises the relationship between conservation and human development.",
+       "The Niumi landscape incorporates numerous villages whose livelihoods include agriculture, fisheries and other activities dependent on natural resources.",
+       "Its designation provides a framework for understanding how environmental protection, scientific research and sustainable community development can coexist."
+      ]
+     },
+     {
+      "title": "4. Natural & Historical Heritage Within One Landscape",
+      "paragraphs": [
+       "The wider biosphere reserve encompasses important conservation and historical assets, including Bao Bolong Wetland Reserve and Kunta Kinteh Island.",
+       "This combination of biodiversity, historical memory and living communities demonstrates the interconnected nature of Gambian heritage."
+      ]
+     },
+     {
+      "title": "5. Transboundary Ecological Identity",
+      "paragraphs": [
+       "Its geographical relationship with Senegal’s Delta de Saloum Biosphere Reserve highlights the importance of international cooperation in protecting ecosystems that extend beyond political boundaries."
+      ]
+     },
+     {
+      "title": "An important designation distinction",
+      "paragraphs": [
+       "UNESCO Biosphere Reserve status is different from UNESCO World Heritage Site inscription. Niumi’s 2024 recognition must not be presented as World Heritage inscription."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Why This Asset Is Diamond",
+    "paragraphs": [
+     "As The Gambia’s first UNESCO Biosphere Reserve, Niumi represents an exceptional milestone in the country’s international environmental recognition.",
+     "Its geographical scale, biodiversity, historical landscapes, community relationships and transboundary significance distinguish it within the national tourism and conservation landscape.",
+     "Its Diamond classification recognises its exceptional contribution to The Gambia’s ecological identity and international distinction. Diamond is NaTAA’s independent editorial classification; the UNESCO Biosphere Reserve designation is separate.",
+     "Educational relevance: Biosphere reserves, sustainable development, geography, biodiversity, conservation science, community livelihoods and international environmental cooperation."
+    ]
+   }
+  ]
  },
  {
   "number": 203,

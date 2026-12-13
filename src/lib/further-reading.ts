@@ -38,8 +38,15 @@ export const niumiReadings: Reading[] = [
     url: "https://www.unesco.org/en/articles/unesco-designates-11-new-biosphere-reserves-1",
   },
   {
+    citation: "UNESCO (2024). ‘Niumi Biosphere Reserve’. Man and the Biosphere Programme.",
+    medium: "Institutional profile",
+    year: 2024,
+    url: "https://www.unesco.org/en/mab/niumi",
+  },
+  {
     citation: "UNESCO (n.d.). ‘World Network of Biosphere Reserves’. Man and the Biosphere Programme.",
     medium: "Institutional directory",
+    url: "https://www.unesco.org/en/mab/list",
   },
 ];
 
@@ -57,8 +64,15 @@ function inferMedium(text: string) {
 function inferUrl(text: string) {
   const embedded = text.match(/https?:\/\/\S+/)?.[0];
   if (embedded) return embedded;
-  if (/UNESCO · Kunta/i.test(text)) return "https://whc.unesco.org/en/list/761/";
+  if (/UNESCO.*Kunta.*Maps/i.test(text)) return "https://whc.unesco.org/en/list/761/maps/";
+  if (/UNESCO · Kunta|UNESCO World Heritage Centre · Kunta/i.test(text)) return "https://whc.unesco.org/en/list/761/";
+  if (/UNESCO · Niumi Biosphere Reserve/i.test(text)) return "https://www.unesco.org/en/mab/niumi";
   if (/UNESCO · Stone/i.test(text)) return "https://whc.unesco.org/en/list/1226/";
+  if (/Ministry of Environment.*Protected Areas/i.test(text)) return "https://meccnar.gov.gm/information-protected-areas-gambia";
+  if (/National Centre for Arts and Culture · Sacred Sites|NCAC · Sacred Sites/i.test(text)) return "https://ncac.gm/sacred-sites/";
+  if (/Ramsar Sites Information Service/i.test(text)) return "https://rsis.ramsar.org/";
+  if (/Chimpanzee Rehabilitation Project · River Gambia/i.test(text)) return "https://friendsofanimals.org/crp/";
+  if (/Food and Agriculture Organization.*Gambia Country Report/i.test(text)) return "https://www.fao.org/4/ab566e/AB566E04.htm";
   if (/Country Highpoints/i.test(text)) return "https://www.countryhighpoints.com/gambia-highpoint/";
   return undefined;
 }
