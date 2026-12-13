@@ -2,3 +2,4 @@
 - All site listings render SiteCard (src/components/tourism/SiteCard.tsx); RibbonCard delegates to it. Why: one Sites & Attractions card design everywhere.
 - ClassificationBadge renders the SiteCard TierSymbol medal; registered places inside stories (Gambia Beyond items, Roofs) render SiteCard instead of photo overlays. Why: one new card style across the site.
 - TourismMap groups nearby Leaflet pins with marker clusters, keeps zoom/reset controls in the map and exposes every pin through the adjacent result list. Why: a clean country view without sacrificing keyboard-accessible place selection.
+- RegionStay appears only on individual region pages and reuses real food, accommodation and partner records with visible credits. Why: lively service discovery must not imply unverified region-specific listings.

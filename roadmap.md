@@ -224,3 +224,9 @@
 # Approved duplicate corrections
 - [x] Clarify separate island/fort visits, merge the church and ferry duplicates, leave #159 and #22 vacant, and update lighthouse history.
 - [x] Verify profiles, collections, searches, old links and the vacant-number list.
+
+# Regional discovery refinement
+- [x] Show three verified regional themes initially and reveal the rest with Filter all.
+- [x] Keep the stay section off the overview and rebuild it with real credited photo cards on individual region pages.
+- [x] Upgrade regional covers while retaining KMC’s crocodile photograph.
+- [x] Run membership tests and verify desktop and phone layouts.

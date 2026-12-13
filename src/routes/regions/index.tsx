@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
-import { RegionStay } from "@/components/tourism/RegionStay";
 import { regions, regionCover, regionSites, regionsLede } from "@/lib/regions";
 
 export const Route = createFileRoute("/regions/")({
@@ -23,11 +22,10 @@ function RegionsLanding() {
     <div className="rg-grid">{regions.map(r => {
       const photo = regionCover(r);
       return <Link key={r.slug} to="/regions/$region" params={{ region: r.slug }} className="rg-card" data-region={r.slug}>
-        {photo && <img src={photo.url} alt={photo.alt} loading="lazy" />}
+        {photo && <img src={photo.url} alt={photo.alt} width={960} height={620} loading="lazy" />}
         <div><h3>{r.name}</h3><p>{r.tagline}</p><span className="rg-count">Explore {regionSites(r).length} places →</span>
           {photo && <small className="rg-credit">{photo.credit}</small>}</div>
       </Link>;
     })}</div>
-    <RegionStay />
   </main></div>;
 }

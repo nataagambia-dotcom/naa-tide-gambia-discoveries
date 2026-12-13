@@ -7,6 +7,12 @@
    "tagline": "Where the capital tells its story",
    "intro": "From monumental gateways and bustling markets to historic streets and the waterfront, discover the energy and layered stories of the nation’s capital.",
    "experience": "Walk through city history, explore market life and discover landmarks shaped by independence and everyday Gambian culture.",
+   "coverImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1920px-Gambia_banjul_arch22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Arch 22 standing at the entrance to Banjul",
+    "credit": "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Gambia_banjul_arch22.JPG"
+   },
    "sites": [
     "NATAA-ID-P001",
     "NATAA-ID-P002",
@@ -44,6 +50,12 @@
    "tagline": "Beaches, markets and the beating heart of urban life",
    "intro": "From Bakau and Fajara to Kotu, Kololi and Serekunda, discover sacred crocodile pools, Atlantic beaches, busy markets and the lively Senegambia Strip.",
    "experience": "Swim and stroll along the Atlantic coast, visit Kachikally, shop Serekunda’s markets and enjoy the evening energy of Senegambia.",
+   "coverImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kachikally-crocodile-pool-manify.jpg/1920px-Kachikally-crocodile-pool-manify.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "A crocodile resting at Kachikally Sacred Crocodile Pool in Bakau",
+    "credit": "Photo: Roel van der Krabben / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Kachikally-crocodile-pool-manify.jpg"
+   },
    "sites": [
     "NATAA-ID-G111",
     "NATAA-ID-P018",
@@ -83,6 +95,12 @@
    "tagline": "Follow the coast. Find the unexpected.",
    "intro": "Golden beaches, lively fishing communities, coastal forests and village life come together along The Gambia’s Atlantic-facing west.",
    "experience": "Enjoy the coast, meet local makers, explore forest landscapes and experience the changing rhythms of seaside communities.",
+   "coverImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Sanyang_Beach_%282345385652%29.jpg/1920px-Sanyang_Beach_%282345385652%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Pale sand and gentle Atlantic waves at Sanyang Beach, West Coast Region",
+    "credit": "Photo: Mike Rosenberg / Wikimedia Commons (CC BY 2.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Sanyang_Beach_(2345385652).jpg"
+   },
    "sites": [
     "NATAA-ID-P023",
     "NATAA-ID-G035",
@@ -145,6 +163,12 @@
    "tagline": "Across the river, centuries unfold",
    "intro": "From Barra’s fortifications to riverine settlements and wetland landscapes, the North Bank brings heritage, trade routes and nature into one remarkable journey.",
    "experience": "Discover historic river crossings, trading towns, heritage places and wildlife-rich waterways.",
+   "coverImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/JamesIsland.jpg/1920px-JamesIsland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Panoramic view of Fort James ruins on Kunta Kinteh Island, North Bank Region",
+    "credit": "Photo: Niels Elgaard Larsen / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:JamesIsland.jpg"
+   },
    "sites": [
     "NATAA-ID-P030",
     "NATAA-ID-P031",
@@ -188,6 +212,12 @@
    "tagline": "Slow down where the river opens up",
    "intro": "Follow quieter roads through riverside communities, rural landscapes and natural habitats, where the journey is as memorable as the destination.",
    "experience": "Explore river scenery, rural communities and places shaped by the land and its waterways.",
+   "coverImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tendaba_The_Gambia.jpg/1920px-Tendaba_The_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Colourful riverside boats and a small jetty at Tendaba, Lower River Region",
+    "credit": "Photo: Ikiwaner / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Tendaba_The_Gambia.jpg"
+   },
    "sites": [
     "NATAA-ID-G083",
     "NATAA-ID-P047",
@@ -212,6 +242,12 @@
    "tagline": "Where ancient stones meet the living river",
    "intro": "Journey into The Gambia’s heartland, where mysterious stone circles, historic river towns and island landscapes tell stories across generations.",
    "experience": "Explore archaeological heritage, historic Janjanbureh and the natural world along the river.",
+   "coverImage": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Wassu_in_Gambia_de_steencircels_zijn_indrukwekkend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "alt": "Ancient laterite stones forming the Wassu Stone Circles, Central River Region",
+    "credit": "Photo: Peter van der Sluijs / Wikimedia Commons (CC BY-SA 3.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Wassu_in_Gambia_de_steencircels_zijn_indrukwekkend.jpg"
+   },
    "sites": [
     "NATAA-ID-D002",
     "NATAA-ID-P049",
@@ -277,6 +313,12 @@
    "tagline": "Go farther. Discover the eastern frontier.",
    "intro": "Travel towards Basse and Koina, where historic trade, rural settlements and the eastern reaches of the River Gambia reveal another side of the country.",
    "experience": "Discover eastern river landscapes, trading heritage and the communities of the upper valley.",
+   "coverImage": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Basse_Bridge.jpg/1920px-Basse_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Basse Bridge and the River Gambia waterfront in Upper River Region",
+    "credit": "Photo: Catjacket / Wikimedia Commons (CC BY-SA 4.0)",
+    "source": "https://commons.wikimedia.org/wiki/File:Basse_Bridge.jpg"
+   },
    "sites": [
     "NATAA-ID-P063",
     "NATAA-ID-G106",

@@ -27,3 +27,4 @@
 
 - Homepage monthly spotlights use month-presentation.ts and shared data-month colour tokens; manual next/previous stops autoplay. Why: one selected month and consistent colours with accessible motion controls.
 - Nearby experiences reuse Discover town assignments and label distances/directions as town-level estimates. Why: no invented activity entrance coordinates.
+- Regional theme options come from regionThemeOptions, intersecting active theme memberships with the region registry; regional covers may use credited coverImage overrides. Why: a listed theme must have real regional places and photography must remain accurate.
