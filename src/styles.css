@@ -5943,3 +5943,58 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .bc-foot{text-align:center;margin-top:65px;color:#687580;font-size:14px}
 @media(max-width:900px){.bc-cards,.bc-sub{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.bc-main{padding:24px 16px}.bc-cards,.bc-sub{gap:15px}.bc-card strong{font-size:15px;min-height:60px}.bc-tabs{margin:25px 0;gap:8px}.bc-tabs a{font-size:14px;padding:12px 16px}}
+
+/* Nature & Wildlife (Things to Do) */
+.nwg-main{max-width:1510px;margin:auto;padding:55px 30px 80px;font-family:'DM Sans',Inter,Arial,sans-serif;color:#161616}
+.nwg-crumb{font-size:14px;color:#647481}.nwg-crumb a{text-decoration:underline}
+.nwg-main>h1{text-align:center;font-size:clamp(30px,4vw,48px);letter-spacing:-1.5px;margin:12px 0;font-weight:800}
+.nwg-lead{text-align:center;color:#606c78;line-height:1.6}
+.nwg-cards{margin-top:42px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px}
+.nwg-category{margin:0;min-width:0;overflow:hidden;border-radius:24px;background:#f0f1f2;text-align:center;transition:transform .2s,box-shadow .2s}
+.nwg-category:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0002}
+.nwg-category-link{display:block;color:inherit}
+.nwg-category-photo{aspect-ratio:1.54;display:flex;align-items:center;justify-content:center;background:#e4eaed;color:#647481;position:relative;overflow:hidden}
+.nwg-category-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;transition:transform .35s ease}
+.nwg-category:hover .nwg-category-photo img{transform:scale(1.035)}
+.nwg-category-photo svg{width:60px;height:60px;stroke-width:1.4}
+.nwg-category strong{display:flex;min-height:78px;align-items:center;justify-content:center;padding:12px;font-size:clamp(16px,1.6vw,23px);font-weight:800;line-height:1.2}
+.nwg-category figcaption{min-height:38px;padding:0 12px 12px;font-size:10px;line-height:1.35;color:#66717c;overflow-wrap:anywhere}
+.nwg-category figcaption a:hover,.nwg-place figcaption a:hover{text-decoration:underline}
+.nwg-back{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;padding:14px 22px;background:#f0f1f2;border-radius:40px;margin-bottom:20px;color:#146780}
+.nwg-back:hover{background:#191919;color:#fff}.nwg-back svg{width:18px;height:18px}
+.nwg-hero{margin:0}.nwg-hero img,.nwg-hero-empty{height:clamp(240px,36vw,470px);width:100%;object-fit:cover;display:block;border-radius:18px}
+.nwg-hero-empty{display:grid;place-items:center;background:#e4eaed;color:#647481}
+.nwg-hero figcaption{padding:7px 2px;font-size:11px;line-height:1.5;color:#66717c;text-align:left}
+.nwg-intro{max-width:780px;margin:42px auto;text-align:center}
+.nwg-intro h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(36px,5vw,64px);line-height:1.08;margin:0 0 18px;letter-spacing:-1.5px}
+.nwg-intro p{text-align:center;color:#606c78;line-height:1.6}
+.nwg-details{margin-top:48px}.nwg-details h2{font-size:30px;margin:0 0 25px;font-weight:800}
+.nwg-filters{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.nwg-filters a{padding:12px 18px;border-radius:40px;background:#f0f1f2;font-weight:700;font-size:14px;line-height:1.25}
+.nwg-filters a:hover{background:#e2ebf0}.nwg-filters a.active{background:#191919;color:#fff}
+.nwg-searchline{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:26px 0}
+.nwg-searchline label{width:min(100%,360px)}
+.nwg-search{padding:14px 18px;border:1px solid #ccc;border-radius:24px;width:100%;font:inherit;background:#fff;color:#161616}
+.nwg-status{text-align:right;font-size:14px;color:#66717c;margin:0}
+.nwg-place-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.nwg-place{display:flex;flex-direction:column;min-width:0;margin:0;overflow:hidden;border-radius:24px;background:#f0f1f2}
+.nwg-place .sa-card{flex:1;border-radius:0;background:transparent;box-shadow:none}
+.nwg-place .sa-card:hover{background:#e9eaec;transform:none}
+.nwg-place .sa-card-body strong{font-size:19px}.nwg-place .sa-card-body em{font-size:13px}
+.nwg-place>figcaption{padding:8px 16px 12px;border-top:1px solid #dfe2e4;font-size:10px;line-height:1.45;color:#66717c;overflow-wrap:anywhere}
+.nwg-more{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}
+.nwg-more a,.nwg-empty a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:40px;background:#edf4f8;color:#146780;font-weight:700}
+.nwg-more a:first-child{background:#191919;color:#fff}.nwg-more svg{width:16px;height:16px}
+.nwg-empty{padding:42px 20px;text-align:center;background:#f0f1f2;border-radius:24px}
+.nwg-empty h3{font-size:24px;margin:0 0 8px}.nwg-empty p{color:#606c78}.nwg-empty a{margin-top:12px}
+.nwg-band{background:#e2f5fa;padding:32px;margin:55px -30px 0}
+.nwg-band h2{font-family:Georgia,serif;font-weight:400;font-size:30px;margin:0 0 25px}
+.nwg-other-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.nwg-other-cards .nwg-category strong{font-size:18px;min-height:68px}
+.nwg-detail>.nwg-back:last-of-type{display:flex;width:max-content;margin:36px auto 0}
+.nwg-foot{text-align:center;margin-top:65px;color:#687580;font-size:14px}
+@media(max-width:1100px){.nwg-cards{grid-template-columns:repeat(3,minmax(0,1fr))}.nwg-place-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.nwg-cards,.nwg-place-grid,.nwg-other-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.nwg-band{margin-inline:-30px}}
+@media(max-width:600px){.nwg-band{margin:30px -16px 0;padding:20px}.nwg-place-grid{grid-template-columns:1fr}.nwg-searchline{align-items:flex-start;flex-direction:column}.nwg-searchline label{width:100%}.nwg-status{text-align:left}}
+@media(max-width:480px){.nwg-main{padding:24px 16px}.nwg-cards,.nwg-other-cards{gap:15px}.nwg-category strong{font-size:15px;min-height:68px}.nwg-category figcaption{font-size:9px;min-height:46px}.nwg-filters{gap:8px}.nwg-filters a{font-size:12px;padding:10px 13px}.nwg-back{font-size:14px;padding:12px 16px}.nwg-details h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){.nwg-category,.nwg-category-photo img{transition:none}.nwg-category:hover{transform:none}.nwg-category:hover .nwg-category-photo img{transform:none}}

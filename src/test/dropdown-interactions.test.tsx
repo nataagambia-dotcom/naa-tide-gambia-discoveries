@@ -22,7 +22,7 @@ describe("Photo dropdown interactions", () => {
       const panel = screen.getAllByRole("region", { name: `${tab.label} categories` })[0];
       const first = tab.slug === "beyond" ? "Hidden Gems" : tab.slug === "visit" ? "Beginner’s guide" : tab.slug === "culture-heritage" ? "Peoples & Languages" : tab.groups[0]?.title;
       if (!panel || !first) throw new Error("Missing dropdown cards");
-      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories/historians-chair", visit: "/visit" };
+      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do/beach-and-coast", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories/historians-chair", visit: "/visit" };
       expect(within(panel).getByRole("link", { name: `Open ${first}` }).getAttribute("href")).toBe(destinations[tab.slug]);
       expect(within(panel).queryAllByRole("list")).toHaveLength(0);
       fireEvent.click(within(panel).getByRole("button", { name: "Close dropdown" }));
@@ -37,6 +37,12 @@ describe("Photo dropdown interactions", () => {
     for (const collection of collections) {
       expect(within(panel).getByRole("link", { name: `Open ${collection.name}` }).getAttribute("href")).toBe(`/culture-heritage/${collection.slug}`);
     }
+  });
+  it("opens the dedicated Nature & Wildlife discovery page from Things to Do", () => {
+    render(<SiteHeader />);
+    fireEvent.click(screen.getAllByRole("button", { name: "Things to Do" })[0] ?? (() => { throw new Error("Missing trigger"); })());
+    const panel = screen.getByRole("region", { name: "Things to Do categories" });
+    expect(within(panel).getByRole("link", { name: "Open Nature & Wildlife" }).getAttribute("href")).toBe("/things-to-do/nature-wildlife");
   });
   it("gives each Beyond photo its own isolated journey destination", () => {
     render(<SiteHeader />);
