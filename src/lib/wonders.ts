@@ -1,7 +1,7 @@
 import { signatureCollections } from "@/lib/signature-heritage";
 import { islandHero } from "@/lib/islands";
 import { findSite } from "@/lib/tourism";
-import townHeroes from "@/data/town-heroes.json";
+import riverCover from "@/assets/wonders/river-gambia.jpg.asset.json";
 import baobab from "@/assets/wonders/baobab.webp.asset.json";
 import mangroves from "@/assets/wonders/mangroves.webp.asset.json";
 import hills from "@/assets/wonders/hills.webp.asset.json";
@@ -12,13 +12,7 @@ const illustratedCover = (url: string, alt: string) => ({ url, alt, credit: "AI-
 export const riverWonderSite = findSite("NATAA-ID-D014");
 export const niumiWonderSite = findSite("NATAA-ID-D015");
 export const roofWonderSite = findSite("NATAA-ID-D016");
-const riverPhoto = townHeroes.janjanbureh;
-export const wondersHeroPhoto = {
-  url: riverPhoto.src,
-  alt: "The River Gambia at Janjanbureh, looking upstream",
-  credit: riverPhoto.credit,
-  source: riverPhoto.source,
-};
+export const wondersHeroPhoto = illustratedCover(riverCover.url, "Representative River Gambia landscape with mangroves and a wooden pirogue at sunset");
 
 export const wonders = [
   {

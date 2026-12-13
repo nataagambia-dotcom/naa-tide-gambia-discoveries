@@ -245,3 +245,7 @@
 # Reclassified registry identities
 - [x] Reassign seven upgraded Platinum and four newly Diamond places to P077–P083 / D017–D020 and list numbers 239–249; reserve the eleven old slots and preserve existing links and saved selections. Niumi D015 is unchanged.
 - [x] Verify all eleven updated dossiers, new/old searches, saved trip and visited credit, and thirteen reusable slots behind owner access; all 313 tests pass.
+
+# Wonders reference design
+- [ ] Match the smaller-number Wonders reference, including collection views, passport and discovery quiz, using current registry content.
+- [ ] Use Gambian-context imagery and verify desktop, phone, collection links and owner-register access.
