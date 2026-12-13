@@ -2,7 +2,8 @@ import { regions, regionSites } from "@/lib/regions";
 import { discoverTowns, type Town } from "@/lib/discover";
 
 const townGroups: Record<string, string[]> = {
-  "greater-banjul": ["banjul", "bakau", "fajara", "kanifing", "serrekunda", "kololi", "senegambia", "kotu"],
+  "greater-banjul": ["banjul"],
+  "kanifing": ["bakau", "fajara", "kanifing", "serrekunda", "kololi", "senegambia", "kotu"],
   "west-coast": ["brufut", "tanji", "brikama", "lamin", "marakissa", "abuko", "kafuta", "tumani-tenda", "kanilai", "bwiam", "gunjur", "sanyang", "kartong"],
   "north-bank": ["barra", "essau", "niumi", "juffureh", "albreda", "kerewan", "berending", "farafenni"],
   "lower-river": ["tendaba", "soma", "mansa-konko"],

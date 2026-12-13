@@ -703,6 +703,7 @@ body { font-family: var(--font-sans); }
 
 /* Explore by Region — each region heading has its own colour (user's region guide) */
 [data-region="greater-banjul"] { --region: #8e2929; }
+[data-region="kanifing"] { --region: #b8532a; }
 [data-region="west-coast"] { --region: #007d85; }
 [data-region="north-bank"] { --region: #22683e; }
 [data-region="lower-river"] { --region: #617126; }

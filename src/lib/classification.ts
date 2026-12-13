@@ -15,7 +15,7 @@ export const classificationNote = "The NaTAA classification helps visitors brows
 const order = data.order as string[];
 const types = data.types as Record<string, string>;
 export function findTier(slug: string) { return tiers.find(t => t.slug === slug); }
-export function siteType(site: TourismSite) { return types[site.key] ?? "Other attractions"; }
+export function siteType(site: TourismSite) { return site.categoryLabel ?? types[site.key] ?? "Other attractions"; }
 
 // Master-list order first, then records added after the master list.
 export function tierSites(tier: Tier) {

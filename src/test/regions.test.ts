@@ -3,8 +3,9 @@ import { nationalSites, pendingRegionSites, regions, regionSites } from "@/lib/r
 import { tourismSites } from "@/lib/tourism";
 
 describe("Explore by Region", () => {
-  it("has six regions and places every attraction exactly once (River Gambia nationwide)", () => {
-    expect(regions).toHaveLength(6);
+  it("has seven regions (Banjul and KMC separate) and places every attraction exactly once (River Gambia nationwide)", () => {
+    expect(regions).toHaveLength(7);
+    expect(regionSites(regions[1]!).every(s => s.region === "Kanifing Municipality")).toBe(true);
     const keys = [...regions.flatMap(r => regionSites(r).map(s => s.key)), ...nationalSites.map(s => s.key), ...pendingRegionSites.map(s => s.key)];
     expect(new Set(keys).size).toBe(keys.length);
     expect(keys.length).toBe(tourismSites.length);

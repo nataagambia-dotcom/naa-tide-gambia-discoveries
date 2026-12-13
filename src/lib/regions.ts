@@ -4,7 +4,7 @@ import { siteType } from "@/lib/classification";
 
 export type Region = { slug: string; number: string; name: string; tagline: string; intro: string; experience: string; sites: string[]; cover?: string };
 export const regions = data.regions as Region[];
-export const regionsHeadline = "Six regions. A thousand reasons to explore.";
+export const regionsHeadline = "Seven regions. A thousand reasons to explore.";
 export const regionsLede = "From Banjul to Koina, discover coastlines, monuments, forests, river towns and the distinctive character of each part of The Gambia.";
 export const riverNote = "River Gambia is a nationwide Diamond feature, not a site assigned to one administrative region.";
 

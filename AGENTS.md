@@ -71,3 +71,4 @@ use the editor.
 - Sites type pills: src/lib/site-types.ts rules, URL `type`, non-empty only; a record's `categoryLabel` overrides inference. Why: labels must be academically exact.
 - Data-file rules (themes, regions, top picks, map pins, things-to-do, news) live in src/data/AGENTS.md.
 - Planner interests combine curated theme keys with explicit site tags; Spiritual Discovery requires Muslim or Christian and uses only explicitly identified records. Why: prevent unrelated or empty recommendations.
+- Explore by Region has seven regions: Banjul (slug greater-banjul, kept for old links) and Kanifing Municipality (slug kanifing) are separate, split by each site's region label. Why: user wants KMC as its own region.

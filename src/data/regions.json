@@ -3,7 +3,7 @@
   {
    "slug": "greater-banjul",
    "number": "01",
-   "name": "Greater Banjul & Capital District",
+   "name": "Banjul — The Capital City",
    "tagline": "Where the capital tells its story",
    "intro": "From monumental gateways and bustling markets to historic streets and the waterfront, discover the energy and layered stories of the nation’s capital.",
    "experience": "Walk through city history, explore market life and discover landmarks shaped by independence and everyday Gambian culture.",
@@ -34,6 +34,17 @@
     "NATAA-ID-G011",
     "NATAA-ID-P015",
     "NATAA-ID-P016",
+    "NATAA-ID-P075"
+   ]
+  },
+  {
+   "slug": "kanifing",
+   "number": "02",
+   "name": "Kanifing Municipality (KMC)",
+   "tagline": "Beaches, markets and the beating heart of urban life",
+   "intro": "From Bakau and Fajara to Kotu, Kololi and Serekunda, discover sacred crocodile pools, Atlantic beaches, busy markets and the lively Senegambia Strip.",
+   "experience": "Swim and stroll along the Atlantic coast, visit Kachikally, shop Serekunda’s markets and enjoy the evening energy of Senegambia.",
+   "sites": [
     "NATAA-ID-G111",
     "NATAA-ID-P018",
     "NATAA-ID-G013",
@@ -62,13 +73,12 @@
     "NATAA-ID-G032",
     "NATAA-ID-G033",
     "NATAA-ID-G113",
-    "NATAA-ID-P073",
-    "NATAA-ID-P075"
+    "NATAA-ID-P073"
    ]
   },
   {
    "slug": "west-coast",
-   "number": "02",
+   "number": "03",
    "name": "West Coast Region",
    "tagline": "Follow the coast. Find the unexpected.",
    "intro": "Golden beaches, lively fishing communities, coastal forests and village life come together along The Gambia’s Atlantic-facing west.",
@@ -130,7 +140,7 @@
   },
   {
    "slug": "north-bank",
-   "number": "03",
+   "number": "04",
    "name": "North Bank Region",
    "tagline": "Across the river, centuries unfold",
    "intro": "From Barra’s fortifications to riverine settlements and wetland landscapes, the North Bank brings heritage, trade routes and nature into one remarkable journey.",
@@ -173,7 +183,7 @@
   },
   {
    "slug": "lower-river",
-   "number": "04",
+   "number": "05",
    "name": "Lower River Region",
    "tagline": "Slow down where the river opens up",
    "intro": "Follow quieter roads through riverside communities, rural landscapes and natural habitats, where the journey is as memorable as the destination.",
@@ -197,7 +207,7 @@
   },
   {
    "slug": "central-river",
-   "number": "05",
+   "number": "06",
    "name": "Central River Region",
    "tagline": "Where ancient stones meet the living river",
    "intro": "Journey into The Gambia’s heartland, where mysterious stone circles, historic river towns and island landscapes tell stories across generations.",
@@ -262,7 +272,7 @@
   },
   {
    "slug": "upper-river",
-   "number": "06",
+   "number": "07",
    "name": "Upper River Region",
    "tagline": "Go farther. Discover the eastern frontier.",
    "intro": "Travel towards Basse and Koina, where historic trade, rural settlements and the eastern reaches of the River Gambia reveal another side of the country.",

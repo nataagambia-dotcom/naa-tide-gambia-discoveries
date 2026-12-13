@@ -6546,7 +6546,8 @@
    "227 km · ~2 h 46 min"
   ],
   "hours": null,
-  "passIncluded": true
+  "passIncluded": true,
+  "categoryLabel": "Historic Fort"
  },
  {
   "number": 100,
