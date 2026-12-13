@@ -44,6 +44,12 @@ describe("Photo dropdown interactions", () => {
     const panel = screen.getByRole("region", { name: "Things to Do categories" });
     expect(within(panel).getByRole("link", { name: "Open Nature & Wildlife" }).getAttribute("href")).toBe("/things-to-do/nature-wildlife");
   });
+  it("opens the dedicated Soft Adventure discovery page from Things to Do", () => {
+    render(<SiteHeader />);
+    fireEvent.click(screen.getAllByRole("button", { name: "Things to Do" })[0] ?? (() => { throw new Error("Missing trigger"); })());
+    const panel = screen.getByRole("region", { name: "Things to Do categories" });
+    expect(within(panel).getByRole("link", { name: "Open Adventure" }).getAttribute("href")).toBe("/things-to-do/soft-adventure");
+  });
   it("gives each Beyond photo its own isolated journey destination", () => {
     render(<SiteHeader />);
     fireEvent.click(screen.getAllByRole("button", { name: "Gambia Beyond" })[0] ?? (() => { throw new Error("Missing trigger"); })());
