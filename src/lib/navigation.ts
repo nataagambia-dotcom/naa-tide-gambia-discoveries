@@ -27,7 +27,6 @@ import bGreen from "@/assets/menu/beyond-green.jpg.asset.json";
 import bNearby from "@/assets/menu/beyond-nearby.jpg.asset.json";
 import t_coast from "@/assets/menu/ttd-coast.jpg.asset.json";
 import t_nature from "@/assets/menu/ttd-nature.jpg.asset.json";
-import t_culture from "@/assets/menu/ttd-culture.jpg.asset.json";
 import t_relax from "@/assets/menu/ttd-relax.jpg.asset.json";
 import t_food from "@/assets/menu/ttd-food.jpg.asset.json";
 import t_sports from "@/assets/menu/ttd-sports.jpg.asset.json";
@@ -125,7 +124,7 @@ export const leftTabs: NavTab[] = [
     groups: [
       { title: "Beach & Coast", image: t_coast.url, items: [] },
       { title: "Nature & Wildlife", image: t_nature.url, items: [] },
-      { title: "Culture", image: t_culture.url, items: [] },
+      { title: "Adventure", image: adventureHorse, items: [] },
       { title: "Wellness & Spa", image: t_relax.url, items: [] },
       { title: "Dine", image: t_food.url, items: [] },
       { title: "Sports", image: t_sports.url, items: [] },
