@@ -26,6 +26,7 @@ import { Route as HalalTravelRouteImport } from './routes/halal-travel'
 import { Route as LetUsChooseRouteImport } from './routes/let-us-choose'
 import { Route as MapRouteImport } from './routes/map'
 import { Route as OffSeasonRouteImport } from './routes/off-season'
+import { Route as OwnerRegistryRouteImport } from './routes/owner-registry'
 import { Route as PlantBasedGastronomyRouteImport } from './routes/plant-based-gastronomy'
 import { Route as RegenerativeTravelRouteImport } from './routes/regenerative-travel'
 import { Route as RetireInTheGambiaRouteImport } from './routes/retire-in-the-gambia'
@@ -41,6 +42,7 @@ import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
+import { Route as ClassificationFrameworkRouteImport } from './routes/classification/framework'
 import { Route as ClassificationListRouteImport } from './routes/classification/list'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
 import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
@@ -155,6 +157,11 @@ const OffSeasonRoute = OffSeasonRouteImport.update({
   path: '/off-season',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OwnerRegistryRoute = OwnerRegistryRouteImport.update({
+  id: '/owner-registry',
+  path: '/owner-registry',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PlantBasedGastronomyRoute = PlantBasedGastronomyRouteImport.update({
   id: '/plant-based-gastronomy',
   path: '/plant-based-gastronomy',
@@ -228,6 +235,11 @@ const ClassificationIndexRoute = ClassificationIndexRouteImport.update({
 const ClassificationTierRoute = ClassificationTierRouteImport.update({
   id: '/classification/$tier',
   path: '/classification/$tier',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClassificationFrameworkRoute = ClassificationFrameworkRouteImport.update({
+  id: '/classification/framework',
+  path: '/classification/framework',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ClassificationListRoute = ClassificationListRouteImport.update({
@@ -388,6 +400,7 @@ export interface FileRoutesByFullPath {
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/off-season': typeof OffSeasonRoute
+  '/owner-registry': typeof OwnerRegistryRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -401,6 +414,7 @@ export interface FileRoutesByFullPath {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
+  '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
@@ -449,6 +463,7 @@ export interface FileRoutesByTo {
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/off-season': typeof OffSeasonRoute
+  '/owner-registry': typeof OwnerRegistryRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -462,6 +477,7 @@ export interface FileRoutesByTo {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
+  '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
@@ -511,6 +527,7 @@ export interface FileRoutesById {
   '/let-us-choose': typeof LetUsChooseRoute
   '/map': typeof MapRoute
   '/off-season': typeof OffSeasonRoute
+  '/owner-registry': typeof OwnerRegistryRoute
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
@@ -524,6 +541,7 @@ export interface FileRoutesById {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/classification/$tier': typeof ClassificationTierRoute
+  '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
@@ -574,6 +592,7 @@ export interface FileRouteTypes {
     | '/let-us-choose'
     | '/map'
     | '/off-season'
+    | '/owner-registry'
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
@@ -587,6 +606,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/classification/$tier'
+    | '/classification/framework'
     | '/classification/list'
     | '/culture-heritage/$collection'
     | '/discover/$slug'
@@ -635,6 +655,7 @@ export interface FileRouteTypes {
     | '/let-us-choose'
     | '/map'
     | '/off-season'
+    | '/owner-registry'
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
@@ -648,6 +669,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/classification/$tier'
+    | '/classification/framework'
     | '/classification/list'
     | '/culture-heritage/$collection'
     | '/discover/$slug'
@@ -696,6 +718,7 @@ export interface FileRouteTypes {
     | '/let-us-choose'
     | '/map'
     | '/off-season'
+    | '/owner-registry'
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
@@ -709,6 +732,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/classification/$tier'
+    | '/classification/framework'
     | '/classification/list'
     | '/culture-heritage/$collection'
     | '/discover/$slug'
@@ -758,6 +782,7 @@ export interface RootRouteChildren {
   LetUsChooseRoute: typeof LetUsChooseRoute
   MapRoute: typeof MapRoute
   OffSeasonRoute: typeof OffSeasonRoute
+  OwnerRegistryRoute: typeof OwnerRegistryRoute
   PlantBasedGastronomyRoute: typeof PlantBasedGastronomyRoute
   RegenerativeTravelRoute: typeof RegenerativeTravelRoute
   RetireInTheGambiaRoute: typeof RetireInTheGambiaRoute
@@ -771,6 +796,7 @@ export interface RootRouteChildren {
   ApiAssistantRoute: typeof ApiAssistantRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
+  ClassificationFrameworkRoute: typeof ClassificationFrameworkRoute
   ClassificationListRoute: typeof ClassificationListRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
   DiscoverSlugRoute: typeof DiscoverSlugRoute
@@ -923,6 +949,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OffSeasonRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/owner-registry': {
+      id: '/owner-registry'
+      path: '/owner-registry'
+      fullPath: '/owner-registry'
+      preLoaderRoute: typeof OwnerRegistryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/plant-based-gastronomy': {
       id: '/plant-based-gastronomy'
       path: '/plant-based-gastronomy'
@@ -1026,6 +1059,13 @@ declare module '@tanstack/react-router' {
       path: '/classification/$tier'
       fullPath: '/classification/$tier'
       preLoaderRoute: typeof ClassificationTierRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/classification/framework': {
+      id: '/classification/framework'
+      path: '/classification/framework'
+      fullPath: '/classification/framework'
+      preLoaderRoute: typeof ClassificationFrameworkRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/classification/list': {
@@ -1238,6 +1278,7 @@ const rootRouteChildren: RootRouteChildren = {
   LetUsChooseRoute: LetUsChooseRoute,
   MapRoute: MapRoute,
   OffSeasonRoute: OffSeasonRoute,
+  OwnerRegistryRoute: OwnerRegistryRoute,
   PlantBasedGastronomyRoute: PlantBasedGastronomyRoute,
   RegenerativeTravelRoute: RegenerativeTravelRoute,
   RetireInTheGambiaRoute: RetireInTheGambiaRoute,
@@ -1251,6 +1292,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAssistantRoute: ApiAssistantRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
   ClassificationTierRoute: ClassificationTierRoute,
+  ClassificationFrameworkRoute: ClassificationFrameworkRoute,
   ClassificationListRoute: ClassificationListRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
   DiscoverSlugRoute: DiscoverSlugRoute,

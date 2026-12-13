@@ -28,3 +28,6 @@
 - Homepage monthly spotlights use month-presentation.ts and shared data-month colour tokens; manual next/previous stops autoplay. Why: one selected month and consistent colours with accessible motion controls.
 - Nearby experiences reuse Discover town assignments and label distances/directions as town-level estimates. Why: no invented activity entrance coordinates.
 - Regional theme options come from regionThemeOptions, intersecting active theme memberships with the region registry; regional covers may use credited coverImage overrides. Why: a listed theme must have real regional places and photography must remain accurate.
+
+- The private register lives at /owner-registry, with no public navigation link; its server functions enforce an encrypted, expiring owner-password session before returning retired records. Why: only the owner may see reserve management, without closing the public site or requiring Cloud.
+- Classification reference styling is scoped to cf-*; classification-design uses supplied cover pointers and the framework is sanitized source-controlled HTML without scripts. Counts, identities and assignments always come from the registry. Why: exact design must not replace live content with prototype rows.

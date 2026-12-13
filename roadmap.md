@@ -239,5 +239,8 @@
 
 # Private vacant-slot register
 - [x] Audit empty numbers and distinguish reusable slots from protected retirements.
-- [ ] Add an owner-only page with previous names, IDs, numbers, tier and vacancy status; waiting for the owner’s private-access choice.
-- [ ] Confirm whether the uploaded classification HTML should also change public pages; waiting for the owner’s scope choice.
+- [x] Add a password-protected owner register with previous names, IDs, numbers, tier and vacancy status.
+- [x] Match the uploaded classification design on the landing, tier collections, numbered list and framework, using real registry entries.
+
+# Reclassified registry identities
+- [ ] Reassign the seven upgraded Platinum and four newly Diamond identities and reserve their previous slots; waiting for the owner to approve next-unused allocation or supply new identities. Niumi D015 is excluded.

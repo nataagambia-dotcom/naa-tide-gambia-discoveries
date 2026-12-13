@@ -27,7 +27,7 @@ export function tierTypes(tier: Tier) {
   for (const s of tierSites(tier)) counts.set(siteType(s), (counts.get(siteType(s)) ?? 0) + 1);
   return [...counts].sort((a, b) => (a[0] === "Other attractions" ? 1 : b[0] === "Other attractions" ? -1 : b[1] - a[1]));
 }
-export type TierFilters = { q?: string; type?: string; page?: number };
+export type TierFilters = { q?: string; type?: string; region?: string; page?: number };
 export function filterTier(tier: Tier, f: TierFilters) {
-  return tierSites(tier).filter(s => (!f.type || siteType(s) === f.type) && matchesSiteQuery(s, f.q ?? ""));
+  return tierSites(tier).filter(s => (!f.region || s.region === f.region) && (!f.type || siteType(s) === f.type) && matchesSiteQuery(s, f.q ?? ""));
 }
