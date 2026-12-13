@@ -60,6 +60,7 @@ import { Route as ThemesIndexRouteImport } from './routes/themes/index'
 import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
 import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index'
 import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/$collection'
+import { Route as ThingsToDoBeachAndCoastRouteImport } from './routes/things-to-do/beach-and-coast'
 import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
 import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
 import { Route as TravelNewsIndexRouteImport } from './routes/travel-news/index'
@@ -328,6 +329,11 @@ const ThingsToDoCollectionRoute = ThingsToDoCollectionRouteImport.update({
   path: '/things-to-do/$collection',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoBeachAndCoastRoute = ThingsToDoBeachAndCoastRouteImport.update({
+  id: '/things-to-do/beach-and-coast',
+  path: '/things-to-do/beach-and-coast',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TopPicksIndexRoute = TopPicksIndexRouteImport.update({
   id: '/top-picks/',
   path: '/top-picks/',
@@ -426,6 +432,7 @@ export interface FileRoutesByFullPath {
   '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
+  '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -489,6 +496,7 @@ export interface FileRoutesByTo {
   '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
+  '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -553,6 +561,7 @@ export interface FileRoutesById {
   '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
+  '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -618,6 +627,7 @@ export interface FileRouteTypes {
     | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
+    | '/things-to-do/beach-and-coast'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -681,6 +691,7 @@ export interface FileRouteTypes {
     | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
+    | '/things-to-do/beach-and-coast'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -744,6 +755,7 @@ export interface FileRouteTypes {
     | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
+    | '/things-to-do/beach-and-coast'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -808,6 +820,7 @@ export interface RootRouteChildren {
   StoriesSectionRoute: typeof StoriesSectionRoute
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
+  ThingsToDoBeachAndCoastRoute: typeof ThingsToDoBeachAndCoastRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
   TravelNewsSlugRoute: typeof TravelNewsSlugRoute
   WondersHiddenIslandsRoute: typeof WondersHiddenIslandsRoute
@@ -1187,6 +1200,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThingsToDoCollectionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/beach-and-coast': {
+      id: '/things-to-do/beach-and-coast'
+      path: '/things-to-do/beach-and-coast'
+      fullPath: '/things-to-do/beach-and-coast'
+      preLoaderRoute: typeof ThingsToDoBeachAndCoastRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/top-picks/': {
       id: '/top-picks/'
       path: '/top-picks'
@@ -1304,6 +1324,7 @@ const rootRouteChildren: RootRouteChildren = {
   StoriesSectionRoute: StoriesSectionRoute,
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
+  ThingsToDoBeachAndCoastRoute: ThingsToDoBeachAndCoastRoute,
   TopPicksIdRoute: TopPicksIdRoute,
   TravelNewsSlugRoute: TravelNewsSlugRoute,
   WondersHiddenIslandsRoute: WondersHiddenIslandsRoute,

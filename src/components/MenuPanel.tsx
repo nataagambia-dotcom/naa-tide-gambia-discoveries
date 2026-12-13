@@ -8,14 +8,14 @@ import { topThingsToDo } from "@/lib/navigation";
 import { beyondCollections, beyondCover } from "@/lib/beyond";
 import { collectionPhoto, collections } from "@/lib/culture";
 
-type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
+type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/things-to-do/beach-and-coast" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
 
 const visitDest: Record<number, Dest> = { 4: "/trip-planner", 6: "/challenge", 7: "/halal-travel", 8: "/retire-in-the-gambia", 9: "/christian-heritage" };
 
 function destFor(tab: NavTab, group: NavGroup, index: number): Dest {
   if (group.to) return group.to;
   if (tab.slug === "culture-heritage") return "/culture-heritage";
-  if (tab.slug === "things-to-do") return group.title === "Halal Travel" ? "/halal-travel" : group.title === "Sustainable Tourism" ? "/sustainable-tourism" : "/things-to-do";
+  if (tab.slug === "things-to-do") return group.title === "Beach & Coast" ? "/things-to-do/beach-and-coast" : group.title === "Halal Travel" ? "/halal-travel" : group.title === "Sustainable Tourism" ? "/sustainable-tourism" : "/things-to-do";
   if (tab.slug === "experience") return index === 2 ? "/experience/smiling-coast" : "/experience";
   if (tab.slug === "stories") return "/stories";
   return visitDest[index] ?? "/visit";
