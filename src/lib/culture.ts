@@ -74,6 +74,48 @@ export function collectionPhoto(slug: string) {
   return collectionRecords(slug).find(record => record.photos.length > 0)?.photos[0];
 }
 
+export type CultureLandingFilters = { group?: string; q?: string };
+
+export const cultureFilterGroups = [
+  { id: "all", label: "All collections", slugs: collectionSlugs },
+  { id: "people", label: "People & Living Culture", slugs: ["peoples", "intangible", "practices"] },
+  { id: "arts", label: "Arts & Expression", slugs: ["music", "craft", "food"] },
+  { id: "places", label: "Sacred & Historic Places", slugs: ["monuments", "unesco", "sacred"] },
+  { id: "identity", label: "Identity & Roots", slugs: ["roots", "symbols"] },
+] as const;
+
+const collectionColours: Record<string, string> = {
+  peoples: "#ffb52e", intangible: "#ff526c", practices: "#35e5aa", music: "#b58aff",
+  craft: "#ff843d", food: "#f4df43", monuments: "#c8a47a", unesco: "#53b9ff",
+  sacred: "#17e5e5", roots: "#ff83cf", symbols: "#8ba4ff",
+};
+
+export function collectionColour(slug: string) {
+  return collectionColours[slug] ?? "#d4af37";
+}
+
+export function filterCollections(filters: CultureLandingFilters) {
+  const query = (filters.q ?? "").trim().toLocaleLowerCase();
+  const group = cultureFilterGroups.find(item => item.id === filters.group);
+  return collections.filter(collection =>
+    (!group || group.id === "all" || (group.slugs as readonly string[]).includes(collection.slug)) &&
+    (!query || [collection.name, collection.subtitle, collection.intro].join(" ").toLocaleLowerCase().includes(query)));
+}
+
+export function groupPeoplesRecords(records: HeritageRecord[]) {
+  const topicGroups = new Map(collectionTopics("peoples").map(topic => [topic.topic_slug, topic.filter_group]));
+  const groups: { peoples: HeritageRecord[]; languages: HeritageRecord[]; ungrouped: HeritageRecord[] } = {
+    peoples: [], languages: [], ungrouped: [],
+  };
+  for (const record of records) {
+    const metadata = record.topicSlugs.map(topic => topicGroups.get(topic));
+    if (metadata.includes("language")) groups.languages.push(record);
+    else if (metadata.includes("community")) groups.peoples.push(record);
+    else groups.ungrouped.push(record);
+  }
+  return groups;
+}
+
 export function recordNeighbours(slug: string, entryId: string) {
   const ordered = collectionRecords(slug).slice().sort((a, b) =>
     Number(a.entryId.slice(3)) - Number(b.entryId.slice(3)));

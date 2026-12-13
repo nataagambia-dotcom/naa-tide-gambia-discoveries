@@ -4,8 +4,8 @@ import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
 import {
-  collectionByName, collectionRecords, collections, filterCollection,
-  findRecord, heritageCount, heritageRecords,
+  collectionByName, collectionRecords, collections, filterCollection, filterCollections,
+  findRecord, groupPeoplesRecords, heritageCount, heritageRecords,
 } from "@/lib/culture";
 import { allTabs } from "@/lib/navigation";
 
@@ -45,6 +45,21 @@ describe("Culture & Heritage collection", () => {
     expect(ethnic.length).toBeGreaterThan(0);
     expect(ethnic.length).toBeLessThan(all.length);
     expect(ethnic.every(record => record.topicSlugs.includes("ethnic-groups-communities"))).toBe(true);
+  });
+
+  it("filters the eleven gateways without changing their real membership", () => {
+    expect(filterCollections({ group: "arts" }).map(collection => collection.slug)).toEqual(["music", "craft", "food"]);
+    expect(filterCollections({ q: "emblems" }).map(collection => collection.slug)).toEqual(["symbols"]);
+    expect(filterCollections({})).toHaveLength(11);
+  });
+
+  it("uses supplied topic metadata for Peoples and Languages without dropping ungrouped records", () => {
+    const all = collectionRecords("peoples");
+    const groups = groupPeoplesRecords(all);
+    expect(groups.peoples.length + groups.languages.length + groups.ungrouped.length).toBe(all.length);
+    expect(new Set([...groups.peoples, ...groups.languages, ...groups.ungrouped]).size).toBe(all.length);
+    expect(groups.languages.every(record => record.topicSlugs.includes("languages-local-expressions"))).toBe(true);
+    expect(groups.ungrouped.map(record => record.entryId)).toContain("CH-0067");
   });
 
   it("keeps every Culture dropdown item pointed at a real collection", () => {

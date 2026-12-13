@@ -1,73 +1,176 @@
-import { CardLabels } from "@/components/tourism/CardLabels";
+import type { CSSProperties } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Landmark } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { HeritagePhoto } from "@/components/culture/HeritagePhoto";
-import { collections, collectionPhoto, collectionRecords, heritageCount } from "@/lib/culture";
+import { HeritageOrb } from "@/components/culture/HeritageOrb";
+import { CultureAtmosphere } from "@/components/culture/CultureAtmosphere";
+import {
+  collectionColour, collectionPhoto, collectionRecords, collections,
+  cultureFilterGroups, filterCollections, findCollection, heritageCount,
+  type CultureLandingFilters,
+} from "@/lib/culture";
+
+const heroPhoto = collectionPhoto("intangible");
+const tapestryPhotos = collections.flatMap(collection => {
+  const photo = collectionPhoto(collection.slug);
+  return photo ? [photo] : [];
+}).slice(0, 5);
 
 export const Route = createFileRoute("/culture-heritage/")({
+  validateSearch: (raw: Record<string, unknown>): CultureLandingFilters => {
+    const group = raw["group"];
+    const query = raw["q"];
+    return {
+      ...(typeof group === "string" && cultureFilterGroups.some(item => item.id === group) ? { group } : {}),
+      ...(typeof query === "string" && query ? { q: query } : {}),
+    };
+  },
   head: () => ({
     meta: [
-      { title: `Culture & Heritage — ${heritageCount} Heritage Records | NaTAA Gambia` },
+      { title: `Culture & Heritage — ${heritageCount} Cultural Treasures | NaTAA Gambia` },
       { name: "description", content: `Eleven ways into Gambian heritage: ${heritageCount} documented cultural profiles covering peoples, languages, living traditions, music, crafts, food, monuments, sacred sites and national symbols.` },
       { property: "og:title", content: "Culture & Heritage — NaTAA Gambia" },
       { property: "og:description", content: "Heritage carried by generations. Identity lived every day. Eleven ways into Gambian heritage." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      ...(heroPhoto?.url.startsWith("https://") ? [{ property: "og:image", content: heroPhoto.url }, { name: "twitter:image", content: heroPhoto.url }] : []),
     ],
   }),
   component: CultureLanding,
 });
 
-const lead = "The Gambia's cultural heritage lives in its people, languages, music, traditions, craftsmanship, food and collective memory. From the stories preserved by jali (griots) to the historic landmarks along the River Gambia, discover a country where heritage is not only remembered — it is lived. Explore the communities, traditions and places that connect The Gambia's past, present and future.";
-
 function CultureLanding() {
+  const filters = Route.useSearch();
+  const navigate = Route.useNavigate();
+  const shown = filterCollections(filters);
+  const featured = findCollection("intangible");
+
+  const update = (key: "group" | "q", value: string) => {
+    const next: CultureLandingFilters = { ...filters };
+    if (value) next[key] = value; else delete next[key];
+    void navigate({ search: next, replace: key === "q" });
+  };
+
   return (
-    <div className="min-h-screen bg-background">
+    <div className="culture-portal">
       <SiteHeader />
-      <main className="tourism-main culture-main">
-        <div className="directory-intro">
-          <p className="section-number">02 / NaTAA Gambia</p>
-          <div className="directory-title-row">
-            <div>
-              <h1>Culture &amp; Heritage</h1>
-              <p className="directory-lede">Heritage carried by generations. Identity lived every day.</p>
+      <main className="ch-main">
+        <CultureAtmosphere />
+        <div className="ch-tapestry" aria-hidden="true">
+          {tapestryPhotos.map(photo => <img key={photo.url} src={photo.url} alt="" width={600} height={800} loading="eager" fetchPriority="low" decoding="async" />)}
+        </div>
+
+        <div className="ch-landing-content">
+          <section className="ch-hero" aria-labelledby="culture-title">
+            <div className="ch-hero-copy">
+              <p className="ch-archive-badge"><span aria-hidden="true" />Living Heritage Archive</p>
+              <h1 id="culture-title">Culture &amp;<br /><em>Heritage</em></h1>
+              <p className="ch-hero-lead">Heritage carried by generations. Identity lived every day. Step into the stories, sounds, crafts and sacred places that shape The Gambia.</p>
+              <HeritageOrb treasures={heritageCount} collectionCount={collections.length} />
+              <div className="ch-hero-actions">
+                <a href="#collections" className="ch-explore-button">Begin exploring <span aria-hidden="true">↓</span></a>
+                {featured && <a href="#featured" className="ch-featured-button">Featured collection</a>}
+              </div>
             </div>
-            <div className="collection-count"><strong>{heritageCount}</strong><span>heritage records</span></div>
-          </div>
-          <p className="directory-copy">{lead}</p>
-        </div>
+            <div className="ch-hero-photo">
+              <HeritagePhoto photo={heroPhoto} title="Intangible Cultural Heritage" priority />
+            </div>
+          </section>
 
-        <div className="results-heading">
-          <h2 className="culture-heading">Eleven ways into Gambian heritage</h2>
-          <p className="editorial-note">Every collection is a doorway into living heritage, not a museum label.</p>
-        </div>
+          <section className="ch-filters" aria-label="Filter heritage collections">
+            {cultureFilterGroups.map(group => (
+              <button
+                key={group.id}
+                type="button"
+                className="ch-chip"
+                aria-pressed={(filters.group ?? "all") === group.id}
+                onClick={() => update("group", group.id === "all" ? "" : group.id)}
+              >{group.label}</button>
+            ))}
+          </section>
 
-        <div className="site-grid">
-          {collections.map(collection => {
-            const photo = collectionPhoto(collection.slug);
-            const count = collectionRecords(collection.slug).length;
-            return (
-              <article className="site-card culture-card" key={collection.slug}>
-                <Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} className="site-card-media" aria-label={`Explore ${collection.name}`}>
-                  <HeritagePhoto photo={photo} title={collection.name} creditLinked={false} />
-                  <CardLabels label={collection.name} />
-                </Link>
-                <div className="site-card-content">
-                  <h2><Link to="/culture-heritage/$collection" params={{ collection: collection.slug }}>{collection.name}</Link></h2>
-                  <p className="site-card-description">{collection.subtitle}</p>
-                  <p className="site-card-location"><Landmark />{count} {count === 1 ? "record" : "records"} in this collection</p>
-                  <div className="site-card-bottom">
-                    <span>NaTAA CH series</span>
-                    <Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} aria-label={`Explore ${collection.name}`}>Explore this collection<ArrowRight /></Link>
-                  </div>
+          <section id="collections" className="ch-collections" aria-labelledby="collections-title">
+            <div className="ch-collection-heading">
+              <div>
+                <p className="ch-section-kicker">THE HERITAGE COLLECTIONS</p>
+                <h2 id="collections-title">11 Ways into<br /><em>Gambian Culture &amp; Heritage</em></h2>
+                <p>Discover the people, places, traditions and stories that connect generations.</p>
+              </div>
+              <span role="status">Showing {shown.length} {shown.length === 1 ? "collection" : "collections"}</span>
+            </div>
+
+            <div className="ch-searchline">
+              <label>
+                <span className="sr-only">Search heritage collections</span>
+                <input type="search" placeholder="Search heritage collections…" value={filters.q ?? ""} onChange={event => update("q", event.target.value)} />
+              </label>
+            </div>
+
+            {shown.length > 0 ? (
+              <div className="ch-grid">
+                {shown.map(collection => {
+                  const count = collectionRecords(collection.slug).length;
+                  const number = collections.findIndex(item => item.slug === collection.slug) + 1;
+                  return (
+                    <Link
+                      key={collection.slug}
+                      to="/culture-heritage/$collection"
+                      params={{ collection: collection.slug }}
+                      className="ch-collection-card"
+                      style={{ "--ch-world": collectionColour(collection.slug) } as CSSProperties}
+                      aria-label={`Explore ${collection.name}`}
+                    >
+                      <div className="ch-card-media">
+                        <HeritagePhoto photo={collectionPhoto(collection.slug)} title={collection.name} creditLinked={false} />
+                        <span className="ch-world-star" aria-hidden="true">✦</span>
+                        <span className="ch-world-star ch-world-star-second" aria-hidden="true">✧</span>
+                        <span className="ch-world-index">WORLD {String(number).padStart(2, "0")}</span>
+                        <span className="ch-tag-pill">{count} {count === 1 ? "treasure" : "treasures"}</span>
+                      </div>
+                      <div className="ch-card-body">
+                        <h3>{collection.name}</h3>
+                        <p>{collection.subtitle}</p>
+                        <span className="ch-world-enter">Explore collection <ArrowRight aria-hidden="true" /></span>
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            ) : (
+              <div className="ch-empty">
+                <h3>No collections match this search</h3>
+                <button type="button" onClick={() => void navigate({ search: {} })}>Show all eleven collections</button>
+              </div>
+            )}
+          </section>
+
+          {featured && (
+            <section id="featured" className="ch-featured" aria-labelledby="featured-title">
+              <Link to="/culture-heritage/$collection" params={{ collection: featured.slug }} className="ch-spotlight">
+                <div className="ch-spotlight-photo">
+                  <HeritagePhoto photo={collectionPhoto(featured.slug)} title={featured.name} creditLinked={false} />
                 </div>
-              </article>
-            );
-          })}
-        </div>
+                <div className="ch-spotlight-copy">
+                  <p>Featured Collection</p>
+                  <h2 id="featured-title">{featured.name}</h2>
+                  <span>Heritage carried by generations — stories, knowledge, rituals and practices that live in people, not only in monuments.</span>
+                  <strong>{collectionRecords(featured.slug).length} treasures <i aria-hidden="true">→</i> Explore collection</strong>
+                </div>
+              </Link>
+            </section>
+          )}
 
-        <p className="collection-signoff">Come. Experience. Belong.</p>
+          <section className="ch-signoff">
+            <p>Come. Experience. Belong.</p>
+            <span>NaTAA Gambia — The living heritage of a nation</span>
+          </section>
+
+          <details className="ch-photo-sources">
+            <summary>Background photograph sources</summary>
+            <div>{tapestryPhotos.map(photo => <a key={photo.url} href={photo.source} target="_blank" rel="noopener noreferrer">{photo.credit}</a>)}</div>
+          </details>
+        </div>
       </main>
     </div>
   );
