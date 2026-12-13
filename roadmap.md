@@ -247,5 +247,5 @@
 - [x] Verify all eleven updated dossiers, new/old searches, saved trip and visited credit, and thirteen reusable slots behind owner access; all 313 tests pass.
 
 # Wonders reference design
-- [ ] Match the smaller-number Wonders reference, including collection views, passport and discovery quiz, using current registry content.
-- [ ] Use Gambian-context imagery and verify desktop, phone, collection links and owner-register access.
+- [x] Match the smaller-number Wonders reference, including collection views, passport and discovery quiz, using current registry content.
+- [x] Use Gambian-context imagery and verify desktop, phone, collection links and owner-register access.
