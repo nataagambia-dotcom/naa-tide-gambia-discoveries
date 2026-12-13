@@ -3,9 +3,10 @@ import { ArrowLeft, ArrowUpRight, X } from "lucide-react";
 import { visitAccommodation, visitDest as visitMenuDest, visitImage, visitSections } from "@/lib/visit-menu";
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
-import { exploreMenuHero, type NavGroup, type NavTab } from "@/lib/navigation";
+import { cultureMenuImages, exploreMenuHero, type NavGroup, type NavTab } from "@/lib/navigation";
 import { topThingsToDo } from "@/lib/navigation";
 import { beyondCollections, beyondCover } from "@/lib/beyond";
+import { collectionPhoto, collections } from "@/lib/culture";
 
 type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
 
@@ -41,11 +42,34 @@ function VisitPlanner({ onClose }: { onClose: () => void }) {
   </div>;
 }
 
+function CultureMenu({ tab, onClose }: { tab: NavTab; onClose: () => void }) {
+  return <div className="culture-menu-layout">
+    <div className="culture-menu-heading">
+      <h2>{tab.label}</h2>
+      <p>{tab.tagline}</p>
+      <svg className="culture-menu-flourish" viewBox="0 0 240 64" aria-hidden="true">
+        <path className="flourish-red" d="M2 38 C80 44 133 2 238 8" />
+        <path className="flourish-blue" d="M2 46 C82 50 139 12 238 18" />
+        <path className="flourish-green" d="M2 54 C88 56 143 24 238 29" />
+        <path className="flourish-gold" d="M2 60 C91 62 151 36 238 40" />
+      </svg>
+    </div>
+    <div className="mega-cards culture-menu-grid">
+      {collections.map(collection => {
+        const image = cultureMenuImages[collection.slug] ?? collectionPhoto(collection.slug)?.url;
+        return <Link key={collection.slug} className="mega-card" to="/culture-heritage/$collection" params={{ collection: collection.slug }} onClick={onClose} aria-label={`Open ${collection.name}`}>
+          <Card title={collection.name} image={image} />
+        </Link>;
+      })}
+    </div>
+  </div>;
+}
+
 export function MenuPanel({ tab, onClose, idPrefix = "menu-" }: { tab: NavTab; onClose: () => void; idPrefix?: string }) {
   return (
     <section id={`${idPrefix}${tab.slug}`} aria-label={`${tab.label} categories`} className={`mega-menu mega-menu--${tab.slug}`}>
       <Button variant="ghost" size="icon" className="menu-close" onClick={onClose} aria-label="Close dropdown" title="Close dropdown"><X /></Button>
-      {tab.slug === "visit" ? <VisitPlanner onClose={onClose} /> : <div className={`mega-layout${tab.slug === "things-to-do" ? " mega-layout--full" : ""}`}>
+      {tab.slug === "visit" ? <VisitPlanner onClose={onClose} /> : tab.slug === "culture-heritage" ? <CultureMenu tab={tab} onClose={onClose} /> : <div className={`mega-layout${tab.slug === "things-to-do" ? " mega-layout--full" : ""}`}>
         {tab.slug === "explore"
           ? <img className="mega-hero-img" src={exploreMenuHero} alt="Explore The Gambia — Every corner holds a story. Every journey begins with discovery." width={503} height={577} />
           : tab.hero ? <img className="mega-hero-img" src={tab.hero} alt={`${tab.label} — ${tab.tagline}`} width={480} height={640} />

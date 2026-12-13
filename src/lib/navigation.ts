@@ -68,6 +68,22 @@ import tourismMapCard from "@/assets/menu/tourism-map-card.jpg.asset.json";
 import wondersGambiaCard from "@/assets/menu/wonders-gambia-card.jpg.asset.json";
 
 export const exploreMenuHero = exploreGambiaHero.url;
+
+// Culture's reference menu presents each existing heritage collection individually.
+export const cultureMenuImages: Record<string, string> = {
+  peoples: traditionalWedding,
+  intangible: cLiving.url,
+  practices: smilingWelcome,
+  music: musicPeople,
+  craft: cArts.url,
+  food: cCulinary.url,
+  monuments: cHistoric.url,
+  unesco: stoneCircles,
+  sacred: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kachikally-crocodile-pool-manify.jpg/1280px-Kachikally-crocodile-pool-manify.jpg",
+  roots: rootsElder,
+  symbols: cRoots.url,
+};
+
 export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders";
 export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia";
 export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath };
@@ -93,8 +109,8 @@ export const leftTabs: NavTab[] = [
     ],
   },
   {
-    label: "Culture and Heritage", slug: "culture-heritage", intro, hero: cultureHero.url,
-    tagline: "Heritage carried by generations. Identity lived every day.",
+    label: "Culture & Heritage", slug: "culture-heritage", intro, hero: cultureHero.url,
+    tagline: "Explore the people, traditions, creativity, history and identity of The Gambia.",
     groups: [
       { title: "Living Culture", image: cLiving.url, items: ["Peoples & Languages", "Intangible Cultural Heritage", "Cultural Practices & Ways of Life", "Music, Dance & Oral Traditions"] },
       { title: "Arts & Creative Heritage", image: cArts.url, items: ["Traditional Arts & Handicrafts"] },

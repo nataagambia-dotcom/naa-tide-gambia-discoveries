@@ -2,6 +2,7 @@ import { fireEvent, render, screen, within, cleanup } from "@testing-library/rea
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { SiteHeader } from "@/components/SiteHeader";
 import { allTabs } from "@/lib/navigation";
+import { collections } from "@/lib/culture";
 
 vi.mock("@tanstack/react-router", () => ({ Link: ({ children, to, params, onClick, "aria-label": label }: { children: React.ReactNode; to?: string; params?: Record<string, string>; onClick?: React.MouseEventHandler<HTMLAnchorElement>; "aria-label"?: string }) => {
   let href = to ?? "/";
@@ -19,15 +20,24 @@ describe("Photo dropdown interactions", () => {
       fireEvent.click(trigger);
       expect(trigger.getAttribute("aria-expanded")).toBe("true");
       const panel = screen.getAllByRole("region", { name: `${tab.label} categories` })[0];
-      const first = tab.slug === "beyond" ? "Hidden Gems" : tab.slug === "visit" ? "Beginner’s guide" : tab.groups[0]?.title;
+      const first = tab.slug === "beyond" ? "Hidden Gems" : tab.slug === "visit" ? "Beginner’s guide" : tab.slug === "culture-heritage" ? "Peoples & Languages" : tab.groups[0]?.title;
       if (!panel || !first) throw new Error("Missing dropdown cards");
-      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage", "things-to-do": "/things-to-do", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories/historians-chair", visit: "/visit" };
+      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories/historians-chair", visit: "/visit" };
       expect(within(panel).getByRole("link", { name: `Open ${first}` }).getAttribute("href")).toBe(destinations[tab.slug]);
       expect(within(panel).queryAllByRole("list")).toHaveLength(0);
       fireEvent.click(within(panel).getByRole("button", { name: "Close dropdown" }));
       expect(trigger.getAttribute("aria-expanded")).toBe("false");
     });
   }
+  it("links all eleven Culture & Heritage cards to their own collections", () => {
+    render(<SiteHeader />);
+    fireEvent.click(screen.getAllByRole("button", { name: "Culture & Heritage" })[0] ?? (() => { throw new Error("Missing trigger"); })());
+    const panel = screen.getByRole("region", { name: "Culture & Heritage categories" });
+    expect(within(panel).getAllByRole("link")).toHaveLength(11);
+    for (const collection of collections) {
+      expect(within(panel).getByRole("link", { name: `Open ${collection.name}` }).getAttribute("href")).toBe(`/culture-heritage/${collection.slug}`);
+    }
+  });
   it("gives each Beyond photo its own isolated journey destination", () => {
     render(<SiteHeader />);
     fireEvent.click(screen.getAllByRole("button", { name: "Gambia Beyond" })[0] ?? (() => { throw new Error("Missing trigger"); })());
