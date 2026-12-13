@@ -70,7 +70,8 @@ describe("Discover towns and regions", () => {
 
   it("uses sourced geometry and leaves unavailable outlines explicitly empty", () => {
     expect(geography.towns.map(item => item.slug).sort()).toEqual(towns.map(item => item.slug).sort());
-    expect(geography.regions).toHaveLength(6);
+    expect(geography.regions).toHaveLength(7);
+    expect(geography.regions.map(item => item.slug)).toContain("kanifing");
     expect(geography.towns.find(item => item.slug === "brufut")?.geometry).toBeNull();
     expect(geography.towns.find(item => item.slug === "barra")?.geometry).not.toBeNull();
     const niumi = geography.towns.find(item => item.slug === "niumi")?.geometry;

@@ -6,7 +6,7 @@
   "registryId": "NATAA ID-P001",
   "key": "NATAA-ID-P001",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -75,7 +75,7 @@
   "registryId": "NATAA ID-P002",
   "key": "NATAA-ID-P002",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -144,7 +144,7 @@
   "registryId": "NATAA ID-P003",
   "key": "NATAA-ID-P003",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -212,7 +212,7 @@
   "registryId": "NATAA ID-P004",
   "key": "NATAA-ID-P004",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -281,7 +281,7 @@
   "registryId": "NATAA ID-P005",
   "key": "NATAA-ID-P005",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -343,7 +343,7 @@
   "key": "NATAA-ID-P006",
   "categoryLabel": "Islands",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -411,7 +411,7 @@
   "registryId": "NATAA ID-P007",
   "key": "NATAA-ID-P007",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -480,7 +480,7 @@
   "registryId": "NATAA ID-G001",
   "key": "NATAA-ID-G001",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -536,7 +536,7 @@
   "registryId": "NATAA ID-G002",
   "key": "NATAA-ID-G002",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -609,7 +609,7 @@
   "registryId": "NATAA ID-P008",
   "key": "NATAA-ID-P008",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -677,7 +677,7 @@
   "registryId": "NATAA ID-P009",
   "key": "NATAA-ID-P009",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -746,7 +746,7 @@
   "registryId": "NATAA ID-P010",
   "key": "NATAA-ID-P010",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -814,7 +814,7 @@
   "registryId": "NATAA ID-G003",
   "key": "NATAA-ID-G003",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -883,7 +883,7 @@
   "registryId": "NATAA ID-G004",
   "key": "NATAA-ID-G004",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -952,7 +952,7 @@
   "registryId": "NATAA ID-G005",
   "key": "NATAA-ID-G005",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1020,7 +1020,7 @@
   "registryId": "NATAA ID-G006",
   "key": "NATAA-ID-G006",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1090,7 +1090,7 @@
   "registryId": "NATAA ID-G007",
   "key": "NATAA-ID-G007",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1158,7 +1158,7 @@
   "registryId": "NATAA ID-P011",
   "key": "NATAA-ID-P011",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1219,7 +1219,7 @@
   "registryId": "NATAA ID-G008",
   "key": "NATAA-ID-G008",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1287,7 +1287,7 @@
   "registryId": "NATAA ID-P012",
   "key": "NATAA-ID-P012",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1355,7 +1355,7 @@
   "registryId": "NATAA ID-G009",
   "key": "NATAA-ID-G009",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1424,7 +1424,7 @@
   "registryId": "NATAA ID-G010",
   "key": "NATAA-ID-G010",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1491,7 +1491,7 @@
   "registryId": "NATAA ID-P013",
   "key": "NATAA-ID-P013",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1559,7 +1559,7 @@
   "registryId": "NATAA ID-P014",
   "key": "NATAA-ID-P014",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1620,7 +1620,7 @@
   "registryId": "NATAA ID-G011",
   "key": "NATAA-ID-G011",
   "classification": "Gold",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1688,7 +1688,7 @@
   "registryId": "NATAA ID-P015",
   "key": "NATAA-ID-P015",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -1756,7 +1756,7 @@
   "registryId": "NATAA ID-P016",
   "key": "NATAA-ID-P016",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul & Capital District, The Gambia",
   "locality": "Banjul",
   "themes": [
@@ -7293,7 +7293,7 @@
  },
  {
   "number": 111,
-  "title": "Barra Point Lighthouse",
+  "title": "Barra Point Lighthouse — A 133-Year-Old Landmark Still Guiding Ships Today",
   "manuscriptId": "NATAA ID-P039",
   "registryId": "NATAA ID-P039",
   "key": "NATAA-ID-P039",
@@ -7360,6 +7360,7 @@
   "passIncluded": true,
   "categoryLabel": "Heritage Landmarks",
   "searchAliases": [
+   "Barra Point Lighthouse",
    "Historic Barra Point Lighthouse",
    "Historic Barra Point Lighthouse (fortbullen)"
   ],
@@ -13282,7 +13283,7 @@
   "registryId": "NATAA ID-P075",
   "key": "NATAA-ID-P075",
   "classification": "Platinum",
-  "region": "Greater Banjul & Capital District",
+  "region": "Banjul",
   "location": "Banjul · Greater Banjul, The Gambia",
   "locality": "Banjul",
   "themes": [
