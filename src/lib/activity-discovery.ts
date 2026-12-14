@@ -7,8 +7,9 @@ import { findTheme, foodGuide, type FoodItem, type ThemePhoto } from "@/lib/them
 export type ActivityGroupId =
   | "wellness-spa" | "romantic-escapes" | "eco-retreats"
   | "restaurants" | "local-food" | "street-foods" | "shopping" | "after-dark"
-  | "golf" | "cycling" | "water-sports" | "beach-sports" | "wrestling" | "football" | "horse-riding" | "running" | "events" | "fitness";
-export type ActivityBasePath = "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports";
+  | "golf" | "cycling" | "water-sports" | "beach-sports" | "wrestling" | "football" | "horse-riding" | "running" | "events" | "fitness"
+  | "family-days-out" | "kids-activities" | "educational" | "family-attractions" | "wildlife-nature" | "family-beach" | "family-adventures" | "family-culture";
+export type ActivityBasePath = "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family";
 export type ActivityPhoto = { url: string; alt: string; credit: string; source: string; contextLabel?: string };
 export type ActivitySearch = { group?: ActivityGroupId; topic?: string; q?: string; page?: number };
 export type ActivityFilters = { topic?: string; q?: string };
@@ -35,7 +36,9 @@ export type ActivityPageDefinition = {
   title: string;
   lead: string;
   bandTitle: string;
-  variant: "three" | "five" | "sports";
+  variant: "three" | "five" | "sports" | "family";
+  /** Dedicated pages list only their own records: no sibling tabs, filters, search or related band. */
+  recordsOnly?: boolean;
   showAllTab: boolean;
   groups: readonly ActivityGroup[];
 };
@@ -44,6 +47,7 @@ const groupIds: ActivityGroupId[] = [
   "wellness-spa", "romantic-escapes", "eco-retreats",
   "restaurants", "local-food", "street-foods", "shopping", "after-dark",
   "golf", "cycling", "water-sports", "beach-sports", "wrestling", "football", "horse-riding", "running", "events", "fitness",
+  "family-days-out", "kids-activities", "educational", "family-attractions", "wildlife-nature", "family-beach", "family-adventures", "family-culture",
 ];
 
 export function isActivityGroup(value: unknown): value is ActivityGroupId {

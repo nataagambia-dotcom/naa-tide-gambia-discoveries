@@ -8,14 +8,14 @@ import { topThingsToDo } from "@/lib/navigation";
 import { beyondCollections, beyondCover } from "@/lib/beyond";
 import { collectionPhoto, collections } from "@/lib/culture";
 
-type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/things-to-do/beach-and-coast" | "/things-to-do/nature-wildlife" | "/things-to-do/soft-adventure" | "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
+type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/things-to-do/beach-and-coast" | "/things-to-do/nature-wildlife" | "/things-to-do/soft-adventure" | "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
 
 const visitDest: Record<number, Dest> = { 4: "/trip-planner", 6: "/challenge", 7: "/halal-travel", 8: "/retire-in-the-gambia", 9: "/christian-heritage" };
 
 function destFor(tab: NavTab, group: NavGroup, index: number): Dest {
   if (group.to) return group.to;
   if (tab.slug === "culture-heritage") return "/culture-heritage";
-  if (tab.slug === "things-to-do") return group.title === "Beach & Coast" ? "/things-to-do/beach-and-coast" : group.title === "Nature & Wildlife" ? "/things-to-do/nature-wildlife" : group.title === "Adventure" ? "/things-to-do/soft-adventure" : group.title === "Wellness & Spa" ? "/things-to-do/relaxation" : group.title === "Dine" ? "/things-to-do/dine" : group.title === "Sports" ? "/things-to-do/sports" : group.title === "Halal Travel" ? "/halal-travel" : group.title === "Sustainable Tourism" ? "/sustainable-tourism" : "/things-to-do";
+  if (tab.slug === "things-to-do") return group.title === "Beach & Coast" ? "/things-to-do/beach-and-coast" : group.title === "Nature & Wildlife" ? "/things-to-do/nature-wildlife" : group.title === "Adventure" ? "/things-to-do/soft-adventure" : group.title === "Wellness & Spa" ? "/things-to-do/relaxation" : group.title === "Dine" ? "/things-to-do/dine" : group.title === "Sports" ? "/things-to-do/sports" : group.title === "Family Activities" ? "/things-to-do/family" : group.title === "Halal Travel" ? "/halal-travel" : group.title === "Sustainable Tourism" ? "/sustainable-tourism" : "/things-to-do";
   if (tab.slug === "experience") return index === 2 ? "/experience/smiling-coast" : "/experience";
   if (tab.slug === "stories") return "/stories";
   return visitDest[index] ?? "/visit";

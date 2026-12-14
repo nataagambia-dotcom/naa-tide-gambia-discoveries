@@ -6123,3 +6123,9 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 @media(max-width:600px){.adr-band{margin:30px -16px 0;padding:20px}.adr-place-grid{grid-template-columns:1fr}.adr-searchline{align-items:flex-start;flex-direction:column}.adr-searchline label{width:100%}.adr-status{text-align:left}.adr-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px}.adr-filters a{flex:0 0 auto;white-space:nowrap}}
 @media(max-width:480px){.adr-main{padding:24px 16px}.adr-main--sports{padding:20px 16px}.adr-cards,.adr-other-cards,.adr-main--sports .adr-cards{gap:15px}.adr-category strong{font-size:15px;min-height:68px}.adr-category figcaption{font-size:9px;min-height:46px}.adr-filters{gap:8px}.adr-filters a{font-size:12px;padding:10px 13px}.adr-back{font-size:14px;padding:12px 16px}.adr-details h2{font-size:25px}}
 @media(prefers-reduced-motion:reduce){.adr-category,.adr-category-photo img,.adr-record-photo img,.adr-siblings a{transition:none}.adr-category:hover{transform:none}.adr-category:hover .adr-category-photo img,.adr-record-link:hover .adr-record-photo img{transform:none}}
+/* Family Activities: sports-style compact layout with four columns */
+.adr-main--family{max-width:1640px;padding:24px 24px 35px}.adr-main--family>h1{font-size:clamp(28px,3vw,40px);margin:8px 0}.adr-main--family>.adr-lead{margin-block:8px}
+.adr-main--family .adr-cards{margin-top:16px;gap:20px;grid-template-columns:repeat(4,minmax(0,1fr))}.adr-main--family .adr-category-photo{aspect-ratio:1.9}.adr-main--family .adr-category strong{min-height:54px;font-size:clamp(14px,1.3vw,20px);padding:8px}
+.adr-main--family .adr-foot{margin-top:24px}
+@media(max-width:900px){.adr-main--family .adr-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.adr-main--family{padding:20px 16px}.adr-main--family .adr-cards{gap:15px}}

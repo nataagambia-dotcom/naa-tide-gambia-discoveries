@@ -36,3 +36,4 @@
 - Nature & Wildlife uses nature-wildlife.ts for five overlapping collections from active registry records, with filters/search/list size in the URL. Why: no duplicate places, retired islands or invented topics.
 - Soft Adventure uses soft-adventure.ts for existing guides and approved active places; glamping and donkey-cart stay empty, camping is unconfirmed, and future donkey-cart listings require animal-welfare safeguards. Why: no invented or unavailable tours.
 - Relaxation, Dine and Sports share ActivityBrowser and activity-discovery.ts, with URL state and links to existing guides, places, listings, foods and experiences. Why: supplied tab designs reuse credited records without inventing businesses, events or duplicate identities.
+- Family Activities (/things-to-do/family) reuses ActivityBrowser with recordsOnly: category tabs only on the overview; dedicated pages list just their own records. Why: supplied design.

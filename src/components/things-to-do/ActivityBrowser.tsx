@@ -42,7 +42,7 @@ function BackLink({ definition }: { definition: ActivityPageDefinition }) {
 }
 
 function CategoryTabs({ definition, activeId }: { definition: ActivityPageDefinition; activeId?: ActivityGroupId | undefined }) {
-  return <nav className={`adr-siblings${definition.variant === "sports" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
+  return <nav className={`adr-siblings${definition.variant === "sports" || definition.variant === "family" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
     {definition.showAllTab && <Link to={definition.basePath} search={{}} className={!activeId ? "active" : ""} aria-current={!activeId ? "page" : undefined}>All</Link>}
     {definition.groups.map(group => <Link key={group.id} to={definition.basePath} search={{ group: group.id }} className={activeId === group.id ? "active" : ""} aria-current={activeId === group.id ? "page" : undefined}>{group.name}</Link>)}
   </nav>;
@@ -115,6 +115,7 @@ function Collection({ definition, group, topic, q = "", page }: { definition: Ac
   const visible = matches.slice(0, currentPage * pageSize);
   const navigate = useNavigate();
   const Fallback = definition.variant === "sports" ? Activity : Sparkles;
+  const only = definition.recordsOnly === true;
   return <main className={`adr-main adr-main--${definition.variant} adr-detail`}>
     <BackLink definition={definition} />
     <figure className="adr-hero">
@@ -122,17 +123,18 @@ function Collection({ definition, group, topic, q = "", page }: { definition: Ac
       <figcaption><PhotoCredit photo={photo} /></figcaption>
     </figure>
     <section className="adr-intro"><h1>{group.name} in The Gambia</h1><p>{group.description}</p></section>
-    <CategoryTabs definition={definition} activeId={group.id} />
+    {!only && <CategoryTabs definition={definition} activeId={group.id} />}
     <section className="adr-details" aria-labelledby="adr-explore-title">
       <h2 id="adr-explore-title">Explore {group.name.toLocaleLowerCase()}</h2>
-      {topics.length > 0 && <nav className="adr-filters" aria-label={`${group.name} topics`}>
+      {!only && topics.length > 0 && <nav className="adr-filters" aria-label={`${group.name} topics`}>
         <Link to={definition.basePath} search={{ group: group.id, ...(q ? { q } : {}) }} className={!safeTopic ? "active" : ""} aria-current={!safeTopic ? "page" : undefined}>All</Link>
         {topics.map(value => <Link key={value} to={definition.basePath} search={{ group: group.id, topic: value, ...(q ? { q } : {}) }} className={safeTopic === value ? "active" : ""} aria-current={safeTopic === value ? "page" : undefined}>{value}</Link>)}
       </nav>}
-      <div className="adr-searchline">
+      {!only && <div className="adr-searchline">
         <label><span className="sr-only">Search {group.name.toLocaleLowerCase()}</span><input className="adr-search" type="search" value={q} placeholder={`Search ${group.name.toLocaleLowerCase()}`} onChange={event => void navigate({ to: definition.basePath, search: { group: group.id, ...(safeTopic ? { topic: safeTopic } : {}), ...(event.target.value ? { q: event.target.value } : {}) }, replace: true, resetScroll: false })} /></label>
         <p className="adr-status" role="status">{group.records.length === 0 ? "No verified experiences listed yet" : `${matches.length} ${matches.length === 1 ? "result" : "results"}${visible.length < matches.length ? ` · showing ${visible.length}` : ""}`}</p>
-      </div>
+      </div>}
+      {only && group.records.length === 0 && <p className="adr-status" role="status">No verified experiences listed yet</p>}
       {group.note && <p className="adr-note">{group.note}</p>}
       {visible.length ? <div className="adr-place-grid">{visible.map(record => <RecordCard key={record.id} record={record} />)}</div> : <div className="adr-empty">
         <h3>{group.records.length ? "No experiences match this search" : `No verified ${group.name.toLocaleLowerCase()} records yet`}</h3>
@@ -141,7 +143,7 @@ function Collection({ definition, group, topic, q = "", page }: { definition: Ac
       </div>}
       {visible.length < matches.length && <div className="adr-more"><Link to={definition.basePath} search={{ group: group.id, ...(safeTopic ? { topic: safeTopic } : {}), ...(q ? { q } : {}), page: currentPage + 1 }} resetScroll={false}>See more options <ArrowDown aria-hidden="true" /></Link><Link to={definition.basePath} search={{ group: group.id, ...(safeTopic ? { topic: safeTopic } : {}), ...(q ? { q } : {}), page: pageCount }} resetScroll={false}>See all {matches.length}</Link></div>}
     </section>
-    <section className="adr-band"><h2>{definition.bandTitle}</h2><div className="adr-other-cards">{definition.groups.filter(item => item.id !== group.id).map(item => <CategoryCard key={item.id} definition={definition} group={item} />)}</div></section>
+    {!only && <section className="adr-band"><h2>{definition.bandTitle}</h2><div className="adr-other-cards">{definition.groups.filter(item => item.id !== group.id).map(item => <CategoryCard key={item.id} definition={definition} group={item} />)}</div></section>}
     <BackLink definition={definition} />
     <footer className="adr-foot">NaTAA Gambia · Come. Experience. Belong.</footer>
   </main>;
