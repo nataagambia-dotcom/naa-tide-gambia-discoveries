@@ -254,3 +254,8 @@
 - [x] Build the three uploaded overview and collection layouts with working category tabs, search, filters, related collections and back links.
 - [x] Connect only existing activity guides, registry places, food records, traditional experiences and Top Picks listings; keep unverified running records empty and label area photographs.
 - [x] Verify menu links, record destinations, filtering, list expansion, credits and desktop/phone layouts; all 341 site tests pass.
+
+# Sustainable Travel reference design
+- [x] Add the five supplied Sustainable Travel collections, with category tabs only on the overview and records-only dedicated pages.
+- [x] Connect existing eco places, community and regenerative experiences, agritourism records and responsible-travel guides with authentic credited photographs.
+- [x] Verify menu links, all collection pages, record destinations and desktop/phone layouts; focused tests and browser journey pass.

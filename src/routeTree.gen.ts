@@ -67,6 +67,7 @@ import { Route as ThingsToDoNatureWildlifeRouteImport } from './routes/things-to
 import { Route as ThingsToDoRelaxationRouteImport } from './routes/things-to-do/relaxation'
 import { Route as ThingsToDoSoftAdventureRouteImport } from './routes/things-to-do/soft-adventure'
 import { Route as ThingsToDoSportsRouteImport } from './routes/things-to-do/sports'
+import { Route as ThingsToDoSustainableTravelRouteImport } from './routes/things-to-do/sustainable-travel'
 import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
 import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
 import { Route as TravelNewsIndexRouteImport } from './routes/travel-news/index'
@@ -371,6 +372,12 @@ const ThingsToDoSportsRoute = ThingsToDoSportsRouteImport.update({
   path: '/things-to-do/sports',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoSustainableTravelRoute =
+  ThingsToDoSustainableTravelRouteImport.update({
+    id: '/things-to-do/sustainable-travel',
+    path: '/things-to-do/sustainable-travel',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TopPicksIndexRoute = TopPicksIndexRouteImport.update({
   id: '/top-picks/',
   path: '/top-picks/',
@@ -476,6 +483,7 @@ export interface FileRoutesByFullPath {
   '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
   '/things-to-do/sports': typeof ThingsToDoSportsRoute
+  '/things-to-do/sustainable-travel': typeof ThingsToDoSustainableTravelRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -546,6 +554,7 @@ export interface FileRoutesByTo {
   '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
   '/things-to-do/sports': typeof ThingsToDoSportsRoute
+  '/things-to-do/sustainable-travel': typeof ThingsToDoSustainableTravelRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -617,6 +626,7 @@ export interface FileRoutesById {
   '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
   '/things-to-do/sports': typeof ThingsToDoSportsRoute
+  '/things-to-do/sustainable-travel': typeof ThingsToDoSustainableTravelRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -689,6 +699,7 @@ export interface FileRouteTypes {
     | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
     | '/things-to-do/sports'
+    | '/things-to-do/sustainable-travel'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -759,6 +770,7 @@ export interface FileRouteTypes {
     | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
     | '/things-to-do/sports'
+    | '/things-to-do/sustainable-travel'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -829,6 +841,7 @@ export interface FileRouteTypes {
     | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
     | '/things-to-do/sports'
+    | '/things-to-do/sustainable-travel'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -900,6 +913,7 @@ export interface RootRouteChildren {
   ThingsToDoRelaxationRoute: typeof ThingsToDoRelaxationRoute
   ThingsToDoSoftAdventureRoute: typeof ThingsToDoSoftAdventureRoute
   ThingsToDoSportsRoute: typeof ThingsToDoSportsRoute
+  ThingsToDoSustainableTravelRoute: typeof ThingsToDoSustainableTravelRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
   TravelNewsSlugRoute: typeof TravelNewsSlugRoute
   WondersHiddenIslandsRoute: typeof WondersHiddenIslandsRoute
@@ -1328,6 +1342,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThingsToDoSportsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/sustainable-travel': {
+      id: '/things-to-do/sustainable-travel'
+      path: '/things-to-do/sustainable-travel'
+      fullPath: '/things-to-do/sustainable-travel'
+      preLoaderRoute: typeof ThingsToDoSustainableTravelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/top-picks/': {
       id: '/top-picks/'
       path: '/top-picks'
@@ -1452,6 +1473,7 @@ const rootRouteChildren: RootRouteChildren = {
   ThingsToDoRelaxationRoute: ThingsToDoRelaxationRoute,
   ThingsToDoSoftAdventureRoute: ThingsToDoSoftAdventureRoute,
   ThingsToDoSportsRoute: ThingsToDoSportsRoute,
+  ThingsToDoSustainableTravelRoute: ThingsToDoSustainableTravelRoute,
   TopPicksIdRoute: TopPicksIdRoute,
   TravelNewsSlugRoute: TravelNewsSlugRoute,
   WondersHiddenIslandsRoute: WondersHiddenIslandsRoute,

@@ -1,4 +1,4 @@
-import { expSlug, findExp, photoCredit as experienceCredit, type TraditionalExp } from "@/lib/experience";
+import { expSlug, findExp, findRegen, photoCredit as experienceCredit, type RegenCategory, type TraditionalExp } from "@/lib/experience";
 import { findSite, matchesSiteQuery, type TourismSite } from "@/lib/tourism";
 import { findTtd, ttdCredit, type TtdCollection } from "@/lib/things-to-do";
 import { findListing, type Listing } from "@/lib/top-picks";
@@ -8,8 +8,9 @@ export type ActivityGroupId =
   | "wellness-spa" | "romantic-escapes" | "eco-retreats"
   | "restaurants" | "local-food" | "street-foods" | "shopping" | "after-dark"
   | "golf" | "cycling" | "water-sports" | "beach-sports" | "wrestling" | "football" | "horse-riding" | "running" | "events" | "fitness"
-  | "family-days-out" | "kids-activities" | "educational" | "family-attractions" | "wildlife-nature" | "family-beach" | "family-adventures" | "family-culture";
-export type ActivityBasePath = "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family";
+  | "family-days-out" | "kids-activities" | "educational" | "family-attractions" | "wildlife-nature" | "family-beach" | "family-adventures" | "family-culture"
+  | "ecotourism" | "community-based-tourism" | "regenerative-tourism" | "agritourism" | "responsible-travel";
+export type ActivityBasePath = "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel";
 export type ActivityPhoto = { url: string; alt: string; credit: string; source: string; contextLabel?: string };
 export type ActivitySearch = { group?: ActivityGroupId; topic?: string; q?: string; page?: number };
 export type ActivityFilters = { topic?: string; q?: string };
@@ -20,6 +21,7 @@ export type ActivityRecord =
   | (RecordBase & { kind: "guide"; collection: TtdCollection; guide: string })
   | (RecordBase & { kind: "listing"; listing: Listing })
   | (RecordBase & { kind: "experience"; experience: TraditionalExp })
+  | (RecordBase & { kind: "regenerative"; experience: RegenCategory })
   | (RecordBase & { kind: "food"; item: FoodItem; sectionId: string });
 
 export type ActivityGroup = {
@@ -36,7 +38,7 @@ export type ActivityPageDefinition = {
   title: string;
   lead: string;
   bandTitle: string;
-  variant: "three" | "five" | "sports" | "family";
+  variant: "three" | "five" | "sports" | "family" | "sustainable";
   /** Dedicated pages list only their own records: no sibling tabs, filters, search or related band. */
   recordsOnly?: boolean;
   showAllTab: boolean;
@@ -48,6 +50,7 @@ const groupIds: ActivityGroupId[] = [
   "restaurants", "local-food", "street-foods", "shopping", "after-dark",
   "golf", "cycling", "water-sports", "beach-sports", "wrestling", "football", "horse-riding", "running", "events", "fitness",
   "family-days-out", "kids-activities", "educational", "family-attractions", "wildlife-nature", "family-beach", "family-adventures", "family-culture",
+  "ecotourism", "community-based-tourism", "regenerative-tourism", "agritourism", "responsible-travel",
 ];
 
 export function isActivityGroup(value: unknown): value is ActivityGroupId {
@@ -95,6 +98,12 @@ export function experiencePhoto(id: string): ActivityPhoto | undefined {
   return experience && photo ? { url: photo.url, alt: experience.title, credit: experienceCredit(photo), source: photo.page } : undefined;
 }
 
+export function regenerativePhoto(slug: string): ActivityPhoto | undefined {
+  const experience = findRegen(slug);
+  const photo = experience?.photo;
+  return experience && photo ? { url: photo.url, alt: experience.title, credit: experienceCredit(photo), source: photo.page } : undefined;
+}
+
 export function foodPhoto(id: string): ActivityPhoto | undefined {
   for (const section of foodGuide.sections) {
     const item = section.items.find(entry => entry.id === id);
@@ -127,6 +136,12 @@ export function experienceRecord(id: string, topics: string[]): ActivityRecord[]
   return [{ id: experience.id, kind: "experience", title: experience.title, topics, experience }];
 }
 
+export function regenerativeRecord(slug: string, topics: string[]): ActivityRecord[] {
+  const experience = findRegen(slug);
+  if (!experience) return [];
+  return [{ id: experience.id, kind: "regenerative", title: experience.title, topics, experience }];
+}
+
 export function foodRecord(id: string): ActivityRecord[] {
   for (const section of foodGuide.sections) {
     const item = section.items.find(entry => entry.id === id);
@@ -151,6 +166,7 @@ export function activityRecordPhoto(record: ActivityRecord): ActivityPhoto | und
   if (record.kind === "guide") return collectionPhoto(record.collection.slug);
   if (record.kind === "listing") return listingPhoto(record.listing.id);
   if (record.kind === "experience") return experiencePhoto(record.experience.id);
+  if (record.kind === "regenerative") return regenerativePhoto(record.experience.slug);
   return record.item.photo ?? undefined;
 }
 
@@ -166,7 +182,7 @@ export function filterActivityRecords(group: ActivityGroup, filters: ActivityFil
     if (topic && !record.topics.includes(topic)) return false;
     if (record.kind === "site") return matchesSiteQuery(record.site, query, `${record.site.description} ${record.topics.join(" ")}`);
     const description = record.kind === "listing" ? record.listing.description
-      : record.kind === "experience" ? `${record.experience.subtitle} ${record.experience.intro}`
+      : record.kind === "experience" || record.kind === "regenerative" ? `${record.experience.id} ${record.experience.title} ${record.experience.intro}`
         : record.kind === "food" ? record.item.description
           : record.kind === "guide" ? record.collection.title : "";
     return `${record.id} ${record.title} ${record.topics.join(" ")} ${description}`.toLocaleLowerCase().includes(query.toLocaleLowerCase());

@@ -54,7 +54,7 @@ describe("Photo dropdown interactions", () => {
     render(<SiteHeader />);
     fireEvent.click(screen.getAllByRole("button", { name: "Things to Do" })[0] ?? (() => { throw new Error("Missing trigger"); })());
     const panel = screen.getByRole("region", { name: "Things to Do categories" });
-    for (const [name, href] of [["Wellness & Spa", "/things-to-do/relaxation"], ["Dine", "/things-to-do/dine"], ["Sports", "/things-to-do/sports"]]) {
+    for (const [name, href] of [["Wellness & Spa", "/things-to-do/relaxation"], ["Dine", "/things-to-do/dine"], ["Sports", "/things-to-do/sports"], ["Family Activities", "/things-to-do/family"], ["Sustainable Travel", "/things-to-do/sustainable-travel"]]) {
       expect(within(panel).getByRole("link", { name: `Open ${name}` }).getAttribute("href")).toBe(href);
     }
   });

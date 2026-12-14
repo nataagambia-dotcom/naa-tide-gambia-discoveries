@@ -129,7 +129,7 @@ export const leftTabs: NavTab[] = [
       { title: "Dine", image: t_food.url, items: [] },
       { title: "Sports", image: t_sports.url, items: [] },
       { title: "Family Activities", image: t_family.url, items: [] },
-      { title: "Sustainable Tourism", image: t_sustainable.url, items: [] },
+      { title: "Sustainable Travel", image: t_sustainable.url, items: [] },
       { title: "Halal Travel", image: t_halal.url, items: [] },
       { title: "MICE", image: t_mice.url, items: [] },
       { title: "Cruise Visitors", image: t_cruise.url, items: [] },

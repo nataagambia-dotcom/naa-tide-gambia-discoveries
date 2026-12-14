@@ -1,0 +1,100 @@
+import {
+  experiencePhoto,
+  experienceRecord,
+  guideRecord,
+  regenerativePhoto,
+  regenerativeRecord,
+  siteRecord,
+  themePhoto,
+  type ActivityPageDefinition,
+} from "@/lib/activity-discovery";
+import { ecoDestinations } from "@/lib/responsible-travel";
+
+const sustainable = "sustainable-travel";
+
+export const sustainableTravelPage: ActivityPageDefinition = {
+  basePath: "/things-to-do/sustainable-travel",
+  title: "Sustainable Travel",
+  lead: "Explore The Gambia responsibly — connect with communities, discover nature and support a more sustainable future.",
+  bandTitle: "Explore other sustainable travel collections",
+  variant: "sustainable",
+  showAllTab: true,
+  recordsOnly: true,
+  groups: [
+    {
+      id: "ecotourism",
+      name: "Ecotourism",
+      description: "Discover nature through experiences that respect wildlife, habitats and local stewardship.",
+      cover: themePhoto("ecotourism"),
+      records: [
+        ...guideRecord(sustainable, "Eco-Friendly Experiences"),
+        ...guideRecord(sustainable, "Responsible Wildlife Encounters"),
+        ...ecoDestinations.flatMap(destination => siteRecord(destination.key, ["Eco Travel", destination.region])),
+      ],
+    },
+    {
+      id: "community-based-tourism",
+      name: "Community-Based Tourism",
+      description: "Connect with Gambian communities through locally led experiences, cultural exchange and local enterprise.",
+      cover: regenerativePhoto("support-women-s-enterprises-livelihoods"),
+      records: [
+        ...guideRecord(sustainable, "Community-Based Travel"),
+        ...experienceRecord("NATAA-EXP106", ["Community Life"]),
+        ...experienceRecord("NATAA-EXP110", ["Local Markets"]),
+        ...experienceRecord("NATAA-EXP111", ["Community Crafts"]),
+        ...regenerativeRecord("support-women-s-enterprises-livelihoods", ["Women’s Enterprises"]),
+        ...regenerativeRecord("hands-on-traditional-cooking-local-foodways", ["Local Foodways"]),
+        ...regenerativeRecord("reviving-heritage-keeping-culture-alive", ["Cultural Heritage"]),
+      ],
+    },
+    {
+      id: "regenerative-tourism",
+      name: "Regenerative Tourism",
+      description: "Explore opportunities to contribute to environmental restoration, cultural continuity and community wellbeing.",
+      cover: regenerativePhoto("environmental-restoration"),
+      records: [
+        ...regenerativeRecord("nature-wildlife-conservation", ["Conservation"]),
+        ...regenerativeRecord("support-women-s-enterprises-livelihoods", ["Livelihoods"]),
+        ...regenerativeRecord("hands-on-traditional-cooking-local-foodways", ["Food Traditions"]),
+        ...regenerativeRecord("reviving-heritage-keeping-culture-alive", ["Cultural Heritage"]),
+        ...regenerativeRecord("environmental-restoration", ["Restoration"]),
+        ...regenerativeRecord("regenerative-agritourism", ["Agritourism"]),
+        ...regenerativeRecord("regenerative-volunteerism", ["Volunteerism"]),
+        ...regenerativeRecord("embark-on-a-circular-skillcation", ["Skills Exchange"]),
+      ],
+    },
+    {
+      id: "agritourism",
+      name: "Agritourism",
+      description: "Discover farming traditions, local produce and the people behind Gambian agriculture.",
+      cover: regenerativePhoto("regenerative-agritourism"),
+      records: [
+        ...regenerativeRecord("regenerative-agritourism", ["Regenerative Farming"]),
+        ...experienceRecord("NATAA-EXP108", ["Rice Farming"]),
+        ...experienceRecord("NATAA-EXP128", ["Farming Knowledge"]),
+        ...experienceRecord("NATAA-EXP127", ["Food Preservation"]),
+        ...experienceRecord("NATAA-EXP055", ["Grain Traditions"]),
+        ...experienceRecord("NATAA-EXP056", ["Traditional Grains"]),
+        ...experienceRecord("NATAA-EXP066", ["Seasonal Fruits"]),
+        ...siteRecord("NATAA-ID-G044", ["Rice Farming"]),
+        ...siteRecord("NATAA-ID-G054", ["Rice Farming"]),
+        ...siteRecord("NATAA-ID-G057", ["Rice Farming"]),
+      ],
+    },
+    {
+      id: "responsible-travel",
+      name: "Responsible Travel",
+      description: "Make thoughtful travel choices that respect local cultures, protect nature and support local livelihoods.",
+      cover: experiencePhoto("NATAA-EXP106"),
+      records: [
+        ...guideRecord(sustainable, "Eco-Friendly Experiences"),
+        ...guideRecord(sustainable, "Community-Based Travel"),
+        ...guideRecord(sustainable, "Responsible Wildlife Encounters"),
+        ...guideRecord(sustainable, "Sustainable Stays"),
+        ...guideRecord(sustainable, "Low-Impact Adventures"),
+        ...regenerativeRecord("regenerative-volunteerism", ["Volunteerism"]),
+        ...regenerativeRecord("embark-on-a-circular-skillcation", ["Skills Exchange"]),
+      ],
+    },
+  ],
+};

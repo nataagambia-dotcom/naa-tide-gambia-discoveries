@@ -42,7 +42,7 @@ function BackLink({ definition }: { definition: ActivityPageDefinition }) {
 }
 
 function CategoryTabs({ definition, activeId }: { definition: ActivityPageDefinition; activeId?: ActivityGroupId | undefined }) {
-  return <nav className={`adr-siblings${definition.variant === "sports" || definition.variant === "family" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
+  return <nav className={`adr-siblings${definition.variant === "sports" || definition.variant === "family" || definition.variant === "sustainable" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
     {definition.showAllTab && <Link to={definition.basePath} search={{}} className={!activeId ? "active" : ""} aria-current={!activeId ? "page" : undefined}>All</Link>}
     {definition.groups.map(group => <Link key={group.id} to={definition.basePath} search={{ group: group.id }} className={activeId === group.id ? "active" : ""} aria-current={activeId === group.id ? "page" : undefined}>{group.name}</Link>)}
   </nav>;
@@ -67,6 +67,7 @@ function RecordLink({ record, children }: { record: Exclude<ActivityRecord, { ki
   if (record.kind === "guide") return <Link to="/things-to-do/$collection/$guide" params={{ collection: record.collection.slug, guide: guideSlug(record.guide) }} className={className} aria-label={label}>{children}</Link>;
   if (record.kind === "listing") return <Link to="/top-picks/$id" params={{ id: record.listing.id }} className={className} aria-label={label}>{children}</Link>;
   if (record.kind === "experience") return <Link to="/experience/$id" params={{ id: expSlug(record.experience.id) }} className={className} aria-label={label}>{children}</Link>;
+  if (record.kind === "regenerative") return <Link to="/experience/regenerative/$category" params={{ category: record.experience.slug }} className={className} aria-label={label}>{children}</Link>;
   return <Link to="/themes/$theme" params={{ theme: "food-gastronomy" }} hash={`food-${record.sectionId}`} className={className} aria-label={label}>{children}</Link>;
 }
 
@@ -74,6 +75,7 @@ function recordMeta(record: Exclude<ActivityRecord, { kind: "site" }>) {
   if (record.kind === "guide") return record.collection.title;
   if (record.kind === "listing") return `${record.listing.category} · ${record.listing.town}`;
   if (record.kind === "experience") return record.experience.subtitle;
+  if (record.kind === "regenerative") return record.experience.tagline;
   return record.item.description;
 }
 
@@ -81,6 +83,7 @@ function recordAction(record: Exclude<ActivityRecord, { kind: "site" }>) {
   if (record.kind === "guide") return "Read the guide";
   if (record.kind === "listing") return "View the listing";
   if (record.kind === "experience") return "Discover the experience";
+  if (record.kind === "regenerative") return "Explore ways to take part";
   return "Explore the food guide";
 }
 
