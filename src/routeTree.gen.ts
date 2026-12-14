@@ -61,8 +61,11 @@ import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
 import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index'
 import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/$collection'
 import { Route as ThingsToDoBeachAndCoastRouteImport } from './routes/things-to-do/beach-and-coast'
+import { Route as ThingsToDoDineRouteImport } from './routes/things-to-do/dine'
 import { Route as ThingsToDoNatureWildlifeRouteImport } from './routes/things-to-do/nature-wildlife'
+import { Route as ThingsToDoRelaxationRouteImport } from './routes/things-to-do/relaxation'
 import { Route as ThingsToDoSoftAdventureRouteImport } from './routes/things-to-do/soft-adventure'
+import { Route as ThingsToDoSportsRouteImport } from './routes/things-to-do/sports'
 import { Route as TopPicksIndexRouteImport } from './routes/top-picks/index'
 import { Route as TopPicksIdRouteImport } from './routes/top-picks/$id'
 import { Route as TravelNewsIndexRouteImport } from './routes/travel-news/index'
@@ -336,15 +339,30 @@ const ThingsToDoBeachAndCoastRoute = ThingsToDoBeachAndCoastRouteImport.update({
   path: '/things-to-do/beach-and-coast',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoDineRoute = ThingsToDoDineRouteImport.update({
+  id: '/things-to-do/dine',
+  path: '/things-to-do/dine',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ThingsToDoNatureWildlifeRoute =
   ThingsToDoNatureWildlifeRouteImport.update({
     id: '/things-to-do/nature-wildlife',
     path: '/things-to-do/nature-wildlife',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ThingsToDoRelaxationRoute = ThingsToDoRelaxationRouteImport.update({
+  id: '/things-to-do/relaxation',
+  path: '/things-to-do/relaxation',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ThingsToDoSoftAdventureRoute = ThingsToDoSoftAdventureRouteImport.update({
   id: '/things-to-do/soft-adventure',
   path: '/things-to-do/soft-adventure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThingsToDoSportsRoute = ThingsToDoSportsRouteImport.update({
+  id: '/things-to-do/sports',
+  path: '/things-to-do/sports',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TopPicksIndexRoute = TopPicksIndexRouteImport.update({
@@ -446,8 +464,11 @@ export interface FileRoutesByFullPath {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
+  '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/nature-wildlife': typeof ThingsToDoNatureWildlifeRoute
+  '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
+  '/things-to-do/sports': typeof ThingsToDoSportsRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -512,8 +533,11 @@ export interface FileRoutesByTo {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
+  '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/nature-wildlife': typeof ThingsToDoNatureWildlifeRoute
+  '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
+  '/things-to-do/sports': typeof ThingsToDoSportsRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -579,8 +603,11 @@ export interface FileRoutesById {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
+  '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/nature-wildlife': typeof ThingsToDoNatureWildlifeRoute
+  '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
+  '/things-to-do/sports': typeof ThingsToDoSportsRoute
   '/top-picks/$id': typeof TopPicksIdRoute
   '/travel-news/$slug': typeof TravelNewsSlugRoute
   '/wonders/hidden-islands': typeof WondersHiddenIslandsRoute
@@ -647,8 +674,11 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/beach-and-coast'
+    | '/things-to-do/dine'
     | '/things-to-do/nature-wildlife'
+    | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
+    | '/things-to-do/sports'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -713,8 +743,11 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/beach-and-coast'
+    | '/things-to-do/dine'
     | '/things-to-do/nature-wildlife'
+    | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
+    | '/things-to-do/sports'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -779,8 +812,11 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/beach-and-coast'
+    | '/things-to-do/dine'
     | '/things-to-do/nature-wildlife'
+    | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
+    | '/things-to-do/sports'
     | '/top-picks/$id'
     | '/travel-news/$slug'
     | '/wonders/hidden-islands'
@@ -846,8 +882,11 @@ export interface RootRouteChildren {
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   ThingsToDoBeachAndCoastRoute: typeof ThingsToDoBeachAndCoastRoute
+  ThingsToDoDineRoute: typeof ThingsToDoDineRoute
   ThingsToDoNatureWildlifeRoute: typeof ThingsToDoNatureWildlifeRoute
+  ThingsToDoRelaxationRoute: typeof ThingsToDoRelaxationRoute
   ThingsToDoSoftAdventureRoute: typeof ThingsToDoSoftAdventureRoute
+  ThingsToDoSportsRoute: typeof ThingsToDoSportsRoute
   TopPicksIdRoute: typeof TopPicksIdRoute
   TravelNewsSlugRoute: typeof TravelNewsSlugRoute
   WondersHiddenIslandsRoute: typeof WondersHiddenIslandsRoute
@@ -1234,6 +1273,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThingsToDoBeachAndCoastRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/dine': {
+      id: '/things-to-do/dine'
+      path: '/things-to-do/dine'
+      fullPath: '/things-to-do/dine'
+      preLoaderRoute: typeof ThingsToDoDineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/things-to-do/nature-wildlife': {
       id: '/things-to-do/nature-wildlife'
       path: '/things-to-do/nature-wildlife'
@@ -1241,11 +1287,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThingsToDoNatureWildlifeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/relaxation': {
+      id: '/things-to-do/relaxation'
+      path: '/things-to-do/relaxation'
+      fullPath: '/things-to-do/relaxation'
+      preLoaderRoute: typeof ThingsToDoRelaxationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/things-to-do/soft-adventure': {
       id: '/things-to-do/soft-adventure'
       path: '/things-to-do/soft-adventure'
       fullPath: '/things-to-do/soft-adventure'
       preLoaderRoute: typeof ThingsToDoSoftAdventureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/things-to-do/sports': {
+      id: '/things-to-do/sports'
+      path: '/things-to-do/sports'
+      fullPath: '/things-to-do/sports'
+      preLoaderRoute: typeof ThingsToDoSportsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/top-picks/': {
@@ -1366,8 +1426,11 @@ const rootRouteChildren: RootRouteChildren = {
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   ThingsToDoBeachAndCoastRoute: ThingsToDoBeachAndCoastRoute,
+  ThingsToDoDineRoute: ThingsToDoDineRoute,
   ThingsToDoNatureWildlifeRoute: ThingsToDoNatureWildlifeRoute,
+  ThingsToDoRelaxationRoute: ThingsToDoRelaxationRoute,
   ThingsToDoSoftAdventureRoute: ThingsToDoSoftAdventureRoute,
+  ThingsToDoSportsRoute: ThingsToDoSportsRoute,
   TopPicksIdRoute: TopPicksIdRoute,
   TravelNewsSlugRoute: TravelNewsSlugRoute,
   WondersHiddenIslandsRoute: WondersHiddenIslandsRoute,

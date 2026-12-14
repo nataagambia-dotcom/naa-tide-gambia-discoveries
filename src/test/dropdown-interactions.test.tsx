@@ -50,6 +50,14 @@ describe("Photo dropdown interactions", () => {
     const panel = screen.getByRole("region", { name: "Things to Do categories" });
     expect(within(panel).getByRole("link", { name: "Open Adventure" }).getAttribute("href")).toBe("/things-to-do/soft-adventure");
   });
+  it("opens the three new dedicated Things to Do designs", () => {
+    render(<SiteHeader />);
+    fireEvent.click(screen.getAllByRole("button", { name: "Things to Do" })[0] ?? (() => { throw new Error("Missing trigger"); })());
+    const panel = screen.getByRole("region", { name: "Things to Do categories" });
+    for (const [name, href] of [["Wellness & Spa", "/things-to-do/relaxation"], ["Dine", "/things-to-do/dine"], ["Sports", "/things-to-do/sports"]]) {
+      expect(within(panel).getByRole("link", { name: `Open ${name}` }).getAttribute("href")).toBe(href);
+    }
+  });
   it("gives each Beyond photo its own isolated journey destination", () => {
     render(<SiteHeader />);
     fireEvent.click(screen.getAllByRole("button", { name: "Gambia Beyond" })[0] ?? (() => { throw new Error("Missing trigger"); })());
