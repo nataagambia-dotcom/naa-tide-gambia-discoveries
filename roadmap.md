@@ -263,3 +263,7 @@
 # MICE reference design
 - [x] Add the five supplied MICE collections using existing guides and accommodation records, with credited covers and honest availability notes.
 - [x] Verify menu navigation, all five dedicated pages, record links and desktop/phone layouts; all 352 site tests pass.
+
+# Cruise Visitors reference design
+- [x] Add the eight supplied collections, island-capital welcome, shopping tips and expandable practical guide using existing credited records.
+- [ ] Verify menu navigation, all collections, guide accordions, record links and desktop/phone layouts.

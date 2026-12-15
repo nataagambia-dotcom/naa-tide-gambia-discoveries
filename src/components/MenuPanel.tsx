@@ -8,7 +8,7 @@ import { topThingsToDo } from "@/lib/navigation";
 import { beyondCollections, beyondCover } from "@/lib/beyond";
 import { collectionPhoto, collections } from "@/lib/culture";
 
-type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/things-to-do/beach-and-coast" | "/things-to-do/nature-wildlife" | "/things-to-do/soft-adventure" | "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel" | "/things-to-do/mice" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
+type Dest = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia" | "/culture-heritage" | "/things-to-do" | "/things-to-do/beach-and-coast" | "/things-to-do/nature-wildlife" | "/things-to-do/soft-adventure" | "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel" | "/things-to-do/mice" | "/things-to-do/cruise-visitors" | "/experience" | "/experience/smiling-coast" | "/stories" | "/visit" | "/trip-planner" | "/challenge" | "/halal-travel" | "/retire-in-the-gambia" | "/christian-heritage" | "/halal-travel" | "/sustainable-tourism";
 
 const visitDest: Record<number, Dest> = { 4: "/trip-planner", 6: "/challenge", 7: "/halal-travel", 8: "/retire-in-the-gambia", 9: "/christian-heritage" };
 

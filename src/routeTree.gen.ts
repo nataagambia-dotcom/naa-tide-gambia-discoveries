@@ -61,6 +61,8 @@ import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
 import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index'
 import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/$collection'
 import { Route as ThingsToDoBeachAndCoastRouteImport } from './routes/things-to-do/beach-and-coast'
+import { Route as ThingsToDoCruiseVisitorGuideRouteImport } from './routes/things-to-do/cruise-visitor-guide'
+import { Route as ThingsToDoCruiseVisitorsRouteImport } from './routes/things-to-do/cruise-visitors'
 import { Route as ThingsToDoDineRouteImport } from './routes/things-to-do/dine'
 import { Route as ThingsToDoFamilyRouteImport } from './routes/things-to-do/family'
 import { Route as ThingsToDoMiceRouteImport } from './routes/things-to-do/mice'
@@ -342,6 +344,18 @@ const ThingsToDoBeachAndCoastRoute = ThingsToDoBeachAndCoastRouteImport.update({
   path: '/things-to-do/beach-and-coast',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoCruiseVisitorGuideRoute =
+  ThingsToDoCruiseVisitorGuideRouteImport.update({
+    id: '/things-to-do/cruise-visitor-guide',
+    path: '/things-to-do/cruise-visitor-guide',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ThingsToDoCruiseVisitorsRoute =
+  ThingsToDoCruiseVisitorsRouteImport.update({
+    id: '/things-to-do/cruise-visitors',
+    path: '/things-to-do/cruise-visitors',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ThingsToDoDineRoute = ThingsToDoDineRouteImport.update({
   id: '/things-to-do/dine',
   path: '/things-to-do/dine',
@@ -483,6 +497,8 @@ export interface FileRoutesByFullPath {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
+  '/things-to-do/cruise-visitor-guide': typeof ThingsToDoCruiseVisitorGuideRoute
+  '/things-to-do/cruise-visitors': typeof ThingsToDoCruiseVisitorsRoute
   '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/family': typeof ThingsToDoFamilyRoute
   '/things-to-do/mice': typeof ThingsToDoMiceRoute
@@ -555,6 +571,8 @@ export interface FileRoutesByTo {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
+  '/things-to-do/cruise-visitor-guide': typeof ThingsToDoCruiseVisitorGuideRoute
+  '/things-to-do/cruise-visitors': typeof ThingsToDoCruiseVisitorsRoute
   '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/family': typeof ThingsToDoFamilyRoute
   '/things-to-do/mice': typeof ThingsToDoMiceRoute
@@ -628,6 +646,8 @@ export interface FileRoutesById {
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
+  '/things-to-do/cruise-visitor-guide': typeof ThingsToDoCruiseVisitorGuideRoute
+  '/things-to-do/cruise-visitors': typeof ThingsToDoCruiseVisitorsRoute
   '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/family': typeof ThingsToDoFamilyRoute
   '/things-to-do/mice': typeof ThingsToDoMiceRoute
@@ -702,6 +722,8 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/beach-and-coast'
+    | '/things-to-do/cruise-visitor-guide'
+    | '/things-to-do/cruise-visitors'
     | '/things-to-do/dine'
     | '/things-to-do/family'
     | '/things-to-do/mice'
@@ -774,6 +796,8 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/beach-and-coast'
+    | '/things-to-do/cruise-visitor-guide'
+    | '/things-to-do/cruise-visitors'
     | '/things-to-do/dine'
     | '/things-to-do/family'
     | '/things-to-do/mice'
@@ -846,6 +870,8 @@ export interface FileRouteTypes {
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/beach-and-coast'
+    | '/things-to-do/cruise-visitor-guide'
+    | '/things-to-do/cruise-visitors'
     | '/things-to-do/dine'
     | '/things-to-do/family'
     | '/things-to-do/mice'
@@ -919,6 +945,8 @@ export interface RootRouteChildren {
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   ThingsToDoBeachAndCoastRoute: typeof ThingsToDoBeachAndCoastRoute
+  ThingsToDoCruiseVisitorGuideRoute: typeof ThingsToDoCruiseVisitorGuideRoute
+  ThingsToDoCruiseVisitorsRoute: typeof ThingsToDoCruiseVisitorsRoute
   ThingsToDoDineRoute: typeof ThingsToDoDineRoute
   ThingsToDoFamilyRoute: typeof ThingsToDoFamilyRoute
   ThingsToDoMiceRoute: typeof ThingsToDoMiceRoute
@@ -1313,6 +1341,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThingsToDoBeachAndCoastRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/cruise-visitor-guide': {
+      id: '/things-to-do/cruise-visitor-guide'
+      path: '/things-to-do/cruise-visitor-guide'
+      fullPath: '/things-to-do/cruise-visitor-guide'
+      preLoaderRoute: typeof ThingsToDoCruiseVisitorGuideRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/things-to-do/cruise-visitors': {
+      id: '/things-to-do/cruise-visitors'
+      path: '/things-to-do/cruise-visitors'
+      fullPath: '/things-to-do/cruise-visitors'
+      preLoaderRoute: typeof ThingsToDoCruiseVisitorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/things-to-do/dine': {
       id: '/things-to-do/dine'
       path: '/things-to-do/dine'
@@ -1487,6 +1529,8 @@ const rootRouteChildren: RootRouteChildren = {
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   ThingsToDoBeachAndCoastRoute: ThingsToDoBeachAndCoastRoute,
+  ThingsToDoCruiseVisitorGuideRoute: ThingsToDoCruiseVisitorGuideRoute,
+  ThingsToDoCruiseVisitorsRoute: ThingsToDoCruiseVisitorsRoute,
   ThingsToDoDineRoute: ThingsToDoDineRoute,
   ThingsToDoFamilyRoute: ThingsToDoFamilyRoute,
   ThingsToDoMiceRoute: ThingsToDoMiceRoute,

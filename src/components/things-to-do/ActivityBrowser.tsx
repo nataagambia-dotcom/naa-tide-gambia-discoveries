@@ -16,6 +16,9 @@ type BrowserProps = {
   topic?: string | undefined;
   q?: string;
   page?: number;
+  overviewIntro?: React.ReactNode;
+  overviewFooter?: React.ReactNode;
+  collectionIntro?: (group: ActivityGroup) => React.ReactNode;
 };
 
 function PhotoCredit({ photo }: { photo: ActivityPhoto | undefined }) {
@@ -42,21 +45,22 @@ function BackLink({ definition }: { definition: ActivityPageDefinition }) {
 }
 
 function CategoryTabs({ definition, activeId }: { definition: ActivityPageDefinition; activeId?: ActivityGroupId | undefined }) {
-  return <nav className={`adr-siblings${definition.variant === "sports" || definition.variant === "family" || definition.variant === "sustainable" || definition.variant === "mice" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
+  return <nav className={`adr-siblings${definition.variant === "sports" || definition.variant === "family" || definition.variant === "sustainable" || definition.variant === "mice" || definition.variant === "cruise" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
     {definition.showAllTab && <Link to={definition.basePath} search={{}} className={!activeId ? "active" : ""} aria-current={!activeId ? "page" : undefined}>All</Link>}
     {definition.groups.map(group => <Link key={group.id} to={definition.basePath} search={{ group: group.id }} className={activeId === group.id ? "active" : ""} aria-current={activeId === group.id ? "page" : undefined}>{group.name}</Link>)}
   </nav>;
 }
 
-function Overview({ definition }: { definition: ActivityPageDefinition }) {
+function Overview({ definition, intro, footer }: { definition: ActivityPageDefinition; intro?: React.ReactNode; footer?: React.ReactNode }) {
   return <main className={`adr-main adr-main--${definition.variant}`}>
     <div className="adr-crumb"><Link to="/things-to-do">Things to Do</Link> / {definition.title}</div>
     <h1>{definition.title}</h1>
-    <p className="adr-lead">{definition.lead}</p>
+    {intro ?? <p className="adr-lead">{definition.lead}</p>}
     {definition.showAllTab && <CategoryTabs definition={definition} />}
     <section className="adr-cards" aria-label={`${definition.title} collections`}>
       {definition.groups.map((group, index) => <CategoryCard key={group.id} definition={definition} group={group} priority={index === 0} />)}
     </section>
+    {footer}
     <footer className="adr-foot">NaTAA Gambia · Come. Experience. Belong.</footer>
   </main>;
 }
@@ -108,7 +112,7 @@ function RecordCard({ record }: { record: ActivityRecord }) {
   </figure>;
 }
 
-function Collection({ definition, group, topic, q = "", page }: { definition: ActivityPageDefinition; group: ActivityGroup; topic?: string | undefined; q?: string; page: number }) {
+function Collection({ definition, group, topic, q = "", page, intro }: { intro?: React.ReactNode; definition: ActivityPageDefinition; group: ActivityGroup; topic?: string | undefined; q?: string; page: number }) {
   const photo = group.cover;
   const topics = activityTopics(group);
   const safeTopic = topic && topics.includes(topic) ? topic : undefined;
@@ -126,6 +130,7 @@ function Collection({ definition, group, topic, q = "", page }: { definition: Ac
       <figcaption><PhotoCredit photo={photo} /></figcaption>
     </figure>
     <section className="adr-intro"><h1>{group.name} in The Gambia</h1><p>{group.description}</p></section>
+    {intro}
     {!only && <CategoryTabs definition={definition} activeId={group.id} />}
     <section className="adr-details" aria-labelledby="adr-explore-title">
       <h2 id="adr-explore-title">Explore {group.name.toLocaleLowerCase()}</h2>
@@ -152,10 +157,10 @@ function Collection({ definition, group, topic, q = "", page }: { definition: Ac
   </main>;
 }
 
-export function ActivityBrowser({ definition, selectedId, topic, q = "", page = 1 }: BrowserProps) {
+export function ActivityBrowser({ definition, selectedId, topic, q = "", page = 1, overviewIntro, overviewFooter, collectionIntro }: BrowserProps) {
   const active = definition.groups.find(group => group.id === selectedId);
   return <div className="min-h-screen bg-background"><SiteHeader />
-    {active ? <Collection definition={definition} group={active} topic={topic} q={q} page={page} /> : <Overview definition={definition} />}
+    {active ? <Collection definition={definition} group={active} topic={topic} q={q} page={page} intro={collectionIntro?.(active)} /> : <Overview definition={definition} intro={overviewIntro} footer={overviewFooter} />}
     <HomeFooter />
   </div>;
 }

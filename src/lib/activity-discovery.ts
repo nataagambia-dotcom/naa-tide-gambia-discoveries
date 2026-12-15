@@ -10,8 +10,9 @@ export type ActivityGroupId =
   | "golf" | "cycling" | "water-sports" | "beach-sports" | "wrestling" | "football" | "horse-riding" | "running" | "events" | "fitness"
   | "family-days-out" | "kids-activities" | "educational" | "family-attractions" | "wildlife-nature" | "family-beach" | "family-adventures" | "family-culture"
   | "ecotourism" | "community-based-tourism" | "regenerative-tourism" | "agritourism" | "responsible-travel"
-  | "meetings-conferences" | "incentive-travel" | "exhibitions-trade-shows" | "corporate-retreats" | "business-travel";
-export type ActivityBasePath = "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel" | "/things-to-do/mice";
+  | "meetings-conferences" | "incentive-travel" | "exhibitions-trade-shows" | "corporate-retreats" | "business-travel"
+  | "discover-banjul" | "shore-excursions" | "heritage-cultural-tours" | "nature-wildlife-excursions" | "shopping-dining" | "beach-escapes" | "half-day-experiences" | "full-day-experiences";
+export type ActivityBasePath = "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel" | "/things-to-do/mice" | "/things-to-do/cruise-visitors";
 export type ActivityPhoto = { url: string; alt: string; credit: string; source: string; contextLabel?: string };
 export type ActivitySearch = { group?: ActivityGroupId; topic?: string; q?: string; page?: number };
 export type ActivityFilters = { topic?: string; q?: string };
@@ -39,7 +40,7 @@ export type ActivityPageDefinition = {
   title: string;
   lead: string;
   bandTitle: string;
-  variant: "three" | "five" | "sports" | "family" | "sustainable" | "mice";
+  variant: "three" | "five" | "sports" | "family" | "sustainable" | "mice" | "cruise";
   /** Dedicated pages list only their own records: no sibling tabs, filters, search or related band. */
   recordsOnly?: boolean;
   showAllTab: boolean;
@@ -53,6 +54,7 @@ const groupIds: ActivityGroupId[] = [
   "family-days-out", "kids-activities", "educational", "family-attractions", "wildlife-nature", "family-beach", "family-adventures", "family-culture",
   "ecotourism", "community-based-tourism", "regenerative-tourism", "agritourism", "responsible-travel",
   "meetings-conferences", "incentive-travel", "exhibitions-trade-shows", "corporate-retreats", "business-travel",
+  "discover-banjul", "shore-excursions", "heritage-cultural-tours", "nature-wildlife-excursions", "shopping-dining", "beach-escapes", "half-day-experiences", "full-day-experiences",
 ];
 
 export function isActivityGroup(value: unknown): value is ActivityGroupId {
