@@ -85,7 +85,7 @@ export const cultureMenuImages: Record<string, string> = {
 
 export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders";
 export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia";
-export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath };
+export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath | "/things-to-do/mice" };
 export type NavTab = { label: string; slug: string; tagline: string; intro: string; groups: NavGroup[]; hero?: string };
 
 export const slugify = (s: string) =>
@@ -131,7 +131,7 @@ export const leftTabs: NavTab[] = [
       { title: "Family Activities", image: t_family.url, items: [] },
       { title: "Sustainable Travel", image: t_sustainable.url, items: [] },
       { title: "Halal Travel", image: t_halal.url, items: [] },
-      { title: "MICE", image: t_mice.url, items: [] },
+      { title: "MICE", to: "/things-to-do/mice", image: t_mice.url, items: [] },
       { title: "Cruise Visitors", image: t_cruise.url, items: [] },
     ],
   },

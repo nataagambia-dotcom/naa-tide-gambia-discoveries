@@ -259,3 +259,7 @@
 - [x] Add the five supplied Sustainable Travel collections, with category tabs only on the overview and records-only dedicated pages.
 - [x] Connect existing eco places, community and regenerative experiences, agritourism records and responsible-travel guides with authentic credited photographs.
 - [x] Verify menu links, all collection pages, record destinations and desktop/phone layouts; focused tests and browser journey pass.
+
+# MICE reference design
+- [x] Add the five supplied MICE collections using existing guides and accommodation records, with credited covers and honest availability notes.
+- [x] Verify menu navigation, all five dedicated pages, record links and desktop/phone layouts; all 352 site tests pass.

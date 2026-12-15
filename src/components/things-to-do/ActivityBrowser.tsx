@@ -42,7 +42,7 @@ function BackLink({ definition }: { definition: ActivityPageDefinition }) {
 }
 
 function CategoryTabs({ definition, activeId }: { definition: ActivityPageDefinition; activeId?: ActivityGroupId | undefined }) {
-  return <nav className={`adr-siblings${definition.variant === "sports" || definition.variant === "family" || definition.variant === "sustainable" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
+  return <nav className={`adr-siblings${definition.variant === "sports" || definition.variant === "family" || definition.variant === "sustainable" || definition.variant === "mice" ? " adr-activity-tabs" : ""}`} aria-label={`${definition.title} categories`}>
     {definition.showAllTab && <Link to={definition.basePath} search={{}} className={!activeId ? "active" : ""} aria-current={!activeId ? "page" : undefined}>All</Link>}
     {definition.groups.map(group => <Link key={group.id} to={definition.basePath} search={{ group: group.id }} className={activeId === group.id ? "active" : ""} aria-current={activeId === group.id ? "page" : undefined}>{group.name}</Link>)}
   </nav>;
