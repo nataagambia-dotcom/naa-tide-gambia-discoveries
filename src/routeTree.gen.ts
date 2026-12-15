@@ -63,6 +63,7 @@ import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/
 import { Route as ThingsToDoBeachAndCoastRouteImport } from './routes/things-to-do/beach-and-coast'
 import { Route as ThingsToDoDineRouteImport } from './routes/things-to-do/dine'
 import { Route as ThingsToDoFamilyRouteImport } from './routes/things-to-do/family'
+import { Route as ThingsToDoMiceRouteImport } from './routes/things-to-do/mice'
 import { Route as ThingsToDoNatureWildlifeRouteImport } from './routes/things-to-do/nature-wildlife'
 import { Route as ThingsToDoRelaxationRouteImport } from './routes/things-to-do/relaxation'
 import { Route as ThingsToDoSoftAdventureRouteImport } from './routes/things-to-do/soft-adventure'
@@ -351,6 +352,11 @@ const ThingsToDoFamilyRoute = ThingsToDoFamilyRouteImport.update({
   path: '/things-to-do/family',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoMiceRoute = ThingsToDoMiceRouteImport.update({
+  id: '/things-to-do/mice',
+  path: '/things-to-do/mice',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ThingsToDoNatureWildlifeRoute =
   ThingsToDoNatureWildlifeRouteImport.update({
     id: '/things-to-do/nature-wildlife',
@@ -479,6 +485,7 @@ export interface FileRoutesByFullPath {
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/family': typeof ThingsToDoFamilyRoute
+  '/things-to-do/mice': typeof ThingsToDoMiceRoute
   '/things-to-do/nature-wildlife': typeof ThingsToDoNatureWildlifeRoute
   '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
@@ -550,6 +557,7 @@ export interface FileRoutesByTo {
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/family': typeof ThingsToDoFamilyRoute
+  '/things-to-do/mice': typeof ThingsToDoMiceRoute
   '/things-to-do/nature-wildlife': typeof ThingsToDoNatureWildlifeRoute
   '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
@@ -622,6 +630,7 @@ export interface FileRoutesById {
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/things-to-do/dine': typeof ThingsToDoDineRoute
   '/things-to-do/family': typeof ThingsToDoFamilyRoute
+  '/things-to-do/mice': typeof ThingsToDoMiceRoute
   '/things-to-do/nature-wildlife': typeof ThingsToDoNatureWildlifeRoute
   '/things-to-do/relaxation': typeof ThingsToDoRelaxationRoute
   '/things-to-do/soft-adventure': typeof ThingsToDoSoftAdventureRoute
@@ -695,6 +704,7 @@ export interface FileRouteTypes {
     | '/things-to-do/beach-and-coast'
     | '/things-to-do/dine'
     | '/things-to-do/family'
+    | '/things-to-do/mice'
     | '/things-to-do/nature-wildlife'
     | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
@@ -766,6 +776,7 @@ export interface FileRouteTypes {
     | '/things-to-do/beach-and-coast'
     | '/things-to-do/dine'
     | '/things-to-do/family'
+    | '/things-to-do/mice'
     | '/things-to-do/nature-wildlife'
     | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
@@ -837,6 +848,7 @@ export interface FileRouteTypes {
     | '/things-to-do/beach-and-coast'
     | '/things-to-do/dine'
     | '/things-to-do/family'
+    | '/things-to-do/mice'
     | '/things-to-do/nature-wildlife'
     | '/things-to-do/relaxation'
     | '/things-to-do/soft-adventure'
@@ -909,6 +921,7 @@ export interface RootRouteChildren {
   ThingsToDoBeachAndCoastRoute: typeof ThingsToDoBeachAndCoastRoute
   ThingsToDoDineRoute: typeof ThingsToDoDineRoute
   ThingsToDoFamilyRoute: typeof ThingsToDoFamilyRoute
+  ThingsToDoMiceRoute: typeof ThingsToDoMiceRoute
   ThingsToDoNatureWildlifeRoute: typeof ThingsToDoNatureWildlifeRoute
   ThingsToDoRelaxationRoute: typeof ThingsToDoRelaxationRoute
   ThingsToDoSoftAdventureRoute: typeof ThingsToDoSoftAdventureRoute
@@ -1314,6 +1327,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThingsToDoFamilyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/mice': {
+      id: '/things-to-do/mice'
+      path: '/things-to-do/mice'
+      fullPath: '/things-to-do/mice'
+      preLoaderRoute: typeof ThingsToDoMiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/things-to-do/nature-wildlife': {
       id: '/things-to-do/nature-wildlife'
       path: '/things-to-do/nature-wildlife'
@@ -1469,6 +1489,7 @@ const rootRouteChildren: RootRouteChildren = {
   ThingsToDoBeachAndCoastRoute: ThingsToDoBeachAndCoastRoute,
   ThingsToDoDineRoute: ThingsToDoDineRoute,
   ThingsToDoFamilyRoute: ThingsToDoFamilyRoute,
+  ThingsToDoMiceRoute: ThingsToDoMiceRoute,
   ThingsToDoNatureWildlifeRoute: ThingsToDoNatureWildlifeRoute,
   ThingsToDoRelaxationRoute: ThingsToDoRelaxationRoute,
   ThingsToDoSoftAdventureRoute: ThingsToDoSoftAdventureRoute,
