@@ -13,5 +13,8 @@ describe("Collection E community life", () => {
     const boxes = storyExperiences(communityCollection).filter(e => communityCollection.infoBox?.(e)).map(e => e.id);
     expect(boxes).toEqual(["NATAA-EXP112"]);
   });
+  it("shows Rural Women as the sixth experience, as the owner chose", () => {
+    expect(storyGroups(communityCollection)[5]?.items.map(e => e.title)).toEqual(["Experience a Day in the Life of Gambian Rural Women"]);
+  });
   it("uses the story-first pages", () => { expect(storyCollectionFor("e")).toBe(communityCollection); });
 });

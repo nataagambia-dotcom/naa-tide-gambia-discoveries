@@ -289,5 +289,5 @@
 
 ## Community life & rural experiences (Collection E)
 - [x] Dark earth collection page with seven filters and story-first experience pages
-- [ ] "A Day in the Life of Gambian Rural Women" from the supplied file — waits on the owner's choice (keep, replace EXP111, or add with a new ID)
+- [x] EXP111 replaced by "Experience a Day in the Life of Gambian Rural Women" (owner's choice)
 

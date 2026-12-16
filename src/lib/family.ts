@@ -19,8 +19,7 @@ export const familyPage: ActivityPageDefinition = {
       ...experienceRecord("NATAA-EXP099", ["Creative Activities"]) ] },
     { id: "educational", name: "Educational Experiences", description: "Discover educational experiences in The Gambia.", cover: sitePhoto("NATAA-ID-P002"), records: [
       ...guideRecord(fam, "Nature & Wildlife Learning"), ...siteRecord("NATAA-ID-P002", ["Museums & History"]),
-      ...siteRecord("NATAA-ID-P023", ["Museums & History"]), ...siteRecord("NATAA-ID-P018", ["Museums & History"]),
-      ...experienceRecord("NATAA-EXP111", ["Craft Workshops"]) ] },
+      ...siteRecord("NATAA-ID-P023", ["Museums & History"]), ...siteRecord("NATAA-ID-P018", ["Museums & History"]) ] },
     { id: "family-attractions", name: "Family-Friendly Attractions", description: "Discover family-friendly attractions in The Gambia.", cover: sitePhoto("NATAA-ID-G111"), records: [
       ...siteRecord("NATAA-ID-G111", ["Attractions"]), ...siteRecord("NATAA-ID-G043", ["Attractions"]),
       ...siteRecord("NATAA-ID-G013", ["Parks & Gardens"]), ...siteRecord("NATAA-ID-P002", ["Museums"]) ] },

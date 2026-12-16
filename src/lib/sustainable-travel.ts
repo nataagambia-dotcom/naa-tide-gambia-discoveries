@@ -41,7 +41,7 @@ export const sustainableTravelPage: ActivityPageDefinition = {
         ...guideRecord(sustainable, "Community-Based Travel"),
         ...experienceRecord("NATAA-EXP106", ["Community Life"]),
         ...experienceRecord("NATAA-EXP110", ["Local Markets"]),
-        ...experienceRecord("NATAA-EXP111", ["Community Crafts"]),
+        ...experienceRecord("NATAA-EXP111", ["Rural Livelihoods"]),
         ...regenerativeRecord("support-women-s-enterprises-livelihoods", ["Women’s Enterprises"]),
         ...regenerativeRecord("hands-on-traditional-cooking-local-foodways", ["Local Foodways"]),
         ...regenerativeRecord("reviving-heritage-keeping-culture-alive", ["Cultural Heritage"]),
