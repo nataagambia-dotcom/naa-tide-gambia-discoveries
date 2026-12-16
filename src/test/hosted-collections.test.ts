@@ -6,7 +6,7 @@ const ids = (from: number, count: number) => Array.from({ length: count }, (_, i
 
 describe("Collections F to I", () => {
   it("keeps each collection's registered experiences and IDs", () => {
-    expect(storyExperiences(faithCollection).map(e => e.id)).toEqual(ids(113, 8));
+    expect(storyExperiences(faithCollection).map(e => e.id)).toEqual([...ids(113, 8), "NATAA-EXP134", "NATAA-EXP135"]);
     expect(storyExperiences(festivalsCollection).map(e => e.id)).toEqual(ids(121, 5));
     expect(storyExperiences(skillsCollection).map(e => e.id)).toEqual(ids(126, 6));
     expect(storyExperiences(sportsCollection).map(e => e.id)).toEqual(["NATAA-EXP132"]);

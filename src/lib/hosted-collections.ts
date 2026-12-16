@@ -18,10 +18,10 @@ export const hostedCopy = (own: Pick<StoryCopy, "tag" | "title" | "intro" | "all
 const hosted = { variant: "themed", flat: true, noMosaic: true } as const;
 const sportsHeritageLabel = "Traditional Sports & Indigenous Games";
 
-/** Collection F: the eight faith and family experiences that hold a NaTAA ID. */
+/** Collection F: the ten faith and family experiences. */
 export const faithCollection: StoryCollection = {
   ...hosted, code: "F",
-  groups: hostedGroups("F", "#246B9E", [["Ramadan", "113"], ["Koriteh", "114"], ["Tobaski", "115"], ["Islamic Art", "116"], ["Naming Ceremonies", "117"], ["Rites of Passage", "118"], ["Islamic Wedding", "119"], ["Christmas Fanal", "120"]]),
+  groups: hostedGroups("F", "#246B9E", [["Ramadan", "113"], ["Koriteh", "114"], ["Tobaski", "115"], ["Islamic Art", "116"], ["Naming Ceremonies", "117"], ["Rites of Passage", "118"], ["Islamic Wedding", "119"], ["Christmas Fanal", "120"], ["Christian Wedding", "134"], ["Good Friday", "135"]]),
   theme: { bg: "#081d30", glow: "#174e77", hero: "#081d30", eyebrow: "#a7d8ff", orb: "#64b5ed", count: "#f5dfa0", pill: "#143a58", "pill-line": "#356789", on: "#2d80b9", "on-ink": "#fff",
     card: "#102e48", "card-line": "#356789", "card-soft": "#a7d8ff", muted: "#b9d1e5", soft: "#a7d8ff", cols: "5", kicker: "#246b9e", deep: "#081d30", button: "#143a58", link: "#1d5a88", tint: "#e3eff8", "tint-line": "#246b9e" },
   copy: hostedCopy({ tag: "COLLECTION F", title: "Religious & Cultural Experiences", intro: "Discover the faith, traditions and shared values that bring Gambian communities together.", allLabel: "All religious & cultural experiences" }),
