@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Anchor, ArrowRight } from "lucide-react";
+import { Anchor, ArrowRight, Sparkles } from "lucide-react";
 import { ActivityBrowser } from "@/components/things-to-do/ActivityBrowser";
 import { validateActivitySearch } from "@/lib/activity-discovery";
 import { cruiseShoppingTips, cruiseVisitorsPage } from "@/lib/cruise-visitors";
@@ -29,8 +29,9 @@ function CruiseVisitorsRoute() {
       <p>Whether you have a few hours or an entire day ashore, a world of discovery awaits you.</p>
       <p className="welcome-brand"><strong>NaTAA Gambia makes it easy for you to make the most of your time ashore.</strong></p>
       <p className="welcome-tagline"><strong>{cruiseVisitorsPage.lead}</strong></p>
+      <div className="cruise-choose"><div><strong>Short on time ashore?</strong><span>Tell us how long you have and what you enjoy, and we will pick places near the port for you.</span></div><Link to="/let-us-choose" search={{ visitor: "cruise" }}><Sparkles aria-hidden="true" />Let Us Choose For You<ArrowRight aria-hidden="true" /></Link></div>
     </section>}
-    overviewFooter={<Link to="/things-to-do/cruise-visitor-guide" className="cruise-guide-link"><Anchor aria-hidden="true" />Cruise Visitor Guide<ArrowRight aria-hidden="true" /></Link>}
+    overviewFooter={<><Link to="/things-to-do/cruise-visitor-guide" className="cruise-guide-link"><Anchor aria-hidden="true" />Cruise Visitor Guide<ArrowRight aria-hidden="true" /></Link><Link to="/let-us-choose" search={{ visitor: "cruise" }} className="cruise-guide-link cruise-guide-link--choose"><Sparkles aria-hidden="true" />Let Us Choose For You<ArrowRight aria-hidden="true" /></Link></>}
     collectionIntro={item => item.id === "shopping-dining" ? <div className="cruise-local-tips">{cruiseShoppingTips.map(([title, copy]) => <article key={title}><strong>{title}</strong><p>{copy}</p></article>)}</div> : null}
   />;
 }

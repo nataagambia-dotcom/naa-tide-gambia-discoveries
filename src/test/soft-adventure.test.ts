@@ -1,11 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { findSite } from "@/lib/tourism";
 import { findTtd } from "@/lib/things-to-do";
-import { filterSoftAdventure, softAdventureGroup, softAdventureGroupPhoto, softAdventureGroups, softAdventureRecordPhoto, softAdventureRecords, softAdventureTopics } from "@/lib/soft-adventure";
+import { softAdventureGroupsFor, softAdventureStyles, filterSoftAdventure, softAdventureGroup, softAdventureGroupPhoto, softAdventureGroups, softAdventureRecordPhoto, softAdventureRecords, softAdventureTopics } from "@/lib/soft-adventure";
 
 describe("Soft Adventure collections", () => {
-  it("keeps all ten supplied collections in their designed order", () => {
-    expect(softAdventureGroups.map(group => group.id)).toEqual(["hiking", "cycling", "forest-walks", "off-road", "cultural-tours", "town-village", "camping", "glamping", "donkey-cart", "road-trips"]);
+  it("keeps Backpacking first, then the ten supplied collections in their designed order", () => {
+    expect(softAdventureGroups.map(group => group.id)).toEqual(["backpacking", "hiking", "cycling", "forest-walks", "off-road", "cultural-tours", "town-village", "camping", "glamping", "donkey-cart", "road-trips"]);
   });
 
   it("uses only existing guides and active registry places without duplication", () => {
@@ -53,5 +53,17 @@ describe("Soft Adventure collections", () => {
     }
     expect(softAdventureGroupPhoto("glamping")).toBeUndefined();
     expect(softAdventureGroupPhoto("donkey-cart")).toBeUndefined();
+  });
+
+  it("gives every overview filter its own collections and leaves none unfiltered", () => {
+    for (const style of softAdventureStyles) expect(softAdventureGroupsFor(style.id).length).toBeGreaterThan(0);
+    for (const group of softAdventureGroups) expect(group.styles.length).toBeGreaterThan(0);
+    expect(softAdventureGroupsFor("on-wheels").map(group => group.id)).toEqual(["cycling", "off-road", "donkey-cart", "road-trips"]);
+    expect(softAdventureGroupsFor().length).toBe(softAdventureGroups.length);
+  });
+
+  it("sends Backpacking to its own page", () => {
+    expect(softAdventureGroup("backpacking").page).toBe("/things-to-do/backpacking");
+    expect(softAdventureRecords("backpacking")).toEqual([]);
   });
 });

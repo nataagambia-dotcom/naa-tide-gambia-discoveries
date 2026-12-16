@@ -45,6 +45,11 @@ export type PlannerPreferences = {
   needs: string[];
   country: string;
 };
+/** Cruise visitors start at the Port of Banjul, so the nearest-first engine keeps suggestions close to the ship. */
+export const cruiseStart = { origin: [13.4475, -16.5727] as [number, number], startPlace: "Banjul" };
+export function isCruiseVisitor(p: Pick<PlannerPreferences, "company" | "status">) {
+  return p.company === "Cruise Visitor" || p.status === "Cruise Visitor";
+}
 export type PlannedStop = {
   site: TourismSite;
   minutes: number;

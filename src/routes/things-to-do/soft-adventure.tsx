@@ -1,24 +1,26 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowLeft, ArrowRight, Bike, CarFront, Footprints, Landmark, MapPinned, PawPrint, Route as RouteIcon, Sparkles, TentTree, TreePine } from "lucide-react";
+import { ArrowDown, ArrowLeft, ArrowRight, Backpack, Bike, CarFront, Footprints, Landmark, MapPinned, PawPrint, Route as RouteIcon, Sparkles, TentTree, TreePine } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { SiteCard } from "@/components/tourism/SiteCard";
 import { guideSlug } from "@/lib/things-to-do";
 import { primaryType } from "@/lib/site-types";
-import { filterSoftAdventure, isSoftAdventureGroup, softAdventureGroup, softAdventureGroupPhoto, softAdventureGroups, softAdventureRecordPhoto, softAdventureRecords, softAdventureTopics, type SoftAdventureGroupId, type SoftAdventureRecord } from "@/lib/soft-adventure";
+import { filterSoftAdventure, isSoftAdventureGroup, isSoftAdventureStyle, softAdventureGroupsFor, softAdventureStyles, type SoftAdventureStyleId, softAdventureGroup, softAdventureGroupPhoto, softAdventureGroups, softAdventureRecordPhoto, softAdventureRecords, softAdventureTopics, type SoftAdventureGroupId, type SoftAdventureRecord } from "@/lib/soft-adventure";
 
-const groupIcons = { hiking: Footprints, cycling: Bike, "forest-walks": TreePine, "off-road": CarFront, "cultural-tours": Landmark, "town-village": MapPinned, camping: TentTree, glamping: Sparkles, "donkey-cart": PawPrint, "road-trips": RouteIcon };
+const groupIcons = { backpacking: Backpack, hiking: Footprints, cycling: Bike, "forest-walks": TreePine, "off-road": CarFront, "cultural-tours": Landmark, "town-village": MapPinned, camping: TentTree, glamping: Sparkles, "donkey-cart": PawPrint, "road-trips": RouteIcon };
 const pageSize = 12;
 const sharePhoto = softAdventureGroupPhoto("hiking")?.url;
 
 export const Route = createFileRoute("/things-to-do/soft-adventure")({
-  validateSearch: (search: Record<string, unknown>): { group?: SoftAdventureGroupId; topic?: string; q?: string; page?: number } => {
+  validateSearch: (search: Record<string, unknown>): { group?: SoftAdventureGroupId; style?: SoftAdventureStyleId; topic?: string; q?: string; page?: number } => {
     const group = search["group"];
     const topic = search["topic"];
+    const style = search["style"];
     const q = search["q"];
     const rawPage = Number(search["page"]);
     return {
-      ...(isSoftAdventureGroup(group) ? { group } : {}),
+      ...(isSoftAdventureGroup(group) && !softAdventureGroup(group).page ? { group } : {}),
+      ...(isSoftAdventureStyle(style) ? { style } : {}),
       ...(typeof topic === "string" && topic ? { topic } : {}),
       ...(typeof q === "string" && q ? { q } : {}),
       ...(Number.isFinite(rawPage) && rawPage > 1 ? { page: Math.floor(rawPage) } : {}),
@@ -46,13 +48,15 @@ function CategoryCard({ groupId, priority = false }: { groupId: SoftAdventureGro
   const group = softAdventureGroup(groupId);
   const photo = softAdventureGroupPhoto(groupId);
   const Icon = groupIcons[groupId];
+  const body = <>
+    <span className="sad-category-photo">
+      {photo ? <img src={photo.url} alt={photo.alt} width={620} height={400} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async" /> : <Icon aria-hidden="true" />}
+      <span className="sad-category-icon"><Icon aria-hidden="true" /></span>
+    </span>
+    <strong>{group.name}</strong>
+  </>;
   return <figure className="sad-category">
-    <Link to="." search={{ group: groupId }} className="sad-category-link" aria-label={`Explore ${group.name}`}>
-      <span className="sad-category-photo">
-        {photo ? <img src={photo.url} alt={photo.alt} width={620} height={400} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : "auto"} decoding="async" /> : <Icon aria-hidden="true" />}
-      </span>
-      <strong>{group.name}</strong>
-    </Link>
+    {group.page ? <Link to={group.page} className="sad-category-link" aria-label={`Explore ${group.name}`}>{body}</Link> : <Link to="." search={{ group: groupId }} className="sad-category-link" aria-label={`Explore ${group.name}`}>{body}</Link>}
     <figcaption><PhotoCredit groupId={groupId} /></figcaption>
   </figure>;
 }
@@ -62,20 +66,35 @@ function BackLink() {
 }
 
 function SoftAdventurePage() {
-  const { group, topic, q, page = 1 } = Route.useSearch();
+  const { group, style, topic, q, page = 1 } = Route.useSearch();
   return <div className="min-h-screen bg-background"><SiteHeader />
-    {group ? <SoftAdventureCollection groupId={group} topic={topic} q={q ?? ""} page={page} /> : <SoftAdventureOverview />}
+    {group ? <SoftAdventureCollection groupId={group} topic={topic} q={q ?? ""} page={page} /> : <SoftAdventureOverview style={style} />}
     <HomeFooter />
   </div>;
 }
 
-function SoftAdventureOverview() {
+function GroupTabs({ activeId }: { activeId: SoftAdventureGroupId }) {
+  return <nav className="sad-tabs" aria-label="Soft adventure collections">
+    <Link to="." search={{}}>All</Link>
+    {softAdventureGroups.map(group => "page" in group
+      ? <Link key={group.id} to={group.page}>{group.name}</Link>
+      : <Link key={group.id} to="." search={{ group: group.id }} className={group.id === activeId ? "active" : ""} aria-current={group.id === activeId ? "page" : undefined}>{group.name}</Link>)}
+  </nav>;
+}
+
+function SoftAdventureOverview({ style }: { style: SoftAdventureStyleId | undefined }) {
+  const groups = softAdventureGroupsFor(style);
   return <main className="sad-main">
     <div className="sad-crumb"><Link to="/things-to-do">Things to Do</Link> / Soft Adventure</div>
     <h1>Soft Adventure</h1>
     <p className="sad-lead">Discover The Gambia at your own pace — through scenic trails, rural adventures and memorable journeys.</p>
+    <nav className="sad-styles" aria-label="Filter soft adventure by style">
+      <Link to="." search={{}} resetScroll={false} className={!style ? "active" : ""} aria-current={!style ? "true" : undefined}>All <b>{softAdventureGroups.length}</b></Link>
+      {softAdventureStyles.map(item => <Link key={item.id} to="." search={{ style: item.id }} resetScroll={false} className={style === item.id ? "active" : ""} aria-current={style === item.id ? "true" : undefined}>{item.name} <b>{softAdventureGroupsFor(item.id).length}</b></Link>)}
+    </nav>
+    <p className="sad-styles-status" role="status">{groups.length} {groups.length === 1 ? "way" : "ways"} to explore</p>
     <section className="sad-cards" aria-label="Soft adventure collections">
-      {softAdventureGroups.map((group, index) => <CategoryCard key={group.id} groupId={group.id} priority={index === 0} />)}
+      {groups.map((group, index) => <CategoryCard key={group.id} groupId={group.id} priority={index === 0} />)}
     </section>
     <footer className="sad-foot">NaTAA Gambia · Come. Experience. Belong.</footer>
   </main>;
@@ -115,6 +134,7 @@ function SoftAdventureCollection({ groupId, topic, q = "", page }: { groupId: So
   const Icon = groupIcons[groupId];
   return <main className="sad-main sad-detail">
     <BackLink />
+    <GroupTabs activeId={groupId} />
     <figure className="sad-hero">
       {photo ? <img src={photo.url} alt={photo.alt} width={1440} height={470} fetchPriority="high" decoding="async" /> : <div className="sad-hero-empty"><Icon aria-hidden="true" /><span>Photograph coming soon</span></div>}
       <figcaption><PhotoCredit groupId={groupId} /></figcaption>

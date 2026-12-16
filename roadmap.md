@@ -303,3 +303,8 @@
 - [x] Add a homepage invitation linking to the full page.
 - [x] Update Stories to the five cards in the supplied picture (owner confirmed all five).
 - [x] Verify journeys, pledge-copy behaviour, navigation and desktop/phone layouts; run the site tests.
+
+# Discover Your Gambia, cruise planner option, Backpacking
+- [x] Rename the domestic tourism title to "Discover Your Gambia"
+- [x] Cruise Visitor in the planner's first options, linked from the Cruise Visitors page
+- [x] Backpacking page under Soft Adventure, plus Soft Adventure filters

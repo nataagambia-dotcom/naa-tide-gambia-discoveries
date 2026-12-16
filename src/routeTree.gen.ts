@@ -65,6 +65,7 @@ import { Route as ThemesIndexRouteImport } from './routes/themes/index'
 import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
 import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index'
 import { Route as ThingsToDoCollectionRouteImport } from './routes/things-to-do/$collection'
+import { Route as ThingsToDoBackpackingRouteImport } from './routes/things-to-do/backpacking'
 import { Route as ThingsToDoBeachAndCoastRouteImport } from './routes/things-to-do/beach-and-coast'
 import { Route as ThingsToDoCruiseVisitorGuideRouteImport } from './routes/things-to-do/cruise-visitor-guide'
 import { Route as ThingsToDoCruiseVisitorsRouteImport } from './routes/things-to-do/cruise-visitors'
@@ -371,6 +372,11 @@ const ThingsToDoCollectionRoute = ThingsToDoCollectionRouteImport.update({
   path: '/things-to-do/$collection',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ThingsToDoBackpackingRoute = ThingsToDoBackpackingRouteImport.update({
+  id: '/things-to-do/backpacking',
+  path: '/things-to-do/backpacking',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ThingsToDoBeachAndCoastRoute = ThingsToDoBeachAndCoastRouteImport.update({
   id: '/things-to-do/beach-and-coast',
   path: '/things-to-do/beach-and-coast',
@@ -533,6 +539,7 @@ export interface FileRoutesByFullPath {
   '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
+  '/things-to-do/backpacking': typeof ThingsToDoBackpackingRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/things-to-do/cruise-visitor-guide': typeof ThingsToDoCruiseVisitorGuideRoute
   '/things-to-do/cruise-visitors': typeof ThingsToDoCruiseVisitorsRoute
@@ -612,6 +619,7 @@ export interface FileRoutesByTo {
   '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
+  '/things-to-do/backpacking': typeof ThingsToDoBackpackingRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/things-to-do/cruise-visitor-guide': typeof ThingsToDoCruiseVisitorGuideRoute
   '/things-to-do/cruise-visitors': typeof ThingsToDoCruiseVisitorsRoute
@@ -692,6 +700,7 @@ export interface FileRoutesById {
   '/stories/$section': typeof StoriesSectionRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
+  '/things-to-do/backpacking': typeof ThingsToDoBackpackingRoute
   '/things-to-do/beach-and-coast': typeof ThingsToDoBeachAndCoastRoute
   '/things-to-do/cruise-visitor-guide': typeof ThingsToDoCruiseVisitorGuideRoute
   '/things-to-do/cruise-visitors': typeof ThingsToDoCruiseVisitorsRoute
@@ -773,6 +782,7 @@ export interface FileRouteTypes {
     | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
+    | '/things-to-do/backpacking'
     | '/things-to-do/beach-and-coast'
     | '/things-to-do/cruise-visitor-guide'
     | '/things-to-do/cruise-visitors'
@@ -852,6 +862,7 @@ export interface FileRouteTypes {
     | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
+    | '/things-to-do/backpacking'
     | '/things-to-do/beach-and-coast'
     | '/things-to-do/cruise-visitor-guide'
     | '/things-to-do/cruise-visitors'
@@ -931,6 +942,7 @@ export interface FileRouteTypes {
     | '/stories/$section'
     | '/themes/$theme'
     | '/things-to-do/$collection'
+    | '/things-to-do/backpacking'
     | '/things-to-do/beach-and-coast'
     | '/things-to-do/cruise-visitor-guide'
     | '/things-to-do/cruise-visitors'
@@ -1011,6 +1023,7 @@ export interface RootRouteChildren {
   StoriesSectionRoute: typeof StoriesSectionRoute
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
+  ThingsToDoBackpackingRoute: typeof ThingsToDoBackpackingRoute
   ThingsToDoBeachAndCoastRoute: typeof ThingsToDoBeachAndCoastRoute
   ThingsToDoCruiseVisitorGuideRoute: typeof ThingsToDoCruiseVisitorGuideRoute
   ThingsToDoCruiseVisitorsRoute: typeof ThingsToDoCruiseVisitorsRoute
@@ -1436,6 +1449,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ThingsToDoCollectionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/things-to-do/backpacking': {
+      id: '/things-to-do/backpacking'
+      path: '/things-to-do/backpacking'
+      fullPath: '/things-to-do/backpacking'
+      preLoaderRoute: typeof ThingsToDoBackpackingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/things-to-do/beach-and-coast': {
       id: '/things-to-do/beach-and-coast'
       path: '/things-to-do/beach-and-coast'
@@ -1636,6 +1656,7 @@ const rootRouteChildren: RootRouteChildren = {
   StoriesSectionRoute: StoriesSectionRoute,
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
+  ThingsToDoBackpackingRoute: ThingsToDoBackpackingRoute,
   ThingsToDoBeachAndCoastRoute: ThingsToDoBeachAndCoastRoute,
   ThingsToDoCruiseVisitorGuideRoute: ThingsToDoCruiseVisitorGuideRoute,
   ThingsToDoCruiseVisitorsRoute: ThingsToDoCruiseVisitorsRoute,

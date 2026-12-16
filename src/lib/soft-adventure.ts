@@ -3,14 +3,25 @@ import { siteTypes } from "@/lib/site-types";
 import { findTheme } from "@/lib/themes";
 import { findTtd, guideSlug, ttdCredit, type TtdCollection } from "@/lib/things-to-do";
 
-export type SoftAdventureGroupId = "hiking" | "cycling" | "forest-walks" | "off-road" | "cultural-tours" | "town-village" | "camping" | "glamping" | "donkey-cart" | "road-trips";
+export type SoftAdventureGroupId = "backpacking" | "hiking" | "cycling" | "forest-walks" | "off-road" | "cultural-tours" | "town-village" | "camping" | "glamping" | "donkey-cart" | "road-trips";
 export type SoftAdventureFilters = { topic?: string; q?: string };
 export type SoftAdventurePhoto = { url: string; alt: string; credit: string; source: string };
 
 type GuideDefinition = { collection: string; name: string; topics: string[] };
 type CoverDefinition = { siteKey: string; photoIndex?: number } | { collectionSlug: string } | { themeSlug: string };
+export type SoftAdventureStyleId = "on-foot" | "on-wheels" | "culture" | "overnight";
+/** Overview filters: every style lists only the collections tagged with it below. */
+export const softAdventureStyles: { id: SoftAdventureStyleId; name: string }[] = [
+  { id: "on-foot", name: "On Foot" },
+  { id: "on-wheels", name: "On Wheels" },
+  { id: "culture", name: "Culture & Community" },
+  { id: "overnight", name: "Overnight & Outdoors" },
+];
 type SoftAdventureGroup = {
   id: SoftAdventureGroupId;
+  styles: readonly SoftAdventureStyleId[];
+  /** A collection with its own dedicated page instead of a record list. */
+  page?: "/things-to-do/backpacking";
   name: string;
   description: string;
   cover?: CoverDefinition;
@@ -22,7 +33,16 @@ type SoftAdventureGroup = {
 
 export const softAdventureGroups = [
   {
+    id: "backpacking",
+    name: "Backpacking",
+    description: "Cross The Gambia independently by shared minibus, ferry and pirogue.",
+    styles: ["on-foot", "culture", "overnight"],
+    page: "/things-to-do/backpacking",
+    cover: { siteKey: "NATAA-ID-G083" },
+  },
+  {
     id: "hiking",
+    styles: ["on-foot"],
     name: "Hiking",
     description: "Explore hiking experiences in The Gambia.",
     cover: { siteKey: "NATAA-ID-G073", photoIndex: 2 },
@@ -32,6 +52,7 @@ export const softAdventureGroups = [
   },
   {
     id: "cycling",
+    styles: ["on-wheels"],
     name: "Countryside Cycling",
     description: "Explore countryside cycling experiences in The Gambia.",
     cover: { themeSlug: "bike-touring" },
@@ -39,6 +60,7 @@ export const softAdventureGroups = [
   },
   {
     id: "forest-walks",
+    styles: ["on-foot"],
     name: "Forest Trail Walks",
     description: "Explore forest trail walks in The Gambia.",
     cover: { siteKey: "NATAA-ID-G012", photoIndex: 1 },
@@ -48,6 +70,7 @@ export const softAdventureGroups = [
   },
   {
     id: "off-road",
+    styles: ["on-wheels"],
     name: "Off-Road Excursions",
     description: "Explore off-road excursions in The Gambia.",
     cover: { collectionSlug: "adventure-and-outdoor-activities" },
@@ -55,6 +78,7 @@ export const softAdventureGroups = [
   },
   {
     id: "cultural-tours",
+    styles: ["culture"],
     name: "Cultural Tours",
     description: "Explore cultural tours in The Gambia.",
     cover: { siteKey: "NATAA-ID-P032" },
@@ -68,6 +92,7 @@ export const softAdventureGroups = [
   },
   {
     id: "town-village",
+    styles: ["on-foot", "culture"],
     name: "Town Walks & Village Trails",
     description: "Explore town walks and village trails in The Gambia.",
     cover: { collectionSlug: "neighbourhood-and-town-walks" },
@@ -82,6 +107,7 @@ export const softAdventureGroups = [
   },
   {
     id: "camping",
+    styles: ["overnight"],
     name: "Camping",
     description: "Explore registered river camps and enquire about camping in The Gambia.",
     cover: { siteKey: "NATAA-ID-G137" },
@@ -90,18 +116,21 @@ export const softAdventureGroups = [
   },
   {
     id: "glamping",
+    styles: ["overnight"],
     name: "Glamping",
     description: "Explore glamping experiences in The Gambia.",
     note: "No verified glamping experiences are listed yet.",
   },
   {
     id: "donkey-cart",
+    styles: ["on-wheels", "culture"],
     name: "Rural Donkey-Cart Riding",
     description: "Explore rural donkey-cart riding experiences in The Gambia.",
     note: "No verified donkey-cart experiences are listed yet. Any future listing must protect animal welfare through humane handling, healthy animals, suitable loads and adequate rest, water and shade.",
   },
   {
     id: "road-trips",
+    styles: ["on-wheels"],
     name: "Road Trips",
     description: "Explore road trips in The Gambia.",
     cover: { collectionSlug: "road-trips-and-scenic-routes" },
@@ -120,6 +149,14 @@ export type SoftAdventureRecord =
 
 export function isSoftAdventureGroup(value: unknown): value is SoftAdventureGroupId {
   return typeof value === "string" && softAdventureGroups.some(group => group.id === value);
+}
+
+export function isSoftAdventureStyle(value: unknown): value is SoftAdventureStyleId {
+  return softAdventureStyles.some(style => style.id === value);
+}
+
+export function softAdventureGroupsFor(style?: SoftAdventureStyleId): SoftAdventureGroup[] {
+  return softAdventureGroups.filter(group => !style || (group.styles as readonly SoftAdventureStyleId[]).includes(style));
 }
 
 export function softAdventureGroup(id: SoftAdventureGroupId): SoftAdventureGroup {

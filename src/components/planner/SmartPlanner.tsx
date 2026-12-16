@@ -4,14 +4,14 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteCard } from "@/components/tourism/SiteCard";
 import { NearMe } from "@/components/home/NearMe";
 import { towns } from "@/lib/discover";
-import { mapsUrl, tourismSites } from "@/lib/tourism";
+import { findSite, mapsUrl, tourismSites } from "@/lib/tourism";
 import { primaryType } from "@/lib/site-types";
 import { toggleTrip, useTripPlanner } from "@/lib/trip-planner";
-import { buildItinerary, faithInterestOptions, moodThemeSlugs, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
+import { buildItinerary, cruiseStart, faithInterestOptions, isCruiseVisitor, moodThemeSlugs, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
 import { companionPhotos, quickPhotos } from "./planner-photos";
 
 const groups = [
-  ["Just Me", "My Partner", "My Kids", "My Friends", "My Parents", "Girls’ Trip", "Guys’ Trip", "School Trip", "Corporate / Work Colleagues", "Group Trip", "Family Trip", "Domestic Traveller", "Faith Group", "Cross-country Traveller", "Surprise Me"],
+  ["Just Me", "My Partner", "My Kids", "My Friends", "My Parents", "Girls’ Trip", "Guys’ Trip", "School Trip", "Corporate / Work Colleagues", "Group Trip", "Family Trip", "Domestic Traveller", "Faith Group", "Cross-country Traveller", "Surprise Me", "Cruise Visitor"],
   ["I live in The Gambia", "Already visiting The Gambia", "Planning from abroad", "Coming from Senegal", "Coming from another African country", "Cruise Visitor"],
   ["Less than 2 hours", "2–4 hours", "Half a day", "A full day", "A weekend", "3–5 days", "One week", "Two weeks or more", "Let me customise"],
   ["Adventure & Discovery", "Relaxation & Escape", "Culture & Heritage", "Nature & Wildlife", "Beach & Coastal Leisure", "Food & Local Flavours", "Romantic Getaway", "Family Fun", "Spiritual Discovery", "Rural & Community Experiences", "Entertainment & Nightlife", "Regenerative Experiences", "Sustainable Travel", "Cross-border Experiences", "Surprise Me"],
@@ -29,15 +29,18 @@ const QUICK = [
 ];
 const base: PlannerPreferences = { status: "", company: "", duration: "Full day", mood: "", faith: "", faithInterests: [], themes: [], origin: [13.4404292, -16.7155661], startPlace: "Kololi", transport: "Private car / taxi", pace: "Balanced", time: "09:00", date: "", budget: "Flexible", needs: [], country: "" };
 
+const cruiseTile = (groups[0] ?? []).indexOf("Cruise Visitor");
+const cruisePhoto = findSite("NATAA-ID-G002")?.photos[0];
+
 function newRecommendationSeed() {
   const values = new Uint32Array(1);
   crypto.getRandomValues(values);
   return values[0] ?? 1;
 }
 
-export function SmartPlanner() {
+export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
   const [step, setStep] = useState(0);
-  const [answers, setAnswers] = useState<number[][]>([[], [], [], []]);
+  const [answers, setAnswers] = useState<number[][]>(() => [cruise ? [cruiseTile] : [], [], [], []]);
   const [faith, setFaith] = useState<FaithPreference>("");
   const [faithInterests, setFaithInterests] = useState<string[]>([]);
   const [recommendationSeed, setRecommendationSeed] = useState(0);
@@ -58,10 +61,13 @@ export function SmartPlanner() {
     const customHours = Number.parseFloat(custom);
     let duration = time === undefined ? "Full day" : durationFor[time] ?? "Full day";
     if (time === 8 && customHours) duration = customHours <= 2 ? "2 hours" : customHours <= 5 ? "Half a day" : "Full day";
+    const company = groups[0]?.[answers[0]?.[0] ?? -1] ?? "";
+    const status = groups[1]?.[answers[1]?.[0] ?? -1] ?? "";
     return {
       ...base,
-      company: groups[0]?.[answers[0]?.[0] ?? -1] ?? "",
-      status: groups[1]?.[answers[1]?.[0] ?? -1] ?? "",
+      ...(isCruiseVisitor({ company, status }) ? cruiseStart : {}),
+      company,
+      status,
       duration,
       mood: selectedMoods.join("|"),
       faith,
@@ -75,6 +81,7 @@ export function SmartPlanner() {
   const done = stops.filter((s) => visited.includes(s.site.key));
   const remaining = pending.reduce((a, s) => a + s.minutes, 0);
   const faithRequired = answers[3]?.includes(8) ?? false;
+  const cruiseTrip = isCruiseVisitor(prefs);
 
   const choose = (i: number) => {
     if (step === 3 && i === 8 && (answers[3]?.includes(i) ?? false)) {
@@ -136,10 +143,11 @@ export function SmartPlanner() {
             <div className="np-grid">
               {(groups[step] ?? []).map((x, i) => {
                 const sel = answers[step]?.includes(i) ?? false;
-                const photo = step === 0 ? companionPhotos[i] : undefined;
+                const photo = step !== 0 ? undefined : i === cruiseTile ? cruisePhoto?.url : companionPhotos[i];
                 return <button key={x} className={`np-tile ${sel ? "selected" : ""}`} aria-pressed={sel} onClick={() => choose(i)}>{photo && <img src={photo} alt="" />}<strong>{x}</strong></button>;
               })}
             </div>
+            {step === 0 && cruisePhoto && <p className="np-credit">Cruise Visitor photo: <a href={cruisePhoto.source} target="_blank" rel="noopener noreferrer">{cruisePhoto.credit}</a></p>}
             {step === 3 && faithRequired && (
               <>
                 <fieldset className="np-faith">
@@ -203,6 +211,18 @@ export function SmartPlanner() {
                   {prefs.faith === "Muslim" ? (
                     <><Link className="np-btn" to="/halal-travel">Halal Travel</Link><Link className="np-btn" to="/halal-gastronomy">Halal Gastronomy</Link></>
                   ) : <Link className="np-btn" to="/christian-heritage">Christian Heritage &amp; Churches</Link>}
+                </div>
+              </aside>
+            )}
+            {cruiseTrip && (
+              <aside className="np-faith-guides" aria-label="Cruise visitor guides">
+                <div>
+                  <h2>Your time ashore starts in Banjul</h2>
+                  <p>These suggestions begin at the port and stay closest to your ship first. Follow ship time and confirm your all-aboard deadline with your cruise operator.</p>
+                </div>
+                <div className="np-faith-guide-links">
+                  <Link className="np-btn" to="/things-to-do/cruise-visitors">Cruise Visitors</Link>
+                  <Link className="np-btn" to="/things-to-do/cruise-visitor-guide">Cruise Visitor Guide</Link>
                 </div>
               </aside>
             )}

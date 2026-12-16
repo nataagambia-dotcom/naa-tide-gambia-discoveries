@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SmartPlanner } from "@/components/planner/SmartPlanner";
 export const Route = createFileRoute("/let-us-choose")({
+  validateSearch: (search: Record<string, unknown>): { visitor?: "cruise" } => (search["visitor"] === "cruise" ? { visitor: "cruise" } : {}),
   head: () => ({
     meta: [
       { title: "Let Us Choose For You — Smart Travel Planner | NaTAA Gambia" },
@@ -19,5 +20,10 @@ export const Route = createFileRoute("/let-us-choose")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  component: SmartPlanner,
+  component: LetUsChoose,
 });
+
+function LetUsChoose() {
+  const { visitor } = Route.useSearch();
+  return <SmartPlanner cruise={visitor === "cruise"} />;
+}

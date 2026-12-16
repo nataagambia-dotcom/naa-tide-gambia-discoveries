@@ -2,7 +2,7 @@ import townHeroes from "@/data/town-heroes.json";
 import { regions as guideRegions } from "@/lib/regions";
 import { findSite, type TourismSite, type SitePhoto } from "@/lib/tourism";
 
-/** Discover Our Gambia — the domestic tourism page. Journeys reference active registry places by permanent key; no prices, hosts or bookings are claimed. */
+/** Discover Your Gambia — the domestic tourism page. Journeys reference active registry places by permanent key; no prices, hosts or bookings are claimed. */
 export const tripFilters = [
   { id: "river", label: "River & Mangroves" },
   { id: "culture", label: "Culture & Heritage" },
@@ -63,7 +63,7 @@ export type PledgeRole = (typeof pledgeRoles)[number]["id"];
 /** The invitation a visitor shares with their own family and friends; nothing is sent to NaTAA. */
 export function pledgeMessage(role: PledgeRole, name: string, home: string, plan: string) {
   const chosen = pledgeRoles.find(item => item.id === role) ?? pledgeRoles[0];
-  return [`${chosen.line}${name.trim() ? ` — ${name.trim()}` : ""}${home ? `, ${home}` : ""}.`, plan.trim(), "Discover Our Gambia with NaTAA Gambia. Come. Experience. Belong."].filter(Boolean).join("\n");
+  return [`${chosen.line}${name.trim() ? ` — ${name.trim()}` : ""}${home ? `, ${home}` : ""}.`, plan.trim(), "Discover Your Gambia with NaTAA Gambia. Come. Experience. Belong."].filter(Boolean).join("\n");
 }
 
 const riverCover = townHeroes.janjanbureh;

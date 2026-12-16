@@ -8,7 +8,7 @@ import { domesticCover, domesticRegions, isTripFilter, journeysFor, pledgeMessag
 import { tourismSites } from "@/lib/tourism";
 import { immersiveTotals } from "@/lib/cultural-immersive";
 
-const title = "Discover Our Gambia — Domestic & Community Tourism | NaTAA Gambia";
+const title = "Discover Your Gambia — Domestic & Community Tourism | NaTAA Gambia";
 const description = "An invitation to every Gambian: holiday at home, rediscover our sites and attractions, support local communities and plan your next journey with NaTAA Gambia.";
 export const Route = createFileRoute("/discover-our-gambia")({
   validateSearch: (raw: Record<string, unknown>): { filter?: string } => typeof raw["filter"] === "string" ? { filter: raw["filter"] } : {},
@@ -36,7 +36,7 @@ function DomesticTourism() {
   }
   return <div className="dct"><SiteHeader /><main>
     <div className="dct-ribbon" />
-    <nav className="dct-subnav dct-wrap" aria-label="Discover Our Gambia"><Link to="/" className="dct-wordmark">Discover Our Gambia<small>Our Roots · Our Journeys</small></Link><div><a href="#why-local">Why Travel Local</a><a href="#journeys">Village & River Escapes</a><a href="#get-involved">Be Part of It</a><a href="#plan-local" className="dct-button dct-button--small">Explore Gambia <ArrowRight aria-hidden /></a></div></nav>
+    <nav className="dct-subnav dct-wrap" aria-label="Discover Your Gambia"><Link to="/" className="dct-wordmark">Discover Your Gambia<small>Our Roots · Our Journeys</small></Link><div><a href="#why-local">Why Travel Local</a><a href="#journeys">Village & River Escapes</a><a href="#get-involved">Be Part of It</a><a href="#plan-local" className="dct-button dct-button--small">Explore Gambia <ArrowRight aria-hidden /></a></div></nav>
     <section className="dct-hero"><div className="dct-wrap dct-hero-grid"><div>
       <p className="dct-chip">From Kartong to Koina · An invitation to every Gambian</p>
       <h1>Rediscover <em>The Smiling Coast</em> — Right in Your Backyard.</h1>

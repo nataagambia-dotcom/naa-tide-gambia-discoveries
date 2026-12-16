@@ -181,3 +181,18 @@ describe("personal travel planning", () => {
     }
   });
 });
+
+describe("cruise visitor recommendations", () => {
+  it("recognises a cruise visitor from either question and starts them at the Port of Banjul", async () => {
+    const { buildItinerary, cruiseStart, isCruiseVisitor } = await import("@/lib/smart-planner");
+    const { distanceKm } = await import("@/lib/tourism-map");
+    const { mapPlaces } = await import("@/lib/tourism-map");
+    expect(isCruiseVisitor({ company: "Cruise Visitor", status: "" })).toBe(true);
+    expect(isCruiseVisitor({ company: "Just Me", status: "Cruise Visitor" })).toBe(true);
+    expect(isCruiseVisitor({ company: "Just Me", status: "Planning from abroad" })).toBe(false);
+    const stops = buildItinerary({ status: "", company: "Cruise Visitor", duration: "Half a day", mood: "", faith: "", faithInterests: [], themes: [], ...cruiseStart, transport: "Private car / taxi", pace: "Balanced", time: "09:00", date: "", budget: "Flexible", needs: [], country: "" }).flatMap(day => day.stops);
+    expect(stops.length).toBeGreaterThan(0);
+    const first = mapPlaces.find(place => place.site.key === stops[0]?.site.key);
+    expect(first && distanceKm(cruiseStart.origin, [first.lat, first.lng])).toBeLessThan(5);
+  });
+});

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { domesticRegions, isTripFilter, journeyKeys, journeys, journeysFor, pledgeMessage } from "@/lib/domestic-tourism";
 import { tourismSites } from "@/lib/tourism";
 
-describe("Discover Our Gambia", () => {
+describe("Discover Your Gambia", () => {
   it("keeps every proposed journey stop tied to an active permanent place", () => {
     for (const journey of journeyKeys) {
       expect(journeys.find(item => item.id === journey.id)?.sites.map(site => site.key)).toEqual(journey.keys);
@@ -31,7 +31,7 @@ describe("Discover Our Gambia", () => {
     expect(domesticRegions).toHaveLength(7);
   });
   it("prepares a visitor's personal travel invitation without a booking or submission claim", () => {
-    expect(pledgeMessage("travel", "  Awa  ", "Banjul", "  Family visit to Wassu  ")).toBe("I am pledging to holiday at home in The Gambia — Awa, Banjul.\nFamily visit to Wassu\nDiscover Our Gambia with NaTAA Gambia. Come. Experience. Belong.");
+    expect(pledgeMessage("travel", "  Awa  ", "Banjul", "  Family visit to Wassu  ")).toBe("I am pledging to holiday at home in The Gambia — Awa, Banjul.\nFamily visit to Wassu\nDiscover Your Gambia with NaTAA Gambia. Come. Experience. Belong.");
   });
   it("uses the selected participation type for hosts and partners", () => {
     expect(pledgeMessage("host", "", "", "")).toContain("I want to welcome Gambian visitors to my community.");
