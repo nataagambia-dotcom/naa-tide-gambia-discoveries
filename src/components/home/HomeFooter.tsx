@@ -97,6 +97,7 @@ export function HomeFooter() {
             classifying, and showcasing The Gambia’s rich tapestry of heritage sites, landmarks,
             and authentic experiences to a global audience.
           </p>
+          <Link to="/digital-heritage" className="hf-about-link">Digital Heritage &amp; Local Knowledge</Link>
           <strong>Come. Experience. Belong.</strong>
           <div className="hf-socials" aria-label="NaTAA social media">
             {socials.map(({ label, href, Icon }) => (

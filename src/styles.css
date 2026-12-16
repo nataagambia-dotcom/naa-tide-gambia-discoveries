@@ -6345,3 +6345,14 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .tsg-quote{margin:48px 0 32px;padding:36px clamp(24px,5vw,64px);background:#073675;color:#fff;border-radius:20px;border-bottom:5px solid #e8c74a}.tsg-quote>span{font:80px/.8 Georgia,serif;color:#e8c74a;display:block}.tsg-quote blockquote{margin:12px 0 24px;font-size:clamp(20px,3vw,30px);font-weight:500;line-height:1.5}.tsg-quote p{color:#d9e8a4;margin:0}
 .tsg-sources{border-top:1px solid #dfe5e0;padding-top:16px;font-size:14px;overflow-wrap:anywhere}.tsg-sources h2{font-size:20px}.tsg-sources a{color:#073675;text-decoration:underline}
 @media(max-width:800px){.tsg-grid{grid-template-columns:1fr}.tsg-hero{padding:40px 24px}}
+
+/* Digital Heritage & Local Knowledge — the owner's about page, scoped to dh-* */
+.dh{background:#fff;color:#253342;font:16px/1.8 Inter,Arial,sans-serif}.dh-wrap{max-width:1120px;margin:auto}.dh-hero{background:#073675;color:#fff;padding:76px 6%;border-bottom:5px solid #e7c84c}
+.dh-eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;color:#16803c;text-transform:uppercase;margin:0}.dh-hero .dh-eyebrow{color:#d8e9ae}.dh-hero h1{font-size:clamp(36px,5vw,62px);line-height:1.13;letter-spacing:-2px;max-width:850px;margin:18px 0;font-weight:800}.dh-hero p:last-child{max-width:760px;color:#e1eaf4;font-size:19px;margin:0}
+.dh-body{padding:0 6% 60px}.dh-body p{margin:0 0 18px}.dh-body section{padding-bottom:52px}.dh-crumb{font-size:13px;color:#64748b;margin:24px 0 45px!important}.dh-crumb a{text-decoration:underline}.dh-intro{max-width:900px;font-size:18px}
+.dh-body h2{font-size:30px;line-height:1.3;color:#073675;letter-spacing:-.7px;font-weight:700;margin:8px 0 14px}.dh-body h3{font-size:18px;color:#073675;line-height:1.4;margin:12px 0 8px;font-weight:700}
+.dh-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}.dh-tile{background:#f5f7f6;border:1px solid #e1e9e3;border-radius:20px;padding:26px}.dh-tile p{font-size:15px;margin:0}.dh-tile span{color:#16803c;font-weight:700;font-size:14px}
+.dh-body .dh-green{background:#edf6ef;border-left:5px solid #16803c;padding:32px;border-radius:0 20px 20px 0;margin-bottom:52px}.dh-green h2{color:#16803c;margin-top:0}.dh-green p:last-child{margin:0}
+.dh-body .dh-commit{background:#073675;color:#fff;padding:48px;border-radius:24px}.dh-commit h2{color:#fff;margin-top:0}.dh-commit p{font-size:23px;line-height:1.6;margin:0}
+.hf-about-link{display:inline-block;margin-top:8px;text-decoration:underline;text-underline-offset:3px;font-size:13px}
+@media(max-width:800px){.dh-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.dh-grid{grid-template-columns:1fr}.dh-hero{padding:48px 6%}.dh-body .dh-commit{padding:25px}.dh-commit p{font-size:19px}}

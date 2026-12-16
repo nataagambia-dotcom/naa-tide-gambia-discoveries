@@ -16,6 +16,7 @@ import { Route as BirdsRouteImport } from './routes/birds'
 import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DigitalHeritageRouteImport } from './routes/digital-heritage'
 import { Route as EcotourismRouteImport } from './routes/ecotourism'
 import { Route as EventsRouteImport } from './routes/events'
 import { Route as GambianChefsCookingSustainablyRouteImport } from './routes/gambian-chefs-cooking-sustainably'
@@ -118,6 +119,11 @@ const ChristianHeritageRoute = ChristianHeritageRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DigitalHeritageRoute = DigitalHeritageRouteImport.update({
+  id: '/digital-heritage',
+  path: '/digital-heritage',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EcotourismRoute = EcotourismRouteImport.update({
@@ -480,6 +486,7 @@ export interface FileRoutesByFullPath {
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
+  '/digital-heritage': typeof DigitalHeritageRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
@@ -557,6 +564,7 @@ export interface FileRoutesByTo {
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
+  '/digital-heritage': typeof DigitalHeritageRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
@@ -635,6 +643,7 @@ export interface FileRoutesById {
   '/challenge': typeof ChallengeRoute
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
+  '/digital-heritage': typeof DigitalHeritageRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
@@ -714,6 +723,7 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
+    | '/digital-heritage'
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
@@ -791,6 +801,7 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
+    | '/digital-heritage'
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
@@ -868,6 +879,7 @@ export interface FileRouteTypes {
     | '/challenge'
     | '/christian-heritage'
     | '/contact'
+    | '/digital-heritage'
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
@@ -946,6 +958,7 @@ export interface RootRouteChildren {
   ChallengeRoute: typeof ChallengeRoute
   ChristianHeritageRoute: typeof ChristianHeritageRoute
   ContactRoute: typeof ContactRoute
+  DigitalHeritageRoute: typeof DigitalHeritageRoute
   EcotourismRoute: typeof EcotourismRoute
   EventsRoute: typeof EventsRoute
   GambianChefsCookingSustainablyRoute: typeof GambianChefsCookingSustainablyRoute
@@ -1065,6 +1078,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/digital-heritage': {
+      id: '/digital-heritage'
+      path: '/digital-heritage'
+      fullPath: '/digital-heritage'
+      preLoaderRoute: typeof DigitalHeritageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ecotourism': {
@@ -1554,6 +1574,7 @@ const rootRouteChildren: RootRouteChildren = {
   ChallengeRoute: ChallengeRoute,
   ChristianHeritageRoute: ChristianHeritageRoute,
   ContactRoute: ContactRoute,
+  DigitalHeritageRoute: DigitalHeritageRoute,
   EcotourismRoute: EcotourismRoute,
   EventsRoute: EventsRoute,
   GambianChefsCookingSustainablyRoute: GambianChefsCookingSustainablyRoute,

@@ -72,3 +72,4 @@ use the editor.
 - Data-file rules (themes, regions, top picks, map pins, things-to-do, news) live in src/data/AGENTS.md.
 - Planner interests combine curated theme keys with explicit site tags; Spiritual Discovery requires Muslim or Christian and uses only explicitly identified records. Why: prevent unrelated or empty recommendations.
 - Explore by Region has seven regions: Banjul (slug greater-banjul, kept for old links) and Kanifing Municipality (slug kanifing) are separate, split by each site's region label. Why: user wants KMC as its own region.
+- About-style statement pages (e.g. /digital-heritage) are static routes with their own scoped class prefix, linked from the footer's about block, not the seven-tab navigation. Why: the navigation order is fixed and holds visitor content only.
