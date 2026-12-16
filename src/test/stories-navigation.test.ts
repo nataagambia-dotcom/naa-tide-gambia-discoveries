@@ -15,10 +15,10 @@ describe("Stories destinations", () => {
     expect(storyTopicCollections(news, "Beyond the Headlines").map(sub => sub.title)).toEqual(["Beyond the Headlines"]);
     expect(storyTopicCollections(news, "Festivals & Events").map(sub => sub.title)).toEqual(["Culture, Events & Conservation"]);
   });
-  it("removes the duplicate river group without breaking the other story destinations", () => {
+  it("offers the five owner-approved Stories destinations without duplicating the river group", () => {
     const groups = rightTabs.find(tab => tab.slug === "stories")?.groups ?? [];
-    expect(groups.length).toBe(4);
-    expect(groups.map(g => g.items[0])).toEqual(["historians-chair", "folktales", "legends-icons", "tourism-news"]);
+    expect(groups.length).toBe(5);
+    expect(groups.map(g => g.items[0])).toEqual(["historians-chair", "legends-icons", "folktales", "archive-gallery", "tourism-news"]);
     expect(storyMenuTarget("The Historical Chair")).toEqual({ slug: "historians-chair" });
     expect(groups.flatMap(g => g.items)).not.toContain("The River That Named a Nation");
     expect(storyMenuTarget("Gambian Folktales")).toEqual({ slug: "folktales" });

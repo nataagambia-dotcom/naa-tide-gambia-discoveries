@@ -17,6 +17,7 @@ import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DigitalHeritageRouteImport } from './routes/digital-heritage'
+import { Route as DiscoverOurGambiaRouteImport } from './routes/discover-our-gambia'
 import { Route as EcotourismRouteImport } from './routes/ecotourism'
 import { Route as EventsRouteImport } from './routes/events'
 import { Route as GambianChefsCookingSustainablyRouteImport } from './routes/gambian-chefs-cooking-sustainably'
@@ -124,6 +125,11 @@ const ContactRoute = ContactRouteImport.update({
 const DigitalHeritageRoute = DigitalHeritageRouteImport.update({
   id: '/digital-heritage',
   path: '/digital-heritage',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DiscoverOurGambiaRoute = DiscoverOurGambiaRouteImport.update({
+  id: '/discover-our-gambia',
+  path: '/discover-our-gambia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EcotourismRoute = EcotourismRouteImport.update({
@@ -487,6 +493,7 @@ export interface FileRoutesByFullPath {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/digital-heritage': typeof DigitalHeritageRoute
+  '/discover-our-gambia': typeof DiscoverOurGambiaRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
@@ -565,6 +572,7 @@ export interface FileRoutesByTo {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/digital-heritage': typeof DigitalHeritageRoute
+  '/discover-our-gambia': typeof DiscoverOurGambiaRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
@@ -644,6 +652,7 @@ export interface FileRoutesById {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/digital-heritage': typeof DigitalHeritageRoute
+  '/discover-our-gambia': typeof DiscoverOurGambiaRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
   '/gambian-chefs-cooking-sustainably': typeof GambianChefsCookingSustainablyRoute
@@ -724,6 +733,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/digital-heritage'
+    | '/discover-our-gambia'
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
@@ -802,6 +812,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/digital-heritage'
+    | '/discover-our-gambia'
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
@@ -880,6 +891,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/digital-heritage'
+    | '/discover-our-gambia'
     | '/ecotourism'
     | '/events'
     | '/gambian-chefs-cooking-sustainably'
@@ -959,6 +971,7 @@ export interface RootRouteChildren {
   ChristianHeritageRoute: typeof ChristianHeritageRoute
   ContactRoute: typeof ContactRoute
   DigitalHeritageRoute: typeof DigitalHeritageRoute
+  DiscoverOurGambiaRoute: typeof DiscoverOurGambiaRoute
   EcotourismRoute: typeof EcotourismRoute
   EventsRoute: typeof EventsRoute
   GambianChefsCookingSustainablyRoute: typeof GambianChefsCookingSustainablyRoute
@@ -1085,6 +1098,13 @@ declare module '@tanstack/react-router' {
       path: '/digital-heritage'
       fullPath: '/digital-heritage'
       preLoaderRoute: typeof DigitalHeritageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/discover-our-gambia': {
+      id: '/discover-our-gambia'
+      path: '/discover-our-gambia'
+      fullPath: '/discover-our-gambia'
+      preLoaderRoute: typeof DiscoverOurGambiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ecotourism': {
@@ -1575,6 +1595,7 @@ const rootRouteChildren: RootRouteChildren = {
   ChristianHeritageRoute: ChristianHeritageRoute,
   ContactRoute: ContactRoute,
   DigitalHeritageRoute: DigitalHeritageRoute,
+  DiscoverOurGambiaRoute: DiscoverOurGambiaRoute,
   EcotourismRoute: EcotourismRoute,
   EventsRoute: EventsRoute,
   GambianChefsCookingSustainablyRoute: GambianChefsCookingSustainablyRoute,

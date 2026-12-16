@@ -297,3 +297,9 @@
 - [x] Christian Wedding (NATAA-EXP134) and Naan Mburu on Good Friday (NATAA-EXP135) added to Collection F
 - [ ] "Suggest a traditional game" sending — waits on the owner's delivery destination, like the contact page
 
+
+# Discover Our Gambia & Stories update
+- [x] Build the domestic/community tourism page from the supplied design, linking real places and existing planning tools.
+- [x] Add a homepage invitation linking to the full page.
+- [x] Update Stories to the five cards in the supplied picture (owner confirmed all five).
+- [x] Verify journeys, pledge-copy behaviour, navigation and desktop/phone layouts; run the site tests.

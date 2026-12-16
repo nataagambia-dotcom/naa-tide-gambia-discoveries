@@ -18,6 +18,7 @@ import { HomeExperienceCollage } from "@/components/home/HomeExperienceCollage";
 import { HomeNewsletter, HomeSocialGallery, HomeSupport } from "@/components/home/HomeClosingSections";
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { tourismSites } from "@/lib/tourism";
+import { HomeDomesticTourism } from "@/components/home/HomeDomesticTourism";
 import { HomeDock } from "@/components/home/HomeDock";
 import statSites from "@/assets/menu/culture-historic.jpg.asset.json";
 import statExp from "@/assets/menu/exp-cultural.jpg.asset.json";
@@ -85,6 +86,7 @@ function Index() {
         <div className="home-pulse"><GambiaWeather /><HomeNewsTicker /></div>
         <HomeExperienceCollage />
         <DiscoverGambia />
+        <HomeDomesticTourism />
         <HomeOffSeason />
         <HomeHappening />
         <HomeStory />

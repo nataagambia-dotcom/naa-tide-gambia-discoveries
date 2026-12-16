@@ -1,4 +1,6 @@
-import { findSite, tourismSites, type TourismSite } from "@/lib/tourism";
+import townHeroes from "@/data/town-heroes.json";
+import { regions as guideRegions } from "@/lib/regions";
+import { findSite, type TourismSite, type SitePhoto } from "@/lib/tourism";
 
 /** Discover Our Gambia — the domestic tourism page. Journeys reference active registry places by permanent key; no prices, hosts or bookings are claimed. */
 export const tripFilters = [
@@ -36,7 +38,7 @@ export const journeys: Journey[] = defs.map(({ keys, ...rest }) => {
 });
 export const journeyKeys = defs.map(item => ({ id: item.id, keys: item.keys }));
 export const journeysFor = (filter?: TripFilter) => filter ? journeys.filter(item => item.cats.includes(filter)) : journeys;
-export const domesticRegions = [...new Set(tourismSites.map(site => site.region))];
+export const domesticRegions = guideRegions.map(region => region.slug === "greater-banjul" ? "Banjul" : region.slug === "kanifing" ? "Kanifing Municipality" : region.name);
 
 export const reasons = [
   ["Keep Dalasis in Villages", "A weekend away can support rural women’s gardens, local boatmen, youth guides and family-run places to stay."],
@@ -63,3 +65,6 @@ export function pledgeMessage(role: PledgeRole, name: string, home: string, plan
   const chosen = pledgeRoles.find(item => item.id === role) ?? pledgeRoles[0];
   return [`${chosen.line}${name.trim() ? ` — ${name.trim()}` : ""}${home ? `, ${home}` : ""}.`, plan.trim(), "Discover Our Gambia with NaTAA Gambia. Come. Experience. Belong."].filter(Boolean).join("\n");
 }
+
+const riverCover = townHeroes.janjanbureh;
+export const domesticCover: SitePhoto = { url: riverCover.src, alt: riverCover.alt, credit: riverCover.credit, source: riverCover.source, licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/" };

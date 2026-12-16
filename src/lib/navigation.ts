@@ -8,6 +8,7 @@ import storiesHero from "@/assets/menu/stories-hero.jpg.asset.json";
 import sChair from "@/assets/menu/stories-chair-v2.jpg.asset.json";
 import sTales from "@/assets/menu/stories-tales-v2.jpg.asset.json";
 import sLegends from "@/assets/menu/stories-legends-v2.jpg.asset.json";
+import sArchive from "@/assets/menu/stories-archive-v2.jpg.asset.json";
 import sNews from "@/assets/menu/stories-news-v2.jpg.asset.json";
 import cultureHero from "@/assets/menu/culture-hero.jpg.asset.json";
 import cLiving from "@/assets/menu/culture-living.jpg.asset.json";
@@ -164,8 +165,9 @@ export const rightTabs: NavTab[] = [
     tagline: "The people, memories and traditions that shaped a nation.",
     groups: [
       { title: "The Historical Chair", image: sChair.url, items: ["historians-chair"] },
-      { title: "Gambian Tales & Proverbs", image: sTales.url, items: ["folktales"] },
       { title: "Hall of Gambian Legends & Icons", image: sLegends.url, items: ["legends-icons"] },
+      { title: "Gambian Tales & Proverbs", image: sTales.url, items: ["folktales"] },
+      { title: "Gambia Historical Archive Gallery", image: sArchive.url, items: ["archive-gallery"] },
       { title: "Gambia Tourism News", image: sNews.url, items: ["tourism-news"] },
     ],
   },
