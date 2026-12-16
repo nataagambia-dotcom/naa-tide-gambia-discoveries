@@ -308,3 +308,7 @@
 - [x] Rename the domestic tourism title to "Discover Your Gambia"
 - [x] Cruise Visitor in the planner's first options, linked from the Cruise Visitors page
 - [x] Backpacking page under Soft Adventure, plus Soft Adventure filters
+
+# Stops along the way & food feature move
+- [x] Move the cooking feature from the front page into Sustainable Travel
+- [x] "Stops along the way" on every place page

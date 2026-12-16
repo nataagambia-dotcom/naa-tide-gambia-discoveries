@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ImageCredits } from "@/components/ImageCredits";
+import { HomeSustainableChefs } from "@/components/home/HomeSustainableChefs";
 import { RtHero, RtPrinciples, RtOtherPaths } from "@/components/responsible/ResponsibleShared";
 import { responsibleHeroes, sustainableActions, travelWellPrinciples, ecoDestinations , creditOf } from "@/lib/responsible-travel";
 
@@ -38,6 +39,7 @@ function SustainablePage() {
         <div className="rt-mini-grid">{ecoDestinations.slice(0, 4).map(d => <Link key={d.key} to="/sites/$siteId" params={{ siteId: d.key }} className="rt-mini"><img src={d.photo.url} alt="" loading="lazy" /><span className="font-display">{d.title}</span></Link>)}</div>
         <Link to="/ecotourism" className="rt-link">See all eco destinations <ArrowRight className="size-4" aria-hidden /></Link>
       </section>
+      <HomeSustainableChefs />
       <RtOtherPaths current="sustainable" />
       <div className="rt-section"><ImageCredits entries={[responsibleHeroes.sustainable, ...travelWellPrinciples.map(p => p.photo), ...ecoDestinations.slice(0, 4).map(d => d.photo)].map(creditOf)} /></div>
     </main>
