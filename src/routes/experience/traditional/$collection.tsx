@@ -3,12 +3,12 @@ import { ArrowLeft, ArrowRight, BookOpen } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { accent, collectionIcons, ExperienceTile, ImmersiveShell, PhotoCredit } from "@/components/experience/immersive";
 import { collectionMeta, matchesExperience } from "@/lib/cultural-immersive";
-import { CulinaryCollection } from "@/components/experience/CulinaryCollection";
-import { validateCulinarySearch } from "@/lib/culinary";
+import { StoryCollectionPage } from "@/components/experience/StoryCollectionPage";
+import { storyCollectionFor, validateStorySearch } from "@/lib/story-registry";
 import { collectionCover, expCollections, findCollection, subsections } from "@/lib/experience";
 
 export const Route = createFileRoute("/experience/traditional/$collection")({
-  validateSearch: validateCulinarySearch,
+  validateSearch: validateStorySearch,
   loader: ({ params }) => { const c = findCollection(params.collection); if (!c) throw notFound(); return c; },
   head: ({ loaderData }) => { const cover = loaderData ? collectionCover(loaderData.code) : null; return { meta: loaderData
     ? [{ title: `${loaderData.name} — Experience The Gambia | NaTAA Gambia` }, { name: "description", content: `${loaderData.count} traditional and cultural experiences in The Gambia.` }, { property: "og:title", content: `${loaderData.name} — NaTAA Gambia` }, { property: "og:description", content: `${loaderData.count} traditional and cultural experiences in The Gambia.` }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }, ...(cover?.url.startsWith("https://") ? [{ property: "og:image", content: cover.url }, { name: "twitter:image", content: cover.url }] : [])]
@@ -21,7 +21,8 @@ export const Route = createFileRoute("/experience/traditional/$collection")({
 function CollectionPage() {
   const c = Route.useLoaderData();
   const search = Route.useSearch();
-  return c.code === "B" ? <CulinaryCollection search={search} /> : <StandardCollection q={search.q ?? ""} />;
+  const story = storyCollectionFor(c.code);
+  return story ? <StoryCollectionPage collection={story} search={search} /> : <StandardCollection q={search.q ?? ""} />;
 }
 
 function StandardCollection({ q }: { q: string }) {

@@ -8,8 +8,8 @@ import { BookingRequest } from "@/components/experience/BookingRequest";
 import { ImmersiveShell, PhotoCredit } from "@/components/experience/immersive";
 import { ChallengeButton } from "@/components/challenge/ChallengeButton";
 import { expKey } from "@/lib/challenge";
-import { CulinaryProfile } from "@/components/experience/CulinaryProfile";
-import { isCulinary } from "@/lib/culinary";
+import { StoryProfile } from "@/components/experience/StoryProfile";
+import { storyCollectionFor } from "@/lib/story-registry";
 import { collectionMeta } from "@/lib/cultural-immersive";
 import { expSlug, findCollection, findExp, photoCredit, traditional } from "@/lib/experience";
 
@@ -25,7 +25,8 @@ export const Route = createFileRoute("/experience/$id")({
 
 function ExperiencePage() {
   const e = Route.useLoaderData();
-  return isCulinary(e) ? <CulinaryProfile exp={e} /> : <StandardProfile />;
+  const story = storyCollectionFor(e.collection);
+  return story ? <StoryProfile exp={e} collection={story} /> : <StandardProfile />;
 }
 
 function StandardProfile() {

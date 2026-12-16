@@ -278,3 +278,7 @@
 - [x] Five culinary collections page with colour-coded filter, search and credited photos
 - [x] Story-first food experience pages with chapters, participation choice, Challenge record and booking form
 - [ ] Booking delivery — waits on the owner choosing where requests are sent
+
+## Music, dance & performing arts (Collection C)
+- [x] Purple collection page with five groups, filter and search, on the shared story-first pages
+- [x] Story-first music experience pages with chapters, participation choice, booking form and Challenge record
