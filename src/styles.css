@@ -6453,8 +6453,11 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .saw-toggle[aria-expanded="true"] .saw-chevron{transform:rotate(180deg)}
 .saw-panel{position:absolute;z-index:30;top:calc(100% + 12px);left:0;width:100%;max-height:min(72dvh,800px);overflow-y:auto;padding:18px;border:1px solid color-mix(in oklab,var(--brand-green) 35%,var(--border));border-radius:16px;background:var(--card);box-shadow:var(--shadow-elegant)}
 .saw-ask{margin:0 0 8px;font-weight:700;font-size:13px;color:var(--brand-navy)}
-.saw-controls{display:flex;flex-wrap:wrap;gap:.6rem}
+.saw-controls{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem}
 .saw-controls .near-me-pick{background:var(--card)}
+.saw-origin{display:flex;flex-direction:column;gap:6px;width:100%;min-width:0;font-size:13px;font-weight:700;color:var(--brand-navy)}
+.saw-origin .near-me-pick{width:100%;min-width:0}
+.saw-origin select{width:100%;min-width:0;text-overflow:ellipsis}
 .saw-note{margin:14px 0 0;font-size:13px;line-height:1.6}
 .saw-caution{margin:14px 0 0;font-size:12px;line-height:1.6;color:var(--muted-foreground)}
 .saw-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0 0;padding:0;list-style:none}

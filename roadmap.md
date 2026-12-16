@@ -312,3 +312,4 @@
 # Stops along the way & food feature move
 - [x] Move the cooking feature from the front page into Sustainable Travel
 - [x] "Stops along the way" on every place page
+- [x] Add a starting-site choice beneath the town choice and verify both journeys on desktop and phone

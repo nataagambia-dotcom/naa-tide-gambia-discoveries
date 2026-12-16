@@ -3,12 +3,12 @@ import { Car, ChevronDown, ExternalLink, MapPin, Navigation, Route as RouteIcon,
 import { SiteCard } from "@/components/tourism/SiteCard";
 import { Button } from "@/components/ui/button";
 import { towns } from "@/lib/discover";
-import { MAX_MAP_STOPS, routeMapUrl, spreadStops, stopsAlongRoute } from "@/lib/route-stops";
+import { MAX_MAP_STOPS, routeMapUrl, routeStartingPlaces, spreadStops, stopsAlongRoute } from "@/lib/route-stops";
 import { primaryType } from "@/lib/site-types";
 import { mapPlaces } from "@/lib/tourism-map";
 import { tourismSites, type TourismSite } from "@/lib/tourism";
 
-type Origin = { label: string; at: [number, number] };
+type Origin = { label: string; at: [number, number]; choice: string };
 const BATCH = 6;
 const fmtKm = (km: number) => km < 1 ? `${Math.max(50, Math.round(km * 20) * 50)} m` : `${km.toFixed(km < 10 ? 1 : 0)} km`;
 const fmtTime = (h: number) => h < 1 ? `${Math.max(1, Math.round(h * 60))} min` : `${Math.floor(h)} hr ${Math.round((h % 1) * 60)} min`;
@@ -20,13 +20,14 @@ export function StopsAlongTheWay({ site }: { site: TourismSite }) {
   const [status, setStatus] = useState<string | null>(null);
   const [shown, setShown] = useState(BATCH);
   const stops = useMemo(() => origin ? stopsAlongRoute(origin.at, site.key) : [], [origin, site.key]);
+  const startingPlaces = useMemo(() => routeStartingPlaces(site.key), [site.key]);
   if (!mapPlaces.some(place => place.site.key === site.key)) return null;
   const choose = (next: Origin) => { setOrigin(next); setStatus(null); setShown(BATCH); };
   const locate = () => {
     if (!("geolocation" in navigator)) { setStatus("Location is not available on this device. Choose where you are starting from instead."); return; }
     setStatus("Finding your location…");
     navigator.geolocation.getCurrentPosition(
-      pos => choose({ label: "your current location", at: [pos.coords.latitude, pos.coords.longitude] }),
+      pos => choose({ label: "your current location", at: [pos.coords.latitude, pos.coords.longitude], choice: "gps" }),
       () => setStatus("We couldn't get your location. Allow location access or choose where you are starting from."),
       { enableHighAccuracy: true, timeout: 10000 });
   };
@@ -40,13 +41,20 @@ export function StopsAlongTheWay({ site }: { site: TourismSite }) {
       <p className="saw-ask">Where are you starting from?</p>
       <div className="saw-controls">
         <button type="button" className="near-me-gps" onClick={locate}><Navigation aria-hidden />Use my current location</button>
-        <label className="near-me-pick"><MapPin aria-hidden /><span className="sr-only">Choose where you are starting from</span>
-          <select value="" onChange={event => { const town = towns.find(item => item.slug === event.target.value); if (town) choose({ label: town.name, at: [town.lat, town.lng] }); }}>
-            <option value="">Or choose a town…</option>
+        <label className="saw-origin"><span>1. Start from a town</span><span className="near-me-pick"><MapPin aria-hidden />
+          <select aria-label="Start from a town" value={origin?.choice.startsWith("town:") ? origin.choice.slice(5) : ""} onChange={event => { const town = towns.find(item => item.slug === event.target.value); if (town) choose({ label: town.name, at: [town.lat, town.lng], choice: `town:${town.slug}` }); else setOrigin(null); }}>
+            <option value="">Choose a town…</option>
             {towns.map(town => <option key={town.slug} value={town.slug}>{town.name}</option>)}
           </select>
-        </label>
+        </span></label>
+        <label className="saw-origin"><span>2. Or start from a site / attraction</span><span className="near-me-pick"><Signpost aria-hidden />
+          <select aria-label="Start from a site or attraction" value={origin?.choice.startsWith("site:") ? origin.choice.slice(5) : ""} onChange={event => { const place = startingPlaces.find(item => item.site.key === event.target.value); if (place) choose({ label: place.site.title, at: [place.lat, place.lng], choice: `site:${place.site.key}` }); else setOrigin(null); }}>
+            <option value="">Choose the site you are visiting…</option>
+            {startingPlaces.map(place => <option key={place.site.key} value={place.site.key}>{place.site.title} · {place.site.registryId ?? place.site.manuscriptId ?? place.site.key}</option>)}
+          </select>
+        </span></label>
       </div>
+      <p className="saw-caution">Already visiting a place? Choose it as your start to discover registered stops on the way here. Only sites with a mapped position are listed.</p>
       {status && <p className="saw-note" role="status">{status}</p>}
       {origin && <>
         <p className="saw-note" role="status">{stops.length

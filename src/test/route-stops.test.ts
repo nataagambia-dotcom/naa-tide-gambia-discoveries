@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { corridorKm, MAX_MAP_STOPS, routeMapUrl, spreadStops, stopsAlongRoute } from "@/lib/route-stops";
+import { corridorKm, MAX_MAP_STOPS, routeMapUrl, routeStartingPlaces, spreadStops, stopsAlongRoute } from "@/lib/route-stops";
 import { mapPlaces } from "@/lib/tourism-map";
 import { tourismSites } from "@/lib/tourism";
 
@@ -8,6 +8,20 @@ const kololi: [number, number] = [13.4404292, -16.7155661];
 const farEast = [...mapPlaces].sort((a, b) => b.lng - a.lng)[0]!;
 
 describe("Stops along the way", () => {
+  it("offers registered mapped sites as starts, excluding the destination", () => {
+    const choices = routeStartingPlaces(farEast.site.key);
+    expect(choices.length).toBe(mapPlaces.length - 1);
+    expect(choices.some(place => place.site.key === farEast.site.key)).toBe(false);
+    for (const choice of choices) expect(tourismSites.some(site => site.key === choice.site.key)).toBe(true);
+    expect(choices.map(place => place.site.title)).toEqual(choices.map(place => place.site.title).sort((a, b) => a.localeCompare(b)));
+  });
+  it("uses a visited site's position to find stops without repeating either endpoint", () => {
+    const start = routeStartingPlaces(farEast.site.key).find(place => place.site.title.includes("Kachikally"))!;
+    expect(start).toBeDefined();
+    const stops = stopsAlongRoute([start.lat, start.lng], farEast.site.key);
+    expect(stops.length).toBeGreaterThan(0);
+    expect(stops.some(stop => stop.site.key === start.site.key || stop.site.key === farEast.site.key)).toBe(false);
+  });
   it("lists only registered places, never the destination itself", () => {
     const stops = stopsAlongRoute(kololi, farEast.site.key);
     expect(stops.length).toBeGreaterThan(0);

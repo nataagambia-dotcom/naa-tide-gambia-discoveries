@@ -4,6 +4,12 @@ import { distanceKm, mapPlaces, type MapPlace } from "@/lib/tourism-map";
 const ROAD_FACTOR = 1.3;
 export type RouteStop = MapPlace & { fromStartKm: number; offRouteKm: number; drive: number };
 
+/** Only active mapped sites can supply a starting position; the destination is not a start choice. */
+export function routeStartingPlaces(destinationKey: string): MapPlace[] {
+  return mapPlaces.filter(place => place.site.key !== destinationKey)
+    .sort((a, b) => a.site.title.localeCompare(b.site.title));
+}
+
 /** How far either side of the direct line a registered place may sit and still count as "on the way". */
 export function corridorKm(lineKm: number) { return Math.min(12, Math.max(3, lineKm * 0.12)); }
 
