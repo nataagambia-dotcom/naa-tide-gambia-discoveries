@@ -266,4 +266,4 @@
 
 # Cruise Visitors reference design
 - [x] Add the eight supplied collections, island-capital welcome, shopping tips and expandable practical guide using existing credited records.
-- [ ] Verify menu navigation, all collections, guide accordions, record links and desktop/phone layouts.
+- [x] Verify menu navigation, all collections, guide accordions, record links and desktop/phone layouts; all 356 site tests pass.
