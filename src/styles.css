@@ -443,7 +443,7 @@ body { font-family: var(--font-sans); }
 .directory-pagination, .dossier-neighbours { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 40px; font-size: 12px; }
 .collection-signoff { font-family: Georgia, serif; color: var(--brand-green); text-align: center; font-style: italic; font-size: 21px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--border); }
 .empty-collection { padding: 60px 20px; text-align: center; display: grid; gap: 16px; justify-items: center; }
-.dossier-heading { margin: 20px 0 28px; }
+.dossier-heading { position: relative; margin: 20px 0 28px; }
 .dossier-registry { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 18px; font-size: 11px; color: var(--muted-foreground); }
 .dossier-location { display: flex; gap: 8px; align-items: start; color: var(--brand-green); font-size: 13px; margin: 16px 0; }
 .dossier-location svg { width: 17px; height: 17px; flex-shrink: 0; }
@@ -6445,28 +6445,26 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 @media(max-width:520px){.bkp-wrap{padding:0 16px}.bkp-metrics{gap:10px}.bkp-metrics>div{padding:14px}.bkp-facts{grid-template-columns:1fr}.bkp-dialog{padding:20px 16px}}
 @media(prefers-reduced-motion:reduce){.bkp-route{transition:none}.bkp-route:hover{transform:none}}
 
-/* Stops along the way: optional route panel on place pages */
-.saw{margin-top:22px;border:1px solid color-mix(in oklab,var(--brand-green) 35%,var(--border));border-radius:16px;background:color-mix(in oklab,var(--brand-green) 6%,var(--card));overflow:hidden}
-.saw-toggle{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:16px 18px;text-align:left;color:var(--brand-navy)}
-.saw-toggle>svg:first-child{width:38px;height:38px;padding:8px;border-radius:999px;background:var(--brand-green);color:#fff}
-.saw-toggle strong{display:block;font-family:Georgia,serif;font-size:19px}
-.saw-toggle small{display:block;font-size:12.5px;line-height:1.5;color:var(--muted-foreground)}
-.saw-chevron{width:20px;height:20px;transition:transform .2s}
+/* Stops along the way: compact top action with an on-demand route panel. */
+.saw{position:static}
+.saw-toggle{border-color:var(--brand-green);background:color-mix(in oklab,var(--brand-green) 6%,var(--card));color:var(--brand-green)}
+.saw-toggle:hover{border-color:var(--brand-green);background:color-mix(in oklab,var(--brand-green) 12%,var(--card));color:var(--brand-green)}
+.saw-chevron{transition:transform .2s}
 .saw-toggle[aria-expanded="true"] .saw-chevron{transform:rotate(180deg)}
-.saw-panel{padding:4px 18px 18px;border-top:1px solid color-mix(in oklab,var(--brand-green) 20%,var(--border))}
-.dossier-section .saw-ask{margin:12px 0 8px;font-weight:700;font-size:13px;color:var(--brand-navy)}
+.saw-panel{position:absolute;z-index:30;top:calc(100% + 12px);left:0;width:100%;max-height:min(72dvh,800px);overflow-y:auto;padding:18px;border:1px solid color-mix(in oklab,var(--brand-green) 35%,var(--border));border-radius:16px;background:var(--card);box-shadow:var(--shadow-elegant)}
+.saw-ask{margin:0 0 8px;font-weight:700;font-size:13px;color:var(--brand-navy)}
 .saw-controls{display:flex;flex-wrap:wrap;gap:.6rem}
 .saw-controls .near-me-pick{background:var(--card)}
-.dossier-section .saw-note{margin:14px 0 0;font-size:13px;line-height:1.6}
-.dossier-section .saw-caution{margin:14px 0 0;font-size:12px;line-height:1.6;color:var(--muted-foreground)}
+.saw-note{margin:14px 0 0;font-size:13px;line-height:1.6}
+.saw-caution{margin:14px 0 0;font-size:12px;line-height:1.6;color:var(--muted-foreground)}
 .saw-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0 0;padding:0;list-style:none}
 .saw-list li{position:relative;display:flex;flex-direction:column;gap:8px;min-width:0}
 .saw-card .sa-card{width:100%;max-width:none}
 .saw-step{position:absolute;z-index:2;top:-8px;left:-8px;display:grid;place-items:center;width:28px;height:28px;border-radius:999px;background:var(--brand-navy);color:#fff;font-size:12px;font-weight:800;box-shadow:0 0 0 3px var(--card)}
-.dossier-section .saw-list .near-me-metrics{margin:0;font-size:.74rem;line-height:1.4}
+.saw-list .near-me-metrics{margin:0;font-size:.74rem;line-height:1.4}
 .saw-more,.saw-map{display:inline-flex;align-items:center;gap:.4rem;margin:16px 12px 0 0;padding:.55rem 1rem;border-radius:999px;font-size:13px;font-weight:700}
 .saw-more{background:var(--brand-blue);color:#fff}
 .saw-map{border:1px solid var(--brand-navy);color:var(--brand-navy);background:var(--card)}
 .saw-more svg,.saw-map svg{width:15px;height:15px}
-@media(max-width:640px){.saw-list{grid-template-columns:1fr}.saw-toggle{padding:14px}}
+@media(max-width:640px){.saw-list{grid-template-columns:1fr}.saw-panel{padding:14px}}
 @media(prefers-reduced-motion:reduce){.saw-chevron{transition:none}}

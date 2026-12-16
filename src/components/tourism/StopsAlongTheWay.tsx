@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Car, ChevronDown, ExternalLink, MapPin, Navigation, Route as RouteIcon, Signpost } from "lucide-react";
 import { SiteCard } from "@/components/tourism/SiteCard";
+import { Button } from "@/components/ui/button";
 import { towns } from "@/lib/discover";
 import { MAX_MAP_STOPS, routeMapUrl, spreadStops, stopsAlongRoute } from "@/lib/route-stops";
 import { primaryType } from "@/lib/site-types";
@@ -32,9 +33,9 @@ export function StopsAlongTheWay({ site }: { site: TourismSite }) {
   const visible = spreadStops(stops, shown);
   const destination = site.mapQuery ?? `${site.title}, ${site.location}`;
   return <div className="saw">
-    <button type="button" className="saw-toggle" aria-expanded={open} aria-controls="saw-panel" onClick={() => setOpen(value => !value)}>
-      <Signpost aria-hidden /><span><strong>Stops along the way</strong><small>See registered places you can discover on your way to {site.title}</small></span><ChevronDown aria-hidden className="saw-chevron" />
-    </button>
+    <Button type="button" variant="outline" className="saw-toggle" aria-expanded={open} aria-controls="saw-panel" onClick={() => setOpen(value => !value)}>
+      <Signpost aria-hidden /><span>Stops along the way</span><ChevronDown aria-hidden className="saw-chevron" />
+    </Button>
     {open && <div id="saw-panel" className="saw-panel">
       <p className="saw-ask">Where are you starting from?</p>
       <div className="saw-controls">
