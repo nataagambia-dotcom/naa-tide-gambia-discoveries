@@ -287,3 +287,7 @@
 - [x] Cream artisan collection page with seven craft filters and the tailoring experience (EXP133) from the supplied file
 - [ ] Fuller story and chapters for EXP133, and closer-matching photos for carving, basketry, pottery, weaving and beadwork — waits on the owner
 
+## Community life & rural experiences (Collection E)
+- [x] Dark earth collection page with seven filters and story-first experience pages
+- [ ] "A Day in the Life of Gambian Rural Women" from the supplied file — waits on the owner's choice (keep, replace EXP111, or add with a new ID)
+

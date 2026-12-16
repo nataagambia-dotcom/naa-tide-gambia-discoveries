@@ -13,12 +13,12 @@ export type StoryCopy = {
   welcomeTitle: string; welcomeText: string; bookingTitle: string; bookingText: string; notesLabel: string;
 };
 export type StoryCollection = {
-  code: string; variant: "culinary" | "music" | "crafts"; groups: readonly StoryGroupDef[]; copy: StoryCopy;
+  code: string; variant: "culinary" | "music" | "crafts" | "community"; groups: readonly StoryGroupDef[]; copy: StoryCopy;
   /** Flat collections list one grid in record order; otherwise each group is its own section. */
   flat?: boolean; challengeLast?: boolean;
   /** Collections whose design has no photo tiles above the filters. */
   noMosaic?: boolean;
-  infoBox?: (exp: TraditionalExp) => { heading: string; paragraphs: string[] };
+  infoBox?: (exp: TraditionalExp) => { heading: string; paragraphs: string[] } | undefined;
 };
 export type StorySearch = { q?: string; section?: string };
 
