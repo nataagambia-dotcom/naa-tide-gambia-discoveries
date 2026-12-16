@@ -50,6 +50,30 @@ function GatewayMap() {
   </figure>;
 }
 
+/** Schematic from the owner's file: The Gambia in the middle, Senegal's north and Casamance to the south. */
+function CorridorSchematic() {
+  return <figure className="sgb-schema">
+    <figcaption><strong>Regional Gateway Map</strong><span>ECOWAS Corridor</span></figcaption>
+    <svg viewBox="0 0 500 300" role="img" aria-label="Schematic: Banjul and Barra in the middle, with Dakar, Gorée, Sine-Saloum and Fathala to the north, Abéné, Kafountine and Cap Skirring in Casamance to the south, and Wassu and Sine Ngayène inland">
+      <path d="M0 0 H136 C128 60 118 110 122 150 C128 200 140 250 150 300 H0 Z" className="sgb-schema-sea" />
+      <path d="M136 0 C128 60 118 110 122 150 C128 200 140 250 150 300" className="sgb-schema-coast" />
+      <text x="20" y="158" className="sgb-schema-ocean">ATLANTIC</text>
+      <path d="M124 150 C230 140 340 156 460 146" className="sgb-schema-river" /><path d="M124 150 C230 140 340 156 460 146" className="sgb-schema-road" />
+      <path d="M146 150 L182 88 L162 44" className="sgb-schema-line" data-dir="north" />
+      <path d="M146 150 L170 214 L164 262" className="sgb-schema-line" data-dir="south" />
+      <path d="M346 150 L346 96" className="sgb-schema-line" data-dir="inland" />
+      <circle cx="162" cy="44" r="8" data-dir="north" /><text x="180" y="49">Dakar &amp; Gorée</text>
+      <circle cx="182" cy="88" r="8" data-dir="north" /><text x="200" y="93">Sine-Saloum &amp; Fathala</text>
+      <circle cx="346" cy="96" r="7" data-dir="inland" /><text x="360" y="101">Sine Ngayène</text>
+      <circle cx="346" cy="150" r="7" data-dir="gambia" /><text x="362" y="170" className="sgb-schema-gm">Wassu &amp; CRR</text>
+      <circle cx="146" cy="150" r="10" data-dir="gambia" /><text x="164" y="176" className="sgb-schema-gm">Banjul / Barra</text>
+      <circle cx="170" cy="214" r="8" data-dir="south" /><text x="188" y="219">Abéné &amp; Kafountine</text>
+      <circle cx="164" cy="262" r="8" data-dir="south" /><text x="182" y="267">Cap Skirring (Casamance)</text>
+    </svg>
+    <p><span>North: Karang Border</span><i aria-hidden>•</i><span>South: Giboro / Seleti</span></p>
+  </figure>;
+}
+
 function Senegambia() {
   const search = Route.useSearch();
   const selected = isCorridorFilter(search.corridor) ? search.corridor : undefined;
@@ -88,7 +112,7 @@ function Senegambia() {
     <div className="sgb-wrap sgb-rationale">{rationale.map((item, i) => <article key={item.title} data-tone={i}><span>{item.tag}</span><h3>{i + 1}. {item.title}</h3><p>{item.text}</p></article>)}</div></section>
 
     <section className="sgb-section" id="corridors"><div className="sgb-wrap">
-      <div className="sgb-heading"><p className="sgb-eyebrow">Curated Cross-Border Directory</p><h2>Nearby Escape: Senegambia Corridors</h2><p>Filter regional extensions by direction or trip length. Open any corridor for day-by-day pacing, border crossing requirements and currency notes.</p></div>
+      <div className="sgb-corridor-intro"><div className="sgb-heading"><p className="sgb-eyebrow">Curated Cross-Border Directory</p><h2>Nearby Escape: Senegambia Corridors</h2><p>The Gambia sits in the middle: Senegal’s north lies one border away, and Casamance one border south. Filter regional extensions by direction or trip length, and open any corridor for day-by-day pacing, border crossing requirements and currency notes.</p></div><CorridorSchematic /></div>
       <nav className="sgb-filters" aria-label="Corridor filters"><Link to="/beyond/senegambia" search={pageSearch} hash="corridors" resetScroll={false} aria-current={!selected ? "page" : undefined}>All Escapes ({corridorsFor().length})</Link>{corridorFilters.map(item => <Link key={item.id} to="/beyond/senegambia" search={{ ...pageSearch, corridor: item.id }} hash="corridors" resetScroll={false} aria-current={selected === item.id ? "page" : undefined}>{item.label}</Link>)}</nav>
       <p className="sgb-count" aria-live="polite">{results.length} {results.length === 1 ? "corridor" : "corridors"} to explore</p>
       <div className="sgb-corridors">{results.map(route => <article key={route.id} aria-label={route.title} className="sgb-corridor" data-tone={route.tone}>
@@ -132,6 +156,6 @@ function Senegambia() {
       </article>)}</div>
     </div></section>
 
-    <section className="sgb-wrap sgb-final"><div><h2>One Holiday. Two Countries.</h2><p>Plan your days in The Gambia first, then add Senegal to the same journey.</p></div><div className="sgb-actions"><Link to="/let-us-choose" className="sgb-button sgb-button--dark">Let Us Choose For You <ArrowRight aria-hidden /></Link><Link to="/trip-planner" className="sgb-button sgb-button--outline">Open Your Trip Planner</Link></div></section>
+    <section className="sgb-wrap sgb-final"><div><h2>One Holiday. Two Countries.</h2><p>Plan your days in The Gambia first, then add Senegal to the same journey.</p></div><div className="sgb-actions"><Link to="/let-us-choose" className="sgb-button sgb-button--dark">Let Us Choose For You <ArrowRight aria-hidden /></Link><Link to="/trip-planner" className="sgb-button sgb-button--outline">Open Your Trip Planner</Link><Link to="/beyond/west-africa" className="sgb-text-link">Going further? West Africa Overland <ArrowRight aria-hidden /></Link></div></section>
   </main><HomeFooter /></div>;
 }

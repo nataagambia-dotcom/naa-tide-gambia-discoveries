@@ -43,6 +43,7 @@ import { Route as ApiAssistantRouteImport } from './routes/api/assistant'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
 import { Route as BeyondSenegambiaRouteImport } from './routes/beyond/senegambia'
+import { Route as BeyondWestAfricaRouteImport } from './routes/beyond/west-africa'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
 import { Route as ClassificationFrameworkRouteImport } from './routes/classification/framework'
@@ -258,6 +259,11 @@ const BeyondCollectionRoute = BeyondCollectionRouteImport.update({
 const BeyondSenegambiaRoute = BeyondSenegambiaRouteImport.update({
   id: '/beyond/senegambia',
   path: '/beyond/senegambia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeyondWestAfricaRoute = BeyondWestAfricaRouteImport.update({
+  id: '/beyond/west-africa',
+  path: '/beyond/west-africa',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ClassificationIndexRoute = ClassificationIndexRouteImport.update({
@@ -530,6 +536,7 @@ export interface FileRoutesByFullPath {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/beyond/senegambia': typeof BeyondSenegambiaRoute
+  '/beyond/west-africa': typeof BeyondWestAfricaRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
@@ -611,6 +618,7 @@ export interface FileRoutesByTo {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/beyond/senegambia': typeof BeyondSenegambiaRoute
+  '/beyond/west-africa': typeof BeyondWestAfricaRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
@@ -693,6 +701,7 @@ export interface FileRoutesById {
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
   '/beyond/senegambia': typeof BeyondSenegambiaRoute
+  '/beyond/west-africa': typeof BeyondWestAfricaRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
@@ -776,6 +785,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/beyond/senegambia'
+    | '/beyond/west-africa'
     | '/classification/$tier'
     | '/classification/framework'
     | '/classification/list'
@@ -857,6 +867,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/beyond/senegambia'
+    | '/beyond/west-africa'
     | '/classification/$tier'
     | '/classification/framework'
     | '/classification/list'
@@ -938,6 +949,7 @@ export interface FileRouteTypes {
     | '/api/assistant'
     | '/beyond/$collection'
     | '/beyond/senegambia'
+    | '/beyond/west-africa'
     | '/classification/$tier'
     | '/classification/framework'
     | '/classification/list'
@@ -1020,6 +1032,7 @@ export interface RootRouteChildren {
   ApiAssistantRoute: typeof ApiAssistantRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
   BeyondSenegambiaRoute: typeof BeyondSenegambiaRoute
+  BeyondWestAfricaRoute: typeof BeyondWestAfricaRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   ClassificationFrameworkRoute: typeof ClassificationFrameworkRoute
   ClassificationListRoute: typeof ClassificationListRoute
@@ -1306,6 +1319,13 @@ declare module '@tanstack/react-router' {
       path: '/beyond/senegambia'
       fullPath: '/beyond/senegambia'
       preLoaderRoute: typeof BeyondSenegambiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beyond/west-africa': {
+      id: '/beyond/west-africa'
+      path: '/beyond/west-africa'
+      fullPath: '/beyond/west-africa'
+      preLoaderRoute: typeof BeyondWestAfricaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/classification/': {
@@ -1660,6 +1680,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAssistantRoute: ApiAssistantRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
   BeyondSenegambiaRoute: BeyondSenegambiaRoute,
+  BeyondWestAfricaRoute: BeyondWestAfricaRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   ClassificationFrameworkRoute: ClassificationFrameworkRoute,
   ClassificationListRoute: ClassificationListRoute,

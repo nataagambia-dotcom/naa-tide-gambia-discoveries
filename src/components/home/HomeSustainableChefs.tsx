@@ -7,8 +7,8 @@ import { homeVisuals } from "@/lib/home-visuals";
 export function HomeSustainableChefs() {
   return <section className="hsc-home" aria-labelledby="hsc-home-title">
     <header className="hsc-home-head">
-      <p className="hw-kicker">Local food · lasting benefit</p>
-      <h2 id="hsc-home-title" className="font-display">Gambian flavour. Lasting benefits.</h2>
+      <p className="hw-kicker">Meet chefs cooking sustainably in The Gambia</p>
+      <h2 id="hsc-home-title" className="font-display">Sustainable Travel Is Easy in The Gambia</h2>
       <p>Meet the people preserving recipes, sharing skills and finding cleaner ways to bring Gambian flavour to the table.</p>
     </header>
     <nav className="hsc-home-pills" aria-label="Explore sustainable food stories">
