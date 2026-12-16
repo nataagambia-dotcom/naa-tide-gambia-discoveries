@@ -9,9 +9,9 @@ import { expSlug, photoCredit, type ExpPhoto, type TraditionalExp } from "@/lib/
 export const collectionIcons: Record<string, LucideIcon> = { A: Crown, B: Soup, C: Music, D: ShoppingBasket, E: Home, F: Moon, G: Sparkles, H: BookOpen, I: Trophy };
 export const accent = (code: string) => ({ "--accent": collectionMeta[code]?.colour ?? "#ffc32a" }) as CSSProperties;
 
-export function ImmersiveShell({ children, className }: { children: ReactNode; className?: string }) {
+export function ImmersiveShell({ children, className, style }: { children: ReactNode; className?: string; style?: CSSProperties }) {
   return <div className="cie-page"><SiteHeader />
-    <main className={className ? `cie-main ${className}` : "cie-main"}>{children}</main>
+    <main className={className ? `cie-main ${className}` : "cie-main"} style={style}>{children}</main>
     <p className="cie-signoff">Experience. Participate. Belong.</p>
     <HomeFooter />
   </div>;

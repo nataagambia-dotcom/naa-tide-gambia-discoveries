@@ -291,3 +291,9 @@
 - [x] Dark earth collection page with seven filters and story-first experience pages
 - [x] EXP111 replaced by "Experience a Day in the Life of Gambian Rural Women" (owner's choice)
 
+## Collections F–I and traditional games
+- [x] Religious & Cultural (F), Festivals (G), Skills & Knowledge (H) and Boreh wrestling (I) on the shared themed design, with the files' titles and chapters
+- [x] Traditional Sports & Indigenous Games research page at /culture-heritage/traditional-sports-games
+- [ ] Christian Wedding and Naan Mburu (Good Friday) in Collection F — wait on NaTAA IDs from the owner
+- [ ] "Suggest a traditional game" sending — waits on the owner's delivery destination, like the contact page
+

@@ -1,29 +1,17 @@
+import { hostedCopy, hostedGroups, sportsHeritageLabel } from "./hosted-collections";
 import type { StoryCollection } from "./story-collections";
-
-const tone = "#3F6B1C";
-const group = (n: number, short: string, id: string) => ({ code: `E${n}`, short, tab: short, tone, ids: [`NATAA-EXP${id}`] });
 
 /** Collection E: one group per experience; membership is explicit because the records carry no subsection. */
 export const communityCollection: StoryCollection = {
-  code: "E", variant: "community", flat: true, noMosaic: true,
-  groups: [
-    group(1, "Village Life", "106"), group(2, "Shared Meals", "107"), group(3, "Traditional Farming", "108"), group(4, "Fishing Traditions", "109"),
-    group(5, "Market Culture", "110"), group(6, "Rural Livelihoods", "111"), group(7, "Living Heritage", "112"),
-  ],
+  code: "E", variant: "themed", flat: true, noMosaic: true,
+  groups: hostedGroups("E", "#3F6B1C", [["Village Life", "106"], ["Shared Meals", "107"], ["Traditional Farming", "108"], ["Fishing Traditions", "109"], ["Market Culture", "110"], ["Rural Livelihoods", "111"], ["Living Heritage", "112"]]),
+  theme: { bg: "#29251d", glow: "#68513a", hero: "#201d17", eyebrow: "#8cdb46", orb: "#8cdb46", count: "#8cdb46", pill: "#332b20", "pill-line": "#a7987f", on: "#8cdb46", "on-ink": "#152014",
+    card: "#29241c", "card-line": "#aa987a", "card-soft": "#c9ef9f", muted: "#cfc5b3", soft: "#c9ef9f", cols: "4", kicker: "#4a7222", deep: "#29251d", button: "#30452a", link: "#3f5f22", tint: "#e9f3df", "tint-line": "#527d26" },
   /** Quote supplied by the project owner for the traditional games experience. */
   infoBox: exp => exp.id === "NATAA-EXP112" ? { heading: "When we revive a game, we revive a culture", paragraphs: [
     "“When a sport disappears, it is like a language no longer spoken - its stories, values, and lessons risk being lost forever. When we revive a game, we revive a culture.”",
     "Khalil Ahmed Khan — President, ICTSG",
-  ] } : undefined,
-  copy: {
-    tag: "COLLECTION E", eyebrow: "Community Life & Rural Experiences", title: "In the compound.\nAround the bowl.\nAmong the people.",
-    intro: "A rural window into everyday Gambian life.",
-    navLabel: "Experience filters", searchLabel: "Find an experience or NaTAA ID", searchPlaceholder: "Find an experience or NaTAA ID",
-    backLabel: "Back to collection", allLabel: "All community life experiences",
-    kicker: "THE STORY", beginLabel: "Step into the experience", journeyTitle: "Four chapters, guided by your hosts", readLabel: "Read all chapters", hideLabel: "Hide all chapters",
-    choiceHeading: "How would you like to participate?", choicePrompt: "Choose your preference.", choiceNote: "Participation depends on your host’s consent.",
-    welcomeTitle: "You are welcome here", welcomeText: "Come with curiosity, respect local customs, and ask before taking photographs or joining activities. Participation depends on your host’s consent.",
-    bookingTitle: "Plan your experience", bookingText: "Availability and arrangements require host confirmation.",
-    notesLabel: "Additional requests",
-  },
+  ], sportsHeritage: sportsHeritageLabel } : undefined,
+  copy: hostedCopy({ tag: "COLLECTION E", eyebrow: "Community Life & Rural Experiences", title: "In the compound.\nAround the bowl.\nAmong the people.",
+    intro: "A rural window into everyday Gambian life.", allLabel: "All community life experiences" }),
 };

@@ -5,7 +5,7 @@ import { ImmersiveShell, PhotoCredit } from "@/components/experience/immersive";
 import { modes } from "@/lib/cultural-immersive";
 import { storyModeColours } from "@/lib/culinary";
 import { collectionCover, expSlug, type TraditionalExp } from "@/lib/experience";
-import { shownStoryGroups, storyExperiences, storyGroups, type StoryCollection, type StoryGroup, type StoryHeading, type StorySearch } from "@/lib/story-collections";
+import { shownStoryGroups, storyExperiences, storyGroups, storyThemeVars, type StoryCollection, type StoryGroup, type StoryHeading, type StorySearch } from "@/lib/story-collections";
 
 const tone = (value: string) => ({ "--tone": value }) as CSSProperties;
 const to = "/experience/traditional/$collection" as const;
@@ -37,26 +37,26 @@ export function StoryCollectionPage({ collection, search }: { collection: StoryC
   const navigate = useNavigate();
   const { copy } = collection, params = { collection: collection.code.toLowerCase() };
   const q = search.q ?? "", all = storyGroups(collection), shown = shownStoryGroups(collection, search);
-  const section = shown.length === 1 ? shown[0]?.code.toLowerCase() : undefined;
+  const section = shown.length === 1 && all.length > 1 ? shown[0]?.code.toLowerCase() : undefined;
   const total = storyExperiences(collection).length, count = shown.reduce((sum, g) => sum + g.items.length, 0);
   const cover = collectionCover(collection.code);
   const keep = q ? { q } : {};
   const flat = collection.flat ? storyExperiences(collection).flatMap(e => { const g = shown.find(x => x.items.includes(e)); return g ? [{ e, g }] : []; }) : [];
-  return <ImmersiveShell className={`cul-main cul-${collection.variant}`}>
+  return <ImmersiveShell className={`cul-main cul-${collection.variant}`} style={storyThemeVars(collection) as CSSProperties}>
     <Link to="/experience/cultural-immersive" search={{}} className="cul-back"><ArrowLeft aria-hidden="true" />All immersive collections</Link>
     <section className="cul-hero">
       <div><span className="cul-tag">{copy.tag}</span>{copy.eyebrow && <p className="cul-eyebrow">{copy.eyebrow}</p>}
         <h1>{copy.title}</h1>{copy.intro && <p>{copy.intro}</p>}{copy.tagline && <p className="cul-tagline">{copy.tagline}</p>}
         {copy.cta && <a href="#story-list" className="cul-cta">{copy.cta} <ArrowRight aria-hidden="true" /></a>}</div>
       <div className="cul-hero-photo">{cover && <img src={cover.url} alt="" width={900} height={420} fetchPriority="high" decoding="async" />}
-        <div className="cul-orb"><b>{total}</b><span>Experiences</span></div></div>
+        <div className="cul-orb"><b>{total}</b><span>{total === 1 ? "Experience" : "Experiences"}</span></div></div>
     </section>
     <p className="cul-credit"><PhotoCredit photo={cover} /></p>
     {copy.story && <section className="cul-ostory"><h2>The Story</h2><p>{copy.story}</p></section>}
     {!collection.noMosaic && <section className="cul-browse">{copy.browse && <Heading heading={copy.browse} />}<Mosaic groups={all} q={q} collection={params.collection} /></section>}
     <nav className="cul-filters" id="story-list" aria-label={copy.navLabel}>
       <Link to={to} params={params} search={keep} resetScroll={false} aria-current={section ? undefined : "true"}>All Experiences ({total})</Link>
-      {all.map(g => <Link key={g.code} to={to} params={params} search={{ section: g.code.toLowerCase(), ...keep }} resetScroll={false} style={tone(g.tone)} aria-current={section === g.code.toLowerCase() ? "true" : undefined}>{g.icon && <span aria-hidden="true">{g.icon}</span>}{g.tab} ({g.items.length})</Link>)}
+      {all.length > 1 && all.map(g => <Link key={g.code} to={to} params={params} search={{ section: g.code.toLowerCase(), ...keep }} resetScroll={false} style={tone(g.tone)} aria-current={section === g.code.toLowerCase() ? "true" : undefined}>{g.icon && <span aria-hidden="true">{g.icon}</span>}{g.tab} ({g.items.length})</Link>)}
     </nav>
     <div className="cul-search">
       <input type="search" value={q} placeholder={copy.searchPlaceholder} aria-label={copy.searchLabel}

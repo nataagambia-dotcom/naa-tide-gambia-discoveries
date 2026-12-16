@@ -46,6 +46,7 @@ import { Route as ClassificationFrameworkRouteImport } from './routes/classifica
 import { Route as ClassificationListRouteImport } from './routes/classification/list'
 import { Route as CultureHeritageIndexRouteImport } from './routes/culture-heritage/index'
 import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-heritage/$collection'
+import { Route as CultureHeritageTraditionalSportsGamesRouteImport } from './routes/culture-heritage/traditional-sports-games'
 import { Route as DiscoverSlugRouteImport } from './routes/discover.$slug'
 import { Route as ExperienceIndexRouteImport } from './routes/experience/index'
 import { Route as ExperienceIdRouteImport } from './routes/experience/$id'
@@ -269,6 +270,12 @@ const CultureHeritageCollectionRoute =
   CultureHeritageCollectionRouteImport.update({
     id: '/culture-heritage/$collection',
     path: '/culture-heritage/$collection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CultureHeritageTraditionalSportsGamesRoute =
+  CultureHeritageTraditionalSportsGamesRouteImport.update({
+    id: '/culture-heritage/traditional-sports-games',
+    path: '/culture-heritage/traditional-sports-games',
     getParentRoute: () => rootRouteImport,
   } as any)
 const DiscoverSlugRoute = DiscoverSlugRouteImport.update({
@@ -500,6 +507,7 @@ export interface FileRoutesByFullPath {
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/culture-heritage/traditional-sports-games': typeof CultureHeritageTraditionalSportsGamesRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
   '/experience/cultural-immersive': typeof ExperienceCulturalImmersiveRoute
@@ -576,6 +584,7 @@ export interface FileRoutesByTo {
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/culture-heritage/traditional-sports-games': typeof CultureHeritageTraditionalSportsGamesRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
   '/experience/cultural-immersive': typeof ExperienceCulturalImmersiveRoute
@@ -653,6 +662,7 @@ export interface FileRoutesById {
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
+  '/culture-heritage/traditional-sports-games': typeof CultureHeritageTraditionalSportsGamesRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
   '/experience/cultural-immersive': typeof ExperienceCulturalImmersiveRoute
@@ -731,6 +741,7 @@ export interface FileRouteTypes {
     | '/classification/framework'
     | '/classification/list'
     | '/culture-heritage/$collection'
+    | '/culture-heritage/traditional-sports-games'
     | '/discover/$slug'
     | '/experience/$id'
     | '/experience/cultural-immersive'
@@ -807,6 +818,7 @@ export interface FileRouteTypes {
     | '/classification/framework'
     | '/classification/list'
     | '/culture-heritage/$collection'
+    | '/culture-heritage/traditional-sports-games'
     | '/discover/$slug'
     | '/experience/$id'
     | '/experience/cultural-immersive'
@@ -883,6 +895,7 @@ export interface FileRouteTypes {
     | '/classification/framework'
     | '/classification/list'
     | '/culture-heritage/$collection'
+    | '/culture-heritage/traditional-sports-games'
     | '/discover/$slug'
     | '/experience/$id'
     | '/experience/cultural-immersive'
@@ -960,6 +973,7 @@ export interface RootRouteChildren {
   ClassificationFrameworkRoute: typeof ClassificationFrameworkRoute
   ClassificationListRoute: typeof ClassificationListRoute
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
+  CultureHeritageTraditionalSportsGamesRoute: typeof CultureHeritageTraditionalSportsGamesRoute
   DiscoverSlugRoute: typeof DiscoverSlugRoute
   ExperienceIdRoute: typeof ExperienceIdRoute
   ExperienceCulturalImmersiveRoute: typeof ExperienceCulturalImmersiveRoute
@@ -1263,6 +1277,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CultureHeritageCollectionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/culture-heritage/traditional-sports-games': {
+      id: '/culture-heritage/traditional-sports-games'
+      path: '/culture-heritage/traditional-sports-games'
+      fullPath: '/culture-heritage/traditional-sports-games'
+      preLoaderRoute: typeof CultureHeritageTraditionalSportsGamesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/discover/$slug': {
       id: '/discover/$slug'
       path: '/discover/$slug'
@@ -1560,6 +1581,8 @@ const rootRouteChildren: RootRouteChildren = {
   ClassificationFrameworkRoute: ClassificationFrameworkRoute,
   ClassificationListRoute: ClassificationListRoute,
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
+  CultureHeritageTraditionalSportsGamesRoute:
+    CultureHeritageTraditionalSportsGamesRoute,
   DiscoverSlugRoute: DiscoverSlugRoute,
   ExperienceIdRoute: ExperienceIdRoute,
   ExperienceCulturalImmersiveRoute: ExperienceCulturalImmersiveRoute,

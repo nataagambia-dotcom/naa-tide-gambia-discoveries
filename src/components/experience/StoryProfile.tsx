@@ -8,7 +8,7 @@ import { ChallengeButton } from "@/components/challenge/ChallengeButton";
 import { SocialShareButton } from "@/components/sharing/SocialShareButton";
 import { expKey } from "@/lib/challenge";
 import { storyModeColours } from "@/lib/culinary";
-import { storyExperiences, storyGroupOf, type StoryCollection } from "@/lib/story-collections";
+import { storyExperiences, storyGroupOf, storyThemeVars, type StoryCollection } from "@/lib/story-collections";
 import { modes, type ModeId } from "@/lib/cultural-immersive";
 import { expSlug, photoCredit, type TraditionalExp } from "@/lib/experience";
 
@@ -37,7 +37,7 @@ export function StoryProfile({ exp: e, collection }: { exp: TraditionalExp; coll
   const challenge = <section className="cul-box cul-green"><h2>My NaTAA Gambia Challenge</h2>
         <p>Have you experienced this? Add it to your personal journey through The Gambia. It is saved on this device.</p>
         <div className="cul-actions"><ChallengeButton itemKey={expKey(e.id)} kind="experience" /><Link to="/challenge" className="cul-link">My NaTAA Gambia Challenge <ArrowRight aria-hidden="true" /></Link></div></section>;
-  return <ImmersiveShell className={`cul-main cul-profile cul-${collection.variant}`}>
+  return <ImmersiveShell className={`cul-main cul-profile cul-${collection.variant}`} style={storyThemeVars(collection) as CSSProperties}>
     <div style={{ "--accent": group?.tone ?? "#E66B19" } as CSSProperties}>
       <header className="cul-phero">
         <div><small>{e.id} · {group?.name ?? e.sub}</small><h1>{e.title}</h1><p>{e.subtitle}</p><a href="#story">Discover the story <ArrowDown aria-hidden="true" /></a></div>
@@ -65,7 +65,8 @@ export function StoryProfile({ exp: e, collection }: { exp: TraditionalExp; coll
         </div>
         {reading && <div>{e.chapters.map((ch, n) => <article key={ch.title} className="cul-box"><h3>{n + 1}. {ch.title}</h3><p>{ch.text}</p></article>)}</div>}
       </section>
-      {info && <section className="cul-box"><h2>{info.heading}</h2>{info.paragraphs.map(text => <p key={text}>{text}</p>)}</section>}
+      {info && <section className="cul-box"><h2>{info.heading}</h2>{info.paragraphs.map(text => <p key={text}>{text}</p>)}
+        {info.sportsHeritage && <Link to="/culture-heritage/traditional-sports-games" className="cul-link">{info.sportsHeritage} <ArrowRight aria-hidden="true" /></Link>}</section>}
       {e.gallery.length > 0 && <section className="cul-box"><h2>Gallery</h2><div className="exp-cards">{e.gallery.map(g => <ExpFigure key={g.file} photo={g} alt={g.label ?? e.title} />)}</div></section>}
       <section className="cul-box"><h2>{copy.choiceHeading}</h2>
         <div className="cul-choices">{modes.map(item => <button key={item.id} type="button" style={{ background: storyModeColours[item.id] }} aria-pressed={mode === item.id} onClick={() => setMode(item.id)}>{item.label}<small>{item.meaning}</small></button>)}</div>

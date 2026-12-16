@@ -13,13 +13,16 @@ export type StoryCopy = {
   welcomeTitle: string; welcomeText: string; bookingTitle: string; bookingText: string; notesLabel: string;
 };
 export type StoryCollection = {
-  code: string; variant: "culinary" | "music" | "crafts" | "community"; groups: readonly StoryGroupDef[]; copy: StoryCopy;
+  code: string; variant: "culinary" | "music" | "crafts" | "themed"; groups: readonly StoryGroupDef[]; copy: StoryCopy;
   /** Flat collections list one grid in record order; otherwise each group is its own section. */
   flat?: boolean; challengeLast?: boolean;
   /** Collections whose design has no photo tiles above the filters. */
   noMosaic?: boolean;
-  infoBox?: (exp: TraditionalExp) => { heading: string; paragraphs: string[] } | undefined;
+  /** Colours for the "themed" variant, applied as --t-* CSS variables. */
+  theme?: Readonly<Record<string, string>>;
+  infoBox?: (exp: TraditionalExp) => { heading: string; paragraphs: string[]; sportsHeritage?: string } | undefined;
 };
+export const storyThemeVars = (collection: StoryCollection) => Object.fromEntries(Object.entries(collection.theme ?? {}).map(([key, value]) => [`--t-${key}`, value]));
 export type StorySearch = { q?: string; section?: string };
 
 export function storyGroups(collection: StoryCollection): StoryGroup[] {
@@ -32,7 +35,7 @@ export function storyExperiences(collection: StoryCollection): TraditionalExp[] 
   const grouped = storyGroups(collection).flatMap(g => g.items);
   return collection.flat ? expsInCollection(collection.code).filter(e => grouped.includes(e)) : grouped;
 }
-export const storyGroupOf = (collection: StoryCollection, exp: TraditionalExp) => storyGroups(collection).find(g => g.items.includes(exp));
+export const storyGroupOf = (collection: StoryCollection, exp: TraditionalExp) => storyGroups(collection).find(g => g.items.some(item => item.id === exp.id));
 const groupDef = (collection: StoryCollection, section?: string) => section ? collection.groups.find(g => g.code.toLowerCase() === section.toLowerCase()) : undefined;
 export const hasStoryGroup = (collection: StoryCollection, section: string) => !!groupDef(collection, section);
 

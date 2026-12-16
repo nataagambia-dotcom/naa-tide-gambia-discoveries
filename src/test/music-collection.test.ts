@@ -18,7 +18,7 @@ describe("Music, dance and performing arts collection", () => {
     expect(validateStorySearch({ section: "c9", q: "kora" })).toEqual({ q: "kora" });
     expect(validateStorySearch({ section: "C2" })).toEqual({ section: "c2" });
   });
-  it("uses the story-first design only for the food, music, crafts and community collections", () => {
-    expect(["A", "B", "C", "D", "E", "F"].map(code => !!storyCollectionFor(code))).toEqual([false, true, true, true, true, false]);
+  it("uses the story-first design for every collection from B to I, and not for weddings", () => {
+    expect(["A", "B", "C", "D", "E", "F", "G", "H", "I"].map(code => !!storyCollectionFor(code))).toEqual([false, true, true, true, true, true, true, true, true]);
   });
 });
