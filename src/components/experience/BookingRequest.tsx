@@ -4,9 +4,11 @@ import { bookingErrors, bookingSummary, emptyBooking, expModes, modes, type Book
 import { traditional, type TraditionalExp } from "@/lib/experience";
 
 /** Booking request with any number of additional experiences. Sending stays off until the owner chooses where requests go. */
-export function BookingRequest({ experience, initialMode, interest }: { experience?: TraditionalExp; initialMode?: ModeId; interest?: string }) {
+/** `mode` hands the participation choice to the page (the form then shows it read-only); `notesLabel` renames the requests box. */
+export function BookingRequest({ experience, initialMode, interest, mode, notesLabel = "Special requirements or additional requests" }: { experience?: TraditionalExp; initialMode?: ModeId; interest?: string; mode?: ModeId | ""; notesLabel?: string }) {
   const uid = useId();
-  const [draft, setDraft] = useState<BookingDraft>(() => emptyBooking(experience?.id ?? "", initialMode ?? ""));
+  const [own, setDraft] = useState<BookingDraft>(() => emptyBooking(experience?.id ?? "", initialMode ?? ""));
+  const draft = mode === undefined ? own : { ...own, mode };
   const [status, setStatus] = useState("");
   const set = (patch: Partial<BookingDraft>) => { setDraft(current => ({ ...current, ...patch })); setStatus(""); };
   const primary = traditional.find(exp => exp.id === draft.experienceId);
@@ -21,15 +23,16 @@ export function BookingRequest({ experience, initialMode, interest }: { experien
   }
 
   return <form className="cie-booking-form" onSubmit={event => event.preventDefault()} noValidate aria-label="Booking request">
-    <fieldset className="cie-choices"><legend>How would you like to experience this?</legend>
+    {mode === undefined && <fieldset className="cie-choices"><legend>How would you like to experience this?</legend>
       {modes.map(mode => <button key={mode.id} type="button" aria-pressed={draft.mode === mode.id} onClick={() => set({ mode: mode.id })}><b>{mode.label}</b><small>{mode.meaning}</small></button>)}
-    </fieldset>
+    </fieldset>}
     <p className="cie-choice-note" aria-live="polite">{draft.mode ? `${modes.find(mode => mode.id === draft.mode)?.chosen} Arrangements are confirmed with your host.` : ""}{unconfirmed ? " Hands-on participation is not confirmed for this experience; your host will advise what is possible." : ""}</p>
     <div className="cie-fields">
       {experience
         ? <label>Experience<input readOnly value={experience.title} /></label>
         : <label><span>Experience Name</span><select aria-label="Experience Name" value={draft.experienceId} onChange={event => set({ experienceId: event.target.value })}><option value="">Select an experience</option>{options}</select></label>}
       <label>NaTAA Experience ID<input readOnly value={draft.experienceId} placeholder="Automatically populated" /></label>
+      {mode !== undefined && <label>Participation preference<input readOnly value={modes.find(item => item.id === mode)?.label ?? "Not selected"} /></label>}
       <label>Preferred experience date<input type="date" value={draft.date} onChange={event => set({ date: event.target.value })} /></label>
       <label>Preferred language<input value={draft.language} placeholder="e.g. English, Mandinka" onChange={event => set({ language: event.target.value })} /></label>
       <label>Number of adults<input type="number" min={1} value={draft.adults} onChange={event => set({ adults: Number(event.target.value) })} /></label>
@@ -38,7 +41,7 @@ export function BookingRequest({ experience, initialMode, interest }: { experien
       <label>Email address<input type="email" autoComplete="email" value={draft.email} onChange={event => set({ email: event.target.value })} /></label>
       <label>Phone / WhatsApp number<input type="tel" autoComplete="tel" value={draft.phone} onChange={event => set({ phone: event.target.value })} /></label>
     </div>
-    <label>Special requirements or additional requests<textarea rows={4} value={draft.notes} onChange={event => set({ notes: event.target.value })} /></label>
+    <label>{notesLabel}<textarea rows={4} value={draft.notes} onChange={event => set({ notes: event.target.value })} /></label>
     <section className="cie-extras" aria-label="Additional experiences">
       {draft.extras.map((extra, index) => <div className="cie-extra" key={index}>
         <label><span>Experience Name</span><select aria-label="Experience Name" value={extra.experienceId} onChange={event => set({ extras: draft.extras.map((item, n) => n === index ? { ...item, experienceId: event.target.value } : item) })}><option value="">Select an experience</option>{options}</select></label>

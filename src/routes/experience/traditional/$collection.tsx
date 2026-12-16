@@ -3,10 +3,12 @@ import { ArrowLeft, ArrowRight, BookOpen } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { accent, collectionIcons, ExperienceTile, ImmersiveShell, PhotoCredit } from "@/components/experience/immersive";
 import { collectionMeta, matchesExperience } from "@/lib/cultural-immersive";
+import { CulinaryCollection } from "@/components/experience/CulinaryCollection";
+import { validateCulinarySearch } from "@/lib/culinary";
 import { collectionCover, expCollections, findCollection, subsections } from "@/lib/experience";
 
 export const Route = createFileRoute("/experience/traditional/$collection")({
-  validateSearch: (search: Record<string, unknown>): { q?: string } => { const q = search["q"]; return typeof q === "string" && q ? { q } : {}; },
+  validateSearch: validateCulinarySearch,
   loader: ({ params }) => { const c = findCollection(params.collection); if (!c) throw notFound(); return c; },
   head: ({ loaderData }) => { const cover = loaderData ? collectionCover(loaderData.code) : null; return { meta: loaderData
     ? [{ title: `${loaderData.name} — Experience The Gambia | NaTAA Gambia` }, { name: "description", content: `${loaderData.count} traditional and cultural experiences in The Gambia.` }, { property: "og:title", content: `${loaderData.name} — NaTAA Gambia` }, { property: "og:description", content: `${loaderData.count} traditional and cultural experiences in The Gambia.` }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }, ...(cover?.url.startsWith("https://") ? [{ property: "og:image", content: cover.url }, { name: "twitter:image", content: cover.url }] : [])]
@@ -18,7 +20,12 @@ export const Route = createFileRoute("/experience/traditional/$collection")({
 
 function CollectionPage() {
   const c = Route.useLoaderData();
-  const { q = "" } = Route.useSearch();
+  const search = Route.useSearch();
+  return c.code === "B" ? <CulinaryCollection search={search} /> : <StandardCollection q={search.q ?? ""} />;
+}
+
+function StandardCollection({ q }: { q: string }) {
+  const c = Route.useLoaderData();
   const navigate = useNavigate();
   const meta = collectionMeta[c.code];
   const cover = collectionCover(c.code);

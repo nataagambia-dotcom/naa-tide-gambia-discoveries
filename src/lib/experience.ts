@@ -19,11 +19,11 @@ export const findCollection = (code: string) => expCollections.find(c => c.code.
 export const expsInCollection = (code: string) => traditional.filter(e => e.collection === code);
 export const findRegen = (slug: string) => regenerative.find(r => r.slug === slug);
 
-/** Collection B is split into its culinary subsections, in record order. */
+/** Collection B is split into its culinary subsections, ordered by subsection code. */
 export function subsections(code: string) {
   const map = new Map<string, TraditionalExp[]>();
   for (const e of expsInCollection(code)) { const k = e.sub || ""; map.set(k, [...(map.get(k) ?? []), e]); }
-  return [...map.entries()].map(([name, items]) => ({ name, code: items[0]?.subCode ?? "", items }));
+  return [...map.entries()].map(([name, items]) => ({ name, code: items[0]?.subCode ?? "", items })).sort((x, y) => x.code.localeCompare(y.code));
 }
 
 /** First photo in a collection, used as its cover. */

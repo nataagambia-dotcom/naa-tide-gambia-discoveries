@@ -273,3 +273,8 @@
 - [x] Add interest and participation discovery, the four-chapter journey, multi-experience booking requests and the existing Challenge record button.
 - [x] Verify menu links, search, interests, collections, directory, profiles and desktop/phone layouts.
 - [ ] Send booking requests to the owner (owner chose to keep sending off for now; waiting for a WhatsApp number, email address or form link).
+
+## Culinary experiences (Collection B)
+- [x] Five culinary collections page with colour-coded filter, search and credited photos
+- [x] Story-first food experience pages with chapters, participation choice, Challenge record and booking form
+- [ ] Booking delivery — waits on the owner choosing where requests are sent
