@@ -18,7 +18,7 @@
 {
 "code": "D",
 "name": "Traditional Crafts & Artisan Experiences",
-"count": 8
+"count": 9
 },
 {
 "code": "E",
@@ -4961,6 +4961,43 @@
 "page": "https://commons.wikimedia.org/wiki/File:1014067-Serrekunda_arena_for_wrestling-The_Gambia.jpg",
 "file": "1014067-Serrekunda arena for wrestling-The Gambia.jpg",
 "artist": "uploader Atamari has eMail-contact with the photograph „sachara“",
+"license": "CC BY-SA 3.0"
+},
+"gallery": []
+},
+{
+"id": "NATAA-EXP133",
+"number": "133",
+"collection": "D",
+"sub": "",
+"subCode": "",
+"title": "Create Your Own Traditional Gambian Outfit",
+"subtitle": "Meet Local Tailors and Create Your Own Personalised Outfit",
+"intro": "Meet local tailors and create your own personalised outfit. Meet a local maker and discover the care, patience and creativity behind the craft.",
+"chapters": [
+{
+"title": "Meet the artisan",
+"text": "Meet your host and learn about their craft and workshop."
+},
+{
+"title": "Discover materials and tools",
+"text": "Explore the materials and tools selected by your host."
+},
+{
+"title": "Learn the techniques",
+"text": "Watch the technique and practise suitable steps under guidance."
+},
+{
+"title": "Create and share",
+"text": "Discuss your finished work and what you have learned; taking a piece home depends on the workshop arrangements."
+}
+],
+"access": "Confirm host availability, access and photography permissions before visiting",
+"photo": {
+"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Men_who_are_sewing_clothing_in_Banjul_Gambia.jpg/960px-Men_who_are_sewing_clothing_in_Banjul_Gambia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"page": "https://commons.wikimedia.org/wiki/File:Men_who_are_sewing_clothing_in_Banjul_Gambia.jpg",
+"file": "Men who are sewing clothing in Banjul Gambia.jpg",
+"artist": "Peter van der Sluijs",
 "license": "CC BY-SA 3.0"
 },
 "gallery": []

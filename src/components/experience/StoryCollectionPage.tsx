@@ -2,6 +2,8 @@ import type { CSSProperties } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { ImmersiveShell, PhotoCredit } from "@/components/experience/immersive";
+import { modes } from "@/lib/cultural-immersive";
+import { storyModeColours } from "@/lib/culinary";
 import { collectionCover, expSlug, type TraditionalExp } from "@/lib/experience";
 import { shownStoryGroups, storyExperiences, storyGroups, type StoryCollection, type StoryGroup, type StoryHeading, type StorySearch } from "@/lib/story-collections";
 
@@ -44,17 +46,17 @@ export function StoryCollectionPage({ collection, search }: { collection: StoryC
     <Link to="/experience/cultural-immersive" search={{}} className="cul-back"><ArrowLeft aria-hidden="true" />All immersive collections</Link>
     <section className="cul-hero">
       <div><span className="cul-tag">{copy.tag}</span>{copy.eyebrow && <p className="cul-eyebrow">{copy.eyebrow}</p>}
-        <h1>{copy.title}</h1><p>{copy.intro}</p>{copy.tagline && <p className="cul-tagline">{copy.tagline}</p>}
+        <h1>{copy.title}</h1>{copy.intro && <p>{copy.intro}</p>}{copy.tagline && <p className="cul-tagline">{copy.tagline}</p>}
         {copy.cta && <a href="#story-list" className="cul-cta">{copy.cta} <ArrowRight aria-hidden="true" /></a>}</div>
       <div className="cul-hero-photo">{cover && <img src={cover.url} alt="" width={900} height={420} fetchPriority="high" decoding="async" />}
         <div className="cul-orb"><b>{total}</b><span>Experiences</span></div></div>
     </section>
     <p className="cul-credit"><PhotoCredit photo={cover} /></p>
     {copy.story && <section className="cul-ostory"><h2>The Story</h2><p>{copy.story}</p></section>}
-    <section className="cul-browse">{copy.browse && <Heading heading={copy.browse} />}<Mosaic groups={all} q={q} collection={params.collection} /></section>
+    {!collection.noMosaic && <section className="cul-browse">{copy.browse && <Heading heading={copy.browse} />}<Mosaic groups={all} q={q} collection={params.collection} /></section>}
     <nav className="cul-filters" id="story-list" aria-label={copy.navLabel}>
       <Link to={to} params={params} search={keep} resetScroll={false} aria-current={section ? undefined : "true"}>All Experiences ({total})</Link>
-      {all.map(g => <Link key={g.code} to={to} params={params} search={{ section: g.code.toLowerCase(), ...keep }} resetScroll={false} style={tone(g.tone)} aria-current={section === g.code.toLowerCase() ? "true" : undefined}>{g.tab} ({g.items.length})</Link>)}
+      {all.map(g => <Link key={g.code} to={to} params={params} search={{ section: g.code.toLowerCase(), ...keep }} resetScroll={false} style={tone(g.tone)} aria-current={section === g.code.toLowerCase() ? "true" : undefined}>{g.icon && <span aria-hidden="true">{g.icon}</span>}{g.tab} ({g.items.length})</Link>)}
     </nav>
     <div className="cul-search">
       <input type="search" value={q} placeholder={copy.searchPlaceholder} aria-label={copy.searchLabel}
@@ -68,5 +70,7 @@ export function StoryCollectionPage({ collection, search }: { collection: StoryC
         {g.items.length ? <div className="cul-cards">{g.items.map(e => <StoryCard key={e.id} exp={e} group={g} />)}</div> : <p className="cul-empty">No matching experiences in this collection.</p>}
       </section>)}
     {copy.bottom && <section className="cul-browse cul-bottom"><Heading heading={copy.bottom} /><Mosaic groups={all} q="" collection={params.collection} /></section>}
+    {copy.closing && <section className="cul-closing"><div><h2>{copy.closing.title}</h2><p>{copy.closing.text}</p></div>
+      <div>{modes.map(item => <a key={item.id} href="#story-list" style={{ background: storyModeColours[item.id] }}>{item.label}</a>)}<a href="#story-list" className="cul-closing-book">{copy.closing.book}</a></div></section>}
   </ImmersiveShell>;
 }

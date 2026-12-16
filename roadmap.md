@@ -282,3 +282,8 @@
 ## Music, dance & performing arts (Collection C)
 - [x] Purple collection page with five groups, filter and search, on the shared story-first pages
 - [x] Story-first music experience pages with chapters, participation choice, booking form and Challenge record
+
+## Crafts & artisan experiences (Collection D)
+- [x] Cream artisan collection page with seven craft filters and the tailoring experience (EXP133) from the supplied file
+- [ ] Fuller story and chapters for EXP133, and closer-matching photos for carving, basketry, pottery, weaving and beadwork — waits on the owner
+
