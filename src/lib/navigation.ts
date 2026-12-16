@@ -85,7 +85,8 @@ export const cultureMenuImages: Record<string, string> = {
 
 export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders";
 export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia";
-export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: ExplorePath | "/things-to-do/mice" | "/things-to-do/cruise-visitors" };
+export type MenuDest = ExplorePath | "/things-to-do" | "/things-to-do/beach-and-coast" | "/things-to-do/nature-wildlife" | "/things-to-do/soft-adventure" | "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel" | "/halal-travel" | "/things-to-do/mice" | "/things-to-do/cruise-visitors" | "/experience" | "/experience/cultural-immersive" | "/experience/smiling-coast";
+export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: MenuDest };
 export type NavTab = { label: string; slug: string; tagline: string; intro: string; groups: NavGroup[]; hero?: string };
 
 export const slugify = (s: string) =>
@@ -122,15 +123,15 @@ export const leftTabs: NavTab[] = [
     label: "Things to Do", slug: "things-to-do", intro,
     tagline: "Find your next experience, from the Atlantic coast to the River Gambia and beyond.",
     groups: [
-      { title: "Beach & Coast", image: t_coast.url, items: [] },
-      { title: "Nature & Wildlife", image: t_nature.url, items: [] },
-      { title: "Adventure", image: adventureHorse, items: [] },
-      { title: "Wellness & Spa", image: t_relax.url, items: [] },
-      { title: "Dine", image: t_food.url, items: [] },
-      { title: "Sports", image: t_sports.url, items: [] },
-      { title: "Family Activities", image: t_family.url, items: [] },
-      { title: "Sustainable Travel", image: t_sustainable.url, items: [] },
-      { title: "Halal Travel", image: t_halal.url, items: [] },
+      { title: "Beach & Coast", to: "/things-to-do/beach-and-coast", image: t_coast.url, items: [] },
+      { title: "Nature & Wildlife", to: "/things-to-do/nature-wildlife", image: t_nature.url, items: [] },
+      { title: "Adventure", to: "/things-to-do/soft-adventure", image: adventureHorse, items: [] },
+      { title: "Wellness & Spa", to: "/things-to-do/relaxation", image: t_relax.url, items: [] },
+      { title: "Dine", to: "/things-to-do/dine", image: t_food.url, items: [] },
+      { title: "Sports", to: "/things-to-do/sports", image: t_sports.url, items: [] },
+      { title: "Family Activities", to: "/things-to-do/family", image: t_family.url, items: [] },
+      { title: "Sustainable Travel", to: "/things-to-do/sustainable-travel", image: t_sustainable.url, items: [] },
+      { title: "Halal Travel", to: "/halal-travel", image: t_halal.url, items: [] },
       { title: "MICE", to: "/things-to-do/mice", image: t_mice.url, items: [] },
       { title: "Cruise Visitors", to: "/things-to-do/cruise-visitors", image: t_cruise.url, items: [] },
     ],
@@ -142,9 +143,9 @@ export const rightTabs: NavTab[] = [
     label: "Experience The Gambia", slug: "experience", intro, hero: expHero.url,
     tagline: "Three distinct journeys into living traditions and the warmth of the Smiling Coast.",
     groups: [
-      { title: "Cultural Immersive Experiences", image: eCultural.url, items: ["Traditional Wedding Ceremonies & Bridal Attire", "Traditional Food & Culinary", "Music, Dance & Performing Arts", "Crafts & Artisan Experiences", "Community Life & Rural", "Religious & Cultural", "Festivals & Celebrations", "Traditional Skills & Knowledge", "Traditional Sports & Recreation"] },
-      { title: "Regenerative Experiences", image: eRegen.url, items: ["Nature & Wildlife Conservation", "Support Women's Enterprises", "Hands-On Traditional Cooking", "Reviving Heritage", "Environmental Restoration", "Regenerative Agritourism", "Regenerative Volunteerism", "Circular Skillcation"] },
-      { title: "The Smiling Coast Experience", image: eSmiling.url, items: ["Warm Welcome", "River Heritage", "Taste of West Africa", "A Year on the Smiling Coast"] },
+      { title: "Cultural Immersive Experiences", to: "/experience/cultural-immersive", image: eCultural.url, items: ["Traditional Wedding Ceremonies & Bridal Attire", "Traditional Food & Culinary", "Music, Dance & Performing Arts", "Crafts & Artisan Experiences", "Community Life & Rural", "Religious & Cultural", "Festivals & Celebrations", "Traditional Skills & Knowledge", "Traditional Sports & Recreation"] },
+      { title: "Regenerative Experiences", to: "/experience", image: eRegen.url, items: ["Nature & Wildlife Conservation", "Support Women's Enterprises", "Hands-On Traditional Cooking", "Reviving Heritage", "Environmental Restoration", "Regenerative Agritourism", "Regenerative Volunteerism", "Circular Skillcation"] },
+      { title: "The Smiling Coast Experience", to: "/experience/smiling-coast", image: eSmiling.url, items: ["Warm Welcome", "River Heritage", "Taste of West Africa", "A Year on the Smiling Coast"] },
     ],
   },
   {

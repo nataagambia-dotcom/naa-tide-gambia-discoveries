@@ -267,3 +267,9 @@
 # Cruise Visitors reference design
 - [x] Add the eight supplied collections, island-capital welcome, shopping tips and expandable practical guide using existing credited records.
 - [x] Verify menu navigation, all collections, guide accordions, record links and desktop/phone layouts; all 356 site tests pass.
+
+# Cultural Immersive Experiences reference design
+- [x] Build the supplied overview, collection, directory and experience-profile screens on the existing 132 records, stories, culinary subdivisions and credited photographs.
+- [x] Add interest and participation discovery, the four-chapter journey, multi-experience booking requests and the existing Challenge record button.
+- [x] Verify menu links, search, interests, collections, directory, profiles and desktop/phone layouts.
+- [ ] Send booking requests to the owner (owner chose to keep sending off for now; waiting for a WhatsApp number, email address or form link).

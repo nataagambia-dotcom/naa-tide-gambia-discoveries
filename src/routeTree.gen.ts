@@ -49,6 +49,8 @@ import { Route as CultureHeritageCollectionRouteImport } from './routes/culture-
 import { Route as DiscoverSlugRouteImport } from './routes/discover.$slug'
 import { Route as ExperienceIndexRouteImport } from './routes/experience/index'
 import { Route as ExperienceIdRouteImport } from './routes/experience/$id'
+import { Route as ExperienceCulturalImmersiveRouteImport } from './routes/experience/cultural-immersive'
+import { Route as ExperienceDirectoryRouteImport } from './routes/experience/directory'
 import { Route as ExperienceSmilingCoastRouteImport } from './routes/experience/smiling-coast'
 import { Route as HeritageEntryIdRouteImport } from './routes/heritage.$entryId'
 import { Route as RegionsIndexRouteImport } from './routes/regions/index'
@@ -284,6 +286,17 @@ const ExperienceIdRoute = ExperienceIdRouteImport.update({
   path: '/experience/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ExperienceCulturalImmersiveRoute =
+  ExperienceCulturalImmersiveRouteImport.update({
+    id: '/experience/cultural-immersive',
+    path: '/experience/cultural-immersive',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ExperienceDirectoryRoute = ExperienceDirectoryRouteImport.update({
+  id: '/experience/directory',
+  path: '/experience/directory',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ExperienceSmilingCoastRoute = ExperienceSmilingCoastRouteImport.update({
   id: '/experience/smiling-coast',
   path: '/experience/smiling-coast',
@@ -489,6 +502,8 @@ export interface FileRoutesByFullPath {
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
+  '/experience/cultural-immersive': typeof ExperienceCulturalImmersiveRoute
+  '/experience/directory': typeof ExperienceDirectoryRoute
   '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
@@ -563,6 +578,8 @@ export interface FileRoutesByTo {
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
+  '/experience/cultural-immersive': typeof ExperienceCulturalImmersiveRoute
+  '/experience/directory': typeof ExperienceDirectoryRoute
   '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
@@ -638,6 +655,8 @@ export interface FileRoutesById {
   '/culture-heritage/$collection': typeof CultureHeritageCollectionRoute
   '/discover/$slug': typeof DiscoverSlugRoute
   '/experience/$id': typeof ExperienceIdRoute
+  '/experience/cultural-immersive': typeof ExperienceCulturalImmersiveRoute
+  '/experience/directory': typeof ExperienceDirectoryRoute
   '/experience/smiling-coast': typeof ExperienceSmilingCoastRoute
   '/heritage/$entryId': typeof HeritageEntryIdRoute
   '/regions/$region': typeof RegionsRegionRoute
@@ -714,6 +733,8 @@ export interface FileRouteTypes {
     | '/culture-heritage/$collection'
     | '/discover/$slug'
     | '/experience/$id'
+    | '/experience/cultural-immersive'
+    | '/experience/directory'
     | '/experience/smiling-coast'
     | '/heritage/$entryId'
     | '/regions/$region'
@@ -788,6 +809,8 @@ export interface FileRouteTypes {
     | '/culture-heritage/$collection'
     | '/discover/$slug'
     | '/experience/$id'
+    | '/experience/cultural-immersive'
+    | '/experience/directory'
     | '/experience/smiling-coast'
     | '/heritage/$entryId'
     | '/regions/$region'
@@ -862,6 +885,8 @@ export interface FileRouteTypes {
     | '/culture-heritage/$collection'
     | '/discover/$slug'
     | '/experience/$id'
+    | '/experience/cultural-immersive'
+    | '/experience/directory'
     | '/experience/smiling-coast'
     | '/heritage/$entryId'
     | '/regions/$region'
@@ -937,6 +962,8 @@ export interface RootRouteChildren {
   CultureHeritageCollectionRoute: typeof CultureHeritageCollectionRoute
   DiscoverSlugRoute: typeof DiscoverSlugRoute
   ExperienceIdRoute: typeof ExperienceIdRoute
+  ExperienceCulturalImmersiveRoute: typeof ExperienceCulturalImmersiveRoute
+  ExperienceDirectoryRoute: typeof ExperienceDirectoryRoute
   ExperienceSmilingCoastRoute: typeof ExperienceSmilingCoastRoute
   HeritageEntryIdRoute: typeof HeritageEntryIdRoute
   RegionsRegionRoute: typeof RegionsRegionRoute
@@ -1257,6 +1284,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ExperienceIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/experience/cultural-immersive': {
+      id: '/experience/cultural-immersive'
+      path: '/experience/cultural-immersive'
+      fullPath: '/experience/cultural-immersive'
+      preLoaderRoute: typeof ExperienceCulturalImmersiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/experience/directory': {
+      id: '/experience/directory'
+      path: '/experience/directory'
+      fullPath: '/experience/directory'
+      preLoaderRoute: typeof ExperienceDirectoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/experience/smiling-coast': {
       id: '/experience/smiling-coast'
       path: '/experience/smiling-coast'
@@ -1521,6 +1562,8 @@ const rootRouteChildren: RootRouteChildren = {
   CultureHeritageCollectionRoute: CultureHeritageCollectionRoute,
   DiscoverSlugRoute: DiscoverSlugRoute,
   ExperienceIdRoute: ExperienceIdRoute,
+  ExperienceCulturalImmersiveRoute: ExperienceCulturalImmersiveRoute,
+  ExperienceDirectoryRoute: ExperienceDirectoryRoute,
   ExperienceSmilingCoastRoute: ExperienceSmilingCoastRoute,
   HeritageEntryIdRoute: HeritageEntryIdRoute,
   RegionsRegionRoute: RegionsRegionRoute,

@@ -22,7 +22,7 @@ describe("Photo dropdown interactions", () => {
       const panel = screen.getAllByRole("region", { name: `${tab.label} categories` })[0];
       const first = tab.slug === "beyond" ? "Hidden Gems" : tab.slug === "visit" ? "Beginner’s guide" : tab.slug === "culture-heritage" ? "Peoples & Languages" : tab.groups[0]?.title;
       if (!panel || !first) throw new Error("Missing dropdown cards");
-      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do/beach-and-coast", experience: "/experience", beyond: "/beyond/hidden-gems", stories: "/stories/historians-chair", visit: "/visit" };
+      const destinations: Record<string, string> = { explore: "/tourism-sites", "culture-heritage": "/culture-heritage/peoples", "things-to-do": "/things-to-do/beach-and-coast", experience: "/experience/cultural-immersive", beyond: "/beyond/hidden-gems", stories: "/stories/historians-chair", visit: "/visit" };
       expect(within(panel).getByRole("link", { name: `Open ${first}` }).getAttribute("href")).toBe(destinations[tab.slug]);
       expect(within(panel).queryAllByRole("list")).toHaveLength(0);
       fireEvent.click(within(panel).getByRole("button", { name: "Close dropdown" }));
@@ -55,6 +55,14 @@ describe("Photo dropdown interactions", () => {
     fireEvent.click(screen.getAllByRole("button", { name: "Things to Do" })[0] ?? (() => { throw new Error("Missing trigger"); })());
     const panel = screen.getByRole("region", { name: "Things to Do categories" });
     for (const [name, href] of [["Wellness & Spa", "/things-to-do/relaxation"], ["Dine", "/things-to-do/dine"], ["Sports", "/things-to-do/sports"], ["Family Activities", "/things-to-do/family"], ["Sustainable Travel", "/things-to-do/sustainable-travel"], ["MICE", "/things-to-do/mice"], ["Cruise Visitors", "/things-to-do/cruise-visitors"]]) {
+      expect(within(panel).getByRole("link", { name: `Open ${name}` }).getAttribute("href")).toBe(href);
+    }
+  });
+  it("gives each Experience The Gambia card its own explicit destination", () => {
+    render(<SiteHeader />);
+    fireEvent.click(screen.getAllByRole("button", { name: "Experience The Gambia" })[0] ?? (() => { throw new Error("Missing trigger"); })());
+    const panel = screen.getByRole("region", { name: "Experience The Gambia categories" });
+    for (const [name, href] of [["Cultural Immersive Experiences", "/experience/cultural-immersive"], ["Regenerative Experiences", "/experience"], ["The Smiling Coast Experience", "/experience/smiling-coast"]]) {
       expect(within(panel).getByRole("link", { name: `Open ${name}` }).getAttribute("href")).toBe(href);
     }
   });
