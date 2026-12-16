@@ -5,7 +5,7 @@ export const escapeGroups = [
   { id: "cross-border", title: "Close Cross-Border Escapes", items: ["fathala-wildlife-reserve", "saloum-delta", "toubacouta", "missirah", "sipo-island", "kousmar-island"] },
   { id: "southern-senegal", title: "Southern Senegal Coast & Culture", items: ["kafountine", "cap-skirring", "oussouye-jola-cultural-landscapes"] },
   { id: "dakar", title: "Dakar & Surrounds", items: ["dakar", "african-renaissance-monument", "museum-of-black-civilisations", "goree-island", "lake-retba", "bandia-wildlife-reserve"] },
-  { id: "extended", title: "Extended Senegal Adventures", items: ["saint-louis", "dindefelo-waterfalls", "bassari-country", "niokolo-koba-national-park"] },
+  { id: "extended", title: "Extended Senegal Adventures", items: ["saint-louis", "lompoul-desert", "dindefelo-waterfalls", "bassari-country", "niokolo-koba-national-park"] },
 ];
 
 export const escapeDestinations: Record<string, { name: string; summary: string; lat: number; lng: number; query: string }> = {
@@ -26,6 +26,7 @@ export const escapeDestinations: Record<string, { name: string; summary: string;
   "lake-retba": { name: "Lake Retba – Lac Rose", summary: "Famous pink lake", lat: 14.835, lng: -17.234, query: "Lake Retba, Senegal" },
   "bandia-wildlife-reserve": { name: "Bandia Wildlife Reserve", summary: "Safari close to Dakar", lat: 14.584, lng: -17.018, query: "Reserve de Bandia, Senegal" },
   "saint-louis": { name: "Saint-Louis", summary: "UNESCO colonial island city", lat: 16.032, lng: -16.504, query: "Saint-Louis Island, Senegal" },
+  "lompoul-desert": { name: "Lompoul Desert", summary: "Orange-gold sand dunes", lat: 15.458, lng: -16.716, query: "Desert de Lompoul, Senegal" },
   "dindefelo-waterfalls": { name: "Dindéfélo Waterfalls", summary: "Scenic waterfalls in the southeast", lat: 12.375, lng: -12.322, query: "Dindefelo Waterfalls, Senegal" },
   "bassari-country": { name: "Bassari Country", summary: "Terraced landscapes & Bassari culture", lat: 12.604, lng: -12.815, query: "Salemata, Bassari Country, Senegal" },
   "niokolo-koba-national-park": { name: "Niokolo-Koba National Park", summary: "Large wilderness & wildlife park", lat: 13.073, lng: -12.727, query: "Niokolo-Koba National Park, Senegal" },

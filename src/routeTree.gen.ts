@@ -42,6 +42,7 @@ import { Route as WondersOfTheGambiaRouteImport } from './routes/wonders-of-the-
 import { Route as ApiAssistantRouteImport } from './routes/api/assistant'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
+import { Route as BeyondSenegambiaRouteImport } from './routes/beyond/senegambia'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
 import { Route as ClassificationTierRouteImport } from './routes/classification/$tier'
 import { Route as ClassificationFrameworkRouteImport } from './routes/classification/framework'
@@ -252,6 +253,11 @@ const BeyondIndexRoute = BeyondIndexRouteImport.update({
 const BeyondCollectionRoute = BeyondCollectionRouteImport.update({
   id: '/beyond/$collection',
   path: '/beyond/$collection',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeyondSenegambiaRoute = BeyondSenegambiaRouteImport.update({
+  id: '/beyond/senegambia',
+  path: '/beyond/senegambia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ClassificationIndexRoute = ClassificationIndexRouteImport.update({
@@ -523,6 +529,7 @@ export interface FileRoutesByFullPath {
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
+  '/beyond/senegambia': typeof BeyondSenegambiaRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
@@ -603,6 +610,7 @@ export interface FileRoutesByTo {
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
+  '/beyond/senegambia': typeof BeyondSenegambiaRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
@@ -684,6 +692,7 @@ export interface FileRoutesById {
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
+  '/beyond/senegambia': typeof BeyondSenegambiaRoute
   '/classification/$tier': typeof ClassificationTierRoute
   '/classification/framework': typeof ClassificationFrameworkRoute
   '/classification/list': typeof ClassificationListRoute
@@ -766,6 +775,7 @@ export interface FileRouteTypes {
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
+    | '/beyond/senegambia'
     | '/classification/$tier'
     | '/classification/framework'
     | '/classification/list'
@@ -846,6 +856,7 @@ export interface FileRouteTypes {
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
+    | '/beyond/senegambia'
     | '/classification/$tier'
     | '/classification/framework'
     | '/classification/list'
@@ -926,6 +937,7 @@ export interface FileRouteTypes {
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
+    | '/beyond/senegambia'
     | '/classification/$tier'
     | '/classification/framework'
     | '/classification/list'
@@ -1007,6 +1019,7 @@ export interface RootRouteChildren {
   WondersOfTheGambiaRoute: typeof WondersOfTheGambiaRoute
   ApiAssistantRoute: typeof ApiAssistantRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
+  BeyondSenegambiaRoute: typeof BeyondSenegambiaRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
   ClassificationFrameworkRoute: typeof ClassificationFrameworkRoute
   ClassificationListRoute: typeof ClassificationListRoute
@@ -1286,6 +1299,13 @@ declare module '@tanstack/react-router' {
       path: '/beyond/$collection'
       fullPath: '/beyond/$collection'
       preLoaderRoute: typeof BeyondCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beyond/senegambia': {
+      id: '/beyond/senegambia'
+      path: '/beyond/senegambia'
+      fullPath: '/beyond/senegambia'
+      preLoaderRoute: typeof BeyondSenegambiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/classification/': {
@@ -1639,6 +1659,7 @@ const rootRouteChildren: RootRouteChildren = {
   WondersOfTheGambiaRoute: WondersOfTheGambiaRoute,
   ApiAssistantRoute: ApiAssistantRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
+  BeyondSenegambiaRoute: BeyondSenegambiaRoute,
   ClassificationTierRoute: ClassificationTierRoute,
   ClassificationFrameworkRoute: ClassificationFrameworkRoute,
   ClassificationListRoute: ClassificationListRoute,

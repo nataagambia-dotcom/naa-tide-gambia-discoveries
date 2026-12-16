@@ -1,8 +1,42 @@
 [
-  { "source": "Travel Guide", "text": "Planning your first trip to The Gambia: seasons, getting around and where to start", "to": "/travel-news" },
-  { "source": "Heritage", "text": "Tracing roots: a visitor's guide to Kunta Kinteh Island, Albreda and Juffureh", "to": "/travel-news" },
-  { "source": "Nature", "text": "Birding season is here: where to see The Gambia's 600+ species", "to": "/travel-news" },
-  { "source": "Food & Culture", "text": "Gambian dishes you must try on your visit", "to": "/travel-news" },
-  { "source": "What's Happening", "text": "The Smiling Coast calendar: festivals and seasonal experiences month by month", "to": "/whats-happening" },
-  { "source": "NaTAA Registry", "text": "New sites keep joining the NaTAA tourism registry — explore every verified place", "to": "/tourism-sites" }
+ {
+  "source": "Getting Here",
+  "text": "Banjul and Dakar by sea: trial voyages completed for the new ferry link between the two capitals",
+  "to": "/travel-news/banjul-dakar-sea-link"
+ },
+ {
+  "source": "Regional Tourism",
+  "text": "The Gambia and Senegal team up on tourism: one journey, two countries",
+  "to": "/travel-news/gambia-senegal-joint-tourism"
+ },
+ {
+  "source": "Travel Guide",
+  "text": "Planning your first trip to The Gambia: seasons, getting around and where to start",
+  "to": "/travel-news"
+ },
+ {
+  "source": "Heritage",
+  "text": "Tracing roots: a visitor's guide to Kunta Kinteh Island, Albreda and Juffureh",
+  "to": "/travel-news"
+ },
+ {
+  "source": "Nature",
+  "text": "Birding season is here: where to see The Gambia's 600+ species",
+  "to": "/travel-news"
+ },
+ {
+  "source": "Food & Culture",
+  "text": "Gambian dishes you must try on your visit",
+  "to": "/travel-news"
+ },
+ {
+  "source": "What's Happening",
+  "text": "The Smiling Coast calendar: festivals and seasonal experiences month by month",
+  "to": "/whats-happening"
+ },
+ {
+  "source": "NaTAA Registry",
+  "text": "New sites keep joining the NaTAA tourism registry — explore every verified place",
+  "to": "/tourism-sites"
+ }
 ]

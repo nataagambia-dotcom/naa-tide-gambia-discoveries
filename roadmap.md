@@ -313,3 +313,8 @@
 - [x] Move the cooking feature from the front page into Sustainable Travel
 - [x] "Stops along the way" on every place page
 - [x] Add a starting-site choice beneath the town choice and verify both journeys on desktop and phone
+
+# Nearby Escapes: Senegambia
+- [x] Front-page invitation to start a Senegal journey in The Gambia
+- [x] Senegambia page: sea, air and road, corridors, destinations, border essentials, news with sources
+- [x] Lompoul Desert added to Nearby Escapes; ferry and joint tourism updates in Travel News and the ticker

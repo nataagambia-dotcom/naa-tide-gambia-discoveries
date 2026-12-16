@@ -9,5 +9,5 @@
 - Top Picks & Hotspots data lives in src/data/top-picks.json (listings, areas, partners) from the user's research file; partner photos are real files in public/partners, and listings without their own photo show a labelled "Area photo" of their town. Why: portability and honest photo use.
 - Tourism map pins live in src/data/map-points.json (keyed by permanent site key, from the user's map file) and render with Leaflet + OpenStreetMap tiles, imported client-side only. Why: keyless, portable, SSR-safe.
 - Things to Do (tab 03) data lives in src/data/things-to-do.json (26 collections, 2 sections) with photos as real files in public/things-to-do; guide pages derive from collection guide names. Why: portability; user's Tab 03 design file.
-- Gambia Travel News articles live in src/data/travel-news.json (pages /travel-news); the home ticker sits above the home news cards. Why: one editable source until a backend exists.
+- Gambia Travel News articles live in src/data/travel-news.json (pages /travel-news), each with a `sources` list of published reports (empty for NaTAA guides); the home ticker sits above the home news cards. Why: one editable source until a backend exists.
 - News ticker items: src/data/tourism-news.json. Why: editable until a backend exists.

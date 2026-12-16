@@ -18,6 +18,7 @@ import { HomeNewsletter, HomeSocialGallery, HomeSupport } from "@/components/hom
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { tourismSites } from "@/lib/tourism";
 import { HomeDomesticTourism } from "@/components/home/HomeDomesticTourism";
+import { HomeSenegambia } from "@/components/home/HomeSenegambia";
 import { HomeDock } from "@/components/home/HomeDock";
 import statSites from "@/assets/menu/culture-historic.jpg.asset.json";
 import statExp from "@/assets/menu/exp-cultural.jpg.asset.json";
@@ -86,6 +87,7 @@ function Index() {
         <HomeExperienceCollage />
         <DiscoverGambia />
         <HomeDomesticTourism />
+        <HomeSenegambia />
         <HomeOffSeason />
         <HomeHappening />
         <HomeStory />

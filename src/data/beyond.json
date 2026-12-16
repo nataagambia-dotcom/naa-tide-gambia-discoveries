@@ -2382,6 +2382,10 @@
    },
    {
     "type": "item",
+    "id": "lompoul-desert"
+   },
+   {
+    "type": "item",
     "id": "dindefelo-waterfalls"
    },
    {
@@ -2815,6 +2819,26 @@
       "credit": "Photo: Jeff Attaway from Dakar, Senegal / Wikimedia Commons (CC BY 2.0)",
       "source": "https://commons.wikimedia.org/wiki/File:Pont_faidherbe2.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+     }
+    ]
+   },
+   {
+    "label": "ESCAPE 21",
+    "title": "Lompoul Desert (Désert de Lompoul) — Orange-Gold Dunes Between Dakar and Saint-Louis",
+    "paras": [
+     "The Lompoul Desert (Désert de Lompoul) is a compact, 18-square-kilometer expanse of orange-gold sand dunes located in northwestern Senegal, roughly halfway between Dakar and Saint-Louis."
+    ],
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=Dakar%2C%20Senegal&destination=Desert%20de%20Lompoul%2C%20Senegal&travelmode=driving",
+    "howTo": "From Dakar, follow the road north towards Saint-Louis; the dunes lie roughly halfway between the two cities, so Lompoul pairs naturally with a Dakar or Saint-Louis stay.",
+    "id": "lompoul-desert",
+    "photos": [
+     {
+      "url": "/__l5e/assets-v1/cd8df5fd-4384-4341-85e0-afd1b9c01bec/lompoul-desert.jpg",
+      "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2017-06_Lompoul_Desert_2.jpg/1280px-2017-06_Lompoul_Desert_2.jpg",
+      "alt": "Orange-gold sand dunes of the Lompoul Desert, Senegal",
+      "credit": "Photo: Mich-nguyen / Wikimedia Commons (CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:2017-06_Lompoul_Desert_2.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
      }
     ]
    }

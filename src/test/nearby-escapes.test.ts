@@ -16,14 +16,14 @@ describe("Nearby Escapes destination grouping", () => {
     expect(escapeGroups.find(g => g.id === "dakar")?.items).toEqual(["dakar", "african-renaissance-monument", "museum-of-black-civilisations", "goree-island", "lake-retba", "bandia-wildlife-reserve"]);
   });
   it("starts extended adventures with Saint-Louis", () => {
-    expect(escapeGroups.find(g => g.id === "extended")?.items).toEqual(["saint-louis", "dindefelo-waterfalls", "bassari-country", "niokolo-koba-national-park"]);
+    expect(escapeGroups.find(g => g.id === "extended")?.items).toEqual(["saint-louis", "lompoul-desert", "dindefelo-waterfalls", "bassari-country", "niokolo-koba-national-park"]);
   });
-  it("includes all 20 destinations once and isolates a chosen group", () => {
+  it("includes all 21 destinations once and isolates a chosen group", () => {
     const collection = findBeyond("nearby-escapes");
     if (!collection) throw new Error("Nearby Escapes missing");
     const allIds = escapeChapters(collection, "").flatMap(c => c.blocks.map(b => b.id));
-    expect(allIds).toHaveLength(20);
-    expect(new Set(allIds).size).toBe(20);
+    expect(allIds).toHaveLength(21);
+    expect(new Set(allIds).size).toBe(21);
     expect(escapeChapters(collection, "southern-senegal").flatMap(c => c.blocks.map(b => b.id))).toEqual(["kafountine", "cap-skirring", "oussouye-jola-cultural-landscapes"]);
   });
   it("opens the islands themselves rather than their road-transfer gateways", () => {

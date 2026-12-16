@@ -24,6 +24,7 @@ function Article() {
         <img src={a.photo} alt="" width={1200} height={700} />
         <p className="tn-lead">{a.summary}</p>
         {a.body.map(p => <p key={p}>{p}</p>)}
+        {a.sources.length > 0 && <section className="tn-sources" aria-label="Sources"><h2>Sources</h2><ul>{a.sources.map(s => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a></li>)}</ul></section>}
         <a href={a.to} className="tn-all">Continue exploring <ArrowRight size={16} /></a>
       </main>
     </div>

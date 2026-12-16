@@ -98,6 +98,7 @@ export function HomeFooter() {
             and authentic experiences to a global audience.
           </p>
           <Link to="/discover-our-gambia" className="hf-about-link">Discover Your Gambia</Link><br />
+          <Link to="/beyond/senegambia" className="hf-about-link">Nearby Escapes: Senegambia</Link><br />
           <Link to="/digital-heritage" className="hf-about-link">Digital Heritage &amp; Local Knowledge</Link>
           <strong>Come. Experience. Belong.</strong>
           <div className="hf-socials" aria-label="NaTAA social media">

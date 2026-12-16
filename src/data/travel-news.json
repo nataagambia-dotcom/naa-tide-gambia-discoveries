@@ -1,6 +1,137 @@
 [
-  { "slug": "planning-your-first-trip", "category": "Travel Guides", "date": "2026-12-01", "title": "Planning Your First Trip to The Gambia: A Complete Guide", "summary": "Seasons, getting around, money and where to start: everything a first-time visitor to the Smiling Coast needs before booking.", "photo": "/discover/banjul.jpg", "body": ["The Gambia is compact, friendly and easy to explore. Most visitors arrive between November and May, when the dry season brings sunshine, festivals and the best birdwatching.", "Start on the coast around Banjul, Bakau and Kololi, then head upriver to discover stone circles, wetlands and village life. Use the NaTAA Smart Travel Planner to build a day-by-day route.", "Entry requirements, fees and opening hours can change, so always confirm details shortly before you travel."], "to": "/let-us-choose" },
-  { "slug": "kunta-kinteh-island-guide", "category": "Heritage", "date": "2026-11-24", "title": "Tracing Roots: A Visitor’s Guide to Kunta Kinteh Island", "summary": "How to visit the UNESCO World Heritage island and the villages of Albreda and Juffureh on the north bank of the River Gambia.", "photo": "/discover/juffureh.jpg", "body": ["Kunta Kinteh Island and its related sites are among the most moving places in West Africa, telling the story of the transatlantic slave trade.", "Most visitors combine the island with the museum at Albreda and a walk through Juffureh. Allow a full day from the coast.", "See the place dossier for directions, nearby sites and verified visitor information."], "to": "/tourism-sites" },
-  { "slug": "birding-season-2026", "category": "Nature", "date": "2026-11-17", "title": "Birding Season Is Here: Where to See The Gambia’s 600+ Species", "summary": "From coastal wetlands to the upriver forests, the best places and months to spot rollers, bee-eaters and kingfishers.", "photo": "/discover/tanji.jpg", "body": ["With more than 600 recorded bird species in a small country, The Gambia is one of Africa’s most rewarding birding destinations.", "Coastal reserves are easy half-day trips, while river journeys upcountry reveal a different world of wetland and forest birds.", "Local guides know the seasonal hotspots and help support conservation in their communities."], "to": "/themes" },
-  { "slug": "gambian-dishes-to-try", "category": "Food & Culture", "date": "2026-11-10", "title": "Gambian Dishes You Must Try on Your Visit", "summary": "Benachin, domoda, yassa and fresh grilled fish: a taste of the dishes that define Gambian hospitality.", "photo": "/discover/serrekunda.jpg", "body": ["Food is at the heart of Gambian life, and sharing a bowl is a sign of welcome.", "Look for benachin, the one-pot rice dish, rich peanut domoda, and tangy onion yassa. On the coast, fish grilled straight from the boats is a must.", "Explore halal and plant-based options in our gastronomy guides."], "to": "/halal-gastronomy" }
+ {
+  "slug": "banjul-dakar-sea-link",
+  "category": "Getting Here",
+  "date": "2026-12-16",
+  "title": "Banjul and Dakar by Sea: What We Know About the New Ferry Link",
+  "summary": "A direct sea route between the Gambian and Senegalese capitals has completed its trial voyages, opening a new way to see two countries in one journey.",
+  "photo": "/discover/banjul.jpg",
+  "body": [
+   "A direct sea link between Banjul and Dakar is close to welcoming passengers. According to The Gambia Journal and SenePlus, the Senegalese vessel Aguène, operated by the Senegalese Consortium of Maritime Activities (COSAMA), completed a return trial voyage between Dakar and Banjul on 17 and 18 November 2026, in the presence of Senegal’s Minister of Fisheries and Maritime Economy, Amy Mara Dieye, and Gambian maritime and port authorities.",
+   "ATQ News reported the welcome of a passenger and cargo vessel at the Banjul Ferry Terminal, hosted by Gambia Ferry Services, describing capacity for 206 passengers and 400 tons of cargo and a crossing of under five hours on a sea route last operated in the 1990s. The two capitals are about 160 km apart by sea.",
+   "COSAMA said after the trial that it was heading for a commercial launch in December 2026. At the time of those reports, sailing days, fares and passenger conditions had not yet been announced, so please confirm them with the operator before building a trip around the ferry.",
+   "For travellers, this adds a third way to link the two countries, beside the short flight and the overland road trip through the Saloum Delta. Start on the Smiling Coast, then carry on to Dakar, Gorée Island, the Pink Lake and the Lompoul Desert."
+  ],
+  "to": "/beyond/senegambia",
+  "sources": [
+   {
+    "label": "The Gambia Journal — Senegal-Gambia maritime link advances as Aguène completes trial voyage (24 Nov 2026)",
+    "url": "https://gambiaj.com/economy/transports/senegal-gambia-maritime-link-advances-as-aguene-completes-trial-voyage/"
+   },
+   {
+    "label": "SenePlus — Le navire Aguène valide son essai sur la ligne maritime Dakar-Banjul (20 Nov 2026)",
+    "url": "https://www.seneplus.com/article/le-navire-aguene-valide-son-essai-sur-la-ligne-maritime-dakar-banjul"
+   },
+   {
+    "label": "COSAMA — Recap of the Dakar–Banjul–Dakar trial voyage, 17–18 Nov 2026",
+    "url": "https://fr.linkedin.com/posts/cosama-sa-officiel_cosama-dakarbanjul-liaisonmaritime-activity-7529608277861494785-DdHH"
+   },
+   {
+    "label": "ATQ News — New vessel set to transform sea travel and trade between The Gambia and Senegal (19 Nov 2026)",
+    "url": "https://atqnews.com/africa-new-casamance-vessel-set-to-transform-sea-travel-and-trade-between-the-gambia-and-senegal/"
+   },
+   {
+    "label": "I Love Sénégal — Dakar-Banjul : une liaison maritime en préparation",
+    "url": "https://ilove-senegal.com/dakar-banjul-une-liaison-maritime-en-preparation/"
+   }
+  ]
+ },
+ {
+  "slug": "gambia-senegal-joint-tourism",
+  "category": "Regional Tourism",
+  "date": "2026-12-15",
+  "title": "Two Countries, One Journey: The Gambia and Senegal Team Up on Tourism",
+  "summary": "From a presidential agreement to a joint technical committee and shared holiday packages, 2026 has been a landmark year for Senegambian tourism.",
+  "photo": "/discover/barra.jpg",
+  "body": [
+   "The Gambia and Senegal spent 2026 turning a shared history into shared travel. On 13 June 2026, Presidents Adama Barrow and Bassirou Diomaye Diakhar Faye closed the 4th Senegalo-Gambian Presidential Council in Dakar with new cooperation agreements that include culture and tourism, according to the Office of the President of The Gambia.",
+   "In July, a Gambian tourism delegation in Dakar agreed with Senegal’s Ministry of Tourism and the Senegalese Tourism Promotion Agency (ASPT) to set up a Joint Tourism Technical Committee, reported VoyagesAfriq and travelnews.africa. It is meant to follow up on air links, cross-border travel and industry partnerships between the two destinations.",
+   "The Voice reported that the same mission met Senegalese tourist guides to discuss border procedures, ferry services, checkpoints and yellow fever certificates for visitors to Fathala.",
+   "In September, the Gambia Tourism Board hosted Senegalese travel agents and tour operators on a five-day familiarisation visit, so that they can build packages combining The Gambia and Senegal as one multi-destination holiday, The Voice reported.",
+   "For visitors, the message is simple: begin in The Gambia, then continue into Senegal by sea, air or road."
+  ],
+  "to": "/beyond/senegambia",
+  "sources": [
+   {
+    "label": "Office of the President of The Gambia — The Gambia, Senegal seal new cooperation agreements (13 Jun 2026)",
+    "url": "https://op.gov.gm/gambia-senegal-seal-new-cooperation-agreements"
+   },
+   {
+    "label": "VoyagesAfriq — Gambia and Senegal deepen tourism cooperation with new Joint Technical Committee (25 Jul 2026)",
+    "url": "https://voyagesafriq.com/2026/07/25/gambia-and-senegal-deepen-tourism-cooperation-with-new-joint-technical-committee/"
+   },
+   {
+    "label": "travelnews.africa — Gambia and Senegal launch Joint Tourism Committee (3 Aug 2026)",
+    "url": "https://www.travelnews.africa/news-single.html?id=18066&title=Gambia+and+Senegal+Launch+Joint+Tourism+Committee+to+Boost+Cross-Border+Travel+and+Air+Links"
+   },
+   {
+    "label": "The Voice — Gambia, Senegal strengthen tourism cooperation to promote regional travel (24 Jul 2026)",
+    "url": "https://www.voicegambia.com/gambia-senegal-strengthen-tourism-cooperation-to-promote-regional-travel/"
+   },
+   {
+    "label": "The Voice — GTBoard promotes multi-destination packages with Senegal (8 Sep 2026)",
+    "url": "https://www.voicegambia.com/gtboard-promotes-multi-destination-packages-with-senegal/"
+   }
+  ]
+ },
+ {
+  "slug": "planning-your-first-trip",
+  "category": "Travel Guides",
+  "date": "2026-12-01",
+  "title": "Planning Your First Trip to The Gambia: A Complete Guide",
+  "summary": "Seasons, getting around, money and where to start: everything a first-time visitor to the Smiling Coast needs before booking.",
+  "photo": "/discover/banjul.jpg",
+  "body": [
+   "The Gambia is compact, friendly and easy to explore. Most visitors arrive between November and May, when the dry season brings sunshine, festivals and the best birdwatching.",
+   "Start on the coast around Banjul, Bakau and Kololi, then head upriver to discover stone circles, wetlands and village life. Use the NaTAA Smart Travel Planner to build a day-by-day route.",
+   "Entry requirements, fees and opening hours can change, so always confirm details shortly before you travel."
+  ],
+  "to": "/let-us-choose",
+  "sources": []
+ },
+ {
+  "slug": "kunta-kinteh-island-guide",
+  "category": "Heritage",
+  "date": "2026-11-24",
+  "title": "Tracing Roots: A Visitor’s Guide to Kunta Kinteh Island",
+  "summary": "How to visit the UNESCO World Heritage island and the villages of Albreda and Juffureh on the north bank of the River Gambia.",
+  "photo": "/discover/juffureh.jpg",
+  "body": [
+   "Kunta Kinteh Island and its related sites are among the most moving places in West Africa, telling the story of the transatlantic slave trade.",
+   "Most visitors combine the island with the museum at Albreda and a walk through Juffureh. Allow a full day from the coast.",
+   "See the place dossier for directions, nearby sites and verified visitor information."
+  ],
+  "to": "/tourism-sites",
+  "sources": []
+ },
+ {
+  "slug": "birding-season-2026",
+  "category": "Nature",
+  "date": "2026-11-17",
+  "title": "Birding Season Is Here: Where to See The Gambia’s 600+ Species",
+  "summary": "From coastal wetlands to the upriver forests, the best places and months to spot rollers, bee-eaters and kingfishers.",
+  "photo": "/discover/tanji.jpg",
+  "body": [
+   "With more than 600 recorded bird species in a small country, The Gambia is one of Africa’s most rewarding birding destinations.",
+   "Coastal reserves are easy half-day trips, while river journeys upcountry reveal a different world of wetland and forest birds.",
+   "Local guides know the seasonal hotspots and help support conservation in their communities."
+  ],
+  "to": "/themes",
+  "sources": []
+ },
+ {
+  "slug": "gambian-dishes-to-try",
+  "category": "Food & Culture",
+  "date": "2026-11-10",
+  "title": "Gambian Dishes You Must Try on Your Visit",
+  "summary": "Benachin, domoda, yassa and fresh grilled fish: a taste of the dishes that define Gambian hospitality.",
+  "photo": "/discover/serrekunda.jpg",
+  "body": [
+   "Food is at the heart of Gambian life, and sharing a bowl is a sign of welcome.",
+   "Look for benachin, the one-pot rice dish, rich peanut domoda, and tangy onion yassa. On the coast, fish grilled straight from the boats is a must.",
+   "Explore halal and plant-based options in our gastronomy guides."
+  ],
+  "to": "/halal-gastronomy",
+  "sources": []
+ }
 ]
