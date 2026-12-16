@@ -6251,3 +6251,4 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 @media(prefers-reduced-motion:reduce){.cie-orb::before,.cie-cycle{animation:none}.cie-card>a,.cie-tile>a{transition:none}.cie-card>a:hover,.cie-tile>a:hover{transform:none}}
 .cie-hero>img{left:auto;right:0;width:64%;object-position:center 22%}
 @media(max-width:850px){.cie-hero>img{width:100%}}
+@media(min-width:851px){.cie-hero::before{background:linear-gradient(90deg,#061324 0%,#061324 36%,#061324c4 45%,#06132444 62%,#06132411 100%)}}
