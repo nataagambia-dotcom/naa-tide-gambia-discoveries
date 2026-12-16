@@ -69,7 +69,7 @@ function WestAfrica() {
         <div className="twa-actions"><a href="#map" className="twa-button">Explore the Route Map <ArrowRight aria-hidden /></a><a href="#countries" className="twa-button twa-button--ghost">Country by Country</a></div>
       </div>
       <div className="twa-hero-side">
-        <div className="twa-hero-photos">{gambia && <div><span>Start · The Gambia</span><WaPhotoPanel country={gambia} priority /></div>}{cameroon && <div><span>Finale · Cameroon</span><WaPhotoPanel country={cameroon} /></div>}</div>
+        <div className="twa-hero-photos">{gambia && <div><span>Start · The Gambia</span><WaPhotoPanel country={gambia} priority /></div>}{cameroon && <div><span>Finale · Cameroon</span><WaPhotoPanel country={cameroon} priority /></div>}</div>
         <dl className="twa-snapshot">{waSnapshot.map(item => <div key={item.label}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>
       </div>
     </div></section>

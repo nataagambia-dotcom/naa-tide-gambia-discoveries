@@ -318,3 +318,10 @@
 - [x] Front-page invitation to start a Senegal journey in The Gambia
 - [x] Senegambia page: sea, air and road, corridors, destinations, border essentials, news with sources
 - [x] Lompoul Desert added to Nearby Escapes; ferry and joint tourism updates in Travel News and the ticker
+
+# West Africa: The Gambia’s Launchpad
+- [x] Full West Africa page with the supplied country information and flag-coloured clickable corridor map
+- [x] Interactive front-page teaser immediately after Off Season, linking to the full page
+- [x] Regional gateway schematic on Senegambia showing The Gambia between Senegal’s north and Casamance
+- [x] Cooking feature in Sustainable Travel: “Sustainable Travel Is Easy in The Gambia” and “Meet chefs cooking sustainably in The Gambia”
+- [x] Verify zoom, copy request and final desktop/phone checks

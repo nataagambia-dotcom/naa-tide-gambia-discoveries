@@ -1,6 +1,8 @@
-import { useId, type KeyboardEvent } from "react";
+import { lazy, Suspense, useId, type KeyboardEvent } from "react";
+import { ClientOnly } from "@tanstack/react-router";
 import { waCountries, waNumber, type WaCountry, type WaRoute } from "@/lib/west-africa";
 
+const ZoomSurface = lazy(() => import("@/components/west-africa/ZoomSurface"));
 const R = 12;
 function Node({ country, point, clip, active, dim, onSelect }: { country: WaCountry; point: { x: number; y: number }; clip: string; active: boolean; dim: boolean; onSelect: (id: string) => void }) {
   const r = country.id === "gambia" || country.id === "cameroon" ? R + 2 : R;
@@ -19,7 +21,7 @@ function Node({ country, point, clip, active, dim, onSelect }: { country: WaCoun
 /** Corridor schematic from The Gambia to Cameroon; every country stop is a button painted in its flag colours. */
 export function WestAfricaMap({ selected, route, onSelect }: { selected: string; route?: WaRoute | undefined; onSelect: (id: string) => void }) {
   const uid = useId().replace(/:/g, "");
-  return <div className="twa-map-scroll"><svg viewBox="0 0 1060 415" className="twa-map" role="group" aria-label="Corridor map from The Gambia at the westernmost tip across West Africa to Cameroon. Select a country stop.">
+  const map = <svg viewBox="0 0 1060 415" className="twa-map" role="group" aria-label="Corridor map from The Gambia at the westernmost tip across West Africa to Cameroon. Select a country stop.">
     <path d="M0 108 L64 108 C84 160, 128 216, 202 266 C292 314, 438 310, 598 294 C724 284, 814 282, 882 290 C902 314, 908 354, 912 415 L0 415 Z" className="twa-map-sea" />
     <path d="M64 108 C84 160, 128 216, 202 266 C292 314, 438 310, 598 294 C724 284, 814 282, 882 290 C902 314, 908 354, 912 415" className="twa-map-coast" />
     <text x="30" y="350" className="twa-map-water">ATLANTIC OCEAN</text>
@@ -42,7 +44,8 @@ export function WestAfricaMap({ selected, route, onSelect }: { selected: string;
         {country.nodeB && route !== "a" && <Node country={country} point={country.nodeB} clip={`${uid}-${country.id}-b`} active={active} dim={dim} onSelect={onSelect} />}
       </g>;
     })}
-  </svg></div>;
+  </svg>;
+  return <ClientOnly fallback={<div className="twa-map-scroll">{map}</div>}><Suspense fallback={<div className="twa-map-scroll">{map}</div>}><ZoomSurface>{map}</ZoomSurface></Suspense></ClientOnly>;
 }
 
 export function WaLegend() {
