@@ -1,13 +1,25 @@
 import { mapPlaces, distanceKm } from "@/lib/tourism-map";
 import { allThemes } from "@/lib/themes";
 import type { TourismSite } from "@/lib/tourism";
-import { ttdCollections } from "@/lib/things-to-do";
+import { expCollections, expsInCollection, traditional } from "@/lib/experience";
 
-/** Only selected, existing experience collections; preserve the visitor's choice order. */
-export function selectedPlannerExperiences(slugs: string[]) {
-  return [...new Set(slugs)].flatMap((slug) => {
-    const experience = ttdCollections.find((item) => item.slug === slug);
+/** Trip-list key for a cultural immersive experience; the NaTAA experience ID stays its identity. */
+export const plannerExperienceKey = (id: string) => `exp:${id}`;
+
+/** Only selected, existing cultural immersive experiences; preserve the visitor's choice order. */
+export function selectedPlannerExperiences(ids: string[]) {
+  return [...new Set(ids)].flatMap((id) => {
+    const experience = traditional.find((item) => item.id === id);
     return experience ? [experience] : [];
+  });
+}
+
+/** The cultural immersive experiences offered in Get recommendations, grouped by their collection and narrowed by a search. */
+export function plannerExperienceGroups(query = "") {
+  const term = query.trim().toLocaleLowerCase();
+  return expCollections.flatMap((collection) => {
+    const items = expsInCollection(collection.code).filter((item) => !term || `${item.title} ${item.subtitle} ${collection.name}`.toLocaleLowerCase().includes(term));
+    return items.length ? [{ code: collection.code, name: collection.name, items }] : [];
   });
 }
 

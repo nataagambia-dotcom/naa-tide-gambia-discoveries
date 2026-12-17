@@ -39,3 +39,4 @@
 
 - Wild Encounters (/wild-encounters) uses the fixed fourteen-animal supplied guide in wild-encounters.ts, explicit existing place keys, URL habitat/search filters and supplied illustration pointers; no new registry identities or guaranteed animal contact. Why: wildlife discovery must remain separate from verified sightings and registered places.
 - Language switch (site-language.ts) keeps English as the written source and translates in the browser with Google's keyless website translator, requested only after a visitor picks another language; brand marks carry notranslate. Why: portable, no backend, no third-party script for English visitors.
+- Get recommendations offers cultural immersive experiences via plannerExperienceGroups; trip-list keys are 'exp:<NaTAA experience ID>' beside site keys and older 'ttd:<slug>' keys. Why: owner wants culture experiences, not activity categories, without losing saved lists.

@@ -7027,3 +7027,14 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 html.translated-ltr body, html.translated-rtl body { top: 0 !important; }
 .goog-text-highlight { background: none !important; box-shadow: none !important; }
 .header-language-note { position: absolute; top: calc(100% + 8px); right: 0; z-index: 60; width: 220px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--card-foreground); font-size: 12px; font-weight: 500; line-height: 1.45; letter-spacing: 0; text-transform: none; box-shadow: 0 10px 30px rgb(0 0 0 / .18); }
+
+/* ---------- Get recommendations: cultural immersive experience chooser ---------- */
+.np-exp-search{display:grid;gap:6px;margin:14px 0;font-weight:600;color:#103c70}
+.np-exp-search input{width:100%;min-height:46px;border:1px solid #9db2c5;border-radius:12px;padding:10px 14px;background:#fff;font:inherit;font-weight:400;color:#1d2530}
+.np-exp-search input:focus-visible{outline:3px solid #e8bc19;outline-offset:2px}
+.np-exp-groups{display:grid;gap:10px}
+.np-exp-group{border:1px solid #b8c9d8;border-radius:14px;background:#fff}
+.np-exp-group summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;min-height:52px;padding:12px 16px;cursor:pointer;color:#103c70}
+.np-exp-group summary span{font-size:13px;color:#626973}
+.np-exp-group[open] summary{border-bottom:1px solid #d7e1ea}
+.np-exp-group .np-faith-interest-grid{padding:14px}

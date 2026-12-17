@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { expSlug, traditional } from "@/lib/experience";
 import { tourismSites } from "@/lib/tourism";
 import { useState } from "react";
 import { ArrowLeft, MapPinned, ShieldCheck, Navigation, ListChecks, Trash2, Compass } from "lucide-react";
@@ -20,7 +21,7 @@ export const Route = createFileRoute("/trip-planner")({
   component: TripPlannerPage,
 });
 
-type Stop = { key: string; title: string; sub: string; image?: string | undefined; query: string; to: "site" | "ttd"; slug: string };
+type Stop = { key: string; title: string; sub: string; image?: string | undefined; query: string; to: "site" | "ttd" | "exp"; slug: string };
 
 function TripPlannerPage() {
   const keys = useTripPlanner();
@@ -28,6 +29,7 @@ function TripPlannerPage() {
   const [gpsMsg, setGpsMsg] = useState("");
   const stops: Stop[] = keys.flatMap((k): Stop[] => {
     if (k.startsWith("ttd:")) { const c = findTtd(k.slice(4)); return c ? [{ key: k, title: c.title, sub: "Experience · Things to Do", image: c.image, query: `${c.title}, The Gambia`, to: "ttd", slug: c.slug }] : []; }
+    if (k.startsWith("exp:")) { const e = traditional.find(x => x.id === k.slice(4)); return e ? [{ key: k, title: e.title, sub: "Cultural immersive experience", image: e.photo?.url, query: `${e.title}, The Gambia`, to: "exp", slug: expSlug(e.id) }] : []; }
     const s = findSite(k); return s ? [{ key: k, title: s.title, sub: `${s.classification} · ${s.location}`, image: s.photos[0]?.url, query: s.mapQuery ?? `${s.title}, ${s.location}`, to: "site", slug: s.key }] : [];
   });
   const places = stops.filter(s => s.to === "site");
@@ -62,7 +64,7 @@ function TripPlannerPage() {
       : <>
         <div className="trip-list">{stops.map((s, i) => { const site = s.to === "site" ? findSite(s.slug) : undefined; return <div key={s.key} className="trip-item">
           {s.image ? <img src={s.image} alt={s.title} loading="lazy" width={88} height={66} /> : <div />}
-          <div className="min-w-0"><div className="inline-card-labels"><CardLabels {...(site ? { site } : { label: s.title })} /></div>{s.to === "site" ? <Link to="/sites/$siteId" params={{ siteId: s.slug }}><strong>{i + 1}. {s.title}</strong></Link> : <Link to="/things-to-do/$collection" params={{ collection: s.slug }}><strong>{i + 1}. {s.title}</strong></Link>}<span>{s.sub}</span></div>
+          <div className="min-w-0"><div className="inline-card-labels"><CardLabels {...(site ? { site } : { label: s.title })} /></div>{s.to === "site" ? <Link to="/sites/$siteId" params={{ siteId: s.slug }}><strong>{i + 1}. {s.title}</strong></Link> : s.to === "exp" ? <Link to="/experience/$id" params={{ id: s.slug }}><strong>{i + 1}. {s.title}</strong></Link> : <Link to="/things-to-do/$collection" params={{ collection: s.slug }}><strong>{i + 1}. {s.title}</strong></Link>}<span>{s.sub}</span></div>
           <Button variant="ghost" size="icon" aria-label={`Remove ${s.title}`} onClick={() => toggleTrip(s.key)}><Trash2 /></Button>
         </div>; })}</div>
         <div className="trip-actions">

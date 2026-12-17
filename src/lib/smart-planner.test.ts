@@ -3,6 +3,8 @@ import {
   buildItinerary,
   faithForSite,
   matchesPlannerMood,
+  plannerExperienceGroups,
+  plannerExperienceKey,
   selectedPlannerExperiences,
   transferMinutes,
   tripLength,
@@ -27,13 +29,26 @@ const p: PlannerPreferences = {
   country: "",
 };
 describe("personal travel planning", () => {
-  it("offers selected real experiences alongside places without duplicates or invented choices", () => {
-    const experiences = selectedPlannerExperiences(["birdwatching", "hands-on-local-experiences", "birdwatching", "not-a-real-experience"]);
-    expect(experiences.map((item) => item.slug)).toEqual(["birdwatching", "hands-on-local-experiences"]);
+  it("offers selected cultural immersive experiences alongside places without duplicates or invented choices", () => {
+    const experiences = selectedPlannerExperiences(["NATAA-EXP072", "NATAA-EXP001", "NATAA-EXP072", "birdwatching", "NATAA-EXP999"]);
+    expect(experiences.map((item) => item.id)).toEqual(["NATAA-EXP072", "NATAA-EXP001"]);
     expect(buildItinerary(p).flatMap((day) => day.stops).length).toBeGreaterThan(0);
   });
   it("leaves experiences out when none are selected", () => {
     expect(selectedPlannerExperiences([])).toEqual([]);
+  });
+  it("offers all 135 cultural immersive experiences in their nine collections", () => {
+    const groups = plannerExperienceGroups();
+    expect(groups).toHaveLength(9);
+    expect(groups.flatMap((group) => group.items)).toHaveLength(135);
+    expect(new Set(groups.flatMap((group) => group.items.map((item) => item.id))).size).toBe(135);
+  });
+  it("narrows the cultural experiences by search and hides empty collections", () => {
+    const groups = plannerExperienceGroups("wrestling");
+    expect(groups.length).toBeGreaterThan(0);
+    expect(groups.every((group) => group.items.length > 0)).toBe(true);
+    expect(plannerExperienceGroups("zzzz-no-match")).toEqual([]);
+    expect(plannerExperienceKey("NATAA-EXP001")).toBe("exp:NATAA-EXP001");
   });
   it("provides a two-hour escape", () =>
     expect(tripLength("2 hours")).toEqual({ days: 1, minutes: 120 }));

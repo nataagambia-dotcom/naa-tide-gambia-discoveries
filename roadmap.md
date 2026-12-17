@@ -349,3 +349,4 @@
 
 # Language switch
 - [x] Connect the top-bar language menu to in-browser translation for all seventeen languages, remembered between pages and visits; French, Arabic and return to English pass on desktop and phone.
+- [x] Get recommendations offers the 135 cultural immersive experiences (nine collections, searchable) instead of the Things to Do activity list; saving to the trip planner passes on desktop and phone.
