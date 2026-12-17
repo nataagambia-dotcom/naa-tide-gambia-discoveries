@@ -325,3 +325,9 @@
 - [x] Regional gateway schematic on Senegambia showing The Gambia between Senegal’s north and Casamance
 - [x] Cooking feature in Sustainable Travel: “Sustainable Travel Is Easy in The Gambia” and “Meet chefs cooking sustainably in The Gambia”
 - [x] Verify zoom, copy request and final desktop/phone checks
+
+# Domestic photographs, birdlife & Wild Encounters
+- [x] Enrich domestic homepage invitation with six credited photos and requested copy.
+- [x] Add three named birds and wildlife homepage invitations; create the PDF-inspired animal page.
+- [x] Verify carousel, wildlife filters, links and desktop/phone layouts; eighteen relevant tests passed.
+- [ ] Exact Marakissa aerial and human-family Bijilo photograph (waiting for permissioned owner photos).

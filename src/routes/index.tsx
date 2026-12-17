@@ -17,6 +17,7 @@ import { HomeExperienceCollage } from "@/components/home/HomeExperienceCollage";
 import { HomeNewsletter, HomeSocialGallery, HomeSupport } from "@/components/home/HomeClosingSections";
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { tourismSites } from "@/lib/tourism";
+import { HomeBirdParadise, HomeWildEncounters } from "@/components/home/HomeWildDiscovery";
 import { HomeDomesticTourism } from "@/components/home/HomeDomesticTourism";
 import { HomeSenegambia } from "@/components/home/HomeSenegambia";
 import { HomeWestAfrica } from "@/components/home/HomeWestAfrica";
@@ -88,6 +89,8 @@ function Index() {
         <HomeExperienceCollage />
         <DiscoverGambia />
         <HomeDomesticTourism />
+        <HomeBirdParadise />
+        <HomeWildEncounters />
         <HomeSenegambia />
         <HomeOffSeason />
         <HomeWestAfrica />

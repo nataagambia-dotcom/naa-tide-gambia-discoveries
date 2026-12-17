@@ -38,6 +38,7 @@ import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as VisitRouteImport } from './routes/visit'
 import { Route as WhatsHappeningRouteImport } from './routes/whats-happening'
 import { Route as WhereNatureBreathesRouteImport } from './routes/where-nature-breathes'
+import { Route as WildEncountersRouteImport } from './routes/wild-encounters'
 import { Route as WondersOfTheGambiaRouteImport } from './routes/wonders-of-the-gambia'
 import { Route as ApiAssistantRouteImport } from './routes/api/assistant'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
@@ -234,6 +235,11 @@ const WhatsHappeningRoute = WhatsHappeningRouteImport.update({
 const WhereNatureBreathesRoute = WhereNatureBreathesRouteImport.update({
   id: '/where-nature-breathes',
   path: '/where-nature-breathes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WildEncountersRoute = WildEncountersRouteImport.update({
+  id: '/wild-encounters',
+  path: '/wild-encounters',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WondersOfTheGambiaRoute = WondersOfTheGambiaRouteImport.update({
@@ -532,6 +538,7 @@ export interface FileRoutesByFullPath {
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
+  '/wild-encounters': typeof WildEncountersRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
@@ -614,6 +621,7 @@ export interface FileRoutesByTo {
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
+  '/wild-encounters': typeof WildEncountersRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
@@ -697,6 +705,7 @@ export interface FileRoutesById {
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
+  '/wild-encounters': typeof WildEncountersRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
@@ -781,6 +790,7 @@ export interface FileRouteTypes {
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
+    | '/wild-encounters'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
@@ -863,6 +873,7 @@ export interface FileRouteTypes {
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
+    | '/wild-encounters'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
@@ -945,6 +956,7 @@ export interface FileRouteTypes {
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
+    | '/wild-encounters'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
@@ -1028,6 +1040,7 @@ export interface RootRouteChildren {
   VisitRoute: typeof VisitRoute
   WhatsHappeningRoute: typeof WhatsHappeningRoute
   WhereNatureBreathesRoute: typeof WhereNatureBreathesRoute
+  WildEncountersRoute: typeof WildEncountersRoute
   WondersOfTheGambiaRoute: typeof WondersOfTheGambiaRoute
   ApiAssistantRoute: typeof ApiAssistantRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
@@ -1284,6 +1297,13 @@ declare module '@tanstack/react-router' {
       path: '/where-nature-breathes'
       fullPath: '/where-nature-breathes'
       preLoaderRoute: typeof WhereNatureBreathesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/wild-encounters': {
+      id: '/wild-encounters'
+      path: '/wild-encounters'
+      fullPath: '/wild-encounters'
+      preLoaderRoute: typeof WildEncountersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/wonders-of-the-gambia': {
@@ -1676,6 +1696,7 @@ const rootRouteChildren: RootRouteChildren = {
   VisitRoute: VisitRoute,
   WhatsHappeningRoute: WhatsHappeningRoute,
   WhereNatureBreathesRoute: WhereNatureBreathesRoute,
+  WildEncountersRoute: WildEncountersRoute,
   WondersOfTheGambiaRoute: WondersOfTheGambiaRoute,
   ApiAssistantRoute: ApiAssistantRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,

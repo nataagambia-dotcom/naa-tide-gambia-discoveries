@@ -36,3 +36,5 @@
 - Nature & Wildlife and Soft Adventure use existing active records and URL state; unavailable activities stay empty and animal-welfare safeguards remain mandatory. Why: no invented tours or duplicate places.
 - Relaxation, Dine, Sports, Family, Sustainable Travel, MICE and Cruise Visitors share ActivityBrowser and activity-discovery.ts; the last four are records-only. MICE and Cruise keep planning ideas apart from confirmed venues, events and timings; Cruise always carries ship-time caveats. Why: supplied designs reuse credited records without invented claims.
 - Stops along the way (route-stops.ts) sits beside TripPlannerButton atop dossiers; its panel estimates direct-route stops and exports only named stops. Why: visible discovery with honest road and ferry caveats.
+
+- Wild Encounters (/wild-encounters) uses the fixed fourteen-animal supplied guide in wild-encounters.ts, explicit existing place keys, URL habitat/search filters and supplied illustration pointers; no new registry identities or guaranteed animal contact. Why: wildlife discovery must remain separate from verified sightings and registered places.
