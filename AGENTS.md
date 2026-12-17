@@ -31,7 +31,6 @@ use the editor.
 
 ## NaTAA project rules
 - Homepage and smart-planner image acknowledgements use shared ImageCredits disclosures instead of repeated captions. Why: keep licensed source links accessible without crowding discovery controls.
-- Homepage quick tools use one collapsible, single-panel dock anchored inside ExploreOpening; NearMe accepts controlled open state for that dock. Why: tools never follow scrolling or stack panels.
 - Smart personalised journeys live at /let-us-choose, laid out per the user-approved planner file (quick cards, 4 steps, results built by the pure engine in src/lib/smart-planner.ts from real registry places); faith interests use explicit registry evidence, clearly labelled halal-travel additions and a browser-generated recommendation seed. Why: approved design stays connected to varied, accurate site items.
 - Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
@@ -50,7 +49,6 @@ use the editor.
 - Trip planner page lives at /trip-planner; experiences are stored as 'ttd:<slug>' keys beside site keys in the same browser list. Why: one list for sites and experiences until Supabase is connected.
 - Gambia Beyond menu links isolate collections; manuscript introductions and stories render openly, with Nearby Escapes grouped by src/lib/nearby-escapes.ts and a client-only Leaflet map. Why: preserve readable copy and accurate destination grouping.
 - Homepage "Discover The Gambia" towns in src/lib/discover.ts use explicit overrides for ambiguous identities, then named/local matching and nearby assignment; nationwide places stay out of town profiles. Town photos reuse their own sites' credited photos. Why: accurate local results without new photo sources.
-- Beyond item site links open an in-page SitePreviewDialog, not a navigation. Why: user wants visitors to stay on the page.
 - Site counts in UI read tourismSites.length, never a hard-coded number. Why: the registry keeps growing (201+).
 - Homepage Discover map is an SSR-safe SVG atlas (GambiaAtlas): one navy Gambia silhouette with a country view and a Greater Banjul close-up, every town a dot, names placed only where they fit, the active town shown with a green outline and floating photo badge; a side A–Z list drives selection. Town hero photos live in public/discover via src/data/town-heroes.json and intros in src/data/town-intros.json; town-page filters come from townFilters() and are never empty. Why: Visit France-style clarity, portable files, honest filters.
 - Gambia Beyond pages: Nearby Escapes map sits above the listings; destination link list and the five collection tabs sit at the bottom. Why: user's layout instruction.
@@ -81,3 +79,4 @@ use the editor.
 - Nearby Escapes: Senegambia lives at /beyond/senegambia (src/lib/senegambia.ts, sgb-* styles) with a homepage invitation; destinations come from the Nearby Escapes manuscript, Gambian stops join by permanent key, corridor filter and batches are URL state, and its news block reads travel-news.json articles with their `sources`. Why: one two-country invitation without duplicating destination copy or unsourced claims.
 - West Africa Overland (/beyond/west-africa) shares west-africa.ts and twa-* styles; route/group/country are URL state, flags semantic tokens, guides copy-only. Why: one portable country-by-country journey without claiming a request was sent.
 - Leaflet maps use gentleMapGestures; install is manifest-only. Why: free page scroll, no stale previews.
+- Homepage quick tools and Gambia Beyond item site-link rules live in src/components/AGENTS.md.
