@@ -7020,3 +7020,10 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 /* Embedded maps: a brief reminder when the page scrolls past instead of the map moving. */
 .map-gesture-hint { position:absolute; inset:0; z-index:800; display:grid; place-items:center; padding:20px; background:color-mix(in oklab, var(--brand-navy) 58%, transparent); color:var(--primary-foreground); font-size:15px; font-weight:700; text-align:center; opacity:0; pointer-events:none; transition:opacity 200ms; }
 .map-gesture-hint.is-shown { opacity:1; }
+
+/* ---------- Language switch: keep the translator's own toolbar and tooltips out of the design ---------- */
+#nataa-translate-host { display: none; }
+.goog-te-banner-frame, .skiptranslate > iframe, iframe.skiptranslate, #goog-gt-tt, .goog-te-balloon-frame, .goog-te-spinner-pos { display: none !important; }
+html.translated-ltr body, html.translated-rtl body { top: 0 !important; }
+.goog-text-highlight { background: none !important; box-shadow: none !important; }
+.header-language-note { position: absolute; top: calc(100% + 8px); right: 0; z-index: 60; width: 220px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--card-foreground); font-size: 12px; font-weight: 500; line-height: 1.45; letter-spacing: 0; text-transform: none; box-shadow: 0 10px 30px rgb(0 0 0 / .18); }

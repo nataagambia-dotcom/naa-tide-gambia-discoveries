@@ -346,3 +346,6 @@
 # Dark Tourism interaction refinement
 - [x] Preserve the supplied manuscript and images at the existing Dark Tourism address, with enhanced journey navigation, story controls and image viewing.
 - [x] Verify every supplied text node and link unchanged; desktop/phone search, journey jumps, story controls, keyboard image viewing and access filters pass.
+
+# Language switch
+- [x] Connect the top-bar language menu to in-browser translation for all seventeen languages, remembered between pages and visits; French, Arabic and return to English pass on desktop and phone.

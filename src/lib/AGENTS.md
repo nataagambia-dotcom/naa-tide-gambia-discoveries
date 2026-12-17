@@ -38,3 +38,4 @@
 - Stops along the way (route-stops.ts) sits beside TripPlannerButton atop dossiers; its panel estimates direct-route stops and exports only named stops. Why: visible discovery with honest road and ferry caveats.
 
 - Wild Encounters (/wild-encounters) uses the fixed fourteen-animal supplied guide in wild-encounters.ts, explicit existing place keys, URL habitat/search filters and supplied illustration pointers; no new registry identities or guaranteed animal contact. Why: wildlife discovery must remain separate from verified sightings and registered places.
+- Language switch (site-language.ts) keeps English as the written source and translates in the browser with Google's keyless website translator, requested only after a visitor picks another language; brand marks carry notranslate. Why: portable, no backend, no third-party script for English visitors.
