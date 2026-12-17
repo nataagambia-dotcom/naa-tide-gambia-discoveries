@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
-import { Sparkles, Clock, Globe, Menu, Search, User, X, ChevronDown } from "lucide-react";
+import { Sparkles, Clock, Globe, Menu, Search, User, X, ChevronDown, ChevronLeft } from "lucide-react";
 import logo from "@/assets/nataa-logo.png.asset.json";
 import { leftTabs, rightTabs, allTabs, type NavTab } from "@/lib/navigation";
 import { Button } from "@/components/ui/button";
@@ -169,6 +169,7 @@ export function SiteHeader() {
                   {t.label}
                   <ChevronDown aria-hidden />
                 </Button>
+                {active === t.slug && t.slug === "culture-heritage" && <button type="button" className="mobile-menu-back" onClick={() => setActive(null)}><ChevronLeft aria-hidden />All menu sections</button>}
                 {active === t.slug && <MenuPanel key={t.slug} tab={t} onClose={close} idPrefix="menu-mobile-" />}
               </div>
             ))}

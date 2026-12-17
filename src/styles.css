@@ -5701,7 +5701,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 #mobile-menu .mega-menu--culture-heritage .menu-close { display:none; }
 @media (max-width:599px) {
   .mega-menu--culture-heritage .culture-menu-grid { grid-template-columns:repeat(6,minmax(0,1fr)); grid-template-rows:repeat(4,minmax(0,1fr)); gap:6px; }
-  .mega-menu--culture-heritage .culture-menu-grid .mega-card:nth-child(9) { grid-column:auto; }
+  .mega-menu--culture-heritage .culture-menu-grid .mega-card:nth-child(9) { grid-column:span 2; }
   .mega-menu--culture-heritage .culture-menu-grid .mega-card:nth-child(10) { grid-column:2 / span 2; }
   .mega-menu--culture-heritage .culture-menu-grid .mega-card:nth-child(11) { grid-column:4 / span 2; }
   .mega-menu--culture-heritage .culture-menu-grid .mega-card .mega-card-title { font-size:clamp(8px,2.2vw,11px); }
@@ -6995,3 +6995,24 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 @keyframes dt-dialog { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @media (prefers-reduced-motion: reduce) { .dark-tourism-page *, .dark-tourism-page *::before, .dark-tourism-page *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 @media (max-width: 600px) { .dark-tourism-page .navinner { flex-wrap: wrap; padding-block: 5px; } .dark-tourism-page .navlinks { flex: 1; } .dark-tourism-page .tools { flex-wrap: wrap; } .dark-tourism-page [id] { scroll-margin-top: 110px; } }
+
+/* Phone menu: Culture & Heritage fills the drawer, so it carries its own way back to the other sections. */
+.mobile-menu-back { display:flex; flex:0 0 auto; align-items:center; gap:8px; width:100%; min-height:48px; padding:10px 12px; border:0; border-bottom:1px solid var(--border); background:var(--secondary); color:var(--brand-navy); font-size:13px; font-weight:800; text-align:left; cursor:pointer; }
+.mobile-menu-back svg { width:18px; height:18px; }
+#mobile-menu > div:has(.mega-menu--culture-heritage) { display:flex; flex-direction:column; }
+#mobile-menu > div > .mega-menu--culture-heritage { flex:1 1 0; height:auto; }
+
+/* Phone and tablet top bar: every control is at least 44px to the finger while keeping its compact look. */
+.header-utility-mobile :is(.header-reco, .header-signin) { position:relative; }
+.header-utility-mobile .header-reco::after { content:""; position:absolute; inset:-9px 0; }
+.header-utility-mobile .header-signin { min-height:44px; }
+.header-utility-mobile .header-language select { inset:-12px -6px; width:auto; height:auto; }
+.header-utility-mobile .header-socials { gap:0; }
+.header-utility-mobile .header-socials a { width:44px; height:44px; }
+.header-utility-mobile .header-socials a svg { width:16px; height:16px; }
+@media (max-width:599px) {
+  .header-utility-mobile { flex-wrap:wrap; row-gap:0; padding-bottom:0; }
+  .header-utility-mobile .header-language { margin-left:auto; }
+  .header-utility-mobile .header-socials { order:3; flex:1 0 100%; justify-content:space-around; margin-top:4px; padding:0; border-top:1px solid color-mix(in oklab, var(--primary-foreground) 18%, transparent); }
+}
+#mobile-menu > div > .mobile-menu-trigger:has(~ .mega-menu--culture-heritage) { display:none; }
