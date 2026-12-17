@@ -1,6 +1,15 @@
 import { mapPlaces, distanceKm } from "@/lib/tourism-map";
 import { allThemes } from "@/lib/themes";
 import type { TourismSite } from "@/lib/tourism";
+import { ttdCollections } from "@/lib/things-to-do";
+
+/** Only selected, existing experience collections; preserve the visitor's choice order. */
+export function selectedPlannerExperiences(slugs: string[]) {
+  return [...new Set(slugs)].flatMap((slug) => {
+    const experience = ttdCollections.find((item) => item.slug === slug);
+    return experience ? [experience] : [];
+  });
+}
 
 export const durations = [
   "2 hours",

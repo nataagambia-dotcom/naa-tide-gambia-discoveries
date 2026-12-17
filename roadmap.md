@@ -338,3 +338,7 @@
 - [x] Update wildlife invitation, put Nearby Escapes immediately after birds, and make West Africa blue and white.
 - [x] Move map acknowledgements into a discreet disclosure and remove repeated instructions.
 - [x] Verify final homepage and Visit menu on desktop and phone; fourteen relevant journey tests passed.
+
+# About & recommendation experiences
+- [x] Offer selectable Things to Do experiences alongside place recommendations; twenty planner tests and desktop/phone saving checks passed.
+- [ ] Add the About-page content or footer link after the owner confirms what should be added.

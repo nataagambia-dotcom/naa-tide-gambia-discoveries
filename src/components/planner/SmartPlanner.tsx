@@ -7,7 +7,8 @@ import { towns } from "@/lib/discover";
 import { findSite, mapsUrl, tourismSites } from "@/lib/tourism";
 import { primaryType } from "@/lib/site-types";
 import { toggleTrip, useTripPlanner } from "@/lib/trip-planner";
-import { buildItinerary, cruiseStart, faithInterestOptions, isCruiseVisitor, moodThemeSlugs, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
+import { buildItinerary, cruiseStart, faithInterestOptions, isCruiseVisitor, moodThemeSlugs, selectedPlannerExperiences, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
+import { ttdCollections, ttdCredit } from "@/lib/things-to-do";
 import { companionPhotos, quickPhotos } from "./planner-photos";
 
 const groups = [
@@ -49,7 +50,9 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
   const [overrides, setOverrides] = useState<Record<string, number>>({});
   const [visited, setVisited] = useState<string[]>([]);
   const [near, setNear] = useState(false);
+  const [experienceChoices, setExperienceChoices] = useState<string[]>([]);
   const saved = useTripPlanner();
+  const experiences = selectedPlannerExperiences(experienceChoices);
 
   const prefs = useMemo<PlannerPreferences>(() => {
     const t = towns.find((x) => x.name.toLowerCase() === town.trim().toLowerCase());
@@ -112,7 +115,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
     }
     setStep((s) => s + 1);
   };
-  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setFaithInterests([]); setRecommendationSeed(0); setTown(""); setCustom(""); setOverrides({}); setVisited([]); };
+  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setFaithInterests([]); setRecommendationSeed(0); setTown(""); setCustom(""); setOverrides({}); setVisited([]); setExperienceChoices([]); };
 
   return (
     <div className="np-page">
@@ -148,6 +151,19 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
               })}
             </div>
             {step === 0 && cruisePhoto && <p className="np-credit">Cruise Visitor photo: <a href={cruisePhoto.source} target="_blank" rel="noopener noreferrer">{cruisePhoto.credit}</a></p>}
+            {step === 3 && (
+              <fieldset className="np-faith">
+                <legend>Add experiences to your adventure</legend>
+                <p>Choose things you would love to do while in The Gambia. Your selected experiences appear alongside your recommended places, and you can save both to your trip.</p>
+                <div className="np-faith-interest-grid">
+                  {ttdCollections.map((experience) => {
+                    const selected = experienceChoices.includes(experience.slug);
+                    return <button key={experience.slug} type="button" className={`np-faith-interest ${selected ? "selected" : ""}`} aria-pressed={selected} onClick={() => setExperienceChoices((choices) => selected ? choices.filter((slug) => slug !== experience.slug) : [...choices, experience.slug])}><strong>{experience.title}</strong></button>;
+                  })}
+                </div>
+                <p role="status">{experiences.length} experiences selected · Optional</p>
+              </fieldset>
+            )}
             {step === 3 && faithRequired && (
               <>
                 <fieldset className="np-faith">
@@ -253,6 +269,22 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
             <p className="note">Travel times are estimates. Confirm opening hours and transport before you go.</p>
             {done.length > 0 && <h2>Places you’ve explored</h2>}
             {done.map((s) => <article key={s.site.key} className="np-result completed"><div className="status">✓ Already visited</div><h3>{s.site.title}</h3><p>{s.site.location}</p></article>)}
+            {experiences.length > 0 && (
+              <section aria-label="Your selected experiences">
+                <h2>Your selected experiences ({experiences.length})</h2>
+                <p>Enjoy these alongside your place visits. They are not included in the timed route: confirm locations, availability, duration and arrangements with your chosen provider.</p>
+                {experiences.map((experience) => {
+                  const key = `ttd:${experience.slug}`;
+                  const inTrip = saved.includes(key);
+                  return <article key={key} className="np-result">
+                    <div className="np-result-body">
+                      <div className="np-result-card"><img src={experience.image} alt={experience.title} width={400} height={260} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: 12 }} /><p className="np-credit">{experience.source ? <a href={experience.source} target="_blank" rel="noopener noreferrer">{ttdCredit(experience)}</a> : ttdCredit(experience)}</p></div>
+                      <div><p className="note">Experience · Things to Do</p><h3>{experience.title}</h3><p>{experience.intro}</p><div className="visit-actions"><button className="np-btn" aria-pressed={inTrip} onClick={() => toggleTrip(key)}>{inTrip ? "✓ In my trip" : "+ Add to my trip"}</button><Link className="np-btn" to="/things-to-do/$collection" params={{ collection: experience.slug }} search={{}}>Explore this experience</Link></div></div>
+                    </div>
+                  </article>;
+                })}
+              </section>
+            )}
             <div className="np-nav"><button className="np-btn" onClick={() => setStep(3)}>Back</button><button className="np-btn" onClick={() => { setRecommendationSeed(newRecommendationSeed()); setVisited([]); }}>Shuffle recommendations</button><Link className="np-btn primary" to="/trip-planner">Open my trip planner</Link></div>
           </section>
         )}

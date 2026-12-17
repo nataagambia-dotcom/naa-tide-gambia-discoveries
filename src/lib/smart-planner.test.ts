@@ -3,6 +3,7 @@ import {
   buildItinerary,
   faithForSite,
   matchesPlannerMood,
+  selectedPlannerExperiences,
   transferMinutes,
   tripLength,
   type PlannerPreferences,
@@ -26,6 +27,14 @@ const p: PlannerPreferences = {
   country: "",
 };
 describe("personal travel planning", () => {
+  it("offers selected real experiences alongside places without duplicates or invented choices", () => {
+    const experiences = selectedPlannerExperiences(["birdwatching", "hands-on-local-experiences", "birdwatching", "not-a-real-experience"]);
+    expect(experiences.map((item) => item.slug)).toEqual(["birdwatching", "hands-on-local-experiences"]);
+    expect(buildItinerary(p).flatMap((day) => day.stops).length).toBeGreaterThan(0);
+  });
+  it("leaves experiences out when none are selected", () => {
+    expect(selectedPlannerExperiences([])).toEqual([]);
+  });
   it("provides a two-hour escape", () =>
     expect(tripLength("2 hours")).toEqual({ days: 1, minutes: 120 }));
   it("provides a ten-day holiday", () => expect(tripLength("10 days").days).toBe(10));
