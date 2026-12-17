@@ -7,6 +7,9 @@ import little_bee_eater from "@/assets/home-discovery/little-bee-eater.jpg.asset
 import malachite_kingfisher from "@/assets/home-discovery/malachite-kingfisher.jpg.asset.json";
 import beautiful_sunbird from "@/assets/home-discovery/beautiful-sunbird.jpg.asset.json";
 import bijilo_monkeys from "@/assets/home-discovery/bijilo-monkeys.jpg.asset.json";
+import marakissaRiverside from "@/assets/home-discovery/marakissa-riverside.png.asset.json";
+import bijiloFamily from "@/assets/home-discovery/bijilo-family.png.asset.json";
+export const bijiloFamilyImage = bijiloFamily.url;
 export const discoveryPhotos: Record<string, SitePhoto> = {
 "bintang-sunset": { url: bintang_sunset.url, alt: "Sun setting over the mangrove swamps along Bintang Bolong, The Gambia", credit: "Katim Seringe Touray \u00b7 CC BY-SA 4.0", source: "https://commons.wikimedia.org/wiki/File:Sun_setting_over_the_mangrove_swamps_along_Bintang_Bolong,_The_Gambia.jpg", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
 "bintang-lodge": { url: bintang_lodge.url, alt: "Bintang bolong lod galleryfull", credit: "photo by: Sebastian Reinelt \u00b7 CC BY-SA 1.0", source: "https://commons.wikimedia.org/wiki/File:Bintang_bolong_lod_galleryfull.jpg", licenseUrl: "https://creativecommons.org/licenses/by-sa/1.0" },
@@ -17,6 +20,7 @@ export const discoveryPhotos: Record<string, SitePhoto> = {
 "bijilo-monkeys": { url: bijilo_monkeys.url, alt: "Green monkey (Chlorocebus sabaeus) with baby", credit: "Charles J. Sharp \u00b7 CC BY-SA 4.0", source: "https://commons.wikimedia.org/wiki/File:Green_monkey_(Chlorocebus_sabaeus)_with_baby.jpg", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
 };
 export const domesticSlides = [
+{ label: "Marakissa · a riverside escape", photo: {url:marakissaRiverside.url, alt:"Aerial-style Marakissa riverside scene — artistic illustration", credit:"NaTAA Gambia · AI-generated artistic illustration, not an exact geographical photograph", source:"", licenseUrl:""} },
 { label: "Sunset over Bintang Bolong", photo: discoveryPhotos["bintang-sunset"]! },
 { label: "Bintang Bolong Lodge \u00b7 life on the water", photo: discoveryPhotos["bintang-lodge"]! },
 { label: "Makasutu \u00b7 Mandina\u2019s river reflections", photo: discoveryPhotos["mandina-reflections"]! },

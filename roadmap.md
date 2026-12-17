@@ -330,4 +330,4 @@
 - [x] Enrich domestic homepage invitation with six credited photos and requested copy.
 - [x] Add three named birds and wildlife homepage invitations; create the PDF-inspired animal page.
 - [x] Verify carousel, wildlife filters, links and desktop/phone layouts; eighteen relevant tests passed.
-- [ ] Exact Marakissa aerial and human-family Bijilo photograph (waiting for permissioned owner photos).
+- [x] Add owner-approved AI Marakissa aerial-style scene and family observing monkeys at Bijilo.

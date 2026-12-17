@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Bird, Binoculars } from "lucide-react";
 import { ImageCredits } from "@/components/ImageCredits";
-import { featuredBirds, discoveryPhotos } from "@/lib/home-discovery";
+import { featuredBirds, bijiloFamilyImage } from "@/lib/home-discovery";
 import { animals, wildlifeCover, wildlifeSafety } from "@/lib/wild-encounters";
 
 export function HomeBirdParadise() {
@@ -9,6 +9,6 @@ export function HomeBirdParadise() {
 }
 export function HomeWildEncounters() {
  const hippo = animals.find(a=>a.id==="hippo")!;
- const monkey = discoveryPhotos["bijilo-monkeys"]!;
- return <section className="wld-home wld-wild" aria-labelledby="wld-wild-title"><header><p className="wld-kicker">The Gambia · Wild Encounters</p><h2 id="wld-wild-title">Meet the wild side<br />of <em>The Smiling Coast.</em></h2><p>A sacred crocodile pool. A hippo surfacing in the river. A monkey family in the forest canopy. Discover remarkable animals — and the people who help you experience their world responsibly.</p></header><div className="wld-feature-grid">{[{name:"The sacred crocodiles of Kachikally",image:wildlifeCover,desc:"Bakau · discover a living cultural tradition"},{name:"Hippopotamus",image:hippo.image,desc:"River Gambia · admire from a safe distance"},{name:"Green monkeys & their families",image:monkey.url,desc:"Monkey Park · watch without touching or feeding"}].map(a=><Link key={a.name} to="/wild-encounters" className="wld-feature-card"><img src={a.image} alt={a.name} width={1000} height={750} loading="lazy" /><div><h3>{a.name}</h3><p>{a.desc}</p></div></Link>)}</div><div className="wld-links"><Link to="/wild-encounters" className="wld-button">Which animal would you love to see? <ArrowRight aria-hidden /></Link></div><p className="wld-small">{wildlifeSafety} Crocodile and hippo images are illustrations from your supplied Wild Encounters guide, not sighting photographs.</p><ImageCredits entries={[{label:"Green monkey family",...monkey}]} /></section>;
+
+ return <section className="wld-home wld-wild" aria-labelledby="wld-wild-title"><header><p className="wld-kicker">The Gambia · Wild Encounters</p><h2 id="wld-wild-title">Meet the wild side<br />of <em>The Smiling Coast.</em></h2><p>A sacred crocodile pool. A hippo surfacing in the river. A family discovering monkeys on a forest walk. Discover remarkable animals — and the people who help you experience their world responsibly.</p></header><div className="wld-feature-grid">{[{name:"The sacred crocodiles of Kachikally",image:wildlifeCover,desc:"Bakau · discover a living cultural tradition"},{name:"Hippopotamus",image:hippo.image,desc:"River Gambia · admire from a safe distance"},{name:"A family adventure at Monkey Park",image:bijiloFamilyImage,desc:"Monkey Park · watch without touching or feeding"}].map(a=><Link key={a.name} to="/wild-encounters" className="wld-feature-card"><img src={a.image} alt={a.name} width={1000} height={750} loading="lazy" /><div><h3>{a.name}</h3><p>{a.desc}</p></div></Link>)}</div><div className="wld-links"><Link to="/wild-encounters" className="wld-button">Which animal would you love to see? <ArrowRight aria-hidden /></Link></div><p className="wld-small">{wildlifeSafety} Wildlife encounter images are artistic illustrations, not sighting photographs.</p></section>;
 }
