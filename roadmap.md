@@ -342,3 +342,7 @@
 # About & recommendation experiences
 - [x] Offer selectable Things to Do experiences alongside place recommendations; twenty planner tests and desktop/phone saving checks passed.
 - [x] Add concise About NaTAA text covering current discovery tools and future heritage/community ambitions, linked from the homepage footer; desktop and phone checks passed.
+
+# Dark Tourism interaction refinement
+- [x] Preserve the supplied manuscript and images at the existing Dark Tourism address, with enhanced journey navigation, story controls and image viewing.
+- [x] Verify every supplied text node and link unchanged; desktop/phone search, journey jumps, story controls, keyboard image viewing and access filters pass.

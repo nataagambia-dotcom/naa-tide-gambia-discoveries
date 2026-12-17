@@ -6566,3 +6566,432 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .wld-home,.wld-page{--wld-ink:oklch(.28 .035 160);--wld-green:oklch(.43 .075 160);--wld-sand:oklch(.975 .014 85);--wld-white:oklch(1 0 0);--wld-muted:oklch(.49 .025 160);--wld-line:oklch(.87 .02 155);--wld-gold:var(--brand-yellow);--wld-river:oklch(.44 .09 250);color:var(--wld-ink);background:var(--wld-white)}.wld-home{max-width:1300px;margin:0 auto 65px;padding:48px;border-radius:26px;background:var(--wld-sand)}.wld-home header{max-width:800px;margin:0 auto 30px;text-align:center}.wld-kicker{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--wld-green);display:flex;gap:8px;align-items:center}.wld-home .wld-kicker{justify-content:center}.wld-kicker svg{width:19px;height:19px}.wld-home h2,.wld-page h1,.wld-page h2,.wld-home h3,.wld-page h3{font-family:Georgia,serif;line-height:1.15;font-weight:700}.wld-home h2{font-size:clamp(35px,4vw,55px);margin:12px 0 20px}.wld-home em,.wld-page em{color:var(--wld-green)}.wld-home p,.wld-page p{line-height:1.8}.wld-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.wld-feature-card{border:1px solid var(--wld-line);border-radius:18px;overflow:hidden;background:var(--wld-white);display:block;transition:transform .2s}.wld-feature-card:hover{transform:translateY(-4px)}.wld-feature-card>img{width:100%;aspect-ratio:4/3;object-fit:cover}.wld-feature-card>div{padding:22px}.wld-feature-card h3{font-size:24px;margin:0 0 12px}.wld-feature-card p{font-size:13px;color:var(--wld-muted);margin:0 0 14px}.wld-feature-card span{display:flex;align-items:center;gap:10px;color:var(--wld-green);font-size:12px;font-weight:700}.wld-feature-card svg,.wld-links svg,.wld-button svg{width:18px;height:18px;flex-shrink:0}.wld-links{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:28px}.wld-links>a{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}.wld-button{display:inline-flex;align-items:center;gap:12px;padding:15px 22px;border-radius:12px;background:var(--wld-green);color:var(--wld-white);font-size:14px;font-weight:700}.wld-small{font-size:11px!important;color:var(--wld-muted);margin-top:20px}.wld-sources{font-size:12px;color:var(--wld-muted)}.wld-sources a{display:block;text-decoration:underline;margin:8px 0}.wld-wild{background:var(--brand-navy);color:var(--wld-white)}.wld-wild header em,.wld-wild .wld-kicker{color:var(--wld-gold)}.wld-wild .wld-small{color:color-mix(in oklch,var(--wld-white) 80%,transparent)}.wld-wild .wld-button{background:var(--wld-gold);color:var(--wld-ink)}.wld-wild .wld-feature-card{color:var(--wld-ink)}
 .wld-page main{max-width:1240px;padding:45px 40px 70px;margin:auto}.wld-hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px}.wld-hero h1{font-size:clamp(37px,4.6vw,63px);margin:20px 0}.wld-hero>div>p{color:var(--wld-muted)}.wld-hero .wld-yes{font:700 27px Georgia,serif;color:var(--wld-green)}.wld-hero .wld-button{margin-top:20px}.wld-hero figure{position:relative;overflow:hidden;border-radius:20px;box-shadow:0 20px 50px color-mix(in oklch,var(--wld-ink) 12%,transparent);margin:0}.wld-hero figure>img{width:100%;aspect-ratio:1/1;object-fit:cover}.wld-hero figcaption{padding:25px}.wld-hero figcaption h2{font-size:28px;margin:0}.wld-hero figcaption p{font-size:12px;color:var(--wld-muted)}.wld-count{position:absolute;right:16px;top:16px;width:110px;height:110px;background:var(--wld-white);border:2px solid var(--wld-green);border-radius:50%;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:10px;text-transform:uppercase}.wld-count b{font:700 38px Georgia,serif}.wld-warning{display:flex;gap:14px;align-items:center;padding:22px;border:1px solid var(--wld-line);border-radius:12px;margin:36px 0;font-size:13px}.wld-warning svg{flex-shrink:0}.wld-directory{padding-top:35px;scroll-margin-top:140px}.wld-directory>h2,.wld-habitats>h2,.wld-care h2{font-size:clamp(30px,3.4vw,45px);margin:16px 0}.wld-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:30px 0}.wld-modes article{display:flex;gap:14px;border:1px solid var(--wld-line);border-radius:14px;padding:20px}.wld-modes svg{flex-shrink:0;color:var(--wld-green)}.wld-modes p{margin:6px 0 0;font-size:12px}.wld-filters{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0}.wld-filters button{padding:10px 16px;border:1px solid var(--wld-line);border-radius:30px;cursor:pointer;font-size:13px}.wld-filters button[aria-pressed=true]{background:var(--wld-green);color:var(--wld-white)}.wld-search{display:block;max-width:440px;font-size:12px;font-weight:700}.wld-search input{display:block;width:100%;padding:12px 16px;border:1px solid var(--wld-line);border-radius:24px;margin:9px 0 20px}.wld-animal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}.wld-animal{border:1px solid var(--wld-line);border-radius:16px;overflow:hidden;background:var(--wld-white)}.wld-animal>img{width:100%;aspect-ratio:4/3;object-fit:cover}.wld-animal>div{padding:24px}.wld-animal h3{font-size:29px;margin:14px 0}.wld-animal p{font-size:13px;color:var(--wld-muted)}.wld-animal .wld-mode{font-size:11px;font-weight:700;color:var(--wld-green)}.wld-mode[data-mode="Safe-distance viewing"]{color:var(--wld-river)}.wld-animal details{border-top:1px solid var(--wld-line);padding-top:15px;margin-top:20px}.wld-animal summary{cursor:pointer;color:var(--wld-green);font-size:13px;font-weight:700}.wld-animal details a{display:flex;gap:10px;text-decoration:underline;font-size:13px}.wld-animal details svg{width:17px}.wld-reptiles{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:35px;border-radius:22px;background:var(--wld-sand);margin:65px 0}.wld-reptiles img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}.wld-reptiles h2{font-size:38px}.wld-reptiles p{font-size:14px}.wld-habitats>div{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:25px 0}.wld-habitats a{border:1px solid var(--wld-line);border-radius:15px;padding:24px;background:var(--wld-sand)}.wld-habitats h3{font-size:23px;margin:14px 0}.wld-habitats small{font-size:10px;text-transform:uppercase;letter-spacing:1px}.wld-care{margin-top:60px;padding:45px;background:var(--wld-sand);border-radius:20px}.wld-care ul{padding-left:20px;line-height:2;font-size:14px}.wld-care details{border-top:1px solid var(--wld-line);padding-top:20px;margin-top:25px;font-size:13px}.wld-care details a{display:block;text-decoration:underline;margin:10px 0}
 @media(max-width:1100px){.wld-home{margin-inline:5%}}@media(max-width:780px){.dct-home-gallery>figure{min-height:310px}.wld-home{padding:25px}.wld-feature-grid,.wld-animal-grid{grid-template-columns:1fr}.wld-feature-card>img{aspect-ratio:16/10}.wld-hero,.wld-reptiles{grid-template-columns:1fr;gap:30px}.wld-page main{padding:30px 22px}.wld-modes,.wld-habitats>div{grid-template-columns:1fr}.wld-reptiles,.wld-care{padding:25px}.wld-hero h1{font-size:40px}.wld-modes{gap:12px}.wld-hero figure>img{aspect-ratio:4/3}.wld-feature-card h3{font-size:25px}}@media(prefers-reduced-motion:reduce){.wld-feature-card{transition:none}}
+
+/* Supplied Dark Tourism manuscript: isolated design and original palette. */
+.dark-tourism-page{--dt-tone-1:#101413;--dt-tone-2:#171d1b;--dt-tone-3:#eeeae2;--dt-tone-4:#b9bdb5;--dt-tone-5:#ffffff20;--dt-tone-6:#dbb782;--dt-tone-7:#e8ba7a;--dt-tone-8:#111615;--dt-tone-9:#e4c28e;--dt-tone-10:#b8c0b9;--dt-tone-11:#e5c494;--dt-tone-12:#151c19;--dt-tone-13:rgba(8,13,12,.98);--dt-tone-14:rgba(8,13,12,.85);--dt-tone-15:rgba(8,13,12,.26);--dt-tone-16:rgba(8,13,12,.08);--dt-tone-17:#ffffff03;--dt-tone-18:#e4e0d9;--dt-tone-19:#d0d2ca;--dt-tone-20:#ffffff36;--dt-tone-21:#141a19dc;--dt-tone-22:#d7b17d;--dt-tone-23:#181917;--dt-tone-24:#394239;--dt-tone-25:#e2c99e;--dt-tone-26:#e3ddcf;--dt-tone-27:#d9d4c8;--dt-tone-28:#a4774d;--dt-tone-29:#ffffff25;--dt-tone-30:#9daaa1;--dt-tone-31:#080d0cf5;--dt-tone-32:#080d0c80;--dt-tone-33:#000;--dt-tone-34:#d6d7cd;--dt-tone-35:#ffffff2c;--dt-tone-36:#d9ab70;--dt-tone-37:#2a2216;--dt-tone-38:#d88b81;--dt-tone-39:#321d1c;--dt-tone-40:#8caac8;--dt-tone-41:#192733;--dt-tone-42:#111615f2;--dt-tone-43:#ffffff15;--dt-tone-44:#bfc4bc;--dt-tone-45:#ffffff0b;--dt-tone-46:#ffffff26;--dt-tone-47:#e3d6c3;--dt-tone-48:#ffffff13;--dt-tone-49:#1f2723;--dt-tone-50:#c8a479;--dt-tone-51:#181d1b;--dt-tone-52:#babeb5;--dt-tone-53:#ffffff14;--dt-tone-54:#111613;--dt-tone-55:#151b18;--dt-tone-56:#ded9ce;--dt-tone-57:#101613;--dt-tone-58:#ffffff19;--dt-tone-59:#131918b0;--dt-tone-60:#ffffff4a;--dt-tone-61:#b7c3bb;--dt-tone-62:#c5c6bf;--dt-tone-63:#bfc8bf;--dt-tone-64:#ffffff1a;--dt-tone-65:#d9ba84;--dt-tone-66:#ffffff05;--dt-tone-67:#ede9e0;--dt-tone-68:#a6afa7;--dt-tone-69:#101413ed;--dt-tone-70:#1014135f;--dt-tone-71:#101413cf;--dt-tone-72:#dedbd2;--dt-tone-73:#111917b5;--dt-tone-74:#ffffff24;--dt-tone-75:#eac48b;--dt-tone-76:#0d1211;--dt-tone-77:#cabda4;--dt-tone-78:#9a8b6a;--dt-tone-79:#19201d;--dt-tone-80:#000c;--dt-tone-81:#050807c9;--dt-tone-82:#101714;--dt-tone-83:#ffffff38;--dt-tone-84:#b4bdb4;--dt-tone-85:#090f0d;--dt-tone-86:#bfc5bc;--dt-tone-87:#fff;--dt-tone-88:#b5bbaf;--dt-tone-89:#080d0ce8;--dt-tone-90:#080d0cd9;--dt-tone-91:#080d0c62;--dt-tone-92:#f3f1eb;--dt-tone-93:#fffdfa;--dt-tone-94:#202722;--dt-tone-95:#414d45;--dt-tone-96:#d5d8ce;--dt-tone-97:#886025;--dt-tone-98:#fdfbf4;--dt-tone-99:#f1efe9;--dt-tone-100:#f8f5ed;--dt-tone-101:#f7f2e7;--dt-tone-102:#46544a;--dt-tone-103:#26352d;--dt-tone-104:#44564a;--dt-tone-105:#d6c9b5;--dt-tone-106:#f8f0e2;--dt-tone-107:#526458;--dt-tone-108:#d6d5c9;--dt-tone-109:#805b29;--dt-tone-110:#d5d2c9;--dt-tone-111:#fff8e9;--dt-tone-112:#101915f2;--dt-tone-113:#101915a6;--dt-tone-114:#10191505;--dt-tone-115:#875b25;--dt-tone-116:#f3ead8;--dt-tone-117:#f1ce96;--dt-tone-118:#fdf8ed;--dt-tone-119:#e0cba5;--dt-tone-120:#654318;--dt-tone-121:#9a453f;--dt-tone-122:#f5e4df;--dt-tone-123:#e9a29a;--dt-tone-124:#fff7f4;--dt-tone-125:#e2c6bc;--dt-tone-126:#77332f;--dt-tone-127:#315e83;--dt-tone-128:#e4ecf1;--dt-tone-129:#a8e0ff;--dt-tone-130:#f4f9fc;--dt-tone-131:#c1d3e2;--dt-tone-132:#244866;--dt-tone-133:#fcfbf7f5;--dt-tone-134:#d4d7cc;--dt-tone-135:#2c302b0a;--dt-tone-136:#445148;--dt-tone-137:#fffcf6;--dt-tone-138:#415345;--dt-tone-139:#bcc4b9;--dt-tone-140:#e8ede1;--dt-tone-141:#294233;--dt-tone-142:#e5e6db;--dt-tone-143:#975b25;--dt-tone-144:#fffefa;--dt-tone-145:#252b28;--dt-tone-146:#4f554e;--dt-tone-147:#5649320a;--dt-tone-148:#59645b;--dt-tone-149:#182620a8;--dt-tone-150:#5d645e;--dt-tone-151:#606961;--dt-tone-152:#202d24;--dt-tone-153:#3b4940;--dt-tone-154:#2c3b31;--dt-tone-155:#e8ece6;--dt-tone-156:#43594a;--dt-tone-157:#edf3e9;--dt-tone-158:#d2dfcb;--dt-tone-159:#577b50;--dt-tone-160:#305e32;--dt-tone-161:#3a6540;--dt-tone-162:#dce9d5;--dt-tone-163:#284d32;--dt-tone-164:#596a56;--dt-tone-165:#5d6e5f;--dt-tone-166:#3e5043;--dt-tone-167:#c7d0c3;--dt-tone-168:#2f523b;--dt-tone-169:#273b2c;--dt-tone-170:#536456;--dt-tone-171:#d5d6cc;--dt-tone-172:#fcfbf6;--dt-tone-173:#344a37;--dt-tone-174:#385d43;--dt-tone-175:#f8f3e8;--dt-tone-176:#f7f2e8;--dt-tone-177:#23372b;--dt-tone-178:#c4c7b9;--dt-tone-179:#2f4035;--dt-tone-180:#adb9ab;--dt-tone-181:#5c6e5e;--dt-tone-182:#334a38;--dt-tone-183:#b3beb0;--dt-tone-184:#394e3d;--dt-tone-185:#1c241d;--dt-tone-186:#e6e2d7;--dt-tone-187:#435249;--dt-tone-188:#eee2c9;--dt-tone-189:#fffaf0;--dt-tone-190:#f3e7d0;--dt-tone-191:#dbe5d2;--dt-tone-192:#f8fbf2;--dt-tone-193:#e9efdf;--dt-tone-194:#56633b;--dt-tone-195:#414c2c;--dt-tone-196:#c4cdb0;--dt-tone-197:#eef3e5;--dt-tone-198:#efd8ce;--dt-tone-199:#fff8f4;--dt-tone-200:#f6e5de;--dt-tone-201:#e6d9cd;--dt-tone-202:#fdf9f4;--dt-tone-203:#efe4d9;--dt-tone-204:#80553b;--dt-tone-205:#69432b;--dt-tone-206:#d8c3ad;--dt-tone-207:#f4ece3;--dt-tone-208:#d3e2ed;--dt-tone-209:#f7fbff;--dt-tone-210:#e4edf5;--dt-tone-211:#d3e6e2;--dt-tone-212:#f3fbf9;--dt-tone-213:#e3f0ed;--dt-tone-214:#326b66;--dt-tone-215:#28544f;--dt-tone-216:#b8d5ce;--dt-tone-217:#e7f2ef;--dt-tone-218:#443a2910;}
+.dark-tourism-page{color-scheme:dark;--base:var(--dt-tone-1);--paper:var(--dt-tone-2);--text:var(--dt-tone-3);--muted:var(--dt-tone-4);--line:var(--dt-tone-5);--gold:var(--dt-tone-6);--sans:"DM Sans",system-ui,sans-serif;--serif:"Playfair Display",Georgia,serif}
+.dark-tourism-page *{box-sizing:border-box}
+.dark-tourism-page{scroll-behavior:smooth;scroll-padding-top:85px}
+.dark-tourism-page{margin:0;color:var(--text);background:var(--base);font:16px/1.65 var(--sans);overflow-x:hidden}
+.dark-tourism-page button,.dark-tourism-page a{font:inherit}
+.dark-tourism-page a{color:inherit;text-decoration:none}
+.dark-tourism-page button{cursor:pointer}
+.dark-tourism-page button:focus-visible,.dark-tourism-page a:focus-visible,.dark-tourism-page summary:focus-visible{outline:2px solid var(--dt-tone-7);outline-offset:4px}
+.dark-tourism-page img{display:block;width:100%;height:100%;object-fit:cover}
+.dark-tourism-page figure{margin:0}
+.dark-tourism-page h1,.dark-tourism-page h2,.dark-tourism-page h3,.dark-tourism-page h4,.dark-tourism-page p{margin:0}
+.dark-tourism-page h1,.dark-tourism-page h2,.dark-tourism-page h3{font-family:var(--serif);font-weight:500;line-height:1.13}
+.dark-tourism-page h4{font-weight:500}
+.dark-tourism-page p{color:var(--muted)}
+.dark-tourism-page .shell{width:min(1200px,calc(100% - 72px));margin:auto}
+.dark-tourism-page .eyebrow,.dark-tourism-page .chapter-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.dark-tourism-page .topbar{height:74px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:5;border-bottom:1px solid var(--dt-tone-5);background:var(--dt-tone-8)}
+.dark-tourism-page .brand{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:700;line-height:1;letter-spacing:-.04em}
+.dark-tourism-page .brandmark{width:37px;height:40px;display:grid;place-items:center;color:var(--dt-tone-9);font-family:Georgia;font-size:30px}
+.dark-tourism-page .brand small{display:block;letter-spacing:.34em;font-size:9px;font-weight:600;margin-top:8px}
+.dark-tourism-page .breadcrumb{font-size:13px;color:var(--dt-tone-10);display:flex;gap:12px;align-items:center}
+.dark-tourism-page .breadcrumb span:last-child{color:var(--dt-tone-11)}
+.dark-tourism-page .hero{position:relative;min-height:640px;display:flex;align-items:center;isolation:isolate;overflow:hidden;background:var(--dt-tone-12)}
+.dark-tourism-page .hero>img{position:absolute;inset:0;z-index:-3;object-position:center 55%;animation:hero-arrive 1.4s ease-out both}
+.dark-tourism-page .hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,var(--dt-tone-13),var(--dt-tone-14) 26%,var(--dt-tone-15) 70%,var(--dt-tone-16)),linear-gradient(0deg,var(--dt-tone-1) 0%,transparent 42%)}
+.dark-tourism-page .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,var(--dt-tone-17) 0 1px,transparent 1px 5px);pointer-events:none}
+.dark-tourism-page .hero-inner{padding:80px 0 125px}
+.dark-tourism-page .hero h1{font-size:clamp(54px,7vw,100px);letter-spacing:-.055em;max-width:780px;margin:17px 0 18px;font-weight:500}
+.dark-tourism-page .hero h1 em{display:block;color:var(--dt-tone-6);font-style:normal}
+.dark-tourism-page .hero h2{font:500 clamp(20px,2.4vw,27px)/1.4 var(--serif);max-width:550px;color:var(--dt-tone-18)}
+.dark-tourism-page .hero p{max-width:530px;font-size:17px;line-height:1.65;margin-top:18px;color:var(--dt-tone-19)}
+.dark-tourism-page .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.dark-tourism-page .btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;border:1px solid var(--dt-tone-20);padding:13px 22px;min-height:50px;border-radius:4px;background:var(--dt-tone-21);color:var(--dt-tone-3);font-weight:600;font-size:14px;transition:background .2s,transform .2s}
+.dark-tourism-page .btn.primary{background:var(--dt-tone-22);color:var(--dt-tone-23);border-color:var(--dt-tone-22)}
+.dark-tourism-page .btn:hover{background:var(--dt-tone-24);transform:translateY(-2px)}
+.dark-tourism-page .btn.primary:hover{background:var(--dt-tone-25)}
+.dark-tourism-page .image-note{position:absolute;right:26px;bottom:22px;color:var(--dt-tone-26);font-size:10px;opacity:.8}
+.dark-tourism-page .intro{position:relative;padding:38px 0 54px}
+.dark-tourism-page .intro-grid{display:grid;grid-template-columns:1fr 1.35fr;gap:70px;align-items:start}
+.dark-tourism-page .intro h2{font-size:clamp(32px,3.8vw,48px);letter-spacing:-.025em;margin:12px 0 20px;max-width:480px}
+.dark-tourism-page .intro .lead{font-size:19px;color:var(--dt-tone-27);line-height:1.6}
+.dark-tourism-page .intro p+p{margin-top:16px}
+.dark-tourism-page .context{border-left:2px solid var(--dt-tone-28);padding-left:28px}
+.dark-tourism-page .context details{border-top:1px solid var(--dt-tone-29);margin-top:18px}
+.dark-tourism-page .context summary{padding:14px 0}
+.dark-tourism-page .context .detailsbody{padding:0 0 12px}
+.dark-tourism-page .source-note{font-size:12px;color:var(--dt-tone-30);margin-top:14px}
+.dark-tourism-page .source-note a{text-decoration:underline;text-underline-offset:3px}
+.dark-tourism-page .journeys-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}
+.dark-tourism-page .journeys-head h2{font-size:36px}
+.dark-tourism-page .journeytiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:38px}
+.dark-tourism-page .journeytile{height:285px;position:relative;isolation:isolate;overflow:hidden;border:1px solid color-mix(in srgb,var(--accent),transparent 40%);border-radius:8px;display:flex;align-items:end}
+.dark-tourism-page .journeytile img{position:absolute;inset:0;z-index:-2;filter:brightness(.7) saturate(.75);transition:transform .65s ease}
+.dark-tourism-page .journeytile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--dt-tone-31) 0%,var(--dt-tone-32) 53%,transparent 100%)}
+.dark-tourism-page .journeytile:hover img{transform:scale(1.05)}
+.dark-tourism-page .journeytile>div{padding:24px;width:100%}
+.dark-tourism-page .journeytile .roman{font:400 84px/.8 var(--serif);position:absolute;right:18px;top:15px;opacity:.85;color:var(--accent);text-shadow:0 2px 20px var(--dt-tone-33)}
+.dark-tourism-page .journeytile .chapter-label{color:var(--accent)}
+.dark-tourism-page .journeytile strong{display:block;font:500 24px/1.28 var(--serif);margin:8px 0 16px}
+.dark-tourism-page .journeytile small{display:flex;justify-content:space-between;font-size:12px;color:var(--dt-tone-34);border-top:1px solid var(--dt-tone-35);padding-top:12px}
+.dark-tourism-page .journeytile b{font-size:19px;font-weight:400}
+.dark-tourism-page .ochre{--accent:var(--dt-tone-36);--wash:var(--dt-tone-37)}
+.dark-tourism-page .crimson{--accent:var(--dt-tone-38);--wash:var(--dt-tone-39)}
+.dark-tourism-page .blue{--accent:var(--dt-tone-40);--wash:var(--dt-tone-41)}
+.dark-tourism-page .journeynav{position:sticky;top:0;z-index:8;background:var(--dt-tone-42);backdrop-filter:blur(16px);border-top:1px solid var(--dt-tone-43);border-bottom:1px solid var(--dt-tone-5)}
+.dark-tourism-page .navinner{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:12px}
+.dark-tourism-page .navlinks{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none}
+.dark-tourism-page .navlinks a{white-space:nowrap;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dt-tone-44);padding:11px 14px;border-radius:3px}
+.dark-tourism-page .navlinks a:hover,.dark-tourism-page .navlinks a.active{background:var(--dt-tone-45);color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+.dark-tourism-page .navlinks b{font:600 19px/1 var(--serif);color:var(--accent)}
+.dark-tourism-page .tools{display:flex;align-items:center;gap:12px}
+.dark-tourism-page .directory-btn{border:1px solid var(--dt-tone-46);color:var(--dt-tone-47);background:none;min-height:37px;padding:7px 12px;white-space:nowrap;border-radius:4px;font-size:12px}
+.dark-tourism-page .directory-btn:hover{background:var(--dt-tone-48)}
+.dark-tourism-page .progress{height:2px;background:var(--dt-tone-49)}
+.dark-tourism-page .progress span{display:block;width:0;height:100%;background:var(--dt-tone-50);transition:width .1s}
+.dark-tourism-page .journey{padding-top:64px;padding-bottom:45px;scroll-margin-top:65px}
+.dark-tourism-page .chapter{position:relative;display:grid;grid-template-columns:105px 1fr 82px;gap:25px;align-items:center;padding:34px 32px;margin-bottom:42px;border:1px solid color-mix(in srgb,var(--accent),transparent 70%);border-radius:7px;background:linear-gradient(110deg,var(--wash),var(--dt-tone-51) 74%);overflow:hidden}
+.dark-tourism-page .chapter::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--accent)}
+.dark-tourism-page .chapter-number{font:400 100px/.9 var(--serif);letter-spacing:-.08em;color:var(--accent);text-align:center;opacity:.92}
+.dark-tourism-page .chapter .chapter-label{color:var(--accent)}
+.dark-tourism-page .chapter h2{margin:10px 0 10px;font-size:clamp(29px,3.3vw,43px);max-width:870px;letter-spacing:-.025em}
+.dark-tourism-page .chapter p{font-size:15px;color:var(--dt-tone-52);max-width:850px;line-height:1.6}
+.dark-tourism-page .chapter-count{border-left:1px solid color-mix(in srgb,var(--accent),transparent 70%);padding-left:22px;text-align:center;color:var(--accent);font:500 42px/1 var(--serif)}
+.dark-tourism-page .chapter-count small{font:500 11px/1.5 var(--sans);text-transform:uppercase;letter-spacing:.12em;display:block;margin-top:6px}
+.dark-tourism-page .storyline{display:flex;flex-direction:column;gap:30px;position:relative}
+.dark-tourism-page .storyline:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(0deg,transparent,var(--accent),transparent);opacity:.2}
+.dark-tourism-page .story{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;position:relative;min-height:285px;background:var(--dt-tone-2);border:1px solid var(--dt-tone-53);border-radius:7px;overflow:hidden;transition:border-color .2s}
+.dark-tourism-page .story:hover{border-color:color-mix(in srgb,var(--accent),transparent 65%)}
+.dark-tourism-page .story:nth-child(even) .photo{order:2}
+.dark-tourism-page .story:nth-child(even) .storycopy{order:1;padding-left:33px;padding-right:4px}
+.dark-tourism-page .photo{position:relative;height:100%;min-height:285px;display:flex;flex-direction:column;background:var(--dt-tone-54);overflow:hidden}
+.dark-tourism-page .photo-btn{display:block;border:0;padding:0;outline-offset:-4px;position:relative;width:100%;min-height:270px;flex:1;background:var(--dt-tone-55);overflow:hidden}
+.dark-tourism-page .photo-btn img{position:absolute;inset:0;height:100%;transition:transform .5s;filter:saturate(.89)}
+.dark-tourism-page .photo-btn:hover img{transform:scale(1.045)}
+.dark-tourism-page .photo figcaption{font-size:10px;color:var(--dt-tone-56);background:var(--dt-tone-57);border-top:1px solid var(--dt-tone-58);padding:8px 13px;min-height:32px}
+.dark-tourism-page .photo figcaption a:hover{text-decoration:underline}
+.dark-tourism-page .zoom{position:absolute;bottom:14px;right:14px;background:var(--dt-tone-59);border:1px solid var(--dt-tone-60);color:white;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font-size:21px;line-height:1}
+.dark-tourism-page .storycopy{padding:27px 30px 27px 0}
+.dark-tourism-page .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:11px;text-transform:uppercase;letter-spacing:.075em;color:var(--dt-tone-61);font-weight:600;margin-bottom:10px}
+.dark-tourism-page .meta>span:first-child{color:var(--accent)}
+.dark-tourism-page .dot{width:4px;height:4px;background:var(--accent);border-radius:50%}
+.dark-tourism-page .story h3{font-size:clamp(24px,2.5vw,36px);letter-spacing:-.025em;line-height:1.23}
+.dark-tourism-page .story h4{font-family:var(--serif);font-size:19px;color:var(--accent);font-style:italic;line-height:1.4;margin:8px 0 12px}
+.dark-tourism-page .story p{font-size:14.5px;line-height:1.7;color:var(--dt-tone-62)}
+.dark-tourism-page .id{display:inline-block;font-size:11px;color:var(--dt-tone-63);margin-top:9px}
+.dark-tourism-page .new-label{display:none}
+.dark-tourism-page .story details{border-top:1px solid var(--dt-tone-64);margin-top:18px}
+.dark-tourism-page .story summary,.dark-tourism-page .context summary{list-style:none;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-size:13px;color:var(--accent,var(--dt-tone-65));font-weight:700;gap:10px}
+.dark-tourism-page .story summary{padding:13px 0 0}
+.dark-tourism-page .story summary::-webkit-details-marker,.dark-tourism-page .context summary::-webkit-details-marker{display:none}
+.dark-tourism-page .plus{font-size:23px;font-weight:400;line-height:1}
+.dark-tourism-page .story details[open] .plus{transform:rotate(45deg)}
+.dark-tourism-page .detailsbody{padding:16px 0 0}
+.dark-tourism-page .detailsbody p+p{margin-top:14px}
+.dark-tourism-page .visit{background:var(--dt-tone-66);border-left:2px solid var(--accent);padding:13px 15px;margin-top:15px}
+.dark-tourism-page .visit h5{font-size:14px;margin:7px 0 4px;color:var(--dt-tone-67);font-weight:600}
+.dark-tourism-page .access{font-size:10px;text-transform:uppercase;letter-spacing:.09em;color:var(--accent)}
+.dark-tourism-page .story .sources{font-size:11px;line-height:1.6;color:var(--dt-tone-68);margin-top:12px}
+.dark-tourism-page .sources a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.dark-tourism-page .return-link{display:block;margin-top:29px;font-size:12px;text-align:right;color:var(--accent)}
+.dark-tourism-page .return-link:hover{text-decoration:underline}
+.dark-tourism-page .reflection{position:relative;overflow:hidden;padding:70px 0;isolation:isolate;border-top:1px solid var(--dt-tone-58)}
+.dark-tourism-page .reflection>img{position:absolute;inset:0;z-index:-2;filter:brightness(.43) saturate(.7)}
+.dark-tourism-page .reflection:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--dt-tone-69),var(--dt-tone-70),var(--dt-tone-71))}
+.dark-tourism-page .reflection h2{font-size:clamp(36px,4.5vw,58px);max-width:740px}
+.dark-tourism-page .reflection p{margin:18px 0 0;max-width:650px;color:var(--dt-tone-72)}
+.dark-tourism-page .reflection .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px;max-width:850px}
+.dark-tourism-page .rule{background:var(--dt-tone-73);border:1px solid var(--dt-tone-74);padding:20px;border-radius:7px}
+.dark-tourism-page .rule strong{font-family:var(--serif);font-size:19px;font-weight:500;color:var(--dt-tone-75)}
+.dark-tourism-page .rule p{font-size:13px;line-height:1.55;margin-top:7px}
+.dark-tourism-page .footer{padding:38px 0;background:var(--dt-tone-76)}
+.dark-tourism-page .footer-grid{display:flex;align-items:center;gap:28px;justify-content:space-between}
+.dark-tourism-page .footer .tagline{font:500 20px/1.4 var(--serif);color:var(--dt-tone-77)}
+.dark-tourism-page .footer .toplink{color:var(--gold);font-size:13px}
+.dark-tourism-page dialog{border:1px solid var(--dt-tone-78);color:var(--text);background:var(--dt-tone-79);border-radius:10px;max-width:min(760px,calc(100% - 28px));width:760px;padding:0;max-height:85vh;overflow:auto;box-shadow:0 16px 100px var(--dt-tone-80)}
+.dark-tourism-page dialog::backdrop{background:var(--dt-tone-81);backdrop-filter:blur(7px)}
+.dark-tourism-page .dialog-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--dt-tone-79);z-index:1}
+.dark-tourism-page .dialog-head h2{font-size:27px}
+.dark-tourism-page .close{background:transparent;color:var(--text);border:1px solid var(--line);width:38px;height:38px;border-radius:50%;font-size:22px;flex-shrink:0}
+.dark-tourism-page .dialog-body{padding:22px 26px}
+.dark-tourism-page .searchbox{display:block;width:100%;background:var(--dt-tone-82);border:1px solid var(--dt-tone-83);color:var(--text);border-radius:5px;padding:13px 16px;font:inherit}
+.dark-tourism-page .directory-group h3{font-size:18px;color:var(--accent);margin:23px 0 8px}
+.dark-tourism-page .directory-group a{display:flex;gap:15px;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}
+.dark-tourism-page .directory-group a span{color:var(--dt-tone-84);font-size:11px}
+.dark-tourism-page .directory-group a:hover{color:var(--accent)}
+.dark-tourism-page #lightbox{max-width:min(1120px,calc(100% - 28px));width:1120px}
+.dark-tourism-page #lightbox img{max-height:66vh;object-fit:contain;background:var(--dt-tone-85)}
+.dark-tourism-page #lightbox figcaption{font-size:13px;color:var(--dt-tone-86);padding:14px 22px}
+.dark-tourism-page #lightbox figcaption a{text-decoration:underline}
+.dark-tourism-page .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.dark-tourism-page .skip{position:absolute;left:-1000px}
+.dark-tourism-page .skip:focus{left:10px;top:10px;z-index:20;background:var(--dt-tone-87);color:var(--dt-tone-33);padding:10px}
+.dark-tourism-page .hero-credit{display:block;margin-top:14px;font-size:11px;color:var(--dt-tone-88)}
+@keyframes hero-arrive{from{transform:scale(1.025);opacity:.7}to{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.dark-tourism-page *,.dark-tourism-page *::before,.dark-tourism-page *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:850px){.dark-tourism-page .shell{width:calc(100% - 36px)}
+.dark-tourism-page .hero{min-height:575px}
+.dark-tourism-page .hero:before{background:linear-gradient(90deg,var(--dt-tone-89),var(--dt-tone-32) 80%),linear-gradient(0deg,var(--dt-tone-1),transparent 40%)}
+.dark-tourism-page .intro-grid{gap:25px;grid-template-columns:1fr}
+.dark-tourism-page .context{padding-left:20px}
+.dark-tourism-page .journeytiles{gap:10px}
+.dark-tourism-page .journeytile{height:250px}
+.dark-tourism-page .journeytile strong{font-size:20px}
+.dark-tourism-page .journeytile>div{padding:17px}
+.dark-tourism-page .journeytile .roman{font-size:65px}
+.dark-tourism-page .chapter{grid-template-columns:68px 1fr;padding:24px 20px;gap:16px}
+.dark-tourism-page .chapter-number{font-size:65px}
+.dark-tourism-page .chapter-count{display:none}
+.dark-tourism-page .story{gap:20px}
+.dark-tourism-page .storycopy{padding:23px 22px 23px 0}
+.dark-tourism-page .story:nth-child(even) .storycopy{padding-left:22px}
+.dark-tourism-page .navlinks a{font-size:12px;padding:10px 9px}
+.dark-tourism-page .navlinks a .long{display:none}}
+@media (max-width:600px){.dark-tourism-page .shell{width:calc(100% - 30px)}
+.dark-tourism-page .topbar{height:64px}
+.dark-tourism-page .brand{font-size:22px}
+.dark-tourism-page .breadcrumb{display:none}
+.dark-tourism-page .hero{min-height:555px}
+.dark-tourism-page .hero-inner{padding:72px 0 85px}
+.dark-tourism-page .hero h1{font-size:58px}
+.dark-tourism-page .hero h2{font-size:21px}
+.dark-tourism-page .hero p{font-size:15px}
+.dark-tourism-page .hero:before{background:linear-gradient(90deg,var(--dt-tone-90),var(--dt-tone-91)),linear-gradient(0deg,var(--dt-tone-1),transparent 50%)}
+.dark-tourism-page .hero>img{object-position:68% center}
+.dark-tourism-page .image-note{font-size:9px;right:12px}
+.dark-tourism-page .intro{padding-top:20px}
+.dark-tourism-page .intro h2{font-size:36px}
+.dark-tourism-page .intro .lead{font-size:17px}
+.dark-tourism-page .journeys-head h2{font-size:30px}
+.dark-tourism-page .journeys-head{align-items:center}
+.dark-tourism-page .journeytiles{grid-template-columns:1fr;gap:12px}
+.dark-tourism-page .journeytile{height:175px}
+.dark-tourism-page .journeytile>div{padding:16px 20px}
+.dark-tourism-page .journeytile strong{max-width:75%;font-size:22px;margin:5px 0 10px}
+.dark-tourism-page .journeytile .roman{font-size:68px}
+.dark-tourism-page .navinner{min-height:55px;gap:6px}
+.dark-tourism-page .navlinks{gap:0}
+.dark-tourism-page .navlinks a{font-size:0;padding:10px}
+.dark-tourism-page .navlinks b{font-size:21px}
+.dark-tourism-page .tools{gap:6px}
+.dark-tourism-page .directory-btn{font-size:11px;padding:6px 9px}
+.dark-tourism-page .journey{padding-top:36px;padding-bottom:25px}
+.dark-tourism-page .chapter{grid-template-columns:42px 1fr;padding:18px 15px;gap:12px;margin-bottom:21px}
+.dark-tourism-page .chapter-number{font-size:44px}
+.dark-tourism-page .chapter .chapter-label{font-size:9px}
+.dark-tourism-page .chapter h2{font-size:26px}
+.dark-tourism-page .chapter p{font-size:13px}
+.dark-tourism-page .storyline{gap:21px}
+.dark-tourism-page .storyline:before{display:none}
+.dark-tourism-page .story{display:flex;flex-direction:column;gap:0;align-items:stretch}
+.dark-tourism-page .story:nth-child(even) .photo{order:0}
+.dark-tourism-page .story:nth-child(even) .storycopy{order:1;padding:20px}
+.dark-tourism-page .photo{height:auto;min-height:0}
+.dark-tourism-page .photo-btn{height:225px;min-height:225px}
+.dark-tourism-page .photo figcaption{font-size:9.5px}
+.dark-tourism-page .storycopy{padding:20px}
+.dark-tourism-page .story h3{font-size:27px}
+.dark-tourism-page .story h4{font-size:18px}
+.dark-tourism-page .reflection .rules{grid-template-columns:1fr;gap:12px}
+.dark-tourism-page .reflection{padding:46px 0}
+.dark-tourism-page .footer-grid{flex-direction:column;align-items:flex-start;gap:16px}
+.dark-tourism-page .dialog-head,.dark-tourism-page .dialog-body{padding:16px}
+.dark-tourism-page .directory-group a span{display:none}}
+/* The original cinematic hero remains; the reading journey uses paper-tones. */
+.dark-tourism-page{color-scheme:light;--base:var(--dt-tone-92);--paper:var(--dt-tone-93);--text:var(--dt-tone-94);--muted:var(--dt-tone-95);--line:var(--dt-tone-96);--gold:var(--dt-tone-97)}
+.dark-tourism-page{background:radial-gradient(ellipse at 15% 30%,var(--dt-tone-98) 0%,transparent 42%),var(--dt-tone-99);color:var(--text)}
+.dark-tourism-page .topbar,.dark-tourism-page .hero,.dark-tourism-page .reflection,.dark-tourism-page .footer{color:var(--dt-tone-100);color-scheme:dark}
+.dark-tourism-page .hero h1{color:var(--dt-tone-101)}
+.dark-tourism-page .hero .eyebrow,.dark-tourism-page .reflection .eyebrow{color:var(--dt-tone-9)}
+.dark-tourism-page .footer .toplink{color:var(--dt-tone-9)}
+.dark-tourism-page .intro{padding:62px 0 42px}
+.dark-tourism-page .intro-grid{grid-template-columns: minmax(0,.8fr) minmax(0,1.3fr);gap:64px}
+.dark-tourism-page .intro .lead{color:var(--dt-tone-102);font-size:19px}
+.dark-tourism-page .intro h2{color:var(--dt-tone-103)}
+.dark-tourism-page .intro .context{color:var(--dt-tone-95)}
+.dark-tourism-page .context p{font-size:16px;line-height:1.75}
+.dark-tourism-page .intro .intro-more{display:flex;flex-direction:column;gap:15px}
+.dark-tourism-page .intro .original-context{font:500 18px/1.65 var(--serif);color:var(--dt-tone-104)}
+.dark-tourism-page .intro .aside-note{margin-top:24px;padding:20px 24px;border:1px solid var(--dt-tone-105);border-radius:9px;background:var(--dt-tone-106)}
+.dark-tourism-page .intro .aside-note h3{font-size:25px;margin-bottom:12px}
+.dark-tourism-page .intro .aside-note p{font-size:14.5px;line-height:1.7}
+.dark-tourism-page .source-note{color:var(--dt-tone-107)}
+.dark-tourism-page .context details{border-color:var(--dt-tone-108)}
+.dark-tourism-page .context summary{color:var(--dt-tone-109)}
+.dark-tourism-page .more-context{margin-top:22px;border-top:1px solid var(--dt-tone-110);padding-top:21px}
+.dark-tourism-page .more-context h3{font-size:25px;margin-bottom:12px}
+.dark-tourism-page .more-context p{margin:0 0 13px}
+.dark-tourism-page .journeys-head h2{color:var(--dt-tone-103)}
+.dark-tourism-page .journeytiles{padding-bottom:42px}
+.dark-tourism-page .journeytile{color:var(--dt-tone-111);--accent:var(--tile);border-radius:11px}
+.dark-tourism-page .journeytile .roman{color:var(--tile)}
+.dark-tourism-page .journeytile .chapter-label{color:var(--tile)}
+.dark-tourism-page .journeytile img{filter:brightness(.86) saturate(.9)}
+.dark-tourism-page .journeytile:after{background:linear-gradient(0deg,var(--dt-tone-112) 0%,var(--dt-tone-113) 42%,var(--dt-tone-114) 100%)}
+.dark-tourism-page .ochre{--accent:var(--dt-tone-115);--wash:var(--dt-tone-116);--tile:var(--dt-tone-117);--soft:var(--dt-tone-118);--border:var(--dt-tone-119);--deep:var(--dt-tone-120)}
+.dark-tourism-page .crimson{--accent:var(--dt-tone-121);--wash:var(--dt-tone-122);--tile:var(--dt-tone-123);--soft:var(--dt-tone-124);--border:var(--dt-tone-125);--deep:var(--dt-tone-126)}
+.dark-tourism-page .blue{--accent:var(--dt-tone-127);--wash:var(--dt-tone-128);--tile:var(--dt-tone-129);--soft:var(--dt-tone-130);--border:var(--dt-tone-131);--deep:var(--dt-tone-132)}
+.dark-tourism-page .journeynav{color:var(--text);background:var(--dt-tone-133);border-block:1px solid var(--dt-tone-134);box-shadow:0 4px 20px var(--dt-tone-135)}
+.dark-tourism-page .navlinks a{color:var(--dt-tone-136)}
+.dark-tourism-page .navlinks a:hover,.dark-tourism-page .navlinks a.active{background:var(--wash);color:var(--deep)}
+.dark-tourism-page .directory-btn{background:var(--dt-tone-137);color:var(--dt-tone-138);border:1px solid var(--dt-tone-139);border-radius:6px}
+.dark-tourism-page .directory-btn:hover{background:var(--dt-tone-140);color:var(--dt-tone-141)}
+.dark-tourism-page .progress{background:var(--dt-tone-142)}
+.dark-tourism-page .progress span{background:linear-gradient(90deg,var(--dt-tone-143),var(--dt-tone-121),var(--dt-tone-127));height:3px}
+.dark-tourism-page .journey{padding-top:48px;padding-bottom:35px}
+.dark-tourism-page .chapter{background:linear-gradient(110deg,var(--wash),var(--dt-tone-144) 92%);border:1px solid var(--border);border-radius:10px;margin-bottom:32px}
+.dark-tourism-page .chapter h2{color:var(--dt-tone-145)}
+.dark-tourism-page .chapter p{font-size:16px;color:var(--dt-tone-146)}
+.dark-tourism-page .chapter-number,.dark-tourism-page .chapter-count{color:var(--accent)}
+.dark-tourism-page .storyline{gap:30px}
+.dark-tourism-page .storyline:before{display:none}
+.dark-tourism-page .story{background:var(--dt-tone-93);border:1px solid var(--border);border-radius:12px;box-shadow:0 6px 26px var(--dt-tone-147);overflow:clip;align-items:start;gap:0;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);min-height:320px}
+.dark-tourism-page .story:nth-child(even){grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr)}
+.dark-tourism-page .story:nth-child(even) .storycopy,.dark-tourism-page .storycopy{padding:32px 35px 30px}
+.dark-tourism-page .story:hover{border-color:var(--accent)}
+.dark-tourism-page .photo{height:auto;min-height:0;background:var(--soft);padding:17px 17px 12px;position:sticky;top:82px;align-self:start;display:block;overflow:visible}
+.dark-tourism-page .photo-btn{border-radius:8px;display:block;aspect-ratio:4/3;width:100%;min-height:0;position:relative;background:var(--wash)}
+.dark-tourism-page .photo-btn img{filter:none;object-fit:cover}
+.dark-tourism-page .photo figcaption{font-size:11px;line-height:1.45;color:var(--dt-tone-148);background:none;border:0;padding:10px 4px 4px;min-height:0}
+.dark-tourism-page .photo .image-secondary{margin-top:18px}
+.dark-tourism-page .photo .image-secondary .photo-btn{aspect-ratio:16/9}
+.dark-tourism-page .photo .image-secondary figcaption{padding:7px 4px}
+.dark-tourism-page .zoom{background:var(--dt-tone-149)}
+.dark-tourism-page .meta{color:var(--dt-tone-150);font-size:11px;line-height:1.5;margin-bottom:12px;gap:7px}
+.dark-tourism-page .meta>span:first-child{color:var(--accent);font-weight:700}
+.dark-tourism-page .meta .site-topic{color:var(--dt-tone-151)}
+.dark-tourism-page .story h3{color:var(--dt-tone-152);font-size:clamp(28px,2.7vw,39px);line-height:1.13}
+.dark-tourism-page .story h4{color:var(--accent);font-size:22px;line-height:1.3;margin:10px 0 20px}
+.dark-tourism-page .story p{font-size:16px;line-height:1.73;color:var(--dt-tone-153)}
+.dark-tourism-page .story p+p{margin-top:12px}
+.dark-tourism-page .story p.lead-sentence{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--dt-tone-154);font-weight:500}
+.dark-tourism-page .id{font-weight:600;background:var(--dt-tone-155);color:var(--dt-tone-156);padding:3px 8px;border-radius:3px;margin-top:0;font-size:10px;display:inline-block;margin-bottom:13px}
+.dark-tourism-page .story details{border:0;margin-top:14px}
+.dark-tourism-page .story summary{padding:0 0 6px;font-size:13px;color:var(--accent);border-bottom:1px solid var(--border)}
+.dark-tourism-page .story summary .plus{font-size:20px}
+.dark-tourism-page .detailsbody{padding-top:16px}
+.dark-tourism-page .darkness{margin:20px 0 0;padding:18px 20px;background:var(--soft);border:1px solid var(--border);border-radius:8px}
+.dark-tourism-page .darkness h5,.dark-tourism-page .visit h5{font-family:var(--serif);font-size:21px;color:var(--deep);line-height:1.35;margin:0 0 10px;font-weight:600}
+.dark-tourism-page .darkness p{font-size:15.5px;line-height:1.65}
+.dark-tourism-page .visit{padding:18px 20px;background:var(--dt-tone-157);border:1px solid var(--dt-tone-158);border-left:3px solid var(--dt-tone-159);border-radius:8px;margin-top:20px}
+.dark-tourism-page .visit h5{color:var(--dt-tone-160);margin-top:8px}
+.dark-tourism-page .visit p{font-size:15px;line-height:1.65}
+.dark-tourism-page .access{font-size:10px;font-weight:700;letter-spacing:.07em;color:var(--dt-tone-161);background:var(--dt-tone-162);padding:4px 8px;border-radius:4px;display:inline-block}
+.dark-tourism-page .visit .locname{font-size:16px;font-weight:700;color:var(--dt-tone-163);margin-bottom:7px}
+.dark-tourism-page .visit .visit-caution{font-size:12px;color:var(--dt-tone-164);margin-top:10px}
+.dark-tourism-page .story .sources{font-size:12px;color:var(--dt-tone-165);margin-top:16px}
+.dark-tourism-page .endnote{font:italic 500 18px/1.5 var(--serif)!important;color:var(--deep)!important;border-top:1px solid var(--border);padding-top:15px;margin-top:17px}
+.dark-tourism-page .return-link{color:var(--accent);font-weight:650}
+.dark-tourism-page .visit-directory{padding:40px 0 55px}
+.dark-tourism-page .visit-directory header{max-width:760px;margin-bottom:24px}
+.dark-tourism-page .visit-directory h2{font-size:40px;color:var(--dt-tone-103);margin-bottom:14px}
+.dark-tourism-page .visit-directory .directory-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.dark-tourism-page .visit-directory button{font-size:13px;color:var(--dt-tone-166);background:var(--dt-tone-93);border:1px solid var(--dt-tone-167);border-radius:100px;padding:8px 14px}
+.dark-tourism-page .visit-directory button[aria-pressed=true]{color:white;background:var(--dt-tone-168);border-color:var(--dt-tone-168)}
+.dark-tourism-page .visit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dark-tourism-page .visit-link{display:block;border:1px solid var(--border);border-left:3px solid var(--accent);background:var(--dt-tone-93);padding:16px 18px;border-radius:8px}
+.dark-tourism-page .visit-link:hover{background:var(--soft)}
+.dark-tourism-page .visit-link strong{font:600 19px/1.3 var(--serif);color:var(--dt-tone-169);display:block;margin-bottom:8px}
+.dark-tourism-page .visit-link small{font-size:12px;color:var(--dt-tone-170)}
+.dark-tourism-page .visit-link .vstate{font-size:10px;text-transform:uppercase;letter-spacing:.05em;font-weight:700;color:var(--accent);display:block;margin-top:8px}
+.dark-tourism-page .visit-link[hidden]{display:none}
+.dark-tourism-page .reading-sources{margin:0 0 42px;border:1px solid var(--dt-tone-171);border-radius:9px;background:var(--dt-tone-172);padding:20px 24px}
+.dark-tourism-page .reading-sources summary{font-family:var(--serif);font-size:24px;cursor:pointer;color:var(--dt-tone-173)}
+.dark-tourism-page .reading-sources ul{padding-left:22px;columns:2;column-gap:35px}
+.dark-tourism-page .reading-sources li{font-size:13px;line-height:1.55;margin-bottom:9px;break-inside:avoid}
+.dark-tourism-page .reading-sources a{text-decoration:underline;text-underline-offset:2px;color:var(--dt-tone-174)}
+.dark-tourism-page .reflection{border-top:0}
+.dark-tourism-page .reflection .rule p{color:var(--dt-tone-72)}
+.dark-tourism-page .reflection h2{color:var(--dt-tone-175)}
+.dark-tourism-page .footer .brand{color:var(--dt-tone-176)}
+.dark-tourism-page .dialog-head,.dark-tourism-page dialog{background:var(--dt-tone-172);color:var(--dt-tone-177);border-color:var(--dt-tone-178)}
+.dark-tourism-page .searchbox{background:var(--dt-tone-87);color:var(--dt-tone-179);border-color:var(--dt-tone-180)}
+.dark-tourism-page .directory-group a span{color:var(--dt-tone-181)}
+.dark-tourism-page .directory-group h3{color:var(--accent)}
+.dark-tourism-page .close{color:var(--dt-tone-182);border-color:var(--dt-tone-183)}
+.dark-tourism-page #lightbox figcaption{color:var(--dt-tone-184)}
+.dark-tourism-page #lightbox img{background:var(--dt-tone-185)}
+@media  (max-width:850px){.dark-tourism-page .intro-grid{grid-template-columns:1fr;gap:25px}
+.dark-tourism-page .intro{padding-top:35px}
+.dark-tourism-page .story:nth-child(even) .storycopy,.dark-tourism-page .storycopy{padding:23px 24px}
+.dark-tourism-page .photo{padding:12px}
+.dark-tourism-page .story p{font-size:15px}
+.dark-tourism-page .visit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dark-tourism-page .chapter{padding:22px}
+.dark-tourism-page .journeytile{height:250px}}
+@media  (max-width:600px){.dark-tourism-page .hero .eyebrow{color:var(--dt-tone-9)}
+.dark-tourism-page .journeytile{height:190px}
+.dark-tourism-page .story{display:flex;flex-direction:column;overflow:hidden}
+.dark-tourism-page .story:nth-child(even){grid-template-columns:none}
+.dark-tourism-page .photo{position:relative;top:0;width:100%;padding:12px;order:0!important}
+.dark-tourism-page .photo-btn{aspect-ratio:16/10;height:auto}
+.dark-tourism-page .storycopy,.dark-tourism-page .story:nth-child(even) .storycopy{order:1;padding:20px!important}
+.dark-tourism-page .story h3{font-size:30px}
+.dark-tourism-page .story h4{font-size:20px}
+.dark-tourism-page .story p{font-size:15.5px}
+.dark-tourism-page .darkness,.dark-tourism-page .visit{padding:15px}
+.dark-tourism-page .intro-grid{gap:18px}
+.dark-tourism-page .intro .context{padding-left:16px}
+.dark-tourism-page .intro .aside-note{padding:16px}
+.dark-tourism-page .visit-grid{grid-template-columns:1fr}
+.dark-tourism-page .visit-directory h2{font-size:34px}
+.dark-tourism-page .reading-sources ul{columns:1}
+.dark-tourism-page .chapter h2{font-size:25px}
+.dark-tourism-page .chapter p{font-size:14px}
+.dark-tourism-page .navlinks a{padding:7px 9px}
+.dark-tourism-page .directory-btn{font-size:11px}
+.dark-tourism-page .story .photo .image-secondary{margin-top:10px}}
+.dark-tourism-page #fort-louvel-monument .photo-btn img,.dark-tourism-page #kunta-kinteh-island .photo-btn img{object-fit:contain;background:var(--dt-tone-186)}
+.dark-tourism-page #kunta-kinteh-island .photo-btn{aspect-ratio:3/1}
+.dark-tourism-page #fort-louvel-monument .photo-btn{aspect-ratio:4/3}
+.dark-tourism-page .story .photo .image-secondary{margin-top:16px}
+.dark-tourism-page .intro-more p{font-size:15.5px;line-height:1.75;color:var(--dt-tone-187)}
+.dark-tourism-page .intro-more p+p{margin-top:0}
+/* Final editorial layout: continuous left/right journey rhythm. */
+.dark-tourism-page .journey.ochre .story[data-side="left"]{--photo-tone:var(--dt-tone-188);--copy-tone:var(--dt-tone-189);--moment-tone:var(--dt-tone-190)}
+.dark-tourism-page .journey.ochre .story[data-side="right"]{--photo-tone:var(--dt-tone-191);--copy-tone:var(--dt-tone-192);--moment-tone:var(--dt-tone-193);--accent:var(--dt-tone-194);--deep:var(--dt-tone-195);--border:var(--dt-tone-196);--soft:var(--dt-tone-197)}
+.dark-tourism-page .journey.crimson .story[data-side="left"]{--photo-tone:var(--dt-tone-198);--copy-tone:var(--dt-tone-199);--moment-tone:var(--dt-tone-200)}
+.dark-tourism-page .journey.crimson .story[data-side="right"]{--photo-tone:var(--dt-tone-201);--copy-tone:var(--dt-tone-202);--moment-tone:var(--dt-tone-203);--accent:var(--dt-tone-204);--deep:var(--dt-tone-205);--border:var(--dt-tone-206);--soft:var(--dt-tone-207)}
+.dark-tourism-page .journey.blue .story[data-side="left"]{--photo-tone:var(--dt-tone-208);--copy-tone:var(--dt-tone-209);--moment-tone:var(--dt-tone-210)}
+.dark-tourism-page .journey.blue .story[data-side="right"]{--photo-tone:var(--dt-tone-211);--copy-tone:var(--dt-tone-212);--moment-tone:var(--dt-tone-213);--accent:var(--dt-tone-214);--deep:var(--dt-tone-215);--border:var(--dt-tone-216);--soft:var(--dt-tone-217)}
+.dark-tourism-page .story[data-side]{background:var(--copy-tone);border:1px solid var(--border);border-radius:13px;box-shadow:0 6px 24px var(--dt-tone-218);position:relative}
+.dark-tourism-page .story[data-side] .photo{background:var(--photo-tone)}
+.dark-tourism-page .story[data-side] .darkness{background:var(--moment-tone);border-color:var(--border)}
+.dark-tourism-page .story[data-side] .darkness h5{color:var(--deep)}
+.dark-tourism-page .story[data-side] .storycopy{min-width:0}
+.dark-tourism-page .story[data-side] .photo-btn{border:1px solid color-mix(in srgb,var(--accent),transparent 65%)}
+@media (min-width:601px){.dark-tourism-page .story[data-side]{display:grid;align-items:start;gap:0;overflow:clip;min-height:320px}
+.dark-tourism-page .story[data-side="left"]{grid-template-columns:minmax(0,44fr) minmax(0,56fr);grid-template-areas:"photo copy";background:linear-gradient(90deg,var(--photo-tone) 0%,var(--photo-tone) 44%,var(--copy-tone) 44%,var(--copy-tone) 100%)}
+.dark-tourism-page .story[data-side="right"]{grid-template-columns:minmax(0,56fr) minmax(0,44fr);grid-template-areas:"copy photo";background:linear-gradient(90deg,var(--copy-tone) 0%,var(--copy-tone) 56%,var(--photo-tone) 56%,var(--photo-tone) 100%)}
+.dark-tourism-page .story[data-side] .photo{grid-area:photo;order:0;align-self:start;position:sticky;top:82px;width:100%;padding:20px;min-width:0}
+.dark-tourism-page .story[data-side] .storycopy{grid-area:copy;order:0;padding:32px 35px;background:var(--copy-tone)}
+.dark-tourism-page .story[data-side="left"] .storycopy{border-left:1px solid var(--border)}
+.dark-tourism-page .story[data-side="right"] .storycopy{border-right:1px solid var(--border)}
+.dark-tourism-page .story[data-side] .photo-btn{aspect-ratio:4/3;width:100%;min-height:0}
+.dark-tourism-page .story[data-side] .image-secondary .photo-btn{aspect-ratio:16/9}
+.dark-tourism-page #kunta-kinteh-island .photo-btn{aspect-ratio:3/1}}
+@media (min-width:601px) and (max-width:850px){.dark-tourism-page .story[data-side] .photo{padding:12px}
+.dark-tourism-page .story[data-side] .storycopy{padding:23px 20px}}
+@media (max-width:600px){.dark-tourism-page .story[data-side]{display:flex;flex-direction:column;background:var(--copy-tone);border-top:4px solid var(--accent)}
+.dark-tourism-page .story[data-side] .photo{order:0;width:100%;position:relative;top:0;padding:12px;background:var(--photo-tone)}
+.dark-tourism-page .story[data-side] .storycopy{order:1}}
+/* Interaction-only additions: original manuscript and cinematic texture stay intact. */
+.dark-tourism-page { min-height: 100vh; }
+.dark-tourism-page [id] { scroll-margin-top: 82px; }
+.dark-tourism-page .journeytile { transition: transform .3s ease, box-shadow .3s ease; }
+.dark-tourism-page .journeytile:is(:hover,:focus-visible) { transform: translateY(-5px); box-shadow: 0 14px 32px color-mix(in srgb,var(--base) 25%,transparent); }
+.dark-tourism-page .journeytile small b { transition: transform .3s; }
+.dark-tourism-page .journeytile:is(:hover,:focus-visible) small b { transform: translate(3px,-3px); }
+.dark-tourism-page .story { transition: border-color .3s, box-shadow .3s; }
+.dark-tourism-page .story:focus-within { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb,var(--accent) 20%,transparent); }
+.dark-tourism-page .story summary .plus { transition: transform .25s ease; }
+.dark-tourism-page details[open] > .detailsbody { animation: dt-open .3s ease both; }
+.dark-tourism-page .dt-in-view { animation: dt-arrive .6s ease both; }
+.dark-tourism-page dialog[open] { animation: dt-dialog .22s ease both; }
+.dark-tourism-page .dt-image-controls { display: flex; justify-content: space-between; gap: 16px; padding: 0 22px 16px; }
+.dark-tourism-page .dt-image-controls button { display: grid; place-items: center; min-width: 48px; min-height: 44px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--text); font-size: 28px; }
+.dark-tourism-page .dt-image-controls button:hover { background: color-mix(in srgb,var(--gold) 15%,var(--paper)); }
+.dark-tourism-page .visit-link { transition: transform .2s, border-color .2s; }
+.dark-tourism-page .visit-link:is(:hover,:focus-visible) { transform: translateY(-3px); border-color: var(--accent); }
+.dark-tourism-page .directory-btn { min-height: 44px; }
+.dark-tourism-page .reading-sources summary { min-height: 44px; }
+@keyframes dt-open { from { opacity: .45; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes dt-arrive { from { opacity: .65; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
+@keyframes dt-dialog { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (prefers-reduced-motion: reduce) { .dark-tourism-page *, .dark-tourism-page *::before, .dark-tourism-page *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media (max-width: 600px) { .dark-tourism-page .navinner { flex-wrap: wrap; padding-block: 5px; } .dark-tourism-page .navlinks { flex: 1; } .dark-tourism-page .tools { flex-wrap: wrap; } .dark-tourism-page [id] { scroll-margin-top: 110px; } }

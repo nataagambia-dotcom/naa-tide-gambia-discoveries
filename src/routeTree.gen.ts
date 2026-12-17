@@ -44,6 +44,7 @@ import { Route as WondersOfTheGambiaRouteImport } from './routes/wonders-of-the-
 import { Route as ApiAssistantRouteImport } from './routes/api/assistant'
 import { Route as BeyondIndexRouteImport } from './routes/beyond/index'
 import { Route as BeyondCollectionRouteImport } from './routes/beyond/$collection'
+import { Route as BeyondDarkTourismRouteImport } from './routes/beyond/dark-tourism'
 import { Route as BeyondSenegambiaRouteImport } from './routes/beyond/senegambia'
 import { Route as BeyondWestAfricaRouteImport } from './routes/beyond/west-africa'
 import { Route as ClassificationIndexRouteImport } from './routes/classification/index'
@@ -266,6 +267,11 @@ const BeyondIndexRoute = BeyondIndexRouteImport.update({
 const BeyondCollectionRoute = BeyondCollectionRouteImport.update({
   id: '/beyond/$collection',
   path: '/beyond/$collection',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BeyondDarkTourismRoute = BeyondDarkTourismRouteImport.update({
+  id: '/beyond/dark-tourism',
+  path: '/beyond/dark-tourism',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BeyondSenegambiaRoute = BeyondSenegambiaRouteImport.update({
@@ -549,6 +555,7 @@ export interface FileRoutesByFullPath {
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
+  '/beyond/dark-tourism': typeof BeyondDarkTourismRoute
   '/beyond/senegambia': typeof BeyondSenegambiaRoute
   '/beyond/west-africa': typeof BeyondWestAfricaRoute
   '/classification/$tier': typeof ClassificationTierRoute
@@ -633,6 +640,7 @@ export interface FileRoutesByTo {
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
+  '/beyond/dark-tourism': typeof BeyondDarkTourismRoute
   '/beyond/senegambia': typeof BeyondSenegambiaRoute
   '/beyond/west-africa': typeof BeyondWestAfricaRoute
   '/classification/$tier': typeof ClassificationTierRoute
@@ -718,6 +726,7 @@ export interface FileRoutesById {
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
   '/beyond/$collection': typeof BeyondCollectionRoute
+  '/beyond/dark-tourism': typeof BeyondDarkTourismRoute
   '/beyond/senegambia': typeof BeyondSenegambiaRoute
   '/beyond/west-africa': typeof BeyondWestAfricaRoute
   '/classification/$tier': typeof ClassificationTierRoute
@@ -804,6 +813,7 @@ export interface FileRouteTypes {
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
+    | '/beyond/dark-tourism'
     | '/beyond/senegambia'
     | '/beyond/west-africa'
     | '/classification/$tier'
@@ -888,6 +898,7 @@ export interface FileRouteTypes {
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
+    | '/beyond/dark-tourism'
     | '/beyond/senegambia'
     | '/beyond/west-africa'
     | '/classification/$tier'
@@ -972,6 +983,7 @@ export interface FileRouteTypes {
     | '/wonders-of-the-gambia'
     | '/api/assistant'
     | '/beyond/$collection'
+    | '/beyond/dark-tourism'
     | '/beyond/senegambia'
     | '/beyond/west-africa'
     | '/classification/$tier'
@@ -1057,6 +1069,7 @@ export interface RootRouteChildren {
   WondersOfTheGambiaRoute: typeof WondersOfTheGambiaRoute
   ApiAssistantRoute: typeof ApiAssistantRoute
   BeyondCollectionRoute: typeof BeyondCollectionRoute
+  BeyondDarkTourismRoute: typeof BeyondDarkTourismRoute
   BeyondSenegambiaRoute: typeof BeyondSenegambiaRoute
   BeyondWestAfricaRoute: typeof BeyondWestAfricaRoute
   ClassificationTierRoute: typeof ClassificationTierRoute
@@ -1352,6 +1365,13 @@ declare module '@tanstack/react-router' {
       path: '/beyond/$collection'
       fullPath: '/beyond/$collection'
       preLoaderRoute: typeof BeyondCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/beyond/dark-tourism': {
+      id: '/beyond/dark-tourism'
+      path: '/beyond/dark-tourism'
+      fullPath: '/beyond/dark-tourism'
+      preLoaderRoute: typeof BeyondDarkTourismRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/beyond/senegambia': {
@@ -1721,6 +1741,7 @@ const rootRouteChildren: RootRouteChildren = {
   WondersOfTheGambiaRoute: WondersOfTheGambiaRoute,
   ApiAssistantRoute: ApiAssistantRoute,
   BeyondCollectionRoute: BeyondCollectionRoute,
+  BeyondDarkTourismRoute: BeyondDarkTourismRoute,
   BeyondSenegambiaRoute: BeyondSenegambiaRoute,
   BeyondWestAfricaRoute: BeyondWestAfricaRoute,
   ClassificationTierRoute: ClassificationTierRoute,
