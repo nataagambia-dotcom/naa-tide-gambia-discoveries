@@ -73,9 +73,9 @@ export function DiscoverMap({ towns }: { towns: Town[] }) {
               <em>{focus.sites.length} {focus.sites.length === 1 ? "place" : "places"}{focus.experiences.length + focus.beyond.length > 0 && ` · ${focus.experiences.length + focus.beyond.length} experiences & stories`}{!hasOutline && " · town centre shown"}</em>
             </span>
             <Link to="/discover/$slug" params={{ slug: focus.slug }} className="gx-open">Open<span className="gx-open-name">{focus.name}</span><ArrowUpRight aria-hidden /></Link>
-          </> : <p className="gx-focus-hint"><span className="gx-legend" aria-hidden />Choose a town from the list or the map — it lights up green with its photo. Tap again to open its guide.</p>}
+          </> : null}
         </div>
-        <p className="gx-credit"><a href={geography.source} target="_blank" rel="noreferrer">{geography.credit}</a></p>
+        <details className="gx-credit"><summary>Map credits</summary><p><a href={geography.source} target="_blank" rel="noreferrer">{geography.credit}</a></p></details>
       </div>
 
       <aside className="gx-list" aria-label="Every town and city">

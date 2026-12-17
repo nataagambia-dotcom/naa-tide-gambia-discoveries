@@ -90,8 +90,8 @@ function Index() {
         <DiscoverGambia />
         <HomeDomesticTourism />
         <HomeBirdParadise />
-        <HomeWildEncounters />
         <HomeSenegambia />
+        <HomeWildEncounters />
         <HomeOffSeason />
         <HomeWestAfrica />
         <HomeHappening />
