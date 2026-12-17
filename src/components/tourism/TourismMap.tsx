@@ -4,6 +4,7 @@ import { Minus, MousePointer2, Plus, RotateCcw } from "lucide-react";
 import "leaflet/dist/leaflet.css";
 import "leaflet.markercluster/dist/MarkerCluster.css";
 import type { MapPlace } from "@/lib/tourism-map";
+import { gentleMapGestures } from "@/lib/map-gestures";
 
 const tierColor: Record<string, string> = { Gold: "#c99a1e", Platinum: "#8a94a6", Diamond: "#2b8fc4" };
 
@@ -15,6 +16,7 @@ export function TourismMap({ places, selected, me, onSelect }: Props) {
   const map = useRef<LeafletMap | null>(null);
   const layer = useRef<LayerGroup | null>(null);
   const L = useRef<typeof import("leaflet") | null>(null);
+  const gestures = useRef<(() => void) | null>(null);
   const pick = useRef(onSelect);
   pick.current = onSelect;
 
@@ -61,7 +63,7 @@ export function TourismMap({ places, selected, me, onSelect }: Props) {
       if (off || !box.current || map.current) return;
       L.current = lf;
       map.current = lf.map(box.current, {
-        scrollWheelZoom: true,
+        scrollWheelZoom: false,
         zoomControl: false,
         preferCanvas: true,
         minZoom: 7,
@@ -69,6 +71,7 @@ export function TourismMap({ places, selected, me, onSelect }: Props) {
         zoomSnap: 0.5,
         wheelPxPerZoomLevel: 100,
       }).setView([13.45, -15.5], 8);
+      gestures.current = gentleMapGestures(map.current);
       lf.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap contributors" }).addTo(map.current);
       layer.current = lf.markerClusterGroup({
         showCoverageOnHover: false,
@@ -87,7 +90,7 @@ export function TourismMap({ places, selected, me, onSelect }: Props) {
       if (initial) map.current.setView([initial.lat, initial.lng], 12);
       else fitPlaces();
     })();
-    return () => { off = true; map.current?.remove(); map.current = null; layer.current = null; L.current = null; };
+    return () => { off = true; gestures.current?.(); gestures.current = null; map.current?.remove(); map.current = null; layer.current = null; L.current = null; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -111,6 +114,6 @@ export function TourismMap({ places, selected, me, onSelect }: Props) {
       <button type="button" aria-label="Zoom out" onClick={() => map.current?.zoomOut()}><Minus /></button>
       <button type="button" aria-label="Show all filtered places" onClick={fitPlaces}><RotateCcw /></button>
     </div>
-    <p className="tmap-map-hint"><MousePointer2 aria-hidden="true" />Drag to explore · Scroll to zoom · Tap a cluster</p>
+    <p className="tmap-map-hint"><MousePointer2 aria-hidden="true" />Drag to explore · Ctrl or ⌘ + scroll to zoom · Tap a cluster</p>
   </div>;
 }

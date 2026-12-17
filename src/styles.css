@@ -7016,3 +7016,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
   .header-utility-mobile .header-socials { order:3; flex:1 0 100%; justify-content:space-around; margin-top:4px; padding:0; border-top:1px solid color-mix(in oklab, var(--primary-foreground) 18%, transparent); }
 }
 #mobile-menu > div > .mobile-menu-trigger:has(~ .mega-menu--culture-heritage) { display:none; }
+
+/* Embedded maps: a brief reminder when the page scrolls past instead of the map moving. */
+.map-gesture-hint { position:absolute; inset:0; z-index:800; display:grid; place-items:center; padding:20px; background:color-mix(in oklab, var(--brand-navy) 58%, transparent); color:var(--primary-foreground); font-size:15px; font-weight:700; text-align:center; opacity:0; pointer-events:none; transition:opacity 200ms; }
+.map-gesture-hint.is-shown { opacity:1; }

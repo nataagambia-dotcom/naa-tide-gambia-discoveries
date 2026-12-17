@@ -94,3 +94,14 @@ export function assignJogs(items: { id: string; dot: number; label: number }[], 
   const max = Math.max(1, ...rank.values());
   return new Map(items.map(item => [item.id, nearRow + ((rank.get(item.id) ?? 0) / max) * (nearMap - nearRow)]));
 }
+
+/** The entry whose dot lies closest to a point, or undefined when none is within reach. */
+export function nearestWithin<T extends { dot: readonly [number, number] }>(items: readonly T[], x: number, y: number, reach: number): T | undefined {
+  let best: T | undefined;
+  let bestDistance = reach;
+  for (const item of items) {
+    const distance = Math.hypot(item.dot[0] - x, item.dot[1] - y);
+    if (distance <= bestDistance) { best = item; bestDistance = distance; }
+  }
+  return best;
+}

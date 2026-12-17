@@ -1,8 +1,8 @@
-import { useMemo, type KeyboardEvent } from "react";
+import { useMemo, type KeyboardEvent, type MouseEvent } from "react";
 import geography from "@/data/discover-geo.json";
 import type { Town } from "@/lib/discover";
 import { townHero } from "@/lib/town-media";
-import { geometryPath, makeProjection, pillWidth, type Bounds, type Geometry, type Rect } from "./atlas-layout";
+import { geometryPath, makeProjection, nearestWithin, pillWidth, type Bounds, type Geometry, type Rect } from "./atlas-layout";
 
 export type AtlasView = "country" | "coast";
 
@@ -23,6 +23,8 @@ export const VIEWS: Record<AtlasView, Bounds> = {
   coast: { west: -16.84, east: -16.5, south: 13.35, north: 13.51 },
 };
 const PILL_H = 26;
+/** Screen pixels around a tap in which the nearest town dot is chosen. */
+const TAP_REACH = 24;
 
 export const inView = (town: Town, view: AtlasView) => {
   const b = VIEWS[view];
@@ -60,12 +62,23 @@ export function GambiaAtlas({ view, towns, active, region, onHover, onChoose }: 
   const key = (slug: string) => (event: KeyboardEvent) => {
     if (event.key === "Enter" || event.key === " ") { event.preventDefault(); onChoose(slug); }
   };
+  // A tap that lands beside a small dot still picks the nearest town within a finger's reach.
+  const chooseNearest = (event: MouseEvent<SVGSVGElement>) => {
+    if ((event.target as Element).closest(".gx-place")) return;
+    const frame = event.currentTarget.getBoundingClientRect();
+    if (!frame.width || !frame.height) return;
+    const scale = Math.max(VIEW_W / frame.width, VIEW_H / frame.height);
+    const x = VIEW_W / 2 + (event.clientX - frame.left - frame.width / 2) * scale;
+    const y = VIEW_H / 2 + (event.clientY - frame.top - frame.height / 2) * scale;
+    const spot = nearestWithin(layout.visible, x, y, TAP_REACH * scale);
+    if (spot) onChoose(spot.town.slug);
+  };
   const activeSpot = layout.visible.find(item => item.town.slug === active);
   const hero = activeSpot ? townHero(activeSpot.town.slug) ?? (activeSpot.town.photos[0] ? { src: activeSpot.town.photos[0].url, alt: activeSpot.town.photos[0].alt } : undefined) : undefined;
   const activeOutline = active ? layout.outlines.get(active) : undefined;
 
   return <div className="gx-atlas">
-    <svg viewBox={`0 0 ${VIEW_W} ${VIEW_H}`} className="gx-svg" role="group"
+    <svg viewBox={`0 0 ${VIEW_W} ${VIEW_H}`} className="gx-svg" role="group" onClick={chooseNearest}
       aria-label={view === "country" ? "Map of The Gambia with every town and city" : "Close-up map of Greater Banjul and the Atlantic coast"}>
       <defs>
         <filter id="gx-shadow" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="12" floodOpacity=".28" /></filter>

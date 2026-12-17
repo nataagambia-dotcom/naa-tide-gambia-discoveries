@@ -3,6 +3,7 @@ import type { Map as LeafletMap } from "leaflet";
 import "leaflet/dist/leaflet.css";
 import { escapeDestinations, escapeMapLink } from "@/lib/nearby-escapes";
 import type { BeyondPhoto } from "@/lib/beyond";
+import { gentleMapGestures } from "@/lib/map-gestures";
 
 export default function NearbyEscapesMap({ ids, photos }: { ids: string[]; photos: Record<string, BeyondPhoto> }) {
   const element = useRef<HTMLDivElement>(null);
@@ -13,6 +14,7 @@ export default function NearbyEscapesMap({ ids, photos }: { ids: string[]; photo
       if (cancelled || !element.current) return;
       const instance = L.map(element.current, { scrollWheelZoom: false });
       map.current = instance;
+      const releaseGestures = gentleMapGestures(instance);
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, attribution: "© OpenStreetMap contributors" }).addTo(instance);
       const bounds = L.latLngBounds([]);
       ids.forEach(id => {
@@ -55,7 +57,7 @@ export default function NearbyEscapesMap({ ids, photos }: { ids: string[]; photo
       if (bounds.isValid()) instance.fitBounds(bounds.pad(0.15), { maxZoom: 10 });
       const observer = new ResizeObserver(() => instance.invalidateSize());
       observer.observe(element.current);
-      instance.on("unload", () => observer.disconnect());
+      instance.on("unload", () => { observer.disconnect(); releaseGestures(); });
     });
     return () => { cancelled = true; map.current?.remove(); map.current = null; };
   }, [ids, photos]);
