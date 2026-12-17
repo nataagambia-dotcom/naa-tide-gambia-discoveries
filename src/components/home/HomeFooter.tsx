@@ -97,6 +97,7 @@ export function HomeFooter() {
             classifying, and showcasing The Gambia’s rich tapestry of heritage sites, landmarks,
             and authentic experiences to a global audience.
           </p>
+          <Link to="/about" className="hf-about-link">About NaTAA Gambia</Link><br />
           <Link to="/discover-our-gambia" className="hf-about-link">Discover Your Gambia</Link><br />
           <Link to="/beyond/senegambia" className="hf-about-link">Nearby Escapes: Senegambia</Link><br />
           <Link to="/beyond/west-africa" className="hf-about-link">West Africa Overland: Start in The Gambia</Link><br />

@@ -341,4 +341,4 @@
 
 # About & recommendation experiences
 - [x] Offer selectable Things to Do experiences alongside place recommendations; twenty planner tests and desktop/phone saving checks passed.
-- [ ] Add the About-page content or footer link after the owner confirms what should be added.
+- [x] Add concise About NaTAA text covering current discovery tools and future heritage/community ambitions, linked from the homepage footer; desktop and phone checks passed.
