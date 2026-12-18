@@ -1,140 +1,74 @@
-# NaTAA Gambia: independent CMS, AI and migration assessment
+# Phase 1 only: complete backup, ownership and GitHub preparation
 
-Read-only assessment. Nothing was built, changed, connected or activated. Nothing in this plan starts until you approve it, and no paid service is activated without your separate approval.
+Scope is limited to Phase 1. No CMS work, database, AI integration, hosting move or paid service is included. The live website is not edited, redesigned or republished. After Phase 1 is verified I stop and wait for your approval.
 
-## 1. What exists today (verified in the project)
+## Answer: what the 305 Lovable-hosted media files are
 
-- The site is a React 19 + TanStack Start (Vite, Tailwind 4) application with 85 route files. It renders on a server, so it needs a host that runs JavaScript server code.
-- All content lives in 31 JSON files in the source code (for example 238 tourism sites, 134 culture and heritage records, 699 birds, 27 themes, experiences, stories, news, regions, registry retirements and reassignments).
-- There is no database, no visitor accounts, no admin dashboard and no booking system. Trip planner, Explorer Passport/Challenge and language choice are stored only in each visitor's browser. The contact form is intentionally disabled.
-- No dedicated data files exist yet for tour guides, operators, accommodation, restaurants or transport providers. These would be new CMS sections, not migrations.
-- Two server endpoints exist: the public virtual assistant and the private, read-only owner registry (password + encrypted cookie).
-- The source code is in Lovable's own git storage. No GitHub repository is connected.
+Verified now (read-only):
 
-## 2. Recommended CMS and database
+- 305 files, about 97 MB in total: 161 WebP, 121 JPEG, 21 PNG and 2 MP4 videos.
+- They are a combination of four origins, as recorded in the credit notes beside each image in the code:
+  - AI-generated illustrations (credited on the site as AI-generated or AI-assisted).
+  - AI-enhanced versions of openly licensed Wikimedia Commons photographs (original author, licence and source link kept).
+  - Files you supplied (logo, manuscript images such as the Gambia Beyond and Dark Tourism sets, partner and project photographs).
+  - Copies of openly licensed photographs stored on the site.
+- By area: menu 103, Gambia Beyond 58, Dark Tourism 26, planner 20, homepage 18 + 9, Wild Encounters 16, halal 15, and smaller sets (chefs, plant-based, West Africa, wonders, quick tools, responsible travel, birding, classification, logo).
+- I have not yet counted the exact number in each origin group. That needs each file matched to its credit line; it is the first deliverable below.
+- Can they leave Lovable at full quality: yes. I downloaded one file as a test and it was byte-for-byte the stored size (logo, 932,364 bytes). Every file can be downloaded the same way and displayed from any storage.
+- One honest limit: the backup holds each file exactly as the site stores and shows it today. Where an image was converted or enhanced before it was stored, any earlier original is not on Lovable; those will be flagged so you can keep your own originals alongside.
 
-**Recommendation: a CMS built into the existing website, on PostgreSQL that you own.**
+Separate from these 305: 78 files (about 21 MB) already travel with the code, and roughly 1,200 photo links point directly to Wikimedia Commons, which does not depend on Lovable.
 
-Why not the existing CodeIgniter + MySQL CMS as the single system:
-- From the schema you shared (regions, categories, places, place links, place images, posts, pages, post categories) it covers roughly 8 table types. The website has 31 collections, many deeply nested (experiences, top picks, themes, islands, birds, food guide, signature heritage, registry history).
-- It is a separate PHP application. The public site would either have to be rebuilt in PHP (which breaks your "do not redesign" rule) or the CMS would need a new API plus many new tables for every other collection.
-- I have only seen its table screenshots, not its code, so I cannot confirm its API, security or permission model.
-- It remains useful for the CSV import already prepared, and can keep running in parallel. It is not a good fit as the authoritative source for this website.
+## What Phase 1 will produce
 
-Why PostgreSQL:
-- Open standard, free, runs on any VPS or as a managed service; full export with standard tools.
-- Stores structured tables and whole JSON documents, so each existing collection can be kept in its current shape. The public pages keep reading the same structure, so designs and features stay untouched.
-- Built-in row-level permissions for visitor and admin data.
+1. Source code backup
+   - Full copy of the project code with its complete change history (258 saved versions), including all 31 data collections, configuration files, tests, the project rules and the deployment notes.
+   - A copy of the project's working notes and rules that are kept outside the code, as plain text.
+   - A marked restore point for the current version.
 
-Two ways to run it (same schema, you can move between them):
-- Managed: your own Supabase account (free tier to start; paid tier when traffic or backups require it).
-- Self-hosted: PostgreSQL on your own VPS (free software; you maintain backups and updates).
+2. Media backup (actual files, not links)
+   - All 305 Lovable-hosted files downloaded in their stored form, kept in the same folder structure and names the site uses.
+   - Each file checked against its recorded size and given a checksum so later copies can be proven identical.
+   - The 78 files that already live with the code included as well.
 
-How content is stored:
-- Tourism sites, regions, themes, classifications, experiences, news, events, media, providers: proper tables, keyed by the existing permanent NaTAA IDs and site keys. IDs are never regenerated.
-- Complex editorial collections: stored as versioned JSON documents validated against the current structure.
-- Every record has status (draft, published, archived), version history, author and timestamp.
-- The JSON files stay in the repository as the migration source and backup. After verification the database becomes authoritative, and unpublished or deleted items do not reappear from the files.
+3. Media inventory (spreadsheet)
+   - One row per file: path, original name, type, size, checksum, origin group (AI-generated, AI-enhanced from a named source, owner-supplied, openly licensed copy), credit text, licence, source link and the pages that use it.
+   - Totals for each origin group, answering your breakdown question exactly.
+   - Any file whose origin or licence cannot be confirmed from the project is listed as "unconfirmed" rather than guessed.
 
-Admin portal (at /admin inside the same app, same hosting):
-- Sign-in with roles (owner, editor, contributor, viewer) kept in a separate roles table.
-- Create, edit, preview, publish, unpublish, archive for every section in your list.
-- Media library with compulsory credit and licence fields.
-- CSV/JSON import and export, activity log, version history with restore, one-click full backup download.
-- Pages, navigation, homepage sections, banners, SEO fields, site settings, assistant knowledge.
-- Bookings/enquiries inbox, visitor accounts, saved trip planners and passports (new features; browser-saved data can be offered for upload when a visitor signs in).
+4. External image list
+   - Every Wikimedia link the site uses, with its credit and licence, as a reference list. Copying those files is not part of Phase 1 unless you ask for it.
 
-## 3. AI administration and development
+5. Registry integrity record
+   - A list of every permanent NaTAA ID, site key and continuous number with counts per collection, so any later copy can be compared against it.
 
-Two clearly separate systems:
+6. Dependency and "cannot export" report
+   - What works outside Lovable as it is.
+   - What depends on Lovable today and what replaces it later: publishing and hosting, the build setup package, the assistant's AI key, the media service, visitor statistics, the error-report hook.
+   - What cannot be exported at all: past visitor statistics as a live service, this chat history as a working tool, and the values of private keys and passwords (you must keep your own record of the owner-registry password and secret).
+   - Confirmation that nothing in the code requires Supabase-specific services; standard PostgreSQL remains the target.
 
-**A. AI content assistant (inside the dashboard)**
-- You type an instruction; the AI can only call the same CMS actions an editor has (create draft, edit fields, link records, suggest SEO).
-- It never publishes. Every change lands as a draft with a before/after comparison; you approve or reject.
-- All actions are written to the activity log and can be rolled back from version history.
+7. Verification
+   - File counts and total sizes compared with the live project.
+   - A test restore of the code backup in a temporary folder, with the existing automated tests run there, without touching the live project.
+   - The live site checked afterwards to confirm it is unchanged.
 
-**B. AI source-code development (outside the live site)**
-- Changing designs, layouts, new pages and new features means changing code. This must not run inside the live website.
-- Safe route: your GitHub repository + an AI coding agent working on a separate branch, an automatic preview deployment, the existing automated tests, then your approval to merge. Rollback is a git revert or redeploying the previous version.
-- The dashboard can include a "development request" panel that sends your instruction to that pipeline and shows the preview link and status.
-- Honest limitation: this will not be identical to Lovable's live-preview editor. Building a full equivalent is a large product in itself. The branch-and-preview pipeline gives the same safety with standard tools.
+Everything is delivered as downloadable archives in your project Files, with a short written inventory. You should store copies in at least two places you control.
 
-**Provider independence and cost control**
-- The project already includes the open "ai" SDK, which supports OpenAI, Google Gemini, Anthropic Claude and any OpenAI-compatible self-hosted model through adapters.
-- Settings panel: provider and model per purpose (public assistant, admin content AI), keys stored server-side only, on/off switches, usage log per request, estimated cost, separate monthly limits for public and admin AI enforced by the app before each call.
-- When AI is off, unavailable or over its limit, the site and manual CMS work normally and the assistant shows a polite notice.
-- The public assistant currently sends the whole catalogue with each question. Moving it to search the database for relevant records first reduces cost per question substantially.
+## GitHub repository (your step, your ownership)
 
-## 4. Current dependencies and replacements
+- I cannot create or connect the repository; it is done from Project settings, Git, using your own GitHub account or organisation. It creates a new private repository owned by you and keeps it in step with the project.
+- A free GitHub account is enough; no paid service is involved.
+- Important: the repository will hold the code, data collections and the 78 bundled files, but only small pointer files for the 305 Lovable-hosted media. The actual media will be in the backup archive from step 2. Moving those files into your own storage belongs to a later phase.
+- After you connect it, I will confirm the code in the project matches what the backup holds and list what the repository contains.
 
-| Today | Depends on Lovable? | Replacement |
-| --- | --- | --- |
-| Source code storage | Yes (Lovable git) | Your GitHub repository |
-| Hosting and publishing | Yes | VPS (Node) or Cloudflare/Netlify/Vercel |
-| Build configuration package | Yes (@lovable.dev/vite-tanstack-config) | Standard TanStack Start config |
-| Public assistant | Yes (Lovable AI Gateway key) | Direct provider key via the "ai" SDK |
-| 305 image/media pointers | Yes (Lovable asset CDN) | Your own storage bucket; pointers rewritten |
-| 78 files in public folder | No | Travel with the code |
-| Wikimedia photo links | No (external) | Optionally copied into your storage with credits |
-| Visitor analytics | Yes | Self-hosted or free analytics of your choice |
-| Error reporting hook | Yes (harmless outside Lovable) | Removed or replaced |
-| Language switch | No (Google website translation) | Stays; CMS translations later |
-| Maps | No (Leaflet/OpenStreetMap, optional Google embed key) | Stays |
-| Domain | No (Hostinger nameservers, per earlier inspection) | Stays under your control |
+## What Phase 1 will not do
 
-Environment variables needed: database URL and keys, storage keys, AI provider key(s), registry password and session secret, email service key, optional maps key.
+- No change to any page, design, content, ID, image or setting of the website.
+- No database, Supabase, hosting, email or AI provider connected or activated.
+- No media deleted from or moved off Lovable; pointers stay as they are.
+- The only project file touched is the task list, to record Phase 1 progress.
 
-## 5. Hosting
+## After Phase 1
 
-- Conventional PHP shared hosting is not suitable for this site; it needs a Node or edge server runtime.
-- Lowest-cost independent option: one small VPS running the site, PostgreSQL and media storage, with a reverse proxy and automatic certificates.
-- Lowest-maintenance option: an edge/serverless host for the site plus a managed database and object storage.
-- Changing host later means: deploy the same GitHub code, restore the database backup, point storage and environment variables, switch DNS.
-
-## 6. Costs (approximate; to be confirmed on each provider's pricing page before any purchase)
-
-| Item | Free route | Paid route as it grows |
-| --- | --- | --- |
-| Hosting | Free tier on an edge host | Small VPS, roughly USD 5–12/month |
-| Database | Self-hosted PostgreSQL, or managed free tier | Managed plan, roughly USD 25/month |
-| Media storage | Free tier covers the current ~86 MB | A few USD/month at several GB |
-| AI | Off, or self-hosted model | Usage-based, capped by your monthly limits |
-| Email/notifications | Free tier of a transactional email service | Paid above the free volume |
-| Backups | Scheduled dump to your storage | Storage cost only |
-| Domain | Already yours | Annual renewal |
-
-Implementation cost: this is a large build delivered in phases. I cannot give a reliable credit figure in advance; each phase would be scoped and approved separately so spending stays under your control.
-
-## 7. Phased plan (each phase needs your approval)
-
-1. Backup and repository: full export of code, data and media; connect your GitHub; tag the current version as the restore point.
-2. Staging: second deployment on your chosen host with its own database; the live site is untouched.
-3. Database schema and migration scripts: load all 31 collections; automatic record-by-record comparison against the JSON files (counts, IDs, relationships).
-4. Admin sign-in, roles, activity log, version history, backup/restore.
-5. Editing screens section by section, starting with tourism sites and registry, then culture, experiences, news/events, media, pages and navigation, SEO and settings.
-6. Switch public pages to read from the database, one collection at a time, each with a comparison check that the rendered page is unchanged.
-7. Media moved to your storage with credits preserved.
-8. New operational sections: providers, bookings/enquiries, visitor accounts and saved planners/passports.
-9. AI: provider settings, spending limits, public assistant on your own key, admin content assistant.
-10. Code-development pipeline: branch, preview, tests, approval, rollback.
-11. Final testing, your sign-off, DNS switch. The Lovable-hosted site stays online until then and for a fallback period after.
-
-## 8. Backup, testing and rollback
-
-- Before anything: complete downloadable archive of code, JSON data and media, kept by you.
-- Every phase is built and tested on staging first; existing automated tests plus page-by-page comparisons against the current site.
-- Database: nightly automatic dumps plus manual backup button; restore rehearsed on staging before go-live.
-- Rollback at any point: redeploy the tagged version, restore the last dump, or point DNS back to the current site.
-
-## 9. Limitations to know
-
-- A Lovable-style live AI code editor cannot be transferred; the branch-and-preview pipeline replaces it.
-- Visitor accounts, bookings and provider directories do not exist yet and are new development.
-- Trip planners and passports saved in visitors' browsers cannot be collected centrally; they can only be uploaded by each visitor after signing in.
-- Multilingual content today is machine translation in the browser; human-reviewed translations are new work.
-- Self-hosted AI models need a server with enough capacity and usually give weaker results than the commercial models.
-- I could not inspect the CodeIgniter CMS code, so my view of it rests on the shared table structure only.
-
-## Decision needed from you
-
-Approve this direction (integrated CMS on your own PostgreSQL), or tell me which parts to change. On approval, work begins only with Phase 1 (backup and GitHub).
+I present the inventory, the breakdown totals, the verification results and the list of items that cannot be exported, then stop. Phase 2 starts only with your separate approval.
