@@ -350,3 +350,10 @@
 # Language switch
 - [x] Connect the top-bar language menu to in-browser translation for all seventeen languages, remembered between pages and visits; French, Arabic and return to English pass on desktop and phone.
 - [x] Get recommendations offers the 135 cultural immersive experiences (nine collections, searchable) instead of the Things to Do activity list; saving to the trip planner passes on desktop and phone.
+
+# Independence Phase 1: backup, ownership and GitHub preparation
+- [x] Back up current source code, 31 data collections, project notes and all 305 Lovable-hosted media files with checksums.
+- [x] Produce media origin/credit inventory, outside-image list, permanent ID record and dependency report.
+- [x] Verify the backup (sizes, file counts, test restore with automated checks).
+- [ ] Owner connects their own GitHub repository in Project settings → Git (waiting on owner); then confirm repository contents.
+- [ ] Phase 2 and later: not authorised yet; wait for owner approval.
