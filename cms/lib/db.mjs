@@ -14,10 +14,11 @@ export function connectionConfig(raw = process.env.CMS_DATABASE_URL) {
   const databaseName = decode(slash < 0 ? '' : address.slice(slash + 1)) || 'postgres', portAt = hostPort.lastIndexOf(':');
   const host = portAt < 0 ? hostPort : hostPort.slice(0, portAt), port = portAt < 0 ? 5432 : Number(hostPort.slice(portAt + 1));
   if (!host || !user || !Number.isInteger(port)) throw new Error('CMS_DATABASE_URL is incomplete: it needs a user, host and database.');
-  // disable: loopback/private network only. require: verified TLS (optional CMS_DATABASE_CA PEM). encrypt: TLS without certificate verification, for providers whose pooler uses a private CA.
-  const mode = process.env.CMS_DATABASE_SSL || new URLSearchParams(query).get('sslmode') || (/^(localhost|127\.0\.0\.1|::1)$/.test(host) ? 'disable' : 'require');
+  // disable is honoured only on loopback. Every other host uses verified TLS (optional CMS_DATABASE_CA PEM); there is no unverified mode.
+  const loopback = /^(localhost|127\.0\.0\.1|::1)$/.test(host), wanted = process.env.CMS_DATABASE_SSL || new URLSearchParams(query).get('sslmode') || (loopback ? 'disable' : 'require');
+  if (!loopback && !['require', 'verify-full', 'verify-ca'].includes(wanted)) throw new Error('A database on another host must use verified TLS. Remove CMS_DATABASE_SSL or set it to require.');
   const ca = process.env.CMS_DATABASE_CA || (/\.supabase\.(com|co)$/.test(host) ? supabaseRootCa : undefined);
-  const ssl = mode === 'disable' ? false : mode === 'encrypt' ? { rejectUnauthorized: false } : { rejectUnauthorized: true, ...(ca ? { ca } : {}) };
+  const ssl = wanted === 'disable' ? false : { rejectUnauthorized: true, ...(ca ? { ca } : {}) };
   return { host, port, user, password, database: databaseName, ssl };
 }
 function create(max) {

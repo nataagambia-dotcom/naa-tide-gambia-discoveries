@@ -14,7 +14,7 @@ export const tables = [
   { name: 'registry', order: 'key', key: 'key', json: ['identity'], page: 500 },
   { name: 'media', order: 'id', key: 'id', json: ['metadata'], page: 500 },
 ];
-export async function listSnapshots() { return (await database().query('SELECT b.id,b.location,b.files,b.bytes,b.sha256,b.trigger,b.created_at,u.display_name FROM backups b LEFT JOIN users u ON u.id=b.actor_id ORDER BY b.id DESC LIMIT 30')).rows; }
+export async function listSnapshots() { return (await database().query('SELECT b.id,b.location,b.storage,b.files,b.bytes,b.sha256,b.trigger,b.created_at,u.display_name FROM backups b LEFT JOIN users u ON u.id=b.actor_id ORDER BY b.id DESC LIMIT 30')).rows; }
 export async function createSnapshot({ trigger = 'manual', actorId = null, ifOlderThanHours = 0 } = {}) {
   if (ifOlderThanHours > 0) {
     const recent = (await database().query("SELECT created_at FROM backups WHERE created_at > now() - make_interval(hours => $1) ORDER BY id DESC LIMIT 1", [ifOlderThanHours])).rows[0];
@@ -43,12 +43,13 @@ export async function createSnapshot({ trigger = 'manual', actorId = null, ifOld
   const manifest = { format: 'nataa-snapshot-v1', createdAt, schemaVersion, counts, files, note: 'Contains administrator password hashes; keep private. Media original bytes are stored separately under their own keys.' };
   const manifestBytes = Buffer.from(JSON.stringify(manifest, null, 2)), sha256 = hash(manifestBytes);
   await putBlob(`${location}/manifest.json`, manifestBytes, 'application/json', mode); total += manifestBytes.length;
-  await database().query('INSERT INTO backups(location,files,bytes,sha256,trigger,actor_id) VALUES($1,$2,$3,$4,$5,$6)', [location, files.length + 1, total, sha256, trigger, actorId]);
+  await database().query('INSERT INTO backups(location,storage,files,bytes,sha256,trigger,actor_id) VALUES($1,$2,$3,$4,$5,$6,$7)', [location, mode, files.length + 1, total, sha256, trigger, actorId]);
   await database().query('INSERT INTO activity(actor_id,action,detail) VALUES($1,$2,$3)', [actorId, 'backup.snapshot', JSON.stringify({ location, trigger, bytes: total })]);
   // Retention: keep the newest snapshots, remove older ones one per run (bounded work per request).
-  const old = (await database().query('SELECT id,location FROM backups ORDER BY id DESC OFFSET $1 LIMIT 1', [KEEP])).rows[0];
+  const old = (await database().query('SELECT id,location,storage FROM backups ORDER BY id DESC OFFSET $1 LIMIT 1', [KEEP])).rows[0];
   let pruned = null;
-  if (old) { try { const m = JSON.parse((await getBlob(`${old.location}/manifest.json`, mode)).toString('utf8')); await deleteBlobs([...m.files.map(f => `${old.location}/${f.name}`), `${old.location}/manifest.json`], mode); } catch { /* already gone */ } await database().query('DELETE FROM backups WHERE id=$1', [old.id]); pruned = old.location; }
+  // The record is removed only after its files are; a failed delete keeps the record so nothing is orphaned unseen.
+  if (old) { try { const m = JSON.parse((await getBlob(`${old.location}/manifest.json`, old.storage)).toString('utf8')); await deleteBlobs([...m.files.map(f => `${old.location}/${f.name}`), `${old.location}/manifest.json`], old.storage); await database().query('DELETE FROM backups WHERE id=$1', [old.id]); pruned = old.location; } catch { /* retried at the next snapshot */ } }
   return { created: true, location, files: files.length + 1, bytes: total, sha256, counts, pruned, storage: mode };
 }
 // read(name) -> Buffer. Verifies every part against the manifest before anything is used.

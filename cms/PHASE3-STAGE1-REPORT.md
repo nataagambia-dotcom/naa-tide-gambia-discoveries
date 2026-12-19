@@ -7,7 +7,7 @@ Date: 19 December 2026. Scope: Stage 1 only (persistent database, owner account,
 | Task | Result |
 | --- | --- |
 | Database connection | **Works.** Verified-TLS connection to the owner's PostgreSQL 17 (Supabase project, used as plain PostgreSQL through its session pooler). |
-| CMS structure installed | **Done.** Private schema `nataa_cms`, migrations 1 and 2. Visitors' keys have no access (checked: no schema privilege; public data API refuses the schema). |
+| CMS structure installed | **Done.** Private schema `nataa_cms`, migrations 1 to 3. Visitors' keys have no access (checked: no schema privilege; public data API refuses the schema). |
 | 31 collections | **Done, verified.** 31/31 byte-exact sources, 31/31 checksums, 31/31 original, draft and published copies equal to the source files. |
 | Permanent registry | **Done, verified.** 238 records, 238 distinct numbers, 238 registry IDs; Diamond 20, Platinum 79, Gold 139; 198 with coordinates (same as the source). |
 | Media | **Done, verified.** 844 media records (305 stored originals + 539 credited references). All 305 originals re-read from private storage and matched by size and SHA-256. |
@@ -15,7 +15,7 @@ Date: 19 December 2026. Scope: Stage 1 only (persistent database, owner account,
 | Dashboard on the published address | **Not possible on the current host — see below.** Owner decision needed. |
 | Owner account | **Not created.** The saved owner password is still shorter than the 12 characters the system requires. Email and name are fine. |
 | Backups | **Done, restore tested twice.** See below. |
-| Tests | 81 CMS tests and 432 existing website tests pass. |
+| Tests | 82 CMS tests and 432 existing website tests pass. |
 
 ## The published-address test (first Stage 1 task)
 
@@ -45,6 +45,10 @@ This is the fallback named in the approved plan: **a small server the owner cont
 - `cms/start.mjs`: the stand-alone service entry for the owner's server. `cms/server.mjs` is now the pure request handler.
 - `src/routes/api/cms/$.ts`: runs the handler inside the website server when no separate service is configured; refuses on serverless hosts unless explicitly enabled for a publicly trusted database certificate.
 - Website packages: `pg` and `exceljs` added so the website build includes the handler.
+
+## Independent review
+
+A separate review found three issues, all fixed and re-tested: a database on another host can no longer be reached without verified encryption under any setting; the pg_dump/pg_restore commands now verify the server certificate; each snapshot records which private store holds it. The storage bucket was confirmed private.
 
 ## Not tested / not verified
 
