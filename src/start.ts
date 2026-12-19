@@ -1,6 +1,7 @@
 import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/react-start";
 
 import { renderErrorPage } from "./lib/error-page";
+import { clientRenderRequested } from "./lib/live-content";
 
 const errorMiddleware = createMiddleware().server(async ({ next }) => {
   try {
@@ -32,4 +33,6 @@ const csrfMiddleware = createCsrfMiddleware({
 // project did not intentionally replace it.
 export const startInstance = createStart(() => ({
   requestMiddleware: [errorMiddleware, csrfMiddleware],
+  // Draft previews, and pages requested just after a publish, render in the browser from the right content version.
+  ...(clientRenderRequested() ? { defaultSsr: false as const } : {}),
 }));

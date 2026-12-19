@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { AssistantWidget } from "@/components/assistant/AssistantWidget";
+import { liveScripts } from "@/lib/live-content";
 
 function NotFoundComponent() {
   return (
@@ -93,6 +94,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
     ],
+    // Published CMS content, when any: a plain script that runs before the app's own code.
+    scripts: liveScripts(),
     links: [
       {
         rel: "stylesheet",

@@ -8,6 +8,7 @@
 // hosting already compresses at the edge.
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { liveContent } from "./vite-live-content";
 
 export default defineConfig({
   tanstackStart: {
@@ -15,4 +16,6 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Lets published CMS content replace a bundled content file at start-up; see vite-live-content.ts.
+  vite: { plugins: [liveContent()] },
 });

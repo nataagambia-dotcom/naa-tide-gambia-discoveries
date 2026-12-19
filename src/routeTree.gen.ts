@@ -94,6 +94,9 @@ import { Route as ExperienceRegenerativeCategoryRouteImport } from './routes/exp
 import { Route as ExperienceTraditionalCollectionRouteImport } from './routes/experience/traditional/$collection'
 import { Route as ThingsToDoCollectionGuideRouteImport } from './routes/things-to-do/$collection_.$guide'
 import { Route as TopPicksAreaAreaRouteImport } from './routes/top-picks/area/$area'
+import { Route as ApiPublicContentCollectionRouteImport } from './routes/api/public/content/$collection'
+import { Route as ApiPublicLiveContentFileRouteImport } from './routes/api/public/live-content/$file'
+import { Route as ApiPublicMediaFileRouteImport } from './routes/api/public/media/$file'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -531,6 +534,23 @@ const TopPicksAreaAreaRoute = TopPicksAreaAreaRouteImport.update({
   path: '/top-picks/area/$area',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicContentCollectionRoute =
+  ApiPublicContentCollectionRouteImport.update({
+    id: '/api/public/content/$collection',
+    path: '/api/public/content/$collection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicLiveContentFileRoute =
+  ApiPublicLiveContentFileRouteImport.update({
+    id: '/api/public/live-content/$file',
+    path: '/api/public/live-content/$file',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiPublicMediaFileRoute = ApiPublicMediaFileRouteImport.update({
+  id: '/api/public/media/$file',
+  path: '/api/public/media/$file',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -618,6 +638,9 @@ export interface FileRoutesByFullPath {
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
+  '/api/public/content/$collection': typeof ApiPublicContentCollectionRoute
+  '/api/public/live-content/$file': typeof ApiPublicLiveContentFileRoute
+  '/api/public/media/$file': typeof ApiPublicMediaFileRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -705,6 +728,9 @@ export interface FileRoutesByTo {
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
+  '/api/public/content/$collection': typeof ApiPublicContentCollectionRoute
+  '/api/public/live-content/$file': typeof ApiPublicLiveContentFileRoute
+  '/api/public/media/$file': typeof ApiPublicMediaFileRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -793,6 +819,9 @@ export interface FileRoutesById {
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection_/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
+  '/api/public/content/$collection': typeof ApiPublicContentCollectionRoute
+  '/api/public/live-content/$file': typeof ApiPublicLiveContentFileRoute
+  '/api/public/media/$file': typeof ApiPublicMediaFileRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -882,6 +911,9 @@ export interface FileRouteTypes {
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
+    | '/api/public/content/$collection'
+    | '/api/public/live-content/$file'
+    | '/api/public/media/$file'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -969,6 +1001,9 @@ export interface FileRouteTypes {
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
+    | '/api/public/content/$collection'
+    | '/api/public/live-content/$file'
+    | '/api/public/media/$file'
   id:
     | '__root__'
     | '/'
@@ -1056,6 +1091,9 @@ export interface FileRouteTypes {
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection_/$guide'
     | '/top-picks/area/$area'
+    | '/api/public/content/$collection'
+    | '/api/public/live-content/$file'
+    | '/api/public/media/$file'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -1144,6 +1182,9 @@ export interface RootRouteChildren {
   ExperienceTraditionalCollectionRoute: typeof ExperienceTraditionalCollectionRoute
   ThingsToDoCollectionGuideRoute: typeof ThingsToDoCollectionGuideRoute
   TopPicksAreaAreaRoute: typeof TopPicksAreaAreaRoute
+  ApiPublicContentCollectionRoute: typeof ApiPublicContentCollectionRoute
+  ApiPublicLiveContentFileRoute: typeof ApiPublicLiveContentFileRoute
+  ApiPublicMediaFileRoute: typeof ApiPublicMediaFileRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -1743,6 +1784,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TopPicksAreaAreaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/content/$collection': {
+      id: '/api/public/content/$collection'
+      path: '/api/public/content/$collection'
+      fullPath: '/api/public/content/$collection'
+      preLoaderRoute: typeof ApiPublicContentCollectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/live-content/$file': {
+      id: '/api/public/live-content/$file'
+      path: '/api/public/live-content/$file'
+      fullPath: '/api/public/live-content/$file'
+      preLoaderRoute: typeof ApiPublicLiveContentFileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/media/$file': {
+      id: '/api/public/media/$file'
+      path: '/api/public/media/$file'
+      fullPath: '/api/public/media/$file'
+      preLoaderRoute: typeof ApiPublicMediaFileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -1833,6 +1895,9 @@ const rootRouteChildren: RootRouteChildren = {
   ExperienceTraditionalCollectionRoute: ExperienceTraditionalCollectionRoute,
   ThingsToDoCollectionGuideRoute: ThingsToDoCollectionGuideRoute,
   TopPicksAreaAreaRoute: TopPicksAreaAreaRoute,
+  ApiPublicContentCollectionRoute: ApiPublicContentCollectionRoute,
+  ApiPublicLiveContentFileRoute: ApiPublicLiveContentFileRoute,
+  ApiPublicMediaFileRoute: ApiPublicMediaFileRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

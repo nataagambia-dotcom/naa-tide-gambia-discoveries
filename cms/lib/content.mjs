@@ -82,6 +82,7 @@ export function validateRegistry(doc, original) {
 export function validateDocument(collection, previous, next, original) {
   checkJson(next); protectIdentities(previous,next); protectIdentities(original,next);
   if(collection==='tourism-sites') validateRegistry(next,original);
+  if(collection==='site-seo') validateSeo(next);
   if(Buffer.byteLength(JSON.stringify(next))>12*1024*1024) throw new Error('Collection exceeds 12 MB.');
 }
 
@@ -97,4 +98,43 @@ export function exportRecords(doc) {
     return out.length?out:[{path:[],label:'Empty collection',value:doc}];
   }
   return [{path:[],label:'Collection',value:doc}];
+}
+
+// Website compatibility: published content must keep the structure the public pages were built on.
+const kind = v => v === null ? 'null' : Array.isArray(v) ? 'array' : typeof v;
+function schemaOf(samples) {
+  const s = { kinds: new Set(samples.map(kind)) }, objects = samples.filter(v => kind(v) === 'object'), items = samples.filter(Array.isArray).flat();
+  if (objects.length) { s.props = {}; for (const k of Object.keys(objects[0])) if (objects.every(o => Object.hasOwn(o, k))) s.props[k] = schemaOf(objects.map(o => o[k])); }
+  if (items.length) s.items = schemaOf(items);
+  return s;
+}
+function checkShape(s, v, where, out) {
+  if (out.length >= 5 || (s.kinds.size === 1 && s.kinds.has('null'))) return;
+  const k = kind(v);
+  if (!s.kinds.has(k)) { out.push(`${where || 'the collection'} must be ${[...s.kinds].join(' or ')}, not ${k}`); return; }
+  if (k === 'object' && s.props) for (const [key, child] of Object.entries(s.props)) { const at = where ? `${where}.${key}` : key; if (!Object.hasOwn(v, key)) out.push(`${at} is missing`); else checkShape(child, v[key], at, out); }
+  if (k === 'array' && s.items) v.forEach((x, i) => checkShape(s.items, x, `${where}[${i + 1}]`, out));
+}
+export function structureProblems(reference, value) { const out = []; checkShape(schemaOf([reference]), value, '', out); return out; }
+export function appendAt(doc, parentPath, value) {
+  checkJson(value); const copy = structuredClone(doc), parent = atPath(copy, parentPath);
+  if (!Array.isArray(parent)) throw new Error('New entries can only be added to a list.');
+  parent.push(value); return copy;
+}
+// Set one field inside a record; the last key may be new on an object or the next index of a list.
+export function setField(record, field, value) {
+  checkJson(value); if (!Array.isArray(field) || !field.length || field.some(k => typeof k !== 'string' && !Number.isInteger(k))) throw new Error('Invalid field path.');
+  const copy = structuredClone(record), parent = atPath(copy, field.slice(0, -1)), key = field.at(-1);
+  if (parent === null || typeof parent !== 'object' || ['__proto__', 'constructor', 'prototype'].includes(String(key))) throw new Error('Field path does not exist.');
+  if (Array.isArray(parent) && (!Number.isInteger(key) || key < 0 || key > parent.length)) throw new Error('Field path does not exist.');
+  parent[key] = value; return copy;
+}
+export function validateSeo(doc) {
+  if (!Array.isArray(doc)) throw new Error('Site SEO must be a list of pages.');
+  const seen = new Set();
+  for (const e of doc) {
+    if (!e || typeof e !== 'object' || Array.isArray(e) || typeof e.path !== 'string' || !/^\/[A-Za-z0-9\/._~%-]*$/.test(e.path) || e.path.length > 200) throw new Error('Each SEO entry needs a page address starting with "/".');
+    if (seen.has(e.path)) throw new Error(`Duplicate SEO entry for ${e.path}.`); seen.add(e.path);
+    if (typeof e.title !== 'string' || typeof e.description !== 'string' || e.title.length > 120 || e.description.length > 320) throw new Error('SEO title (max 120) and description (max 320) must be text.');
+  }
 }

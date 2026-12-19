@@ -1,6 +1,6 @@
 import {database,transaction} from './lib/db.mjs';import {exportRecords} from './lib/content.mjs';import {authenticate,login,cleanUser,requirePermission,createUser,cookie,passwordHash} from './lib/auth.mjs';
 import {listCollections,getDocument,saveRecord,workflow,restoreVersion,importRows} from './lib/store.mjs';import {exportCsv,exportExcel,decodeImport} from './lib/spreadsheets.mjs';
-import {contentBackup,restoreContent} from './lib/backup.mjs';import {uploadMedia} from './lib/media.mjs';import {readOriginal,storageMode} from './lib/storage.mjs';import {createSnapshot,listSnapshots} from './lib/snapshot.mjs';
+import {phase3,release} from './lib/routes3.mjs';import {contentBackup,restoreContent} from './lib/backup.mjs';import {uploadMedia} from './lib/media.mjs';import {readOriginal,storageMode} from './lib/storage.mjs';import {createSnapshot,listSnapshots} from './lib/snapshot.mjs';
 function json(data,status=200,headers={}){return Response.json(data,{status,headers:{'cache-control':'no-store','x-content-type-options':'nosniff',...headers}});}
 function fail(message,status=400){const e=new Error(message);e.status=status;throw e;}
 async function body(request){const data=await request.json().catch(()=>null);if(!data||typeof data!=='object'||Array.isArray(data))fail('Send a valid JSON object.');return data;}
@@ -23,12 +23,12 @@ export async function handle(request){
     if(segments[0]==='session'&&method==='GET')return json({user:cleanUser({...user,display_name:user.displayName}),csrf:user.csrf});
     if(segments[0]==='session'&&method==='DELETE'){await database().query('DELETE FROM sessions WHERE token_hash=$1',[user.tokenHash]);return json({signedOut:true},200,{'set-cookie':cookie('',origin,0)});}
     requirePermission(user,'read');
-    if(segments[0]==='collections'&&segments.length===1&&method==='GET')return json({collections:await listCollections(),publicSource:'Unchanged source files — live publishing is a later, separately approved stage.'});
+    if(segments[0]==='collections'&&segments.length===1&&method==='GET')return json({collections:await listCollections(),publicSource:'Collections switched “Live on website” are read from this database’s published copy; the others use the built-in files.'});
     if(segments[0]==='collections'&&segments[1]){
       const collection=segments[1];if(!/^[a-z0-9-]{1,80}$/.test(collection))fail('Invalid collection.');
       if(segments.length===2&&method==='GET')return json(await getDocument(collection));
       if(segments[2]==='record'&&method==='PUT'){requirePermission(user,'edit');const b=await body(request);validRevision(b.revision);return json(await saveRecord(user,collection,b.revision,b.path,b.value));}
-      if(segments[2]==='workflow'&&method==='POST'){requirePermission(user,'publish');const b=await body(request);validRevision(b.revision);if(!['draft','published','unpublished','archived'].includes(b.status))fail('Unknown workflow state.');return json(await workflow(user,collection,b.revision,b.status));}
+      if(segments[2]==='workflow'&&method==='POST'){requirePermission(user,'publish');const b=await body(request);validRevision(b.revision);if(!['draft','published','unpublished','archived'].includes(b.status))fail('Unknown workflow state.');const w=await workflow(user,collection,b.revision,b.status);return json({...w,...(w.live&&w.publishedChanged?await release(user):{})});}
       if(segments[2]==='versions'&&method==='GET')return json({versions:(await database().query('SELECT revision,status,created_at FROM versions WHERE collection=$1 ORDER BY revision DESC LIMIT 100',[collection])).rows});
       if(segments[2]==='versions'&&method==='POST'){requirePermission(user,'edit');const b=await body(request);validRevision(b.revision);validRevision(b.version);return json(await restoreVersion(user,collection,b.revision,b.version));}
       if(segments[2]==='export'&&method==='GET'){
@@ -74,6 +74,7 @@ export async function handle(request){
     if(segments[0]==='snapshots'&&method==='POST'){requirePermission(user,'backup');const b=await body(request),hours=Number(b.ifOlderThanHours)||0;if(hours<0||hours>720)fail('Invalid interval.');return json(await createSnapshot({trigger:hours?'automatic on sign-in':'manual',actorId:user.id,ifOlderThanHours:hours}),201);}
     if(segments[0]==='backup'&&method==='GET'){requirePermission(user,'backup');const backup=await contentBackup();return new Response(JSON.stringify(backup),{headers:{'content-type':'application/json','content-disposition':'attachment; filename="nataa-content-backup.json"','cache-control':'no-store'}});}
     if(segments[0]==='backup'&&method==='POST'){requirePermission(user,'restore');const b=await body(request);if(b.commit&&b.confirm!=='RESTORE DRAFTS')fail('Type RESTORE DRAFTS to confirm.');return json(await restoreContent(user,b.backup,b.commit===true));}
+    const extra=await phase3({segments,method,url,user,origin,json,fail,body:()=>body(request),validRevision});if(extra)return extra;
     fail('Not found.',404);
   }catch(e){const status=e.status||400;if(e.code){console.error('CMS operation failed',e.code);return json({message:'The operation could not be completed. Check the server logs.'},500);}return json({message:e.message||'The operation could not be completed.'},status);}
 }

@@ -13,6 +13,12 @@ export const tables = [
   { name: 'activity', order: 'id', key: 'id', json: ['detail'], page: 1000, identity: 'id' },
   { name: 'registry', order: 'key', key: 'key', json: ['identity'], page: 500 },
   { name: 'media', order: 'id', key: 'id', json: ['metadata'], page: 500 },
+  { name: 'settings', order: 'key', key: 'key', json: ['value'] },
+  { name: 'releases', order: 'version', key: 'version', json: ['collections'] },
+  { name: 'translations', order: 'id', key: 'id', json: ['path', 'value'], page: 200, identity: 'id' },
+  { name: 'proposals', order: 'id', key: 'id', json: ['path', 'before', 'after', 'detail'], page: 100 },
+  { name: 'ai_messages', order: 'id', key: 'id', json: ['content'], page: 500, identity: 'id' },
+  { name: 'ai_usage', order: 'id', key: 'id', json: [], page: 1000, identity: 'id' },
 ];
 export async function listSnapshots() { return (await database().query('SELECT b.id,b.location,b.storage,b.files,b.bytes,b.sha256,b.trigger,b.created_at,u.display_name FROM backups b LEFT JOIN users u ON u.id=b.actor_id ORDER BY b.id DESC LIMIT 30')).rows; }
 export async function createSnapshot({ trigger = 'manual', actorId = null, ifOlderThanHours = 0 } = {}) {
@@ -57,7 +63,7 @@ export async function readSnapshot(read, expectedSha256) {
   const manifestBytes = await read('manifest.json'); if (expectedSha256 && hash(manifestBytes) !== expectedSha256) throw new Error('Snapshot manifest checksum does not match the recorded value.');
   const manifest = JSON.parse(manifestBytes.toString('utf8')); if (manifest.format !== 'nataa-snapshot-v1') throw new Error('Not a NaTAA snapshot.');
   const parts = [];
-  for (const f of manifest.files) { if (!/^[a-z]+-\d{4}\.json$/.test(f.name)) throw new Error('Unsafe snapshot file name.'); const b = await read(f.name); if (b.length !== f.bytes || hash(b) !== f.sha256) throw new Error(`Snapshot part ${f.name} failed its integrity check.`); parts.push({ ...f, data: JSON.parse(b.toString('utf8')) }); }
+  for (const f of manifest.files) { if (!/^[a-z_]+-\d{4}\.json$/.test(f.name)) throw new Error('Unsafe snapshot file name.'); const b = await read(f.name); if (b.length !== f.bytes || hash(b) !== f.sha256) throw new Error(`Snapshot part ${f.name} failed its integrity check.`); parts.push({ ...f, data: JSON.parse(b.toString('utf8')) }); }
   return { manifest, parts };
 }
 // Only into a database whose CMS tables are freshly migrated and EMPTY. Never run against a live database.
@@ -73,7 +79,7 @@ export async function restoreSnapshot(read, expectedSha256) {
         await c.query(`INSERT INTO ${t.name}(${cols.map(k => '"' + k.replace(/[^a-z0-9_]/g, '') + '"').join(',')}) ${t.identity ? 'OVERRIDING SYSTEM VALUE ' : ''}VALUES(${cols.map((_, i) => '$' + (i + 1)).join(',')})`, values); restored[t.name]++;
       }
       if (t.identity) await c.query(`SELECT setval(pg_get_serial_sequence('nataa_cms.${t.name}','${t.identity}'), GREATEST((SELECT COALESCE(max(${t.identity}),0) FROM ${t.name}),1))`);
-      if (restored[t.name] !== manifest.counts[t.name]) throw new Error(`Row count for ${t.name} differs from the snapshot manifest.`);
+      if (restored[t.name] !== (manifest.counts[t.name] ?? 0)) throw new Error(`Row count for ${t.name} differs from the snapshot manifest.`);
     }
     return { restored, createdAt: manifest.createdAt, sessionsRevoked: true };
   });

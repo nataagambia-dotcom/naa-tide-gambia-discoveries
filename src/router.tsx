@@ -1,6 +1,7 @@
 import { QueryClient } from "@tanstack/react-query";
 import { createRouter } from "@tanstack/react-router";
 import { routeTree } from "./routeTree.gen";
+import { applySeoOverrides } from "./lib/seo-overrides";
 
 export const getRouter = () => {
   // One client per request: a module-level QueryClient leaks cached data between SSR requests.
@@ -14,5 +15,6 @@ export const getRouter = () => {
     defaultPreloadStaleTime: 0,
   });
 
+  applySeoOverrides(router);
   return router;
 };

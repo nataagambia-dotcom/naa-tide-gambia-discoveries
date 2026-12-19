@@ -12,9 +12,9 @@ test('media rows resolve to the right private location',()=>{assert.equal(mediaK
 test('a remote database can never be reached without verified TLS',async()=>{for(const mode of ['disable','encrypt','prefer','allow'])await withEnv({CMS_DATABASE_SSL:mode,CMS_DATABASE_CA:undefined},()=>assert.throws(()=>connectionConfig('postgresql://u:p@db.example.org/d'),/verified TLS/));await withEnv({CMS_DATABASE_SSL:undefined},()=>assert.throws(()=>connectionConfig('postgresql://u:p@db.example.org/d?sslmode=disable'),/verified TLS/));});
 const enabled=!!process.env.CMS_TEST_DATABASE_URL;
 test('a snapshot verifies, detects tampering and is refused by a non-empty database',{skip:!enabled},async()=>{const dir=await mkdtemp(path.join(os.tmpdir(),'cms-snap-'));await withEnv({CMS_DATABASE_URL:process.env.CMS_TEST_DATABASE_URL,CMS_DATA_DIR:dir,CMS_STORAGE:'file'},async()=>{try{await migrate();
-  const s=await createSnapshot({trigger:'test'});assert.equal(s.created,true);assert.equal(s.counts.documents,31);assert.equal(s.counts.registry,238);
+  const s=await createSnapshot({trigger:'test'});assert.equal(s.created,true);assert.equal(s.counts.documents,32);assert.equal(s.counts.registry,238);
   const again=await createSnapshot({trigger:'test',ifOlderThanHours:24});assert.equal(again.created,false);
-  const read=name=>readFile(path.join(dir,s.location,name));const {manifest}=await readSnapshot(read,s.sha256);assert.equal(manifest.counts.documents,31);
+  const read=name=>readFile(path.join(dir,s.location,name));const {manifest}=await readSnapshot(read,s.sha256);assert.equal(manifest.counts.documents,32);
   await assert.rejects(()=>restoreSnapshot(read,s.sha256),/not empty/);
   const part=path.join(dir,s.location,manifest.files.find(f=>f.table==='registry').name),original=await readFile(part);await writeFile(part,Buffer.concat([original,Buffer.from(' ')]));await assert.rejects(()=>readSnapshot(read,s.sha256),/integrity/);
   await assert.rejects(()=>readSnapshot(read,'0'.repeat(64)),/checksum|integrity/);
