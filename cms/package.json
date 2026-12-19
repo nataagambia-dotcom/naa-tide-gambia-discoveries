@@ -1,0 +1,5 @@
+{
+  "name": "nataa-independent-cms", "private": true, "type": "module", "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs", "migrate": "node cli.mjs migrate", "seed": "node cli.mjs seed", "verify": "node cli.mjs verify", "owner": "node cli.mjs owner", "backup": "node cli.mjs backup", "restore": "node cli.mjs restore", "test": "node --test --test-concurrency=1 test/*.test.mjs" },
+  "dependencies": { "pg": "^8.16.3", "exceljs": "^4.4.0" }
+}

@@ -1,0 +1,16 @@
+BEGIN;
+CREATE SCHEMA IF NOT EXISTS nataa_cms;
+SET search_path TO nataa_cms;
+CREATE TABLE IF NOT EXISTS migrations(version integer PRIMARY KEY, applied_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS users(id uuid PRIMARY KEY, email text NOT NULL UNIQUE, display_name text NOT NULL, role text NOT NULL CHECK(role IN ('owner','admin','editor','publisher','viewer')), password_hash text NOT NULL, active boolean NOT NULL DEFAULT true, created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS sessions(token_hash text PRIMARY KEY, user_id uuid NOT NULL REFERENCES users(id), csrf text NOT NULL, expires_at timestamptz NOT NULL, created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS documents(collection text PRIMARY KEY, title text NOT NULL, source_path text UNIQUE, source_bytes text, source_sha256 text, original jsonb NOT NULL, draft jsonb NOT NULL, published jsonb, status text NOT NULL DEFAULT 'published' CHECK(status IN ('draft','published','unpublished','archived')), revision integer NOT NULL DEFAULT 1, updated_at timestamptz NOT NULL DEFAULT now(), updated_by uuid REFERENCES users(id));
+CREATE TABLE IF NOT EXISTS versions(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, collection text NOT NULL REFERENCES documents(collection), revision integer NOT NULL, draft jsonb NOT NULL, published jsonb, status text NOT NULL, actor_id uuid REFERENCES users(id), created_at timestamptz NOT NULL DEFAULT now(), UNIQUE(collection,revision));
+CREATE TABLE IF NOT EXISTS activity(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, actor_id uuid REFERENCES users(id), action text NOT NULL, collection text, detail jsonb NOT NULL DEFAULT '{}', created_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS registry(key text PRIMARY KEY, registry_id text UNIQUE, manuscript_id text, number integer UNIQUE, identity jsonb NOT NULL);
+CREATE TABLE IF NOT EXISTS media(id uuid PRIMARY KEY, source_url text NOT NULL UNIQUE, original_name text NOT NULL, local_name text UNIQUE, mime text, bytes bigint, sha256 text, credit text NOT NULL DEFAULT '', license text NOT NULL DEFAULT '', attribution_source text NOT NULL DEFAULT '', metadata jsonb NOT NULL DEFAULT '{}', created_at timestamptz NOT NULL DEFAULT now(), created_by uuid REFERENCES users(id));
+CREATE INDEX IF NOT EXISTS sessions_expiry ON sessions(expires_at);
+CREATE INDEX IF NOT EXISTS activity_time ON activity(created_at DESC);
+CREATE INDEX IF NOT EXISTS media_search ON media(original_name);
+INSERT INTO migrations(version) VALUES(1) ON CONFLICT DO NOTHING;
+COMMIT;

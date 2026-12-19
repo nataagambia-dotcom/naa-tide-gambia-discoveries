@@ -32,7 +32,7 @@ use the editor.
 ## NaTAA project rules
 - Homepage and smart-planner image acknowledgements use shared ImageCredits disclosures instead of repeated captions. Why: keep licensed source links accessible without crowding discovery controls.
 - Smart personalised journeys live at /let-us-choose, laid out per the user-approved planner file (quick cards, 4 steps, results built by the pure engine in src/lib/smart-planner.ts from real registry places); faith interests use explicit registry evidence, clearly labelled halal-travel additions and a browser-generated recommendation seed. Why: approved design stays connected to varied, accurate site items.
-- Portability: the app must run without Lovable; use the user's own Supabase project (env vars in .env.example), never Lovable Cloud. Why: user requires independent deployment.
+- Portability: the independently hosted CMS uses standard PostgreSQL on owner-controlled infrastructure, without Supabase/Neon/Lovable Cloud services. Why: owner approved PostgreSQL/VPS and provider-independent deployment.
 - Navigation data (7 tabs + sub tabs) lives in src/lib/navigation.ts; header reads it. Why: content is supplied step by step.
 - All seven dropdowns share MenuPanel, with a single active section managed by SiteHeader; sections with supplied content link to their real pages, while unsupplied categories stay placeholders. Why: content is supplied section by section.
 - Desktop header: logo centred on the viewport via symmetric grid; Visit button sits in the top utility bar (right); one navy tone, no flag band. Why: user request.
@@ -80,3 +80,6 @@ use the editor.
 - West Africa Overland (/beyond/west-africa) shares west-africa.ts and twa-* styles; route/group/country are URL state, flags semantic tokens, guides copy-only. Why: one portable country-by-country journey without claiming a request was sent.
 - Leaflet maps use gentleMapGestures; install is manifest-only. Why: free page scroll, no stale previews.
 - Homepage quick tools and Gambia Beyond item site-link rules live in src/components/AGENTS.md.
+
+## Independent CMS
+- Follow `cms/AGENTS.md` for the separate PostgreSQL administration service.

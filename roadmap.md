@@ -356,5 +356,11 @@
 - [x] Produce media origin/credit inventory, outside-image list, permanent ID record and dependency report.
 - [x] Verify the backup (sizes, file counts, test restore with automated checks).
 - [ ] Owner connects their own GitHub repository in Project settings → Git (waiting on owner); then confirm repository contents.
-- [ ] Phase 2 (approved by owner 19 Dec): management dashboard on an owner-controlled PostgreSQL database. Waiting on owner to choose and connect their database; nothing paid may be activated without approval.
+- [x] Phase 2: independent local PostgreSQL schema, verified lossless import of all 31 JSON collections; public files untouched.
+- [x] Phase 2: secure named administrator roles, manual nested editing, collection draft/publish/archive and activity/version history.
+- [x] Phase 2: CSV/Excel/JSON import/export, credited media library with 305 original files and verified backup/restore tools.
+- [x] Phase 2: 72 CMS tests, 432 public regression tests, desktop/phone checks, restore rehearsal and deployment documentation.
+- [x] Phase 2: prepare and commit portable CMS source for platform Git sync to owner-named naa-tide-gambia-discoveries.
+- [ ] Owner confirms external GitHub repository ownership and synced Phase 2 commit in Project settings → Git; agent cannot inspect external sync status.
+- [ ] Remaining full-CMS scope: source-embedded page/navigation editors, per-record workflow, visitor-account systems and public data adapters require owner approval of scope before changing the public website; current isolated CMS is not the complete production system.
 - [ ] Phase 3 and later: not authorised yet; wait for owner approval.

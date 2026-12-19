@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AncientStoneCirclesRouteImport } from './routes/ancient-stone-circles'
 import { Route as BirdingHotspotsRouteImport } from './routes/birding-hotspots'
 import { Route as BirdsRouteImport } from './routes/birds'
@@ -88,6 +89,7 @@ import { Route as TravelNewsIndexRouteImport } from './routes/travel-news/index'
 import { Route as TravelNewsSlugRouteImport } from './routes/travel-news/$slug'
 import { Route as WondersHiddenIslandsRouteImport } from './routes/wonders/hidden-islands'
 import { Route as WondersRoofsOfTheGambiaRouteImport } from './routes/wonders/roofs-of-the-gambia'
+import { Route as ApiCmsSplatRouteImport } from './routes/api/cms/$'
 import { Route as ExperienceRegenerativeCategoryRouteImport } from './routes/experience/regenerative/$category'
 import { Route as ExperienceTraditionalCollectionRouteImport } from './routes/experience/traditional/$collection'
 import { Route as ThingsToDoCollectionGuideRouteImport } from './routes/things-to-do/$collection_.$guide'
@@ -101,6 +103,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AncientStoneCirclesRoute = AncientStoneCirclesRouteImport.update({
@@ -496,6 +503,11 @@ const WondersRoofsOfTheGambiaRoute = WondersRoofsOfTheGambiaRouteImport.update({
   path: '/wonders/roofs-of-the-gambia',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiCmsSplatRoute = ApiCmsSplatRouteImport.update({
+  id: '/api/cms/$',
+  path: '/api/cms/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ExperienceRegenerativeCategoryRoute =
   ExperienceRegenerativeCategoryRouteImport.update({
     id: '/experience/regenerative/$category',
@@ -523,6 +535,7 @@ const TopPicksAreaAreaRoute = TopPicksAreaAreaRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/birding-hotspots': typeof BirdingHotspotsRoute
   '/birds': typeof BirdsRoute
@@ -600,6 +613,7 @@ export interface FileRoutesByFullPath {
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
   '/travel-news/': typeof TravelNewsIndexRoute
+  '/api/cms/$': typeof ApiCmsSplatRoute
   '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
@@ -608,6 +622,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/birding-hotspots': typeof BirdingHotspotsRoute
   '/birds': typeof BirdsRoute
@@ -685,6 +700,7 @@ export interface FileRoutesByTo {
   '/things-to-do': typeof ThingsToDoIndexRoute
   '/top-picks': typeof TopPicksIndexRoute
   '/travel-news': typeof TravelNewsIndexRoute
+  '/api/cms/$': typeof ApiCmsSplatRoute
   '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
@@ -694,6 +710,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
   '/ancient-stone-circles': typeof AncientStoneCirclesRoute
   '/birding-hotspots': typeof BirdingHotspotsRoute
   '/birds': typeof BirdsRoute
@@ -771,6 +788,7 @@ export interface FileRoutesById {
   '/things-to-do/': typeof ThingsToDoIndexRoute
   '/top-picks/': typeof TopPicksIndexRoute
   '/travel-news/': typeof TravelNewsIndexRoute
+  '/api/cms/$': typeof ApiCmsSplatRoute
   '/experience/regenerative/$category': typeof ExperienceRegenerativeCategoryRoute
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection_/$guide': typeof ThingsToDoCollectionGuideRoute
@@ -781,6 +799,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/admin'
     | '/ancient-stone-circles'
     | '/birding-hotspots'
     | '/birds'
@@ -858,6 +877,7 @@ export interface FileRouteTypes {
     | '/things-to-do/'
     | '/top-picks/'
     | '/travel-news/'
+    | '/api/cms/$'
     | '/experience/regenerative/$category'
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
@@ -866,6 +886,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/admin'
     | '/ancient-stone-circles'
     | '/birding-hotspots'
     | '/birds'
@@ -943,6 +964,7 @@ export interface FileRouteTypes {
     | '/things-to-do'
     | '/top-picks'
     | '/travel-news'
+    | '/api/cms/$'
     | '/experience/regenerative/$category'
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
@@ -951,6 +973,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/admin'
     | '/ancient-stone-circles'
     | '/birding-hotspots'
     | '/birds'
@@ -1028,6 +1051,7 @@ export interface FileRouteTypes {
     | '/things-to-do/'
     | '/top-picks/'
     | '/travel-news/'
+    | '/api/cms/$'
     | '/experience/regenerative/$category'
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection_/$guide'
@@ -1037,6 +1061,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AdminRoute: typeof AdminRoute
   AncientStoneCirclesRoute: typeof AncientStoneCirclesRoute
   BirdingHotspotsRoute: typeof BirdingHotspotsRoute
   BirdsRoute: typeof BirdsRoute
@@ -1114,6 +1139,7 @@ export interface RootRouteChildren {
   ThingsToDoIndexRoute: typeof ThingsToDoIndexRoute
   TopPicksIndexRoute: typeof TopPicksIndexRoute
   TravelNewsIndexRoute: typeof TravelNewsIndexRoute
+  ApiCmsSplatRoute: typeof ApiCmsSplatRoute
   ExperienceRegenerativeCategoryRoute: typeof ExperienceRegenerativeCategoryRoute
   ExperienceTraditionalCollectionRoute: typeof ExperienceTraditionalCollectionRoute
   ThingsToDoCollectionGuideRoute: typeof ThingsToDoCollectionGuideRoute
@@ -1134,6 +1160,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ancient-stone-circles': {
@@ -1675,6 +1708,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WondersRoofsOfTheGambiaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/cms/$': {
+      id: '/api/cms/$'
+      path: '/api/cms/$'
+      fullPath: '/api/cms/$'
+      preLoaderRoute: typeof ApiCmsSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/experience/regenerative/$category': {
       id: '/experience/regenerative/$category'
       path: '/experience/regenerative/$category'
@@ -1709,6 +1749,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AdminRoute: AdminRoute,
   AncientStoneCirclesRoute: AncientStoneCirclesRoute,
   BirdingHotspotsRoute: BirdingHotspotsRoute,
   BirdsRoute: BirdsRoute,
@@ -1787,6 +1828,7 @@ const rootRouteChildren: RootRouteChildren = {
   ThingsToDoIndexRoute: ThingsToDoIndexRoute,
   TopPicksIndexRoute: TopPicksIndexRoute,
   TravelNewsIndexRoute: TravelNewsIndexRoute,
+  ApiCmsSplatRoute: ApiCmsSplatRoute,
   ExperienceRegenerativeCategoryRoute: ExperienceRegenerativeCategoryRoute,
   ExperienceTraditionalCollectionRoute: ExperienceTraditionalCollectionRoute,
   ThingsToDoCollectionGuideRoute: ThingsToDoCollectionGuideRoute,
