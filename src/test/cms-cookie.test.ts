@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { framedSessionCookie } from '@/lib/cms-cookie';
+import { framedSessionCookie, publicOrigin } from '@/lib/cms-cookie';
 
 const cookie = 'nataa_cms_session=abc; HttpOnly; SameSite=Lax; Path=/api/cms; Max-Age=28800; Secure';
 describe('CMS session cookie in the framed preview', () => {
@@ -13,5 +13,15 @@ describe('CMS session cookie in the framed preview', () => {
     expect(framedSessionCookie(cookie, 'https://cms.example.org')).toBe(cookie);
     expect(framedSessionCookie(cookie, 'https://naa-tide-gambia-discoveries.lovable.app')).toBe(cookie);
     expect(framedSessionCookie(cookie, 'http://localhost:8080')).toBe(cookie);
+  });
+});
+
+describe('CMS public address behind an HTTPS proxy', () => {
+  it('uses the owner-configured address, without a trailing slash', () => {
+    expect(publicOrigin('http://www.nataagambia.com', 'https://www.nataagambia.com/')).toBe('https://www.nataagambia.com');
+  });
+  it('falls back to the request address when none is configured', () => {
+    expect(publicOrigin('http://localhost:8080', undefined)).toBe('http://localhost:8080');
+    expect(publicOrigin('https://cms.example.org', '  ')).toBe('https://cms.example.org');
   });
 });

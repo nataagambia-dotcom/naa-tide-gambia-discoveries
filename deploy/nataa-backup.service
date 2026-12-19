@@ -1,0 +1,9 @@
+[Unit]
+Description=NaTAA Gambia nightly backup (database + media)
+After=postgresql.service
+
+[Service]
+Type=oneshot
+User=nataa
+Group=nataa
+ExecStart=/opt/nataa/deploy/backup.sh

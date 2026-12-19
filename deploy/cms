@@ -1,0 +1,6 @@
+#!/bin/bash
+# Runs a CMS command with the server's private settings.  Example: sudo -u nataa /opt/nataa/deploy/cms verify
+set -euo pipefail
+set -a; . "${NATAA_ENV:-/etc/nataa/nataa.env}"; set +a
+cd "$(dirname "$(readlink -f "$0")")/../cms"
+exec node cli.mjs "$@"

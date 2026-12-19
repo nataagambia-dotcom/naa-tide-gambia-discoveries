@@ -21,7 +21,7 @@ export async function seedReferences(){
 export async function attachOriginals(root){
   const rows=(await database().query("SELECT * FROM media WHERE metadata ? 'pointer'")).rows;await mkdir(mediaDir(),{recursive:true});let attached=0,missing=[];
   for(const row of rows){const rel=row.metadata.pointer.replace(/\.asset\.json$/,'');const source=path.join(root,rel);
-    try{const bytes=await readFile(source);if(row.bytes!==null&&Number(row.bytes)!==bytes.length)throw new Error('Original size differs from pointer.');const name=row.id+path.extname(source);await writeFile(path.join(mediaDir(),name),bytes,{mode:0o600});await database().query('UPDATE media SET local_name=$2,sha256=$3,bytes=$4 WHERE id=$1',[row.id,name,hash(bytes),bytes.length]);attached++;}catch(e){missing.push({pointer:row.metadata.pointer,error:e.code==='ENOENT'?'File not supplied':e.message});}
+    try{const bytes=await readFile(source);if(row.bytes!==null&&Number(row.bytes)!==bytes.length)throw new Error('Original size differs from pointer.');const name=row.id+path.extname(source);await writeFile(path.join(mediaDir(),name),bytes,{mode:0o600});await database().query("UPDATE media SET local_name=$2,storage='file',sha256=$3,bytes=$4 WHERE id=$1",[row.id,name,hash(bytes),bytes.length]);attached++;}catch(e){missing.push({pointer:row.metadata.pointer,error:e.code==='ENOENT'?'File not supplied':e.message});}
   }return{expected:rows.length,attached,missing};
 }
 

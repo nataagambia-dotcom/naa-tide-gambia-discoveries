@@ -1,0 +1,21 @@
+[Unit]
+Description=NaTAA Gambia website and dashboard
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+User=nataa
+Group=nataa
+WorkingDirectory=/opt/nataa
+EnvironmentFile=/etc/nataa/nataa.env
+ExecStart=/usr/bin/node .output/server/index.mjs
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/srv/nataa/private
+
+[Install]
+WantedBy=multi-user.target

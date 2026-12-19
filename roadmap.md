@@ -373,3 +373,9 @@
 - [ ] Phase 3 Stage 4: confirm a real AI answer. Waiting on the owner: the OpenAI account has no credits (key itself works).
 - [x] Phase 3 Stage 5: backup/restore rehearsal with new tables, published-content and media export commands, report.
 - [ ] Phase 3 remaining, needs owner go-ahead: editable navigation and fixed page wording; stored translations shown on the public website; clock-based backups (own server).
+
+# Independent hosting package
+- [x] Deployment package for the owner's own server (prebuilt Node website + dashboard, database backup, 306 media files, nginx/HTTPS, services, nightly backup) with deploy/INSTALL.md; rehearsed end to end on a test installation behind nginx.
+- [x] AI assistants switched off in the dashboard settings at the owner's request (keys untouched).
+- [ ] Owner rents the server, follows deploy/INSTALL.md and points www.nataagambia.com to it; real DNS, Let's Encrypt certificate, systemd and off-site backup copy can only be confirmed there.
+

@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { framedSessionCookie } from '@/lib/cms-cookie';
+import { framedSessionCookie, publicOrigin } from '@/lib/cms-cookie';
 
 // Two ways to run the same CMS handler:
 // 1. CMS_SERVICE_URL set: forward to the stand-alone private service (your own server / VPS).
@@ -15,7 +15,8 @@ async function forward({ request }: { request: Request }): Promise<Response> {
   if (embedded && serverless && process.env['CMS_EMBED_ON_SERVERLESS'] !== 'yes')
     return Response.json({ message: 'The administration dashboard is not available on this published address yet. It needs a small private server for a secure database connection. Your content is safe; nothing is lost.' }, { status: 503 });
   const url = new URL(request.url);
-  if (!['GET', 'HEAD'].includes(request.method) && request.headers.get('origin') !== url.origin)
+  const origin = publicOrigin(url.origin, process.env['CMS_PUBLIC_ORIGIN']);
+  if (!['GET', 'HEAD'].includes(request.method) && request.headers.get('origin') !== origin)
     return Response.json({ message: 'Cross-origin changes are not allowed.' }, { status: 403 });
   if (Number(request.headers.get('content-length') || 0) > 36 * 1024 * 1024)
     return Response.json({ message: 'Request exceeds 36 MB.' }, { status: 413 });
@@ -23,7 +24,7 @@ async function forward({ request }: { request: Request }): Promise<Response> {
   for (const key of ['cookie', 'content-type', 'origin', 'x-csrf-token']) {
     const value = request.headers.get(key); if (value) headers.set(key, value);
   }
-  headers.set('x-cms-original-origin', url.origin);
+  headers.set('x-cms-original-origin', origin);
   try {
     let body: ArrayBuffer | undefined;
     if (!['GET', 'HEAD'].includes(request.method)) {
@@ -45,7 +46,7 @@ async function forward({ request }: { request: Request }): Promise<Response> {
     const outgoing = new Headers(response.headers);
     outgoing.set('cache-control', 'no-store');
     const session = outgoing.get('set-cookie');
-    if (session) outgoing.set('set-cookie', framedSessionCookie(session, url.origin));
+    if (session) outgoing.set('set-cookie', framedSessionCookie(session, origin));
     return new Response(response.body, { status: response.status, headers: outgoing });
   } catch (error) {
     console.error('CMS request failed', error instanceof Error ? error.name : 'unknown');

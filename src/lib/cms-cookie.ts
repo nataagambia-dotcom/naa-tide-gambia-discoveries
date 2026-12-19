@@ -10,3 +10,8 @@ export function framedSessionCookie(cookie: string, origin: string): string {
   if (url.protocol !== 'https:' || !isFramedPreviewHost(url.hostname)) return cookie;
   return cookie.replace('SameSite=Lax', 'SameSite=None; Partitioned');
 }
+// Behind an HTTPS reverse proxy the server itself sees plain http, so the owner states the public address once in
+// CMS_PUBLIC_ORIGIN. It is configuration only: never read from request headers, which a visitor could forge.
+export function publicOrigin(requestOrigin: string, configured: string | undefined): string {
+  return (configured ?? '').trim().replace(/\/+$/, '') || requestOrigin;
+}
