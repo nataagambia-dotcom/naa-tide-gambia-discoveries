@@ -70,6 +70,8 @@ export async function readSnapshot(read, expectedSha256) {
 export async function restoreSnapshot(read, expectedSha256) {
   const { manifest, parts } = await readSnapshot(read, expectedSha256);
   return transaction(async c => {
+    // A fresh migration creates one untouched built-in row (the empty Site SEO collection); the snapshot brings its own copy.
+    await c.query("DELETE FROM documents WHERE collection='site-seo' AND revision=1 AND draft='[]'::jsonb AND NOT live");
     for (const t of tables.filter(t => t.name !== 'migrations')) if (Number((await c.query(`SELECT count(*) FROM ${t.name}`)).rows[0].count)) throw new Error(`Target table ${t.name} is not empty. Restore only into a new, empty database.`);
     const restored = {};
     for (const t of tables) {

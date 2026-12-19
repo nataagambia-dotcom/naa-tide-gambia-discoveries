@@ -17,15 +17,16 @@ async function call(url, { method = 'POST', headers = {}, body } = {}) {
 }
 // Each driver keeps the provider's own message format for one run, so tool calls round-trip exactly as that provider expects.
 const drivers = {
+  // OpenAI Responses API: works for every current model, including those that only accept tools there.
   openai(key, model, system, history, tools, maxTokens) {
-    const messages = [{ role: 'system', content: system }, ...history.map(m => ({ role: m.role, content: m.text }))];
+    let input = history.map(m => ({ role: m.role, content: m.text })), previous;
     return {
       async step() {
-        const d = await call('https://api.openai.com/v1/chat/completions', { headers: { authorization: `Bearer ${key}` }, body: { model, messages, max_completion_tokens: maxTokens, ...(tools.length ? { tools: tools.map(t => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.parameters } })) } : {}) } });
-        const m = d.choices?.[0]?.message ?? { role: 'assistant', content: '' }; messages.push(m);
-        return { text: m.content || '', calls: (m.tool_calls || []).filter(c => c.type === 'function').map(c => { let args = {}; try { args = JSON.parse(c.function.arguments || '{}'); } catch { /* reported to the model as bad input */ } return { id: c.id, name: c.function.name, args }; }), usage: { input: d.usage?.prompt_tokens || 0, output: d.usage?.completion_tokens || 0 } };
+        const d = await call('https://api.openai.com/v1/responses', { headers: { authorization: `Bearer ${key}` }, body: { model, instructions: system, input, max_output_tokens: maxTokens, ...(previous ? { previous_response_id: previous } : {}), ...(tools.length ? { tools: tools.map(t => ({ type: 'function', name: t.name, description: t.description, parameters: t.parameters })) } : {}) } });
+        const output = Array.isArray(d.output) ? d.output : []; previous = d.id;
+        return { text: output.filter(o => o.type === 'message').flatMap(o => o.content || []).filter(c => c.type === 'output_text').map(c => c.text).join(''), calls: output.filter(o => o.type === 'function_call').map(c => { let args = {}; try { args = JSON.parse(c.arguments || '{}'); } catch { /* reported to the model as bad input */ } return { id: c.call_id, name: c.name, args }; }), usage: { input: d.usage?.input_tokens || 0, output: d.usage?.output_tokens || 0 } };
       },
-      results(calls, outputs) { calls.forEach((c, i) => messages.push({ role: 'tool', tool_call_id: c.id, content: JSON.stringify(outputs[i]) })); },
+      results(calls, outputs) { input = calls.map((c, i) => ({ type: 'function_call_output', call_id: c.id, output: JSON.stringify(outputs[i]) })); },
     };
   },
   anthropic(key, model, system, history, tools, maxTokens) {

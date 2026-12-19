@@ -55,7 +55,14 @@ export default {
       const live = await prepareLiveContent(request);
       const handler = await getServerEntry();
       const response = await withLiveContent(live, () => handler.fetch(request, env, ctx));
-      return await normalizeCatastrophicSsrResponse(response);
+      const normalized = await normalizeCatastrophicSsrResponse(response);
+      // Which content version this server instance holds; useful when checking a publish. Not sensitive.
+      if (live.note && (normalized.headers.get("content-type") ?? "").includes("text/html")) {
+        const headers = new Headers(normalized.headers);
+        headers.set("x-nataa-content", live.note);
+        return new Response(normalized.body, { status: normalized.status, statusText: normalized.statusText, headers });
+      }
+      return normalized;
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

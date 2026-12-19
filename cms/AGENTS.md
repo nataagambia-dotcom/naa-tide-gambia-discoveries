@@ -1,6 +1,7 @@
 # Independent CMS
 - `server.mjs` is a pure request handler against standard PostgreSQL: `start.mjs` serves it on the owner's server, and the website route embeds it on Node hosts. Never connect to the database without verified TLS off loopback; the serverless published host cannot verify a private-CA database, so it refuses rather than downgrade. Why: Stage 1 test.
 - Bytes go through `lib/storage.mjs` (private disk or private bucket, recorded per media row); CLI-only code that reads the repository stays out of the handler's imports. Why: one handler for every host.
-- Phase 2 edits verified database copies only; never alter public loaders without separate approval or reseed over existing drafts. Missing/unpublished database content has no source fallback.
+- Live publishing: only collections switched `live` reach the website, from the published copy in `published/` storage, loaded before app code via `vite-live-content.ts` + `src/lib/live-content.server.ts`; never read drafts publicly, never unpublish a live collection, and keep the structure check. Why: derived data is built at module load.
+- AI (`lib/ai.mjs`) only creates proposals; approval saves a draft, never publishes. Provider keys come from environment variables only, one driver per provider. Why: owner reviews every AI change and must not be locked to a provider.
 - Every privileged API authenticates, checks server-side permissions and validates CSRF/origin on writes. Never add public default credentials or expose private content to visitors.
 - Preserve source bytes, permanent identities, coordinates, credits and nested relationships. Restore standard backups only into empty isolated databases; uploaded originals are private, unmodified files.

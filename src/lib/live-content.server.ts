@@ -7,7 +7,7 @@ import { AsyncLocalStorage } from "node:async_hooks";
 // search is built from it. When a newer version is published while this server instance is still running, pages are
 // rendered in the visitor's browser from the new version until the instance restarts — never a mix of two versions.
 // Switched on with CMS_LIVE_CONTENT=on. Off, or when nothing is live, the website uses its built-in files unchanged.
-export type LiveRequest = { script: string | null; clientRender: boolean };
+export type LiveRequest = { script: string | null; clientRender: boolean; note?: string };
 type LiveGlobals = { __nataaLiveRequest?: () => LiveRequest | undefined; __NATAA_LIVE__?: Record<string, unknown> };
 
 const requests = new AsyncLocalStorage<LiveRequest>();
@@ -22,14 +22,14 @@ let starting: Promise<void> | undefined;
 const crawler = /bot|crawl|spider|facebookexternalhit|whatsapp|slurp|preview|embedly|quora|pinterest|telegram|discord|skype|vkshare/i;
 const scriptFor = (version: string) => (version === "source" ? null : `/api/public/live-content/${version}.js`);
 
-async function read(key: string, timeoutMs: number): Promise<unknown> {
+async function read(key: string, timeoutMs: number, fresh = false): Promise<unknown> {
   const { getBlob, storageMode } = await import("../../cms/lib/storage.mjs");
-  return JSON.parse((await getBlob(key, storageMode(), { timeoutMs })).toString("utf8"));
+  return JSON.parse((await getBlob(key, storageMode(), { timeoutMs, fresh })).toString("utf8"));
 }
 
 async function currentVersion(timeoutMs: number): Promise<string> {
   try {
-    const value = (await read("published/current.json", timeoutMs)) as { version?: unknown };
+    const value = (await read("published/current.json", timeoutMs, true)) as { version?: unknown };
     return typeof value.version === "string" && /^[a-f0-9]{16}$/.test(value.version) ? value.version : "source";
   } catch (error) {
     if (error && typeof error === "object" && "missing" in error && error.missing === true) return "source";
@@ -72,11 +72,12 @@ export async function prepareLiveContent(request: Request): Promise<LiveRequest>
       // Keep the last known version; try again on a later request.
     }
   }
-  if (preview) return { script: "/api/cms/preview.js", clientRender: true };
-  if (current === loaded) return { script: scriptFor(current), clientRender: false };
+  if (preview) return { script: "/api/cms/preview.js", clientRender: true, note: "preview" };
+  const held = loaded ?? "source";
+  if (current === held) return { script: scriptFor(current), clientRender: false, note: `${held}; current` };
   // Link-preview and search crawlers do not run scripts: they get a complete page from the version this instance holds.
-  if (crawler.test(request.headers.get("user-agent") ?? "")) return { script: scriptFor(loaded ?? "source"), clientRender: false };
-  return { script: scriptFor(current), clientRender: true };
+  if (crawler.test(request.headers.get("user-agent") ?? "")) return { script: scriptFor(held), clientRender: false, note: `${held}; newer ${current} exists; complete page for a crawler` };
+  return { script: scriptFor(current), clientRender: true, note: `${held}; newer ${current} rendered in the browser` };
 }
 
 export function withLiveContent<T>(state: LiveRequest, run: () => T): T {

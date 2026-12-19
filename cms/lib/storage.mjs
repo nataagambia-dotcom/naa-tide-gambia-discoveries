@@ -32,10 +32,11 @@ export async function putBlob(key, bytes, mime = 'application/octet-stream', mod
   const { path, root } = await fileRoot(), { mkdir, writeFile } = await import('node:fs/promises'), target = path.join(root, key);
   await mkdir(path.dirname(target), { recursive: true, mode: 0o700 }); await writeFile(target, bytes, { mode: 0o600, flag: overwrite ? 'w' : 'wx' });
 }
-export async function getBlob(key, mode = storageMode(), { timeoutMs = 60000 } = {}) {
+// fresh: ask for the newest bytes of a file that is overwritten in place (bypasses any intermediate cache).
+export async function getBlob(key, mode = storageMode(), { timeoutMs = 60000, fresh = false } = {}) {
   checkKey(key);
   if (mode === 'object') {
-    const r = await objectCall('GET', `object/authenticated/{bucket}/${encode(key)}`, { timeoutMs });
+    const r = await objectCall('GET', `object/authenticated/{bucket}/${encode(key)}${fresh ? `?v=${Date.now()}` : ''}`, { timeoutMs, headers: fresh ? { 'cache-control': 'no-cache' } : {} });
     if (!r.ok) { await r.body?.cancel(); const missing = r.status === 404 || r.status === 400, e = new Error(missing ? 'Stored file not found.' : `Private storage read failed (${r.status}).`); e.status = 404; e.missing = missing; throw e; }
     return Buffer.from(await r.arrayBuffer());
   }

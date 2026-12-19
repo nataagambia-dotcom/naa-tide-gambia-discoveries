@@ -22,7 +22,7 @@ export async function buildRelease(actorId = null) {
   return current;
 }
 export async function releaseState() {
-  let current = null; try { current = JSON.parse((await getBlob('published/current.json', storageMode(), { timeoutMs: 8000 })).toString('utf8')); } catch { /* nothing released yet, or storage unreachable */ }
+  let current = null; try { current = JSON.parse((await getBlob('published/current.json', storageMode(), { timeoutMs: 8000, fresh: true })).toString('utf8')); } catch { /* nothing released yet, or storage unreachable */ }
   const history = (await database().query('SELECT r.version,r.collections,r.bytes,r.created_at,u.display_name FROM releases r LEFT JOIN users u ON u.id=r.actor_id ORDER BY r.created_at DESC LIMIT 10')).rows;
   return { current, history, storage: storageMode(), siteSwitch: process.env.CMS_LIVE_CONTENT === 'on' };
 }

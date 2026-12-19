@@ -75,3 +75,12 @@ The command refuses a target containing the CMS table, verifies checksums, resto
 `bun run test` runs pure content/security/spreadsheet tests. To exercise real PostgreSQL, set `CMS_TEST_DATABASE_URL` to a dedicated seeded testing database and run the same command. Database tests create temporary named test accounts, preserve/reinstate their starting content and remove those accounts afterward; do not point tests at production.
 
 Phase 2 checks are documented in `cms/PHASE2-REPORT.md`. The source itself and `cms/bun.lock` can be kept in your GitHub repository; `cms/node_modules` is excluded by the existing ignore rules. GitHub sync is managed in Project settings → Git; the agent cannot independently inspect that connection’s repository name or sync status.
+
+## Phase 3 Stages 2–5 (live publishing, manual tools, AI, portability)
+
+See `PHASE3-STAGES2-5-REPORT.md` for what was verified and what is still missing.
+
+- **Live publishing:** `sql/004-phase3.sql` adds `documents.live`. Publishing a live collection calls `lib/release.mjs`, which writes `published/current.json` and `published/live-<version>.json` through `lib/storage.mjs`. The website (`src/lib/live-content.server.ts`, `vite-live-content.ts`) loads that version before its code runs when `CMS_LIVE_CONTENT=on`. `node cli.mjs release` rebuilds the website copy by hand.
+- **Public read-only API:** `/api/public/content/index`, `/api/public/content/<collection>`, `/api/public/media/<id>.<ext>` (only media marked "Allow on website").
+- **AI:** `lib/ai.mjs` (drivers for OpenAI, Anthropic, Gemini), `lib/proposals.mjs` (before/after, approval saves a draft only). Keys: `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`.
+- **Export:** `node cli.mjs export-published <dir>` (published content as files, source bytes preserved where unchanged) and `node cli.mjs media-export <dir>` (every stored original with checksums).

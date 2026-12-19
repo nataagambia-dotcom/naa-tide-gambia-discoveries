@@ -365,6 +365,11 @@
 - [ ] Remaining full-CMS scope: source-embedded page/navigation editors, per-record workflow, visitor-account systems and public data adapters require owner approval of scope before changing the public website; current isolated CMS is not the complete production system.
 - [x] Phase 3 Stage 1 (approved, Stage 1 only): 305 media originals copied to the owner's private Supabase storage bucket nataa-cms-media under originals/<pointer path>; all sizes and SHA-256 verified (cms/storage-manifest.json).
 - [x] Phase 3 Stage 1: CMS structure, 31 collections, 238 registry records and 844 media records loaded into the owner's PostgreSQL and verified; 305 originals re-verified in private storage; dashboard works in the preview on that database; snapshots plus pg_dump with two passed restore rehearsals; 81 CMS and 432 website tests pass (cms/PHASE3-STAGE1-REPORT.md).
-- [ ] Phase 3 Stage 1: owner account. Waiting on the owner: CMS_OWNER_PASSWORD of 12+ characters (saved value is still too short); then run the owner command and confirm sign-in.
-- [ ] Phase 3 Stage 1: dashboard on the published address. Tested and not possible on the serverless host with a verified encrypted database connection. Waiting on the owner's choice: own small server (paid, needs approval), keep using the preview for now, or a provider-specific web connection (not recommended).
-- [ ] Phase 3 Stages 2-5 (live publishing, remaining manual features, AI with own keys, portability proof): not authorised; wait for owner approval after the Stage 1 report.
+- [x] Phase 3 Stage 1: owner account created and sign-in verified.
+- [ ] Phase 3: dashboard on the published address needs the owner's own small server (owner chose the preview for now).
+- [x] Phase 3 Stage 2: live publishing per collection, public read-only content address; verified in preview and published-style build.
+- [x] Phase 3 Stage 3: add entry, publish one entry, draft preview, Page SEO, stored translations, media picker and public media.
+- [x] Phase 3 Stage 4: provider-neutral AI layer (OpenAI, Claude, Gemini), assistant, proposals with approval, limits; visitor assistant can use the owner's key.
+- [ ] Phase 3 Stage 4: confirm a real AI answer. Waiting on the owner: the OpenAI account has no credits (key itself works).
+- [x] Phase 3 Stage 5: backup/restore rehearsal with new tables, published-content and media export commands, report.
+- [ ] Phase 3 remaining, needs owner go-ahead: editable navigation and fixed page wording; stored translations shown on the public website; clock-based backups (own server).
