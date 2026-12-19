@@ -356,4 +356,5 @@
 - [x] Produce media origin/credit inventory, outside-image list, permanent ID record and dependency report.
 - [x] Verify the backup (sizes, file counts, test restore with automated checks).
 - [ ] Owner connects their own GitHub repository in Project settings → Git (waiting on owner); then confirm repository contents.
-- [ ] Phase 2 and later: not authorised yet; wait for owner approval.
+- [ ] Phase 2 (approved by owner 19 Dec): management dashboard on an owner-controlled PostgreSQL database. Waiting on owner to choose and connect their database; nothing paid may be activated without approval.
+- [ ] Phase 3 and later: not authorised yet; wait for owner approval.
