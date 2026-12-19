@@ -6,6 +6,10 @@ This module runs on **Node.js 22+ with standard PostgreSQL 16+**. Its private da
 
 **Public pages, designs, navigation, content JSON, URLs, assets, maps, planners, passports and the public assistant have not been modified.** CMS publishing currently updates the database snapshot only. Public loaders still use their original source files. Switching the public website to database content is a separate Phase 3 decision, requiring route-by-route integration and tests; this module must not be presented as already doing that.
 
+## Phase 3 Stage 1 additions
+
+The same handler now runs three ways: `bun run start` (stand-alone private service on your server), embedded in the website's server on Node hosts when `CMS_DATABASE_URL` is set and `CMS_SERVICE_URL` is not, or behind the proxy as before. Remote databases use verified TLS by default; a Supabase-hosted PostgreSQL is verified with its public root certificate in `certs/`. Media originals and snapshots use `lib/storage.mjs`: a private disk (`CMS_STORAGE=file`) or a private bucket (`CMS_STORAGE=object`). `node cli.mjs snapshot`, `snapshot-verify <location> [sha256]` and `snapshot-restore <location> [sha256]` manage complete table snapshots; restore works only into an empty database. See `PHASE3-STAGE1-REPORT.md` for results and the published-host limitation.
+
 ## What is included
 
 - A private administration portal with form-based editing for scalar fields and expandable nested arrays/objects, plus an advanced JSON editor for complete collection structure, additions and reordering.

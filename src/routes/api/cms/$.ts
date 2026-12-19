@@ -1,9 +1,18 @@
 import { createFileRoute } from '@tanstack/react-router';
 
+// Two ways to run the same CMS handler:
+// 1. CMS_SERVICE_URL set: forward to the stand-alone private service (your own server / VPS).
+// 2. Otherwise, CMS_DATABASE_URL set: run the handler inside this website's own server code.
 async function forward({ request }: { request: Request }): Promise<Response> {
-  const configured = process.env['CMS_SERVICE_URL'];
-  const service = configured || (import.meta.env.DEV ? 'http://127.0.0.1:8090' : '');
-  if (!service) return Response.json({ message: 'The independent CMS service is not connected on this host. See cms/README.md for local setup.' }, { status: 503 });
+  const service = process.env['CMS_SERVICE_URL'] ?? '';
+  const embedded = !service && !!process.env['CMS_DATABASE_URL'];
+  if (!service && !embedded) return Response.json({ message: 'The CMS is not connected on this host. See cms/README.md.' }, { status: 503 });
+  // Verified in Stage 1: this kind of serverless host only trusts publicly issued certificates for raw database
+  // connections, so it cannot open a verified encrypted connection to a database behind a private certificate authority.
+  // Never fall back to an unencrypted connection. Opt in only for a database that presents a publicly trusted certificate.
+  const serverless = typeof navigator === 'object' && navigator?.userAgent === 'Cloudflare-Workers';
+  if (embedded && serverless && process.env['CMS_EMBED_ON_SERVERLESS'] !== 'yes')
+    return Response.json({ message: 'The administration dashboard is not available on this published address yet. It needs a small private server for a secure database connection. Your content is safe; nothing is lost.' }, { status: 503 });
   const url = new URL(request.url);
   if (!['GET', 'HEAD'].includes(request.method) && request.headers.get('origin') !== url.origin)
     return Response.json({ message: 'Cross-origin changes are not allowed.' }, { status: 403 });
@@ -20,15 +29,24 @@ async function forward({ request }: { request: Request }): Promise<Response> {
       body = await request.arrayBuffer();
       if (body.byteLength > 36 * 1024 * 1024) return Response.json({ message: 'Request exceeds 36 MB.' }, { status: 413 });
     }
-    const response = await fetch(new URL(url.pathname + url.search, service), {
-      method: request.method, headers, redirect: 'manual', signal: AbortSignal.timeout(30000),
-      ...(body ? { body } : {}),
-    });
+    let response: Response;
+    if (embedded) {
+      const [{ handle }, { withRequestDatabase }] = await Promise.all([import('../../../../cms/server.mjs'), import('../../../../cms/lib/db.mjs')]);
+      const inner = new Request(url.toString(), { method: request.method, headers, ...(body ? { body } : {}) });
+      // Each request gets its own short-lived database connection; hosts like this one cannot share sockets between requests.
+      response = await withRequestDatabase(() => handle(inner));
+    } else {
+      response = await fetch(new URL(url.pathname + url.search, service), {
+        method: request.method, headers, redirect: 'manual', signal: AbortSignal.timeout(30000),
+        ...(body ? { body } : {}),
+      });
+    }
     const outgoing = new Headers(response.headers);
     outgoing.set('cache-control', 'no-store');
     return new Response(response.body, { status: response.status, headers: outgoing });
-  } catch {
-    return Response.json({ message: 'The independent CMS service is offline. Start your local CMS and PostgreSQL, or configure CMS_SERVICE_URL on your own host.' }, { status: 503 });
+  } catch (error) {
+    console.error('CMS request failed', error instanceof Error ? error.name : 'unknown');
+    return Response.json({ message: 'The CMS could not be reached. Check the database connection or the private CMS service.' }, { status: 503 });
   }
 }
 
