@@ -1,4 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
+import { framedSessionCookie } from '@/lib/cms-cookie';
 
 // Two ways to run the same CMS handler:
 // 1. CMS_SERVICE_URL set: forward to the stand-alone private service (your own server / VPS).
@@ -43,6 +44,8 @@ async function forward({ request }: { request: Request }): Promise<Response> {
     }
     const outgoing = new Headers(response.headers);
     outgoing.set('cache-control', 'no-store');
+    const session = outgoing.get('set-cookie');
+    if (session) outgoing.set('set-cookie', framedSessionCookie(session, url.origin));
     return new Response(response.body, { status: response.status, headers: outgoing });
   } catch (error) {
     console.error('CMS request failed', error instanceof Error ? error.name : 'unknown');
