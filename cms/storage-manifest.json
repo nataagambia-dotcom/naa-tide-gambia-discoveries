@@ -1,0 +1,1835 @@
+{
+ "bucket": "nataa-cms-media",
+ "files": [
+  {
+   "object": "originals/src/assets/beyond/018f9202af44.webp",
+   "bytes": 200344,
+   "sha256": "5c8bc696f74f3c561dca4b678171fe75e1a2295b44af46ad5fc7b16f847f6acc",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/026836ac18c1.webp",
+   "bytes": 32166,
+   "sha256": "987c8dea1a77b433064e7fcc44be845e44f6d2c165a683fcea65928e21e644c2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/028842d93044.webp",
+   "bytes": 507466,
+   "sha256": "b9de491cac2eaaa0cc4b884997f92478c693efec4f6953a5eb1c23a64190e0b3",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/033a4125dee3.webp",
+   "bytes": 158498,
+   "sha256": "37e689f09cbeea6f3c802ad1b30d72f27056bfc5082171485c4944370b0f5cbc",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/06ae4df3a5e3.webp",
+   "bytes": 174970,
+   "sha256": "f53a85aa8286e4153cf771289e58c14c4707c4ea7bea0d2bdefae0d9ece09c12",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/2701c3a14d03.webp",
+   "bytes": 162712,
+   "sha256": "f5e4305d22f9b9bd884a5779a985e8c0060eddac4745c6e47a0b152c38c2e87f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/28028a355b48.webp",
+   "bytes": 184382,
+   "sha256": "05ed0240b3e5c9be08b62f82c273cfbf89be7055fb7644fbe591f13d59cc849e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/2f6c2b46e9c8.webp",
+   "bytes": 157232,
+   "sha256": "81fbcbcc3ac54a8588d2b8c22ce536d049149379bdecbf449139a7aae4ec3fa8",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/33f29ec96c57.webp",
+   "bytes": 95478,
+   "sha256": "f97680d6e3a0e183af9e85b796a93b634ad36b2597d6bf6c48d472b3435e9e59",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/3772f13edeea.webp",
+   "bytes": 263162,
+   "sha256": "e6aea02a1f786ce5a3e81cebb89731933563ab73e0f0cb6b33ca303b579e53c9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/389d0c0b275d.webp",
+   "bytes": 165314,
+   "sha256": "a481daba5b362612eb4e6f6fd52a3eb8d398741b50788de6857b1eedf3166113",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/3a9ffea082eb.webp",
+   "bytes": 50098,
+   "sha256": "8a19ced2ec22a62e97e8254b9d84043d03d51aca9242a235aaa05ca24b48ea3b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/3deec193ddcb.webp",
+   "bytes": 306738,
+   "sha256": "25b3b10ef6e4041bb052902557b21ebe64e1d43a5db4b71ae679aec577d3bf14",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/4211a84db846.webp",
+   "bytes": 180556,
+   "sha256": "7c56383f62138e3e964a38e84de0d8371eb59e53b66f1ede0ae13b4fa19487ef",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/453fafa28615.webp",
+   "bytes": 339074,
+   "sha256": "b1fc521677fb462f803bfb77e63dd100a96a89afee3fe0a847183681e4f62f62",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/45cca57d3597.webp",
+   "bytes": 180178,
+   "sha256": "d6e30801babb784089604b43139118ad23449582a347188d7c83d93370c96f7d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/4d94139a4737.webp",
+   "bytes": 260548,
+   "sha256": "8da031c94b9c1a3171ff1f88d258e7c631c23c9059081bd94fdd2562ec78cec4",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/4e355370e45d.webp",
+   "bytes": 177878,
+   "sha256": "c0f6b8d9c060e48e1fd67bafb4f3a808c3715b3658f1e0debfdd2fa74a4ad1a1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/59eebef3ab18.webp",
+   "bytes": 384292,
+   "sha256": "f75edb03e0fe5707055931eaf1ffd52ea430f47aced19f35b1c24b7eedb28e65",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/5a2ab2877f50.webp",
+   "bytes": 197136,
+   "sha256": "040ce96ac5897f974e6669b6f8cfc6428379341a883f10d59ad040389236ab71",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/5d92ba38c691.webp",
+   "bytes": 82292,
+   "sha256": "ee8e2f5e6ae2134a1b09b759d01f5d0243c9c683a20ace6b50b030e708a043be",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/6435e16c67f8.webp",
+   "bytes": 37772,
+   "sha256": "b7d33b4144a9d8b11550dc43d96b385eb1ddbb1be953312f8e2d0705c41044b0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/734030fd10b4.webp",
+   "bytes": 134514,
+   "sha256": "33bd7557a1af7c7430f0282784bcd26bd21dd5f0058c4e85eaade12190462bc8",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/7448d3672993.webp",
+   "bytes": 333272,
+   "sha256": "6ba706f04a19b45a04756c8f79a4c59b5f410d9f3bd9b26a0cc0d76a9f4a13b3",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/7927af93622b.webp",
+   "bytes": 35138,
+   "sha256": "96947ad5c6581f1e8d9b371cb0e6c4a0d1b4cc44cd25a859efc041b1c99cc14e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/8100d7d00f00.webp",
+   "bytes": 136548,
+   "sha256": "2a75d6e43fd162fac15359a99e18ac5c09f44d9b0cdd41c2eb614c51833cd747",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/813630e2f3bf.webp",
+   "bytes": 142746,
+   "sha256": "8adb9ced273319746f2ded713d32d2842787b2f8be6d451730a7b81bcc531f01",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/8de27ef59764.webp",
+   "bytes": 39972,
+   "sha256": "36df4e9a0513ad5e2ce20cb4653f86a6bb1a5b14ad4304b6eca5ace9f4b410f3",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/8e5577077936.webp",
+   "bytes": 352810,
+   "sha256": "aa199f01446b989cceb723459882bf534fcc662bcf1d731c2e1eb45123bcf1a0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/8ea8a8c2c029.webp",
+   "bytes": 141712,
+   "sha256": "4fb9d3ce30b5877bb3b0f76aba1e47747666bb36b85785aa800cc081de76efeb",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/941b1ae445f3.webp",
+   "bytes": 480238,
+   "sha256": "3dfd6cca01ddecd386ff477fd4a0277c6eb4bd8108d09035159537f735e143cb",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/94f3dfe4a3d6.webp",
+   "bytes": 227138,
+   "sha256": "6960e520dd78e516bc296f21d8d3386578cae54cfba591cbc600d5781742908c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/9cefbbef43d5.webp",
+   "bytes": 54408,
+   "sha256": "6d31ecc619fd40623e45e071b992c790fcf17a27d02495248eceb9f317b6805d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/a02162f154d0.webp",
+   "bytes": 144622,
+   "sha256": "e5594cb669d72450c4f6bafb08f4848229dd66c914d094a63e8dc348d95d5f0a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/a91307d29a4c.webp",
+   "bytes": 33824,
+   "sha256": "c52a8be718f53a3247781b2f9e143afc647a102bcb445ca04c0feead6b1ff174",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/af47249a1f0c.webp",
+   "bytes": 429226,
+   "sha256": "0582bc28d5984709ffebf5d2f6ba0458d346c6fca3df5dcd750b2eab06a9a612",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/b2f9ea501f8f.webp",
+   "bytes": 115412,
+   "sha256": "c8e2e39e90e0ea014a6c9ca69cad871af806ca946bbf2c50b2d509fffc240c92",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/ba626123152e.webp",
+   "bytes": 178412,
+   "sha256": "d5479082bf332b99048427fa4823f282cbd1f68acacbb7414268a6ff6b6cd07d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/bb9b76c693a2.webp",
+   "bytes": 195238,
+   "sha256": "27ee7df60678a3c1b51ee8b790ca1e91ed7535110a36d8dcef26438637a14ad2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/bc7812aa1b9c.webp",
+   "bytes": 528886,
+   "sha256": "a11f02d3abf0a38bce62cd68f85d07c3116e450705609bbd3235d004e8aa29a8",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/c68b7bc1a4e3.webp",
+   "bytes": 471750,
+   "sha256": "2358a5eac8e1dfa56841d9597fc5c36171557c9a118eb1928093187f57cbbf7d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/cb27fbccee16.webp",
+   "bytes": 79660,
+   "sha256": "731d52d57e1872a70efdf571e4dd43b4426337c4705ac7e228f7443218e3267d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/cd0b72a2c6be.webp",
+   "bytes": 269776,
+   "sha256": "6d8ef67e1208d02556b134de59e8996c6b1499771f388c6ea8852dca730565b0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/d1aa570c228b.webp",
+   "bytes": 122140,
+   "sha256": "f0d065cf5899b85a2f28599f67267d436f73f7a45c7f4f57e051f265ec638040",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/d26414beca71.webp",
+   "bytes": 220160,
+   "sha256": "0cb59012c1591dad50bf55625fb7b28fb8576b7d3ad497a0923d62cf321527f6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/d47aff10cb5f.webp",
+   "bytes": 104956,
+   "sha256": "2217979006095f38b644af7c7918e5ba576fa038046a559b9bfef34f29f9818a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/dc090a4fbe05.webp",
+   "bytes": 65640,
+   "sha256": "389fbda0c0d54bb152fb77c0020789e9c7e936e851baa697ed09bf49ab230a21",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/e0a1cfafd147.webp",
+   "bytes": 242414,
+   "sha256": "f4bcb3fa4186bcacb1f9b645490e16cbeb36696a0e73571eb63f3418321f32ad",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/e3a66cea8597.webp",
+   "bytes": 57830,
+   "sha256": "2d9c7c9d8ed25717e0613eb3b38d7f1b0984ee629723df0335feb1a87bdd0982",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/e747643bd139.webp",
+   "bytes": 301734,
+   "sha256": "6b918f0c2220523a3eed668de362ce63a271d8e3b8c3c9a8a0681b2eb54cdfa4",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/eb5bea9d5d2b.webp",
+   "bytes": 378946,
+   "sha256": "79425171baf681e437b51e63295a99af290bfe893d3154d2036933f7ad463794",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/efaf0be98f5d.webp",
+   "bytes": 203592,
+   "sha256": "4229ae5589bbd6681480ec0a00b8706268511bd3636804add76428c19a8ad6c1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/f21c19663396.webp",
+   "bytes": 64190,
+   "sha256": "4efcd54163752c37591e1c95142765eb61b12fcd81c025ea6623d209f9561e19",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/f4195714bfd5.webp",
+   "bytes": 344714,
+   "sha256": "46bfa163c9245d8d02710f1d9ec506f6a5559c510dedd096c55959f187b63469",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/fc5568c725a3.webp",
+   "bytes": 118460,
+   "sha256": "660d554961bfece0298db20860d43c09afa45848cbdddea621adc12ced09b16b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/fe5c03be5855.webp",
+   "bytes": 52640,
+   "sha256": "73e1abb0617b53252bcc9b79bcc5f706bc68022a90662591fe78e3b5cfe230aa",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/fefee005d773.webp",
+   "bytes": 133658,
+   "sha256": "3423db0c235df6cc97c22d62ecd9b8e17281284e7c3388533c07d985c030bc5b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/beyond/ff1058598b00.webp",
+   "bytes": 162096,
+   "sha256": "6d7250526996c5f8ea9ab0ab7c062e4073501f92bc18d8fdc34756a73b28459b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/birding/photography-cover.webp",
+   "bytes": 244440,
+   "sha256": "a79d8f41fa4b0fdb8b52a1a61550b0e4b47f73d5d367d6f9837ac7fe83902c56",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/chefs/bakary-manneh.webp",
+   "bytes": 69470,
+   "sha256": "65997f08c3389ee54d5ffce469d9bf64e74260724a223e5caa0f3ef0e274440b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/chefs/gambia-ecookbook-cover.webp",
+   "bytes": 159402,
+   "sha256": "df05c5d36a6f4d3ca6a2cc0f3e70d000513d7cc958643f15572eb70bb4950e4d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/chefs/gambian-chefs-waffest.webp",
+   "bytes": 149712,
+   "sha256": "464c045e0ba69a35e96f96df2073e5b8b8867a1d96b101ed11ebeeee65f8eebd",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/chefs/ida-cham-njai.webp",
+   "bytes": 27132,
+   "sha256": "65b35ec0af509d3d2bbf80bd6d478efd8d0b9f4065447edc45aa34bb37625c9a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/chefs/team-gambia-jollof.webp",
+   "bytes": 146874,
+   "sha256": "cc6bad84bd206818b657800c6d4742eb13a72b693d411fcc806515732d81591e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/chefs/youth-empowerment-project.webp",
+   "bytes": 37448,
+   "sha256": "1c58ebb516d4d433dc08e9b33a261feaa7fdb9f5e8007e217dd7742f12a28f54",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/classification-diamond.jpg",
+   "bytes": 58441,
+   "sha256": "cc552134aa5a4c0703327175baa8b07d5b205cf900edbacff7747393b952d30b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/classification-framework.png",
+   "bytes": 2887866,
+   "sha256": "c3c4a1da1c5a76989af9b5a3b3248a76f4c40bb670f054d198139a75afca8eb0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/classification-gold.jpg",
+   "bytes": 34331,
+   "sha256": "5a44a6896042c3557b18f8ee7dfb6f4030acd2826489cb4bac90d4784d49146e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/classification-platinum.jpg",
+   "bytes": 42780,
+   "sha256": "8926ad3b193264ff35367eb5bba0a238f7db7067c1b4b79b51503aa4f1b9b9f9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-01.jpg",
+   "bytes": 233284,
+   "sha256": "649c8c480f4fe81e22cf206af1f6861d45b6c8fb1c64c7e48c9d852dfc832d2d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-02.jpg",
+   "bytes": 151552,
+   "sha256": "7c63ded1e193d2f7277d692b2a5d6410ec52edd2f11d7bd0e51c219da8ebcf1c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-03.jpg",
+   "bytes": 186196,
+   "sha256": "e2a86bd66d6bf222f98cb338478edb8405db35d7fa95de6fa843d76cc7f2c833",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-04.jpg",
+   "bytes": 287954,
+   "sha256": "6d5d36285801ccbfb84cacfaf6b225802569503fea7fcdd0784a0c09a929952d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-05.jpg",
+   "bytes": 387954,
+   "sha256": "3f5c79dbdf6c7c53c169aba84bd629215bf14a8d0a178016437094ec45a046ee",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-06.jpg",
+   "bytes": 50290,
+   "sha256": "c961a81528ca87c404d2dfff607846ca3cf28ff20113f009d21ff9e7627edf45",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-07.jpg",
+   "bytes": 64408,
+   "sha256": "8fdf82deba51446ee35b38f304ba5f49afac4ca3c05e1caf7b1403613d965cda",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-08.jpg",
+   "bytes": 132482,
+   "sha256": "eee3f219d53350ae60d34b1174796095ccaaf832e5a257de82608ff6295606f6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-09.jpg",
+   "bytes": 217232,
+   "sha256": "835bac0f8279cb6f41b85f846a9b9f08a408f337d09952acaaed32ae0a7a5231",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-10.jpg",
+   "bytes": 125434,
+   "sha256": "485324dc1db11796c4151dca1960c443f6d6e097adcd6ff650c43dbdb90c20ae",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-11.jpg",
+   "bytes": 527446,
+   "sha256": "42cb11b0cc51c62b60fc0159da74df16a8bc95ff7c1574f6e05d0a1bf6fc1b96",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-12.jpg",
+   "bytes": 245482,
+   "sha256": "c32a2c193ef7f09aa38c59408f0a223086021c8826d21f116cc5630c6e268a32",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-13.jpg",
+   "bytes": 481498,
+   "sha256": "5dad96af1a39481300dde2d3036bbe88d7ab9dbd25c35b9223010e98b7eed4a1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-14.jpg",
+   "bytes": 197526,
+   "sha256": "5e396c3c1271d9fbe6893851ec78a219ccee5af4f744a633b484ba2f034f4a66",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-15.jpg",
+   "bytes": 164606,
+   "sha256": "4554ab1a08284cec1998ae36dfbbda00a434f9346f59d8b1bd4bf4fc2071c4c9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-16.jpg",
+   "bytes": 426586,
+   "sha256": "e3c369affd8d25a1278dd00e030951199085ec70f42b0f9daea9c171bfde855b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-17.jpg",
+   "bytes": 332972,
+   "sha256": "6a6b90eec7f70f9f4c3923d50493903e663bfbc027edd1b1f05495c0e13e1f45",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-18.jpg",
+   "bytes": 296032,
+   "sha256": "39ddfeba364a4873e127f9355ea56165f22b5b006c8805b9c3f770a15b617f06",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-19.jpg",
+   "bytes": 231030,
+   "sha256": "2fb255e6e5f61233f52cbf06d81ff6af0cd5afcab30951135d37fffa91abba3f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-20.jpg",
+   "bytes": 731686,
+   "sha256": "665c4c77dfb89a8dbd261ebe47784b2866d7f88d0cb37e7c8a4f5a1ac47a5bda",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-21.jpg",
+   "bytes": 318962,
+   "sha256": "a8192e4cda18913009b2a040ced7cb23aa929f30f64c6ea499414cd609438e0c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-22.jpg",
+   "bytes": 269456,
+   "sha256": "148440b52b3c91ed7f8eac4d80e86827cca8a3601c9bd3b4fdd8efc1c072c2d9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-23.jpg",
+   "bytes": 244454,
+   "sha256": "8082b2c8f0fc060ada880430e6c4cb7aedd6833bd1224853d64dbc421b3395a9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-24.jpg",
+   "bytes": 118628,
+   "sha256": "d680368af88a6c1f3f506930de2e0bf52fb6afa9f86598d60a069ddbe77499ba",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-25.jpg",
+   "bytes": 430662,
+   "sha256": "6878ed31f95dd73c2cfecb8db0140c4d05b4eb7e661fbe89e36fd972fabdb05c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/dark-tourism/dark-tourism-26.jpg",
+   "bytes": 334472,
+   "sha256": "42e1073f87de87e94c39fb06769642f5fed1d71d1f992a8d5d79d01576bc01da",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/benachin.jpg",
+   "bytes": 821962,
+   "sha256": "bb136bde9d18c6e323cab15a4cbe59a4a405eee844f82238b4fa0f49cf380081",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/couple_stay.jpg",
+   "bytes": 32743,
+   "sha256": "8f55d7d5a2eab3ba57bc6e08eeecc87a24925364f3a15cd609830af7ccbfe2ca",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/domoda_yassa.jpg",
+   "bytes": 631498,
+   "sha256": "95b3520ba3a6536fa9a5d18364f8752cb009205f33c4214b924f9fa8dc7387b7",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/friday_family.jpg",
+   "bytes": 512515,
+   "sha256": "a3140eb1329a73e7772c93b119e966aae1d097f582ab2731d015af8c005aa9c0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/grilled_fish.jpg",
+   "bytes": 670042,
+   "sha256": "f37673af1866f4ec7e64f41a3323fa225c7620d029b5f7678a3e6ec5cae16185",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/halal_community.jpg",
+   "bytes": 667068,
+   "sha256": "0df07e71d145b7da36fe51d7aec98a4ed62ab05dfb1bd61e9655ae184466eace",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/halal_family.jpg",
+   "bytes": 539461,
+   "sha256": "34a98f12e2a5a923579e5e1baf0909f0055afc140e951bf6675b7d65883dc1a1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/halal_table.jpg",
+   "bytes": 42352,
+   "sha256": "63863fd122607f9d72107fc38cbc10b9fd489a8f404d41ecdbcd9258bfe199ef",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/halal_tailor.jpg",
+   "bytes": 729619,
+   "sha256": "ea36d8f69ebf66ee3fd145f4e4460649fe6811076b6552e9bf346713499a0c11",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/halal_wellness.jpg",
+   "bytes": 528302,
+   "sha256": "4e5ea6ee926682a6fc1029d7eb475284067b6927ce772af4f06cb0e567fea2d5",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/home_cooking.jpg",
+   "bytes": 704936,
+   "sha256": "f178c2b111e78f6ca0ff328df4b16a8a47099b1ee17ca22d9ffbadd26ef3aae0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/iftar_table.jpg",
+   "bytes": 639210,
+   "sha256": "48767d3aee93e4f0c35675fac47eb2d7d820d5bc633281529ef9ff5058c4151b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/mosque_prayer.jpg",
+   "bytes": 25981,
+   "sha256": "ef17e20074da0ad8b7e904379d32b5af49f9fb9932040fd180b2a681dde4eeb6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/river_sunset_iftar.jpg",
+   "bytes": 26587,
+   "sha256": "ed10c13ce87ffeb4b3d2d1eecdfb7ee1af7680b04d1753854dd8c3ba3d1ae662",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/halal/wonjo_baobab.jpg",
+   "bytes": 692796,
+   "sha256": "da0b026ddd5bab9f6fa06787dee7d734057ad1590c2d7e9d643daab8dccd4287",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/historian_chair.jpg",
+   "bytes": 382997,
+   "sha256": "cea97b68d6f7defbb07de283a41b8dfbf440517291989366bd4cc7dd20bf6a68",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/beautiful-sunbird.jpg",
+   "bytes": 166840,
+   "sha256": "34e082f9f4d963a1d131688138aec68e26674047951157d6c6a91b041edef4fa",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/bijilo-family.png",
+   "bytes": 3285902,
+   "sha256": "5152c9d3732f2b17b11459a6c2ff3cdaf103c1754b782d19e7c5db43e99d541c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/bijilo-monkeys.jpg",
+   "bytes": 244201,
+   "sha256": "a6f528b6f66fcd5acbb241dca9587dc37fbb5a2cbfaceb6ffd2c94ac982f6145",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/bintang-lodge.jpg",
+   "bytes": 40306,
+   "sha256": "12d12c5fb2d46640073a20eb23d25a447000d263b72d83ccffabb027e6385fba",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/bintang-sunset.jpg",
+   "bytes": 41880,
+   "sha256": "24d3774ca64b3126601d08310d87203ccbd0c347dc9d305f1bc43b6ff5b3a46d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/little-bee-eater.jpg",
+   "bytes": 136258,
+   "sha256": "aafd07c364ae6d7760d7bf4ec4dd075ed2a67e8bb6ba89ed212a6ffd61e20cd5",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/malachite-kingfisher.jpg",
+   "bytes": 335333,
+   "sha256": "d5b0eb4289b717f69d86c23a182f6e02218fbff1a98dab6ade65719fe9ab7593",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/mandina-reflections.jpg",
+   "bytes": 174199,
+   "sha256": "5af412dc6ef275ab204153b3751bc60d1937893cab917800696516cffe79aff6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home-discovery/marakissa-riverside.png",
+   "bytes": 2868190,
+   "sha256": "ec847a75a5f2c4f820413433c9abac9011b11b01b7fcae1b9ced7d472c592291",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/arch22-enhanced.webp",
+   "bytes": 251344,
+   "sha256": "4168293afa776cea3b117b117ec9f40708bed18663a9d1660bce6ddb6a628503",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/gambian-birdlife.webp",
+   "bytes": 120522,
+   "sha256": "575042ebb0aaacd4527e43720e4e5f3efef2217fda4ed4d12ba5c5f930e018df",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/gambian-crafts.webp",
+   "bytes": 312528,
+   "sha256": "58588a33d6eb2ca42bd402be02db931eea66468492707e63edc86ff526a3149e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/gambian-festivals.webp",
+   "bytes": 406066,
+   "sha256": "e7c6a41784bc69676c57c562289cda3b1dd139a34fbf65ff011f543602fd507f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/gambian-food.webp",
+   "bytes": 311984,
+   "sha256": "bce97eb4d08e8772ff5605c54778996a5b7ea64071fa72abf6e2b94b5c569950",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/gambian-music.webp",
+   "bytes": 228118,
+   "sha256": "b887e1b69f081beb64c4925b3e8ac2646b1ffe40712db4a4315b1df893dfb52a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/marakissa-canoe.webp",
+   "bytes": 381262,
+   "sha256": "8c26d868d2f6f8b0d43b383be3ae7a34b6c972ae61f5e56061efa5cf3e7854f6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/river-gambia-aerial.mp4",
+   "bytes": 7336736,
+   "sha256": "51aa759ebddb399064f2d7b9eb68f66a739e0412a749097d62f8cf98f3bf16b6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/river-gambia-sunrise.mp4",
+   "bytes": 5974338,
+   "sha256": "d15e40ed9215e34fe2201b2e8a274a103fdcb6a183371ed0e6c28856d922c19a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/river-gambia-sunset.jpg",
+   "bytes": 595277,
+   "sha256": "372ded09dd1000a571b710134a8312d0f87ba1d44801ffc698cc43720ab456d3",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/river_gambia_sunlight.jpg",
+   "bytes": 689683,
+   "sha256": "f66416e57171def2dafda4ab9e8946ec67ea7591fa1cc290d325fc80d03c2f75",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/sanyang-enhanced.webp",
+   "bytes": 304662,
+   "sha256": "8dc9f22aca4b12682fb47b5cef320ad32d8201ee89fc01165afed67e57879eca",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/story_belong.jpg",
+   "bytes": 437575,
+   "sha256": "b2f02b3c83fce173a38ae2d2d10eceda50cb9079e01a6f69ddc1c4c82fdefcdf",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/story_come.jpg",
+   "bytes": 697633,
+   "sha256": "9d5e3bbcb45227b77e38ad1e2cb7756e2738988f8e525aca2cd4adbd6537dd66",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/story_experience.jpg",
+   "bytes": 694099,
+   "sha256": "4de91da0a09f313a582a127b537d68b69195c61633522755927ccb6b1ba042c6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/story_taste.jpg",
+   "bytes": 798545,
+   "sha256": "873b2cad8211da9177da40c84c93f97efed64f0ee1ed6650b85aa46c9ec98b2b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/story_wear.jpg",
+   "bytes": 767703,
+   "sha256": "2c9a78c9085e81ef8b28a5900cb0d9dc03c7abb48eab832fc5a0b6b1be3eec24",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/home/traditional-wedding.webp",
+   "bytes": 407006,
+   "sha256": "b9297806a5335d3c624aa7aa4c9be6e5691b4d6802080f5ff9ea06483c93c3b2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/beyond-dark.jpg",
+   "bytes": 45527,
+   "sha256": "82e9a1a2ee1f9d6e9bbc9842bfb59ba512e5e795ab169fab61f0be3971be1c83",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/beyond-green.jpg",
+   "bytes": 41700,
+   "sha256": "43a8d7a1dfadbba5981c7daa9a6f679df053c0024c6e787275cd6e5d967b0dfd",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/beyond-hero.jpg",
+   "bytes": 77142,
+   "sha256": "8b3de76bcc5792f65c2c896ad5d43e94876e2864d69ee11f317addfb6e2e60f9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/beyond-hidden.jpg",
+   "bytes": 30635,
+   "sha256": "39b281bed151be54a64dd5e3d37e9a7baea73278463e0adf62b0a4d81029ee91",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/beyond-nearby.jpg",
+   "bytes": 45171,
+   "sha256": "95c425b14496bbb0cb1d6f0c1860782121899ae0f1c0ac84262dca0b813885ad",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/beyond-uncharted.jpg",
+   "bytes": 44988,
+   "sha256": "ff231a6fc853f4b80b69f8577b6221ef3ace6bbdd8438c71cf64d35f1dccaca1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/browse-themes-card.jpg",
+   "bytes": 19335,
+   "sha256": "308cf304b7348899eccf0c87b132899fef99a0f086d68487f6a2e506b3605fe7",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/classification-card.jpg",
+   "bytes": 38087,
+   "sha256": "cd27be621bfa4963577a2d05ece21532b6fa2a2f986e1bb2159c398c0435873f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/culture-arts.jpg",
+   "bytes": 32389,
+   "sha256": "11c893208c7287aaef56101bc033ead623f3e657606df5beb33a8b2cf9fb443a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/culture-culinary.jpg",
+   "bytes": 22617,
+   "sha256": "32b6dcb9513ee1d33445db66d301817afecaf37c3d9fab4cf3f8e73c958e9776",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/culture-hero.jpg",
+   "bytes": 74619,
+   "sha256": "9f902f4fa50c85722b0f6b38919b026f69ec8ce24c2ee6b373edfa727b746329",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/culture-historic.jpg",
+   "bytes": 32899,
+   "sha256": "4e345a1b2a1707c2027a39b61b64ee15a06bde1b89a29659ba0163bf1299c6f6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/culture-living.jpg",
+   "bytes": 24749,
+   "sha256": "b55c88184f6eafe4b774fb4661158bd226867c103a63e7e24c2457b7eea5b0b4",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/culture-roots.jpg",
+   "bytes": 19592,
+   "sha256": "5b2452afdffa32c61d28e22201dd1050567bd62b2c7c61d5dcf1dc02f86995ef",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/exp-cultural.jpg",
+   "bytes": 48135,
+   "sha256": "bd4b1ece12978d47ba3fb0e582176209a4c3cc337ab87e56d822cbb62cc13d4e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/exp-hero.jpg",
+   "bytes": 107320,
+   "sha256": "74844089718e914f81e0db14cd15517d2739653bb943574090bf706c39739e3a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/exp-regen.jpg",
+   "bytes": 45923,
+   "sha256": "6fa51be95019ccd3eee0cd832e5cf3bdef03c4d4b08d2e848e260e23ce1df144",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/exp-smiling.jpg",
+   "bytes": 42617,
+   "sha256": "fd99d7ee858e0b3717bcb97b22c004295e56d5ca16e52d2059a6b7b7024a1664",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/explore-gambia-hero.jpg",
+   "bytes": 117782,
+   "sha256": "2855ec0dce51873abd294fab30800d487b6505bb1231dcd474d33cdd38630559",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/explore-region-card.jpg",
+   "bytes": 24586,
+   "sha256": "080d3d5ead03d1eeacf4a24243ab3d3852695e67317d14f0c68c3b6c7b62f920",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/sites-attractions-banner.webp",
+   "bytes": 60022,
+   "sha256": "bd5c51385f8e8316e251a03335e7cadf844609eeb935566f2f5dd4e285a5bf92",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/sites-attractions-card.jpg",
+   "bytes": 25389,
+   "sha256": "4eb9cabbf39fa98844f6b0aba3ad2847a9c6e8675f9e63eb46008a6e744ea62c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-archive-v2.jpg",
+   "bytes": 41849,
+   "sha256": "69f07f33f06aefa1454a782f117f78dfeff10697bb7f29a1dee3eb45d2cd30b9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-chair-v2.jpg",
+   "bytes": 171436,
+   "sha256": "feb20623bb85e833cf9f1dbf5475e35a69374cc6775eaa7c36b0ee6e18de812a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-chair.jpg",
+   "bytes": 51625,
+   "sha256": "bf8f3f7ce41771e4efd6a79772bfd32b267ad06085a8821962d7cd11ace91e3f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-hero.jpg",
+   "bytes": 85365,
+   "sha256": "66085738e037f210b54ff4f87d1f8853399d90ed8b8badc84bb39a48fafce328",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-legends-v2.jpg",
+   "bytes": 100782,
+   "sha256": "a6682594f17146b4f5addee50e3e6e38ac1361768574d5b44143e44ecf9e9b01",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-legends.jpg",
+   "bytes": 26402,
+   "sha256": "982288818ee58c9f2c948ed29febbca8700462d2a6057018f4026f66a66564eb",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-news-v2.jpg",
+   "bytes": 134046,
+   "sha256": "5668c929baea10a04d5d233e1f63f244ff3f7880e6dde4ffde562180aab82211",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-news.jpg",
+   "bytes": 41439,
+   "sha256": "24d719f04eabc0fb0a4d449cc44533b08bd541637461dc3e79eaf41012a919be",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-tales-v2.jpg",
+   "bytes": 183397,
+   "sha256": "aa274c70c68e835d05154217ab23e448b6358320bff2659ba134d30b0bcd898d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/stories-tales.jpg",
+   "bytes": 57084,
+   "sha256": "d4da68c36f7f1637a5fd9bec1521d82b27b1cc4ddf5e9aa51c1ab82f25ba487e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/tourism-map-card.jpg",
+   "bytes": 17975,
+   "sha256": "fde5f8912c611427813cb8c58fb0a575b5692bc39a3e28877dc9f6b27ff992a1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-coast.jpg",
+   "bytes": 30316,
+   "sha256": "7f932fdf5f5a3cfa3aae8e54d722a678ec0c57ae2fab1ae17b72510ffc0449a7",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-cruise.jpg",
+   "bytes": 30918,
+   "sha256": "bebc1eac931a9dc1e79baae67787511c78f9dc9824389cfbb153dc321a1cebeb",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-culture.jpg",
+   "bytes": 36244,
+   "sha256": "d0af2c2c4a548e52d1807592ea129af960e539247cfe71c388ef5a21f0369c0d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-family.jpg",
+   "bytes": 27435,
+   "sha256": "06e479bbd5dd94ea57f4333c1c85dc0c87e42c71929b25214b0644a0a7e1269b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-food.jpg",
+   "bytes": 31889,
+   "sha256": "0fe2b323b21cedcef07c5ade7cf63a41323beb10cfa9f2606f00b97d8844734c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-halal.jpg",
+   "bytes": 26301,
+   "sha256": "ba8517b8870be5391b2337e96f77573238fa97ac476c634a00aa7e6aa36f9657",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-mice.jpg",
+   "bytes": 33340,
+   "sha256": "f11da79bf53735a3fe409cefe5d23254371fe593dc237da5aa45c45c7b043291",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-nature.jpg",
+   "bytes": 26973,
+   "sha256": "6461aa822d3e1017e0c2c67c29a1ace68e3465f7e95ef7c75a841e879b3aabf0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-relax.jpg",
+   "bytes": 23134,
+   "sha256": "0fcc06ab224ee13a830954edf005f0c05762d963799968dd2039c3a288ea2cc9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-sports.jpg",
+   "bytes": 21533,
+   "sha256": "ca3e5dfe796fa3f1fdef09dfb8237e0a709b494c2e812817ba1927e3827a094e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-sustainable.jpg",
+   "bytes": 34828,
+   "sha256": "a44be77f281db164589ff3b7b60ecd0aa65928d39dceecef2efd89151d17c1a7",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-top-boat-trips.jpg",
+   "bytes": 37609,
+   "sha256": "d892d98e090f8da39aa5a91ef24d372be104c64948b146e98b7d50a90be975b2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-top-nightlife.jpg",
+   "bytes": 41714,
+   "sha256": "ba4292723cfc5cc02b36cfdbad7166a8884d6db6d0226ce11323005438a21187",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-top-performing-arts.jpg",
+   "bytes": 66360,
+   "sha256": "f062edc7436b4c88ef73d931abfff01974c9dc3b3e87f4692d4832295ac06865",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-top-road-trips.jpg",
+   "bytes": 52151,
+   "sha256": "74a4a547df16b512388564ae40d276d31af2ee664cc258ae551bcd6ab4f4db2a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-top-romantic-escapes.jpg",
+   "bytes": 26126,
+   "sha256": "6bda538045f7a134d8561793950422930f5cce7aea49aa4d9dd5c5679ecdaebb",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/ttd-top-town-walk.jpg",
+   "bytes": 53318,
+   "sha256": "0f7bd92c485a8a34da27df84b903b42a23d440aafa80b5a2308d54afb621376f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-academic-cultural-exchange.webp",
+   "bytes": 68184,
+   "sha256": "e6645843485d6fb64f09c8174ad5aad0777ac358cbfbcb5c47c26a6058883ad1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-airport-transfers.webp",
+   "bytes": 12468,
+   "sha256": "be88f58d96703d91cd154e830cbcd490e39e0d5fd6dca3ec7b3335319e21700c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-arrival-information.webp",
+   "bytes": 11662,
+   "sha256": "45fbfa3d65cdc6d35878dbc760dabc3484491137b02479b8a320c03cbeeef3c3",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-banjul-international-airport.webp",
+   "bytes": 11102,
+   "sha256": "c5de97cb2be42dbefcc1374eeacd9405a2b16afb7d5624340ea838aab9e0f85a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-beginner-s-guide.webp",
+   "bytes": 10640,
+   "sha256": "a503e62bbeda1b9e9fcc2acec0b6028b8e8cb54b524c44e833fc2dfd5fa98146",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-best-time-to-visit-the-gambia.webp",
+   "bytes": 10724,
+   "sha256": "9553c3ef67a0bf4f7ea653fb061b8538606b03cb34c4380abc88de958f6a5133",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-community-homestays.webp",
+   "bytes": 16330,
+   "sha256": "5a03cf7c2f248dfdd44303a24e05e6df783665c6c875b0b51c77268f767bfbbc",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-currency-payments-tipping.webp",
+   "bytes": 12728,
+   "sha256": "49008590e764aecffe1a71fe716f4b6ffe7a2d580cf57a3c2bde5da547d39fe9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-customs-and-border.webp",
+   "bytes": 14988,
+   "sha256": "a6b13e765b4f7f851ff349d8bf48c1c260a65bf02cc71461152e60b71ebe97d9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-diaspora-connect.webp",
+   "bytes": 62354,
+   "sha256": "21e2c889e9de5da2977dd2c8b09900a0f889f6be219b53905a11290ec316e742",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-digital-tourism-pass.webp",
+   "bytes": 9776,
+   "sha256": "d248e3bfd4e42383318aa598a7ec281c580c8d3046f3aac2dec6d0488ff0b168",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-eco-lodges-nature-retreats.webp",
+   "bytes": 19278,
+   "sha256": "dcc53c5b73121beee11da5a6ce071ecca5ee1bd8a5ae9fc919544de77774d3d8",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-events-festivals.webp",
+   "bytes": 18094,
+   "sha256": "6bc06e2e1011019cb7ab84f31cf6b146b2a0d1010a42451236e5e8de9eb012a2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-facts-about-the-gambia.webp",
+   "bytes": 59756,
+   "sha256": "f63dd562408b13eb65ebc0e1bf8b9dedfee88e2603f0315f829e128e29d6929f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-ferry-overland-from-senegal.webp",
+   "bytes": 9874,
+   "sha256": "97c66f80f72817b1e112615fdc70f5d257a2d1f77d41eb1a1963c02b0ca55c94",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-find-a-tour-operator.webp",
+   "bytes": 16458,
+   "sha256": "7bba0dc1c44c72ba269914ec98567b533d7530479ca00c21b544a70e77ae3582",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-find-accommodation.webp",
+   "bytes": 12378,
+   "sha256": "ee2749a22ce83b1be440da1dce2c228d5266808e89c6b040aad9f2564e4a7833",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-find-transport.webp",
+   "bytes": 18386,
+   "sha256": "5fb9fc5b3618de038f305c78392dde3720f2463ac783b3306221b63f8b5158ae",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-flights-airlines.webp",
+   "bytes": 5756,
+   "sha256": "280b3824237aa4a68c00b78e875beb3f1cae084512ebaf79c95e01957dd9dc1c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-food-drinks.webp",
+   "bytes": 15678,
+   "sha256": "000a87f73fadc5fe0cd755f4d047ff884e1a18ebc87ff30b440e72773f46eb68",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-gambian-budget-guide.webp",
+   "bytes": 15222,
+   "sha256": "678c7f56548ae131a28f70c7252d2d8fc36f8e70314ec7a3a8c0ace67d80ce83",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-gelli-gellis.webp",
+   "bytes": 16718,
+   "sha256": "89abcfe6589c7cda05b26edb299cadc076c835a1f81e0fd74ead909cd57e7487",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-guesthouses-boutique-stays.webp",
+   "bytes": 17982,
+   "sha256": "50c36f998b03661f9513cce14b69097ae6378099006eb164941fa02d080c836e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-guide-to-driving-in-the-gambia.webp",
+   "bytes": 9910,
+   "sha256": "fc852236e216250d85646b223f3f468988c17ad734e91929678c90c064f9c05a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-guides-tour-operators.webp",
+   "bytes": 14658,
+   "sha256": "e15a5f2f433f52f358e37ee1bb50377a71bcdcb2537d1cfe892a1b782b23fc84",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-hotels-resorts.webp",
+   "bytes": 15200,
+   "sha256": "48eaf7820fca8606d38d5ace883d03588b0820f6e47cdcd10dadf4e729aa2505",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-how-long-do-i-need-for-my-trip-to-the-ga.webp",
+   "bytes": 11676,
+   "sha256": "3bec53b54a7246755c404b6ecad70f70d5c2b21a276ddd6afb27c2a96d872e0e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-how-long-to-get-to-the-gambia-s-attracti.webp",
+   "bytes": 11802,
+   "sha256": "21b4adab4820955f1d60dade939031c8400a0bd057b2d8e8e96c118316f6444b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-how-to-hire-a-car-or-minivan.webp",
+   "bytes": 11328,
+   "sha256": "3e9255281bb40e5d8f80e8cd313a80de48c7f64c155ec6dc3601f4821ccf2fd4",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-how-to-plan-a-family-road-trip.webp",
+   "bytes": 12426,
+   "sha256": "f292637add1e935ec2551f8df26af56e87e21f57d53d021cb1c6531fd794dbb4",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-how-to-travel-around-the-gambia.webp",
+   "bytes": 14484,
+   "sha256": "f0141cfd38f94e44190ef88413a29cebf80761332b14c88e894328df0fdc1ea7",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-interactive-recommendation.webp",
+   "bytes": 12162,
+   "sha256": "6a3caff414b4d5cdaf5d64f72177f426f34a15c95e518078b45faea74c8d0a50",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-invest-in-the-gambia.webp",
+   "bytes": 62680,
+   "sha256": "5f7250b8d1bf36746c87cf1be2256bb4b37edbc175980271a005995e6bce4ff1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-local-customs-etiquette.webp",
+   "bytes": 15360,
+   "sha256": "d21f7936023883e4df2629bdea2741509d48846a7a35d10f57f1471385216c26",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-long-stay-digital-nomads.webp",
+   "bytes": 54092,
+   "sha256": "f7c0b3abc9b06c27e9edae080d88bbe6ea9b48369b6006149cb0eef041a22610",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-planning-tips.webp",
+   "bytes": 13868,
+   "sha256": "72a90b36748f6e99281785bcca143c41b1427f3b7bc88e917dcf700d8af92ba9",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-private-hire.webp",
+   "bytes": 10864,
+   "sha256": "bbca4c69e86b24151c3a62e20b8ba8e6c6730ea353629e05b0d27813e1a674cf",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-retirement.webp",
+   "bytes": 11632,
+   "sha256": "3622d676e536cd67553c5fa883c1d3a7767bf79e327a026027429c38563bbec1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-riverside-inland-stays.webp",
+   "bytes": 16316,
+   "sha256": "7109f80c3f8b9fb4f47e8e789a54c771083df9833313eb65c6bc77c569cfae72",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-safety-travel-advice.webp",
+   "bytes": 17216,
+   "sha256": "48114ff34c20f5364c2da767253daa8f0b42ce17878e6d62a0251723038d7ac2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-sim-travel-apps.webp",
+   "bytes": 6924,
+   "sha256": "9b4f25028819dfd4573eadad99792eaa3642bde2107d827223473d18ee07f33f",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-tourist-taxis.webp",
+   "bytes": 14190,
+   "sha256": "5b7045d9fe71747043fb6d0d9b0428d33c1cafeac91fd25f9559bb524fa5ae7d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-trace-your-ancestry.webp",
+   "bytes": 58874,
+   "sha256": "fddc1556ddcf91e62cb122ba084f2de25cf6ce8a67cff927c87bb3ec6495993a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-travel-accessibility-for-people-with-dis.webp",
+   "bytes": 19530,
+   "sha256": "07192e147974377f8ed34d9905ba3a9e4c00099860d8c8687edcf8eb46a2da44",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-trip-planner.webp",
+   "bytes": 13708,
+   "sha256": "3857e66727aa9d04ecff0a2cd437e468b956fad0b4bcebc525c6cdb813b0eae7",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-useful-apps.webp",
+   "bytes": 9358,
+   "sha256": "d5b7dee731cc94ed8eca0c84723c231f136c7d0ab6de7518e9ca52c89fc09da1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-useful-contacts-documents.webp",
+   "bytes": 12004,
+   "sha256": "656a51b5bb3e2f1549b2a6f2436b1692833406113bd8d8ab54972a0d4ae3a89d",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-visa-and-entry-requirements-faq.webp",
+   "bytes": 14380,
+   "sha256": "e6588362e55a7ff9fe50e9db155d23a76c908ae11cc44377053932b460ff537c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-visitor-information-centres.webp",
+   "bytes": 11924,
+   "sha256": "1fc3d3c0eb7ddf5f40f8b9c4b60ead9728449ba40bb06ede0f4931d81b88a8e0",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-weather-seasons.webp",
+   "bytes": 12700,
+   "sha256": "894715a45a073d1add573f0685b9616674edba9d14a0db4ba860f5bd5e0fc9b6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-weddings-celebrations.webp",
+   "bytes": 71712,
+   "sha256": "8375eb42547a5ee33f51870acdf112edf1c04c71c27286b69ed5004f00b7eee5",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/visit-work-international-internships.webp",
+   "bytes": 59488,
+   "sha256": "0870c5d4b3bbada1dfc6e1505425aeb6e8befce866a563f7cb9968e12d63032a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/menu/wonders-gambia-card.jpg",
+   "bytes": 21895,
+   "sha256": "acdf95fe83252bdbdc3bf4fd5d0ca75f1d29f401c2e6a0110de5161c2b1fae6a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/nataa-logo.png",
+   "bytes": 932364,
+   "sha256": "1c907cd1facceab12ecbb15182373b9c1495010f5596a87548e5963bbb4ab494",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c0.jpg",
+   "bytes": 67543,
+   "sha256": "621d182284e62c00b892e401efa035a1af30fb9ecf7799c1a13c749bda50d939",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c1.jpg",
+   "bytes": 69243,
+   "sha256": "ff8d1f1c3f9392501401e0b353180b66e98c220ab7613bd42558384aacfb4c63",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c10.jpg",
+   "bytes": 20785,
+   "sha256": "d947e31e3c27caa2aa5034b6cd1cd9675fe3f2a42e27baea865f381b7a983f4c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c11.jpg",
+   "bytes": 19804,
+   "sha256": "889d5267f4de4a55faa319be9a71b759fe80665a31586b92fc89ba5f26931af6",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c12.jpg",
+   "bytes": 23341,
+   "sha256": "7f1be7dfb3edbb5077906af4af6a13c578e0a0417d5632b06fd169d2538ff401",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c13.jpg",
+   "bytes": 17716,
+   "sha256": "25e2c5cd2a46a922b3181ee8cddca824924e35ee8e18cbc97da4d1f2073e9809",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c14.jpg",
+   "bytes": 23532,
+   "sha256": "89589feca6b4b75dc2b21cd8e274ec55ea857d367852e126a16dd30924c49de8",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c15.jpg",
+   "bytes": 16895,
+   "sha256": "861104eef291d59b8d27263d92d6dfb9426ec24c30fca1ae054ff1891bcec380",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c16.jpg",
+   "bytes": 20312,
+   "sha256": "76146c36ba0ac8286dfe9379ea9d31bc7d8d5e4776f07b0cc368374c8bb999c2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c17.jpg",
+   "bytes": 18724,
+   "sha256": "870008ffe166e29be7501f56294b62f36e25ec9e32afc219615b21f9fc91c171",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c18.jpg",
+   "bytes": 19325,
+   "sha256": "8f6ab132babc81d15a383b85a0da7a7ff23eb7245e2fc5bd27ee4d41900a9991",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c19.jpg",
+   "bytes": 14364,
+   "sha256": "7b3a171fb3bb112bb5d1b82e5968d61e52545ade8656a881469c0e73a7ed275a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c2.jpg",
+   "bytes": 91563,
+   "sha256": "c125dd42e59b267cacd6be15699cab5b885f9ac5d86587132964bc9974a71c25",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c3.jpg",
+   "bytes": 75751,
+   "sha256": "47bf0d142eab1cecf4f6f6c29f6b3cf73eb44ba2d201b84075e510623fbc1efd",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c4.jpg",
+   "bytes": 64749,
+   "sha256": "8c189b7aad9ac31e7f7e8c3df17a6eabbbb53d8c5f4bb15c7917b58754b5b448",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c5.jpg",
+   "bytes": 17913,
+   "sha256": "61986f61aa2e7df5a11a6c83653e53d782fe08f45068f0c199abf42812701f23",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c6.jpg",
+   "bytes": 16883,
+   "sha256": "1a0d16a9e285daadebf06a3c119dd827a3e5bd1a7ae59f986cba1fd5ca0eacdf",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c7.jpg",
+   "bytes": 17607,
+   "sha256": "7afea9f9ee261008b927302bf1a4927dc0a58c72bd465e4c76c0220ef2984493",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c8.jpg",
+   "bytes": 21303,
+   "sha256": "103774e5807c932823ae53b1bda2f32dd54efa6a85246d6b65ab7f20f54723b2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/planner/c9.jpg",
+   "bytes": 21729,
+   "sha256": "11c408d860225c7b2fab5d04ec8703cb2fa3ec031e7d17403070058ba513a93a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/quick/drivers.jpg",
+   "bytes": 619044,
+   "sha256": "f62f47cb97dd2a7f484dba7cd403f8f1118eb4a757728f90d0a7470d9f1a3a08",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/quick/guides.jpg",
+   "bytes": 625988,
+   "sha256": "d8298d569c317f2b8e9e8a5c96ac3743f71999bf36b6cfca85bf0a5c19a6be59",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/quick/partners.jpg",
+   "bytes": 736972,
+   "sha256": "bfd519dd272762f1e158bb07453291b3d1e367e12d582bd422323b1619f5f4eb",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/quick/places.jpg",
+   "bytes": 683521,
+   "sha256": "0b88d1c2bfbc0859cfd710b50c26cad6cb4f059700f5f1474c629d175a52b4d2",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/quick/stay.jpg",
+   "bytes": 875182,
+   "sha256": "e4c6046dcb1e64edee4b4640d98b2bca2cd9322b43f8496c5973b95b2532d60c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/responsible/community-gambia.png",
+   "bytes": 2102753,
+   "sha256": "b5c072e2b4ac9af9c5eb2894bd96650bb5ad7b62483eb35c8ae837becef3a298",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/responsible/ecotourism.webp",
+   "bytes": 222064,
+   "sha256": "5b0f9ec8f9ff0b0cbab017d79939cbc636b1baeb6fe7aa8bae8ae68e49a85a7e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/responsible/regenerative.webp",
+   "bytes": 190214,
+   "sha256": "37f03c6423d6430942885f0ef464409ea38bb8512a5c3abf48bbda57a8e3fe86",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/responsible/sustainable.webp",
+   "bytes": 274012,
+   "sha256": "fcc3d3492261a2f56d24479bf673c0d69dc2a7fdaa0f8fd76a1b2cb9be6bbf72",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/vegan/akara.jpg",
+   "bytes": 595288,
+   "sha256": "0e4ba3f3f10ca3e19a9fc405f9eb01b9c253ef45a9c646da6b012c14872add5a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/vegan/eco_garden.jpg",
+   "bytes": 912646,
+   "sha256": "09802bd409d68cbbb3dba1306943f89006e7ce947f67a82a53e8a66eaa85290b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/vegan/lagoon_veg.jpg",
+   "bytes": 622444,
+   "sha256": "6cef9427da8f3530abccb3f07948b6cc72aeda7358909d5f28885a5f9b5a9ae4",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/vegan/veg_benachin.jpg",
+   "bytes": 676591,
+   "sha256": "4b8c045da235d4b14e351c18c31cb7a80b08ed250fcb5de1a56bbb5e85890635",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/vegan/veg_domoda.jpg",
+   "bytes": 646775,
+   "sha256": "cda348b7fb806054f6bc7b8d03f9a81d640540fc98b37d367e7c2b0d3c461411",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/vegan/vegan_table.jpg",
+   "bytes": 737921,
+   "sha256": "aca40d521ec16cfef981830dbc6248c60884773c6f9d35d1fd224d436ccf36c3",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/west-africa/benin.jpg",
+   "bytes": 315455,
+   "sha256": "d0adfca90b06a5456cda98523833b9f35a3b1601c0074e51f8424dcca25c311a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/west-africa/cameroon.jpg",
+   "bytes": 938783,
+   "sha256": "17d1d1c31cf9da14c16dec2c5ce883448d8d5d9ce301c659ace7c81948ac175e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/west-africa/ghana.jpg",
+   "bytes": 335118,
+   "sha256": "7a9a9668f9ff93c66e3717407b6c78ddd28b5be5df6633c31b523bb84114dd2e",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/west-africa/guinea.jpg",
+   "bytes": 591266,
+   "sha256": "ae85d4a146a4b9aa25fdc98598c304f0530d8ad0f43453e5e4743d1afbfd8249",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/west-africa/liberia.jpg",
+   "bytes": 157645,
+   "sha256": "5c29e1de6f093f60346e14c390f4e8e5c863d4a23543450b1e8a33350138942b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/west-africa/nigeria.jpg",
+   "bytes": 470103,
+   "sha256": "ddf38900bbd87cb60fe87f593d2676962beee83cb9a41218749b06e14956533a",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p1_1.png",
+   "bytes": 3035987,
+   "sha256": "50f332e2e952b2356eecd70e4a23c017a9012c451d186562014167412026a923",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p2_1.png",
+   "bytes": 520128,
+   "sha256": "1731fa545a036f82c51ba736492dd65b37cd65f0d05cfc21508c4897b4df3f3c",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p2_2.png",
+   "bytes": 518907,
+   "sha256": "1960cf15b07d11c6d025342708cc7b91ad4eb034ec8b18981ee771310b511f06",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p2_3.png",
+   "bytes": 423040,
+   "sha256": "9f25106f6c0a4db6dc884e77b208d86ff31ace39d7e95e16324c99259d6ad00b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p2_4.png",
+   "bytes": 488140,
+   "sha256": "86b01a17a35d7868432a3d540a4167b7839d091a9ae5ca7da3a98dda835b34ba",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p2_5.png",
+   "bytes": 505876,
+   "sha256": "b29c56b00a5a952171b94ea836cb3112e455075a56fcbd53ce4f5ca95e569f31",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p2_6.png",
+   "bytes": 500020,
+   "sha256": "29e0c325f52108af6d7ed16178655896273a44806f6b8dcca7f7103debfd3772",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p3_1.png",
+   "bytes": 513698,
+   "sha256": "f0a3405d4de06657ce0f0a6001915f74e73466c3f9a19c537f1be1b6fd28c3cc",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p3_2.png",
+   "bytes": 499781,
+   "sha256": "fd7feb55f6e6762f31d933aecb2669060d82976dfd5bca4da6ce062aeb2652ea",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p3_3.png",
+   "bytes": 453170,
+   "sha256": "4cff0fcfb92b337c4e706c9d40d5065637eb762f092c50f97e078e633485a7f1",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p3_4.png",
+   "bytes": 312173,
+   "sha256": "06d2cf736bc9cf5e979b42bf5b41d60b8c9630399b34d82c5629822cf26f53c7",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p3_5.png",
+   "bytes": 469656,
+   "sha256": "02912e83422f25a118ad4a74782f6cd0afb5527016e7c65df1304d0bc0d80b39",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p3_6.png",
+   "bytes": 484297,
+   "sha256": "84f0682b9dd54921a04ec759d1b5231a69a5ec5588118fcb0dfc180e29170ee3",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p4_1.png",
+   "bytes": 2961071,
+   "sha256": "e30d8da40cda8d483daf76acd5c68c5233a1cb2d22c8d6f3b33ab4d9e4e4f420",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p4_2.png",
+   "bytes": 2782545,
+   "sha256": "05410968b201f8d7919f6ae97ec1706699802d8b9fd2b425290077254baf0585",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wild-encounters/img_p4_3.png",
+   "bytes": 2481305,
+   "sha256": "50e67241e581e011847aa77a392d68de01f791c6972c56be524c795e42a2c423",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wonders/baobab.webp",
+   "bytes": 542536,
+   "sha256": "c62cdcdd0be9c6213fb0d10cd2a1d3a9337d24afb6b69264e0ede44f83782a3b",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wonders/hills.webp",
+   "bytes": 520250,
+   "sha256": "df86764f8c7ce747f1cb471319e2245e7b0faf8991f38e956dcf2182ed5f0dd4",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wonders/islands.webp",
+   "bytes": 499218,
+   "sha256": "73295f3b2dfabac5487d290c3ab3135421a368954992b68e1589b31856173ecb",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wonders/mangroves.webp",
+   "bytes": 483790,
+   "sha256": "f1d2e8467b05efcd5ec57b1c678fe6db23d1942704c58dd2eb86457d4ab2a353",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wonders/river-gambia.jpg",
+   "bytes": 618966,
+   "sha256": "c446f8fe787dfa1b53fd19762ad138d7ff2f341b89ecc6b49e1e30484e124451",
+   "verified": true
+  },
+  {
+   "object": "originals/src/assets/wonders/stones.webp",
+   "bytes": 639612,
+   "sha256": "e7398fd6fe911a5c188e4d258570c8e67fca62d21acd28e4470c365f1e1c3686",
+   "verified": true
+  }
+ ]
+}

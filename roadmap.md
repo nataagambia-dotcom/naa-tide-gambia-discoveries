@@ -363,4 +363,6 @@
 - [x] Phase 2: prepare and commit portable CMS source for platform Git sync to owner-named naa-tide-gambia-discoveries.
 - [ ] Owner confirms external GitHub repository ownership and synced Phase 2 commit in Project settings → Git; agent cannot inspect external sync status.
 - [ ] Remaining full-CMS scope: source-embedded page/navigation editors, per-record workflow, visitor-account systems and public data adapters require owner approval of scope before changing the public website; current isolated CMS is not the complete production system.
-- [ ] Phase 3 and later: not authorised yet; wait for owner approval.
+- [x] Phase 3 Stage 1 (approved, Stage 1 only): 305 media originals copied to the owner's private Supabase storage bucket nataa-cms-media under originals/<pointer path>; all sizes and SHA-256 verified (cms/storage-manifest.json).
+- [ ] Phase 3 Stage 1: load CMS schema, 31 collections, registry and media records into the owner's Supabase PostgreSQL, create the owner account, full backup with restore test, then make /admin work on the published site. Waiting on the owner: a valid CMS_DATABASE_URL (saved value is not a connection string) and a CMS_OWNER_PASSWORD of 12+ characters; the owner declined the re-entry form once.
+- [ ] Phase 3 Stages 2-5 (live publishing, remaining manual features, AI with own keys, portability proof): not authorised; wait for owner approval after the Stage 1 report.
