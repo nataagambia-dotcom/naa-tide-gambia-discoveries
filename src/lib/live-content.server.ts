@@ -75,7 +75,7 @@ export async function prepareLiveContent(request: Request): Promise<LiveRequest>
   if (preview) return { script: "/api/cms/preview.js", clientRender: true };
   if (current === loaded) return { script: scriptFor(current), clientRender: false };
   // Link-preview and search crawlers do not run scripts: they get a complete page from the version this instance holds.
-  if (crawler.test(request.headers.get("user-agent") ?? "")) return { script: scriptFor(loaded), clientRender: false };
+  if (crawler.test(request.headers.get("user-agent") ?? "")) return { script: scriptFor(loaded ?? "source"), clientRender: false };
   return { script: scriptFor(current), clientRender: true };
 }
 
