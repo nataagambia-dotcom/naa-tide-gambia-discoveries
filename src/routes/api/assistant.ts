@@ -1,6 +1,24 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { assistantInput } from "@/lib/assistant";
 
+// The owner's choice for the visitor assistant is saved by the CMS to private storage (published/ai-public.json),
+// so it also works on a host without a database connection. Checked at most once a minute per server instance.
+type OwnProvider = { provider: string; model: string };
+let cached: { at: number; value: OwnProvider | null } | undefined;
+async function ownProvider(): Promise<OwnProvider | null> {
+  if (cached && Date.now() - cached.at < 60000) return cached.value;
+  let value: OwnProvider | null = null;
+  try {
+    const [{ getBlob, storageMode }, { keyFor }] = await Promise.all([import("../../../cms/lib/storage.mjs"), import("../../../cms/lib/ai.mjs")]);
+    const config = JSON.parse((await getBlob("published/ai-public.json", storageMode(), { timeoutMs: 3000 })).toString("utf8")) as { enabled?: boolean; provider?: string; model?: string };
+    if (config.enabled && config.provider && config.model && keyFor(config.provider)) value = { provider: config.provider, model: config.model };
+  } catch {
+    // Not configured or storage unreachable: fall back to the built-in AI service.
+  }
+  cached = { at: Date.now(), value };
+  return value;
+}
+
 export const Route = createFileRoute("/api/assistant")({
   server: {
     handlers: {
@@ -15,6 +33,14 @@ export const Route = createFileRoute("/api/assistant")({
         if (!input.success)
           return Response.json({ message: "Please send a valid conversation." }, { status: 400 });
         try {
+          const own = await ownProvider();
+          if (own) {
+            // Independent route: the owner's own provider key through the provider-neutral CMS layer.
+            const [{ complete }, { assistantInstructions }] = await Promise.all([import("../../../cms/lib/ai.mjs"), import("@/lib/assistant-context.server")]);
+            const answer = await complete({ provider: own.provider, model: own.model, system: assistantInstructions(), maxTokens: 1500, history: input.data.messages.map((m) => ({ role: m.role, text: m.content })) });
+            const frame = (event: unknown) => `data: ${JSON.stringify(event)}\n\n`;
+            return new Response(frame({ type: "response.output_text.delta", delta: answer.text || "I could not find an answer. Please try rephrasing." }) + frame({ type: "response.completed" }), { headers: { "Content-Type": "text/event-stream", "Cache-Control": "no-store" } });
+          }
           const { streamResponse, GatewayError } = await import("@lovable.dev/ai-gateway");
           const { assistantInstructions } = await import("@/lib/assistant-context.server");
           try {
