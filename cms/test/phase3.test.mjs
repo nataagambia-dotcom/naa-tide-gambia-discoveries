@@ -117,3 +117,11 @@ dbtest('draft preview needs a signed-in administrator',async()=>{
   assert.equal((await request('preview.js','GET',null,null)).status,401);
   const r=await request('preview.js');assert.equal(r.status,200);assert.match(r.headers.get('content-type'),/javascript/);assert.match(r.data,/^globalThis\.__NATAA_LIVE__=\{/);assert.match(r.data,/A clearer description\./);
 });
+test('visitor-assistant usage on the owner’s key accumulates per month and its cap is published',async()=>{
+  const {publicUsage,addPublicUsage,publicConfig}=await import('../lib/ai.mjs'),dir=await mkdtemp(path.join(os.tmpdir(),'cms-pub-')),saved={d:process.env.CMS_DATA_DIR,s:process.env.CMS_STORAGE};
+  Object.assign(process.env,{CMS_DATA_DIR:dir,CMS_STORAGE:'file'});
+  try{assert.deepEqual(await publicUsage(),{tokens:0,requests:0});await addPublicUsage({input:700,output:300});assert.deepEqual(await addPublicUsage({input:400,output:100}),{tokens:1500,requests:2});assert.deepEqual(await publicUsage(),{tokens:1500,requests:2});}
+  finally{for(const [k,v] of [['CMS_DATA_DIR',saved.d],['CMS_STORAGE',saved.s]]){if(v===undefined)delete process.env[k];else process.env[k]=v;}}
+  assert.deepEqual(publicConfig({publicEnabled:true,publicProvider:'openai',publicModel:'m',publicMonthlyTokenLimit:5000}),{enabled:true,provider:'openai',model:'m',monthlyTokenLimit:5000});
+  assert.equal(publicConfig({publicEnabled:true,publicProvider:'',publicModel:'m',publicMonthlyTokenLimit:5000}).enabled,false);
+});

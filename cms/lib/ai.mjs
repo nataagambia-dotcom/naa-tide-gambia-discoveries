@@ -4,10 +4,11 @@ import { randomUUID } from 'node:crypto';
 import { database } from './db.mjs';
 import { records, atPath } from './content.mjs';
 import { createProposal } from './proposals.mjs';
+import { getBlob, putBlob, storageMode } from './storage.mjs';
 function fail(message, status = 400) { const e = new Error(message); e.status = status; throw e; }
 export const providers = { openai: 'OpenAI', anthropic: 'Claude (Anthropic)', gemini: 'Gemini (Google)' };
 export const keyFor = p => (p === 'openai' ? process.env.OPENAI_API_KEY : p === 'anthropic' ? process.env.ANTHROPIC_API_KEY : p === 'gemini' ? process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY : '') || '';
-const defaults = { enabled: false, provider: '', model: '', monthlyLimitUsd: 10, inputPricePerMillion: 0, outputPricePerMillion: 0, monthlyTokenLimit: 3000000, publicEnabled: false, publicProvider: '', publicModel: '' };
+const defaults = { enabled: false, provider: '', model: '', monthlyLimitUsd: 10, inputPricePerMillion: 0, outputPricePerMillion: 0, monthlyTokenLimit: 3000000, publicEnabled: false, publicProvider: '', publicModel: '', publicMonthlyTokenLimit: 1000000 };
 async function call(url, { method = 'POST', headers = {}, body } = {}) {
   let r; try { r = await fetch(url, { method, headers: { ...(body ? { 'content-type': 'application/json' } : {}), ...headers }, ...(body ? { body: JSON.stringify(body) } : {}), signal: AbortSignal.timeout(120000) }); }
   catch { fail('The AI provider could not be reached. Try again shortly.', 502); }
@@ -77,7 +78,7 @@ export async function saveSettings(user, input) {
   for (const k of ['enabled', 'publicEnabled']) if (typeof input[k] === 'boolean') next[k] = input[k];
   for (const k of ['provider', 'publicProvider']) if (typeof input[k] === 'string') { if (input[k] && !drivers[input[k]]) fail('Unknown provider.'); next[k] = input[k]; }
   for (const k of ['model', 'publicModel']) if (typeof input[k] === 'string') { if (!/^[A-Za-z0-9._:\/-]{0,120}$/.test(input[k])) fail('Model name contains unexpected characters.'); next[k] = input[k]; }
-  for (const k of ['monthlyLimitUsd', 'inputPricePerMillion', 'outputPricePerMillion', 'monthlyTokenLimit']) if (input[k] !== undefined) { const n = Number(input[k]); if (!Number.isFinite(n) || n < 0 || n > 1e9) fail('Limits and prices must be zero or more.'); next[k] = n; }
+  for (const k of ['monthlyLimitUsd', 'inputPricePerMillion', 'outputPricePerMillion', 'monthlyTokenLimit', 'publicMonthlyTokenLimit']) if (input[k] !== undefined) { const n = Number(input[k]); if (!Number.isFinite(n) || n < 0 || n > 1e9) fail('Limits and prices must be zero or more.'); next[k] = n; }
   await database().query("INSERT INTO settings(key,value,updated_by) VALUES('ai',$1,$2) ON CONFLICT(key) DO UPDATE SET value=EXCLUDED.value,updated_by=EXCLUDED.updated_by,updated_at=now()", [JSON.stringify(next), user.id]);
   await database().query('INSERT INTO activity(actor_id,action,detail) VALUES($1,$2,$3)', [user.id, 'ai.settings', JSON.stringify({ enabled: next.enabled, provider: next.provider, model: next.model })]);
   return next;
@@ -86,7 +87,7 @@ export async function monthUsage() {
   const r = (await database().query("SELECT COALESCE(sum(input_tokens),0) AS input,COALESCE(sum(output_tokens),0) AS output,COALESCE(sum(cost_usd),0) AS cost,count(*) AS requests FROM ai_usage WHERE created_at >= date_trunc('month', now())")).rows[0];
   return { input: Number(r.input), output: Number(r.output), costUsd: Number(r.cost), requests: Number(r.requests) };
 }
-export async function settingsView() { const settings = await getSettings(); return { settings, usage: await monthUsage(), providers, keys: Object.fromEntries(Object.keys(providers).map(p => [p, !!keyFor(p)])) }; }
+export async function settingsView() { const settings = await getSettings(); return { settings, usage: await monthUsage(), publicUsage: await publicUsage(), providers, keys: Object.fromEntries(Object.keys(providers).map(p => [p, !!keyFor(p)])) }; }
 async function ready() {
   const s = await getSettings(); if (!s.enabled) fail('The AI assistant is switched off. An owner or admin can switch it on in AI settings.', 409);
   const u = await monthUsage();
@@ -161,4 +162,15 @@ export async function conversationMessages(user, id) {
 }
 // The visitor-facing assistant uses the same layer; its choice of provider is also published to private storage
 // so a host without a database connection can still answer (see publicAssistantConfig in the website code).
-export function publicConfig(s) { return { enabled: !!(s.publicEnabled && s.publicProvider && s.publicModel), provider: s.publicProvider, model: s.publicModel }; }
+export function publicConfig(s) { return { enabled: !!(s.publicEnabled && s.publicProvider && s.publicModel), provider: s.publicProvider, model: s.publicModel, monthlyTokenLimit: s.publicMonthlyTokenLimit }; }
+// Visitor-assistant usage on the owner's key is counted in private storage (one small file per month), because the
+// public host may have no database connection. The count is approximate under simultaneous requests, never reset by them.
+const usageKey = () => `published/ai-public-usage-${new Date().toISOString().slice(0, 7)}.json`;
+export async function publicUsage() {
+  try { const u = JSON.parse((await getBlob(usageKey(), storageMode(), { timeoutMs: 4000, fresh: true })).toString('utf8')); return { tokens: Number(u.tokens) || 0, requests: Number(u.requests) || 0 }; }
+  catch (e) { if (e.missing) return { tokens: 0, requests: 0 }; throw e; }
+}
+export async function addPublicUsage(usage) {
+  const u = await publicUsage(), next = { tokens: u.tokens + usage.input + usage.output, requests: u.requests + 1 };
+  await putBlob(usageKey(), Buffer.from(JSON.stringify(next)), 'application/json', storageMode(), { overwrite: true }); return next;
+}

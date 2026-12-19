@@ -89,8 +89,8 @@ export function ProposalsPanel({ kit }: { kit: Kit }) {
   </>;
 }
 
-type AiSettings = { enabled: boolean; provider: string; model: string; monthlyLimitUsd: number; inputPricePerMillion: number; outputPricePerMillion: number; monthlyTokenLimit: number; publicEnabled: boolean; publicProvider: string; publicModel: string };
-type AiView = { settings: AiSettings; usage: { input: number; output: number; costUsd: number; requests: number }; providers: Record<string, string>; keys: Record<string, boolean>; publicSaved?: boolean };
+type AiSettings = { enabled: boolean; provider: string; model: string; monthlyLimitUsd: number; inputPricePerMillion: number; outputPricePerMillion: number; monthlyTokenLimit: number; publicEnabled: boolean; publicProvider: string; publicModel: string; publicMonthlyTokenLimit: number };
+type AiView = { settings: AiSettings; usage: { input: number; output: number; costUsd: number; requests: number }; publicUsage: { tokens: number; requests: number }; providers: Record<string, string>; keys: Record<string, boolean>; publicSaved?: boolean };
 type ChatLine = { role: "user" | "assistant"; text: string; proposals?: number };
 export function AssistantPanel({ kit, seed, clearSeed, openProposals }: { kit: Kit; seed: string; clearSeed: () => void; openProposals: () => void }) {
   const { api, run, can, busy, setMessage } = kit;
@@ -110,7 +110,7 @@ export function AssistantPanel({ kit, seed, clearSeed, openProposals }: { kit: K
     finally { setThinking(false); }
   }
   const saveSettings = (e: FormEvent<HTMLFormElement>) => { e.preventDefault(); const f = new FormData(e.currentTarget); void run(async () => {
-    const r = await api<AiView>("ai/settings", "PUT", { enabled: f.get("enabled") === "on", provider: f.get("provider"), model: f.get("model"), monthlyLimitUsd: Number(f.get("monthlyLimitUsd")), inputPricePerMillion: Number(f.get("inputPricePerMillion")), outputPricePerMillion: Number(f.get("outputPricePerMillion")), monthlyTokenLimit: Number(f.get("monthlyTokenLimit")), publicEnabled: f.get("publicEnabled") === "on", publicProvider: f.get("publicProvider"), publicModel: f.get("publicModel") });
+    const r = await api<AiView>("ai/settings", "PUT", { enabled: f.get("enabled") === "on", provider: f.get("provider"), model: f.get("model"), monthlyLimitUsd: Number(f.get("monthlyLimitUsd")), inputPricePerMillion: Number(f.get("inputPricePerMillion")), outputPricePerMillion: Number(f.get("outputPricePerMillion")), monthlyTokenLimit: Number(f.get("monthlyTokenLimit")), publicEnabled: f.get("publicEnabled") === "on", publicProvider: f.get("publicProvider"), publicModel: f.get("publicModel"), publicMonthlyTokenLimit: Number(f.get("publicMonthlyTokenLimit")) });
     setView(r); setMessage(r.publicSaved === false ? "Settings saved, but the visitor assistant’s copy could not be stored; save again shortly." : "AI settings saved.");
   }); };
   const loadModels = (provider: string, set: (m: string[]) => void) => run(async () => { const r = await api<{ models: string[] }>("ai/models?provider=" + encodeURIComponent(provider)); set(r.models); setMessage(`${r.models.length} models available with your key. Choose one in the model box.`); });
@@ -140,6 +140,7 @@ export function AssistantPanel({ kit, seed, clearSeed, openProposals }: { kit: K
         <label className="cms-check"><input type="checkbox" name="publicEnabled" defaultChecked={s.publicEnabled} />Use my own key for the visitor assistant</label>
         <label className="cms-field">Visitor assistant provider<select name="publicProvider" defaultValue={s.publicProvider}><option value="">Choose…</option>{Object.entries(view.providers).map(([k, label]) => <option key={k} value={k}>{label}{view.keys[k] ? "" : " (no key saved)"}</option>)}</select></label>
         <label className="cms-field">Visitor assistant model<input name="publicModel" defaultValue={s.publicModel} list="cms-public-models" autoComplete="off" /></label><datalist id="cms-public-models">{[...models, ...publicModels].map((m) => <option key={m} value={m} />)}</datalist>
+        <label className="cms-field">Visitor assistant monthly token limit (used this month: {view.publicUsage.tokens.toLocaleString("en-GB")} in {view.publicUsage.requests} answers)<input name="publicMonthlyTokenLimit" type="number" min={0} step={1000} defaultValue={s.publicMonthlyTokenLimit} /></label>
         <button className="cms-primary" disabled={busy}>Save AI settings</button>
       </form></div>}
   </>;

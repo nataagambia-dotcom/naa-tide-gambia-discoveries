@@ -62,6 +62,8 @@ status, "original changed" warning and export; media picker in the editor; "Allo
 - Visitor assistant (Ask NaTAA): can be switched to the owner's own key in AI settings; otherwise it keeps using
   Lovable's AI service. With the own key the answer arrives in one piece rather than word by word.
 
+**After the independent review**: the visitor assistant on the owner's key now stops at its own monthly token limit (set in AI settings, counted in private storage) and sends only the recent part of a conversation; `export-published` puts changed, not-live copies in a separate `not-live/` folder. Open point: the OpenAI driver relies on OpenAI keeping each response briefly to continue a tool step; an organisation with zero data retention would need a different continuation, untested.
+
 **Verified**: automated tests with simulated provider replies for all three providers (request format, tool round trip,
 usage accounting, limits, refusal messages, proposals → approval → draft only, rejected proposal changes nothing).
 With the owner's real OpenAI key: sign-in to OpenAI and the model list work.
