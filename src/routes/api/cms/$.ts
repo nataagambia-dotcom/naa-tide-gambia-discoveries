@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { framedSessionCookie, publicOrigin } from '@/lib/cms-cookie';
+import { framedCookieHeader, framedSessionCookie, framedSessionToken, publicOrigin, SESSION_HEADER } from '@/lib/cms-cookie';
 
 // Two ways to run the same CMS handler:
 // 1. CMS_SERVICE_URL set: forward to the stand-alone private service (your own server / VPS).
@@ -25,6 +25,8 @@ async function forward({ request }: { request: Request }): Promise<Response> {
     const value = request.headers.get(key); if (value) headers.set(key, value);
   }
   headers.set('x-cms-original-origin', origin);
+  const sessionCookie = framedCookieHeader(headers.get('cookie'), request.headers.get(SESSION_HEADER), origin);
+  if (sessionCookie) headers.set('cookie', sessionCookie);
   try {
     let body: ArrayBuffer | undefined;
     if (!['GET', 'HEAD'].includes(request.method)) {
@@ -47,6 +49,12 @@ async function forward({ request }: { request: Request }): Promise<Response> {
     outgoing.set('cache-control', 'no-store');
     const session = outgoing.get('set-cookie');
     if (session) outgoing.set('set-cookie', framedSessionCookie(session, origin));
+    const token = request.method === 'POST' && response.ok && url.pathname === '/api/cms/session' ? framedSessionToken(session, origin) : null;
+    if (token) {
+      const data = await response.json() as Record<string, unknown>;
+      outgoing.delete('content-length');
+      return Response.json({ ...data, session: token }, { status: response.status, headers: outgoing });
+    }
     return new Response(response.body, { status: response.status, headers: outgoing });
   } catch (error) {
     console.error('CMS request failed', error instanceof Error ? error.name : 'unknown');

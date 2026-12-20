@@ -15,3 +15,20 @@ export function framedSessionCookie(cookie: string, origin: string): string {
 export function publicOrigin(requestOrigin: string, configured: string | undefined): string {
   return (configured ?? '').trim().replace(/\/+$/, '') || requestOrigin;
 }
+// Some browsers refuse every cookie inside a frame on another site, even a partitioned one. On preview hosts only,
+// sign-in also hands the session to the page, which keeps it for the tab and sends it back in a header that
+// another site cannot set. Every other host stays cookie-only (HttpOnly), so the page never sees the session there.
+export const SESSION_HEADER = 'x-cms-session';
+function framed(origin: string): boolean {
+  const url = new URL(origin);
+  return url.protocol === 'https:' && isFramedPreviewHost(url.hostname);
+}
+export function framedSessionToken(setCookie: string | null, origin: string): string | null {
+  if (!setCookie || !framed(origin)) return null;
+  return setCookie.match(/(?:^|[;,]\s*)nataa_cms_session=([a-f0-9]{64})(?:;|$)/)?.[1] ?? null;
+}
+export function framedCookieHeader(cookie: string | null, headerToken: string | null, origin: string): string | null {
+  if (!headerToken || !/^[a-f0-9]{64}$/.test(headerToken) || !framed(origin)) return cookie;
+  if (cookie && /(?:^|;\s*)nataa_cms_session=[a-f0-9]{64}(?:;|$)/.test(cookie)) return cookie;
+  return `${cookie ? cookie + '; ' : ''}nataa_cms_session=${headerToken}`;
+}
