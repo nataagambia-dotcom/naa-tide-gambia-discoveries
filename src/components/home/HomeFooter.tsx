@@ -97,11 +97,12 @@ export function HomeFooter() {
             classifying, and showcasing The Gambia’s rich tapestry of heritage sites, landmarks,
             and authentic experiences to a global audience.
           </p>
-          <Link to="/about" className="hf-about-link">About NaTAA Gambia</Link><br />
-          <Link to="/discover-our-gambia" className="hf-about-link">Discover Your Gambia</Link><br />
-          <Link to="/beyond/senegambia" className="hf-about-link">Nearby Escapes: Senegambia</Link><br />
-          <Link to="/beyond/west-africa" className="hf-about-link">West Africa Overland: Start in The Gambia</Link><br />
-          <Link to="/digital-heritage" className="hf-about-link">Digital Heritage &amp; Local Knowledge</Link>
+          <nav className="hf-about-links" aria-label="About NaTAA">
+            <Link to="/about" className="hf-about-link">About NaTAA Gambia</Link>
+            <Link to="/why-the-gambia" className="hf-about-link">Why The Gambia Is Uniquely Positioned in Africa</Link>
+            <Link to="/digital-tourism" className="hf-about-link">Digital Tourism in The Gambia</Link>
+            <Link to="/digital-heritage" className="hf-about-link">Digital Heritage &amp; Local Knowledge</Link>
+          </nav>
           <strong>Come. Experience. Belong.</strong>
           <div className="hf-socials" aria-label="NaTAA social media">
             {socials.map(({ label, href, Icon }) => (
@@ -160,6 +161,12 @@ export function HomeFooter() {
           </button>
         </div>
       </div>
+
+      <nav className="hf-travel-row" aria-label="Travel further">
+        <Link to="/discover-our-gambia">Discover Your Gambia</Link>
+        <Link to="/beyond/senegambia">Nearby Escapes: Senegambia</Link>
+        <Link to="/beyond/west-africa">West Africa Overland: Start in The Gambia</Link>
+      </nav>
 
       <div className="hf-collab">
         <p className="hf-collab-label">In collaboration with</p>

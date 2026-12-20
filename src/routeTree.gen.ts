@@ -19,6 +19,7 @@ import { Route as ChallengeRouteImport } from './routes/challenge'
 import { Route as ChristianHeritageRouteImport } from './routes/christian-heritage'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DigitalHeritageRouteImport } from './routes/digital-heritage'
+import { Route as DigitalTourismRouteImport } from './routes/digital-tourism'
 import { Route as DiscoverOurGambiaRouteImport } from './routes/discover-our-gambia'
 import { Route as EcotourismRouteImport } from './routes/ecotourism'
 import { Route as EventsRouteImport } from './routes/events'
@@ -40,6 +41,7 @@ import { Route as TripPlannerRouteImport } from './routes/trip-planner'
 import { Route as VisitRouteImport } from './routes/visit'
 import { Route as WhatsHappeningRouteImport } from './routes/whats-happening'
 import { Route as WhereNatureBreathesRouteImport } from './routes/where-nature-breathes'
+import { Route as WhyTheGambiaRouteImport } from './routes/why-the-gambia'
 import { Route as WildEncountersRouteImport } from './routes/wild-encounters'
 import { Route as WondersOfTheGambiaRouteImport } from './routes/wonders-of-the-gambia'
 import { Route as ApiAssistantRouteImport } from './routes/api/assistant'
@@ -148,6 +150,11 @@ const DigitalHeritageRoute = DigitalHeritageRouteImport.update({
   path: '/digital-heritage',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DigitalTourismRoute = DigitalTourismRouteImport.update({
+  id: '/digital-tourism',
+  path: '/digital-tourism',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DiscoverOurGambiaRoute = DiscoverOurGambiaRouteImport.update({
   id: '/discover-our-gambia',
   path: '/discover-our-gambia',
@@ -252,6 +259,11 @@ const WhatsHappeningRoute = WhatsHappeningRouteImport.update({
 const WhereNatureBreathesRoute = WhereNatureBreathesRouteImport.update({
   id: '/where-nature-breathes',
   path: '/where-nature-breathes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WhyTheGambiaRoute = WhyTheGambiaRouteImport.update({
+  id: '/why-the-gambia',
+  path: '/why-the-gambia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WildEncountersRoute = WildEncountersRouteImport.update({
@@ -563,6 +575,7 @@ export interface FileRoutesByFullPath {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/digital-heritage': typeof DigitalHeritageRoute
+  '/digital-tourism': typeof DigitalTourismRoute
   '/discover-our-gambia': typeof DiscoverOurGambiaRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
@@ -584,6 +597,7 @@ export interface FileRoutesByFullPath {
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
+  '/why-the-gambia': typeof WhyTheGambiaRoute
   '/wild-encounters': typeof WildEncountersRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
@@ -653,6 +667,7 @@ export interface FileRoutesByTo {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/digital-heritage': typeof DigitalHeritageRoute
+  '/digital-tourism': typeof DigitalTourismRoute
   '/discover-our-gambia': typeof DiscoverOurGambiaRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
@@ -674,6 +689,7 @@ export interface FileRoutesByTo {
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
+  '/why-the-gambia': typeof WhyTheGambiaRoute
   '/wild-encounters': typeof WildEncountersRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
@@ -744,6 +760,7 @@ export interface FileRoutesById {
   '/christian-heritage': typeof ChristianHeritageRoute
   '/contact': typeof ContactRoute
   '/digital-heritage': typeof DigitalHeritageRoute
+  '/digital-tourism': typeof DigitalTourismRoute
   '/discover-our-gambia': typeof DiscoverOurGambiaRoute
   '/ecotourism': typeof EcotourismRoute
   '/events': typeof EventsRoute
@@ -765,6 +782,7 @@ export interface FileRoutesById {
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
+  '/why-the-gambia': typeof WhyTheGambiaRoute
   '/wild-encounters': typeof WildEncountersRoute
   '/wonders-of-the-gambia': typeof WondersOfTheGambiaRoute
   '/api/assistant': typeof ApiAssistantRoute
@@ -836,6 +854,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/digital-heritage'
+    | '/digital-tourism'
     | '/discover-our-gambia'
     | '/ecotourism'
     | '/events'
@@ -857,6 +876,7 @@ export interface FileRouteTypes {
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
+    | '/why-the-gambia'
     | '/wild-encounters'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
@@ -926,6 +946,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/digital-heritage'
+    | '/digital-tourism'
     | '/discover-our-gambia'
     | '/ecotourism'
     | '/events'
@@ -947,6 +968,7 @@ export interface FileRouteTypes {
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
+    | '/why-the-gambia'
     | '/wild-encounters'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
@@ -1016,6 +1038,7 @@ export interface FileRouteTypes {
     | '/christian-heritage'
     | '/contact'
     | '/digital-heritage'
+    | '/digital-tourism'
     | '/discover-our-gambia'
     | '/ecotourism'
     | '/events'
@@ -1037,6 +1060,7 @@ export interface FileRouteTypes {
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
+    | '/why-the-gambia'
     | '/wild-encounters'
     | '/wonders-of-the-gambia'
     | '/api/assistant'
@@ -1107,6 +1131,7 @@ export interface RootRouteChildren {
   ChristianHeritageRoute: typeof ChristianHeritageRoute
   ContactRoute: typeof ContactRoute
   DigitalHeritageRoute: typeof DigitalHeritageRoute
+  DigitalTourismRoute: typeof DigitalTourismRoute
   DiscoverOurGambiaRoute: typeof DiscoverOurGambiaRoute
   EcotourismRoute: typeof EcotourismRoute
   EventsRoute: typeof EventsRoute
@@ -1128,6 +1153,7 @@ export interface RootRouteChildren {
   VisitRoute: typeof VisitRoute
   WhatsHappeningRoute: typeof WhatsHappeningRoute
   WhereNatureBreathesRoute: typeof WhereNatureBreathesRoute
+  WhyTheGambiaRoute: typeof WhyTheGambiaRoute
   WildEncountersRoute: typeof WildEncountersRoute
   WondersOfTheGambiaRoute: typeof WondersOfTheGambiaRoute
   ApiAssistantRoute: typeof ApiAssistantRoute
@@ -1257,6 +1283,13 @@ declare module '@tanstack/react-router' {
       path: '/digital-heritage'
       fullPath: '/digital-heritage'
       preLoaderRoute: typeof DigitalHeritageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/digital-tourism': {
+      id: '/digital-tourism'
+      path: '/digital-tourism'
+      fullPath: '/digital-tourism'
+      preLoaderRoute: typeof DigitalTourismRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/discover-our-gambia': {
@@ -1404,6 +1437,13 @@ declare module '@tanstack/react-router' {
       path: '/where-nature-breathes'
       fullPath: '/where-nature-breathes'
       preLoaderRoute: typeof WhereNatureBreathesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/why-the-gambia': {
+      id: '/why-the-gambia'
+      path: '/why-the-gambia'
+      fullPath: '/why-the-gambia'
+      preLoaderRoute: typeof WhyTheGambiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/wild-encounters': {
@@ -1819,6 +1859,7 @@ const rootRouteChildren: RootRouteChildren = {
   ChristianHeritageRoute: ChristianHeritageRoute,
   ContactRoute: ContactRoute,
   DigitalHeritageRoute: DigitalHeritageRoute,
+  DigitalTourismRoute: DigitalTourismRoute,
   DiscoverOurGambiaRoute: DiscoverOurGambiaRoute,
   EcotourismRoute: EcotourismRoute,
   EventsRoute: EventsRoute,
@@ -1840,6 +1881,7 @@ const rootRouteChildren: RootRouteChildren = {
   VisitRoute: VisitRoute,
   WhatsHappeningRoute: WhatsHappeningRoute,
   WhereNatureBreathesRoute: WhereNatureBreathesRoute,
+  WhyTheGambiaRoute: WhyTheGambiaRoute,
   WildEncountersRoute: WildEncountersRoute,
   WondersOfTheGambiaRoute: WondersOfTheGambiaRoute,
   ApiAssistantRoute: ApiAssistantRoute,

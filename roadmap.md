@@ -379,3 +379,6 @@
 - [x] AI assistants switched off in the dashboard settings at the owner's request (keys untouched).
 - [ ] Owner rents the server, follows deploy/INSTALL.md and points www.nataagambia.com to it; real DNS, Let's Encrypt certificate, systemd and off-site backup copy can only be confirmed there.
 
+
+# Footer explanatory pages
+- [x] Add both supplied statements after About NaTAA, separate travel links into their own row without underlines, and check desktop/phone navigation.

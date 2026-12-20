@@ -6359,7 +6359,13 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .dh-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}.dh-tile{background:#f5f7f6;border:1px solid #e1e9e3;border-radius:20px;padding:26px}.dh-tile p{font-size:15px;margin:0}.dh-tile span{color:#16803c;font-weight:700;font-size:14px}
 .dh-body .dh-green{background:#edf6ef;border-left:5px solid #16803c;padding:32px;border-radius:0 20px 20px 0;margin-bottom:52px}.dh-green h2{color:#16803c;margin-top:0}.dh-green p:last-child{margin:0}
 .dh-body .dh-commit{background:#073675;color:#fff;padding:48px;border-radius:24px}.dh-commit h2{color:#fff;margin-top:0}.dh-commit p{font-size:23px;line-height:1.6;margin:0}
-.hf-about-link{display:inline-block;margin-top:8px;text-decoration:underline;text-underline-offset:3px;font-size:13px}
+.hf-about-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:16px}
+.hf-about-link{display:inline-block;text-decoration:none;font-size:13px;line-height:1.6}
+.hf-about-link:hover{color:var(--gold-light);text-decoration:none}
+.hf-travel-row{display:flex;flex-wrap:wrap;gap:18px 36px;max-width:1280px;margin:0 auto;padding:24px;border-top:1px solid color-mix(in oklab,var(--primary-foreground) 12%,transparent)}
+.hf-travel-row a{color:var(--gold-light);font-size:14px;font-weight:700;text-decoration:none;line-height:1.6}
+.hf-travel-row a:hover{color:var(--primary-foreground);text-decoration:none}
+@media(max-width:640px){.hf-travel-row{flex-direction:column;padding-inline:20px}}
 @media(max-width:800px){.dh-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.dh-grid{grid-template-columns:1fr}.dh-hero{padding:48px 6%}.dh-body .dh-commit{padding:25px}.dh-commit p{font-size:19px}}
 
 /* Discover Your Gambia — domestic tourism, isolated dct-* tokens and styles. */
