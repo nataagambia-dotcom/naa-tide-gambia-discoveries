@@ -71,9 +71,15 @@ export const Route = createFileRoute("/api/assistant")({
             }
             throw error;
           }
-        } catch {
+        } catch (error) {
+          const text = error instanceof Error ? error.message : "";
+          const noCredits = /\b(429|credits?|quota|billing)\b/i.test(text);
           return Response.json(
-            { message: "The assistant is temporarily unavailable. Please try again later." },
+            {
+              message: noCredits
+                ? "The assistant is temporarily unavailable because its AI credits need replenishing."
+                : "The assistant is temporarily unavailable. Please try again later.",
+            },
             { status: 503 },
           );
         }
