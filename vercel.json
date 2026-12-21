@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "tanstack-start-lovable",
+      "bindings": [
+        { "type": "service", "service": "cms", "format": "url", "env": "CMS_SERVICE_URL" }
+      ]
+    },
+    "cms": {
+      "root": "cms",
+      "runtime": "node",
+      "entrypoint": "vercel-entry.mjs"
+    }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": { "service": "app" } }
+  ]
+}
