@@ -34,3 +34,13 @@ Never use a `VITE_` prefix for any of these.
 - `cms/vercel-entry.mjs` answers and refuses requests without a session.
 
 Not checked: an actual Vercel deployment, the `framework` value in `vercel.json`, the service binding, and the database connection from Vercel. The own-server route in `INSTALL.md` is the rehearsed one.
+
+## Photographs
+
+Lovable hosting serves the site's photographs at `/__l5e/assets-v1/…`; Vercel does not. During a
+Vercel build, `vite-vercel-media.ts` copies every photograph the site refers to into the deployment
+at that same address, so Vercel serves them itself. They are copied from the published Lovable site;
+set `SITE_MEDIA_ORIGIN` on the `app` service to copy them from another address that serves the same
+paths. The build log prints a `[site photos]` line with the count, and the build stops if more than
+a few could not be copied. Photographs added later appear on Vercel after the Lovable site is
+published and Vercel is redeployed.

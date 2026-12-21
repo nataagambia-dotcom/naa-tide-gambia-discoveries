@@ -9,6 +9,7 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { liveContent } from "./vite-live-content";
+import { vercelMedia } from "./vite-vercel-media";
 
 export default defineConfig({
   tanstackStart: {
@@ -17,5 +18,6 @@ export default defineConfig({
     server: { entry: "server" },
   },
   // Lets published CMS content replace a bundled content file at start-up; see vite-live-content.ts.
-  vite: { plugins: [liveContent()] },
+  // On Vercel only, photos are copied into the deployment before the build; see vite-vercel-media.ts.
+  vite: { plugins: [liveContent(), vercelMedia()] },
 });
