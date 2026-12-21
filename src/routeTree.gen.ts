@@ -69,6 +69,9 @@ import { Route as RegionsRegionRouteImport } from './routes/regions/$region'
 import { Route as SitesSiteIdRouteImport } from './routes/sites.$siteId'
 import { Route as StoriesIndexRouteImport } from './routes/stories/index'
 import { Route as StoriesSectionRouteImport } from './routes/stories/$section'
+import { Route as StoriesArchiveGalleryRouteImport } from './routes/stories/archive-gallery'
+import { Route as StoriesFolktalesRouteImport } from './routes/stories/folktales'
+import { Route as StoriesLegendsIconsRouteImport } from './routes/stories/legends-icons'
 import { Route as ThemesIndexRouteImport } from './routes/themes/index'
 import { Route as ThemesThemeRouteImport } from './routes/themes/$theme'
 import { Route as ThingsToDoIndexRouteImport } from './routes/things-to-do/index'
@@ -404,6 +407,21 @@ const StoriesSectionRoute = StoriesSectionRouteImport.update({
   path: '/stories/$section',
   getParentRoute: () => rootRouteImport,
 } as any)
+const StoriesArchiveGalleryRoute = StoriesArchiveGalleryRouteImport.update({
+  id: '/stories/archive-gallery',
+  path: '/stories/archive-gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoriesFolktalesRoute = StoriesFolktalesRouteImport.update({
+  id: '/stories/folktales',
+  path: '/stories/folktales',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoriesLegendsIconsRoute = StoriesLegendsIconsRouteImport.update({
+  id: '/stories/legends-icons',
+  path: '/stories/legends-icons',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ThemesIndexRoute = ThemesIndexRouteImport.update({
   id: '/themes/',
   path: '/themes/',
@@ -619,6 +637,9 @@ export interface FileRoutesByFullPath {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/stories/$section': typeof StoriesSectionRoute
+  '/stories/archive-gallery': typeof StoriesArchiveGalleryRoute
+  '/stories/folktales': typeof StoriesFolktalesRoute
+  '/stories/legends-icons': typeof StoriesLegendsIconsRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/backpacking': typeof ThingsToDoBackpackingRoute
@@ -711,6 +732,9 @@ export interface FileRoutesByTo {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/stories/$section': typeof StoriesSectionRoute
+  '/stories/archive-gallery': typeof StoriesArchiveGalleryRoute
+  '/stories/folktales': typeof StoriesFolktalesRoute
+  '/stories/legends-icons': typeof StoriesLegendsIconsRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/backpacking': typeof ThingsToDoBackpackingRoute
@@ -804,6 +828,9 @@ export interface FileRoutesById {
   '/regions/$region': typeof RegionsRegionRoute
   '/sites/$siteId': typeof SitesSiteIdRoute
   '/stories/$section': typeof StoriesSectionRoute
+  '/stories/archive-gallery': typeof StoriesArchiveGalleryRoute
+  '/stories/folktales': typeof StoriesFolktalesRoute
+  '/stories/legends-icons': typeof StoriesLegendsIconsRoute
   '/themes/$theme': typeof ThemesThemeRoute
   '/things-to-do/$collection': typeof ThingsToDoCollectionRoute
   '/things-to-do/backpacking': typeof ThingsToDoBackpackingRoute
@@ -898,6 +925,9 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/stories/$section'
+    | '/stories/archive-gallery'
+    | '/stories/folktales'
+    | '/stories/legends-icons'
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/backpacking'
@@ -990,6 +1020,9 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/stories/$section'
+    | '/stories/archive-gallery'
+    | '/stories/folktales'
+    | '/stories/legends-icons'
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/backpacking'
@@ -1082,6 +1115,9 @@ export interface FileRouteTypes {
     | '/regions/$region'
     | '/sites/$siteId'
     | '/stories/$section'
+    | '/stories/archive-gallery'
+    | '/stories/folktales'
+    | '/stories/legends-icons'
     | '/themes/$theme'
     | '/things-to-do/$collection'
     | '/things-to-do/backpacking'
@@ -1175,6 +1211,9 @@ export interface RootRouteChildren {
   RegionsRegionRoute: typeof RegionsRegionRoute
   SitesSiteIdRoute: typeof SitesSiteIdRoute
   StoriesSectionRoute: typeof StoriesSectionRoute
+  StoriesArchiveGalleryRoute: typeof StoriesArchiveGalleryRoute
+  StoriesFolktalesRoute: typeof StoriesFolktalesRoute
+  StoriesLegendsIconsRoute: typeof StoriesLegendsIconsRoute
   ThemesThemeRoute: typeof ThemesThemeRoute
   ThingsToDoCollectionRoute: typeof ThingsToDoCollectionRoute
   ThingsToDoBackpackingRoute: typeof ThingsToDoBackpackingRoute
@@ -1635,6 +1674,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StoriesSectionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/stories/archive-gallery': {
+      id: '/stories/archive-gallery'
+      path: '/stories/archive-gallery'
+      fullPath: '/stories/archive-gallery'
+      preLoaderRoute: typeof StoriesArchiveGalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stories/folktales': {
+      id: '/stories/folktales'
+      path: '/stories/folktales'
+      fullPath: '/stories/folktales'
+      preLoaderRoute: typeof StoriesFolktalesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stories/legends-icons': {
+      id: '/stories/legends-icons'
+      path: '/stories/legends-icons'
+      fullPath: '/stories/legends-icons'
+      preLoaderRoute: typeof StoriesLegendsIconsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/themes/': {
       id: '/themes/'
       path: '/themes'
@@ -1904,6 +1964,9 @@ const rootRouteChildren: RootRouteChildren = {
   RegionsRegionRoute: RegionsRegionRoute,
   SitesSiteIdRoute: SitesSiteIdRoute,
   StoriesSectionRoute: StoriesSectionRoute,
+  StoriesArchiveGalleryRoute: StoriesArchiveGalleryRoute,
+  StoriesFolktalesRoute: StoriesFolktalesRoute,
+  StoriesLegendsIconsRoute: StoriesLegendsIconsRoute,
   ThemesThemeRoute: ThemesThemeRoute,
   ThingsToDoCollectionRoute: ThingsToDoCollectionRoute,
   ThingsToDoBackpackingRoute: ThingsToDoBackpackingRoute,

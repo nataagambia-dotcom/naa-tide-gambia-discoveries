@@ -382,3 +382,6 @@
 
 # Footer explanatory pages
 - [x] Add both supplied statements after About NaTAA, separate travel links into their own row without underlines, and check desktop/phone navigation.
+
+# Stories pages from supplied designs
+- [ ] Folktales, Hall of Legends and History & Archive Gallery replaced with the owner's exact supplied pages at their existing Stories addresses; check sections, filters and phone layout.
