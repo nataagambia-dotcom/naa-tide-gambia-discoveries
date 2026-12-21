@@ -7044,3 +7044,41 @@ html.translated-ltr body, html.translated-rtl body { top: 0 !important; }
 .np-exp-group summary span{font-size:13px;color:#626973}
 .np-exp-group[open] summary{border-bottom:1px solid #d7e1ea}
 .np-exp-group .np-faith-interest-grid{padding:14px}
+
+/* Touch and small-screen refinements (no change to wide desktop screens) */
+@media (max-width: 540px) {
+  .cf-filters { flex-wrap: nowrap; }
+  .cf-filters input, .cf-filters select { width: 100%; max-width: 100%; flex: none; }
+}
+/* Phones zoom the whole page when a field's text is under 16px; keep fields at 16px on touch screens. */
+@media (pointer: coarse) and (max-width: 1023px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]), select, textarea { font-size: 16px !important; }
+  input::placeholder, textarea::placeholder { text-overflow: ellipsis; }
+}
+/* Larger finger area for the smallest round controls, without changing their look. */
+@media (pointer: coarse) {
+  .gtn-control, .ch-orb-controls .ch-orb-play { position: relative; }
+  .gtn-control::after, .ch-orb-controls .ch-orb-play::after { content: ""; position: absolute; inset: -9px; }
+}
+/* Touch screens have no hover: show card descriptions that otherwise appear on hover. */
+@media (hover: none) { .sa-desc { opacity: 1; transform: none; } }
+/* Long collage titles shrink to fit their own tile instead of being cut off. */
+.experience-tile-festivals { container-type: inline-size; }
+.experience-tile-festivals .experience-tile-copy strong { font-size: min(clamp(28px, 3vw, 42px), calc((100cqw - 40px) / 7.6)); }
+@media (max-width: 700px) {
+  .experience-tile-festivals .experience-tile-copy strong { font-size: min(22px, calc((100cqw - 28px) / 7.6)); }
+}
+@media (max-width: 640px) {
+  .hap-month-imprint { padding: 10px 8px; font-size: 13px; max-width: calc(100% - 16px); }
+  .hap-month-imprint strong { font-size: 19px; }
+  .hap-month-group .hap-up-item { flex-basis: 252px; }
+}
+@media (max-width: 719px) {
+  .hs-panel:not(.is-active) .hs-word { bottom: 50%; transform: translateY(50%); padding: 2px 10px; font-size: 18px; line-height: 1.25; }
+}
+@media (max-width: 1000px) {
+  .sgb-final { flex-wrap: wrap; }
+  .sgb-final .sgb-actions { flex-shrink: 1; min-width: 0; }
+}
+.hc-body dd { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 719px) { .hs-panel.is-active .hs-word { bottom: 6.75rem; } }
