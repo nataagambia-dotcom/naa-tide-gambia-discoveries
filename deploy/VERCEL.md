@@ -27,4 +27,10 @@ Never use a `VITE_` prefix for any of these.
 - No clock-based backup runs here; the daily snapshot still happens when an owner or admin opens the dashboard.
 - Site photos are still served from the addresses recorded in the content; nothing is copied to Vercel.
 
-Not yet deployed or tested on Vercel from this workspace. The own-server route in `INSTALL.md` is the rehearsed one.
+## What was checked
+
+- The website builds for Vercel with no extra setting: the build detects Vercel and writes `.vercel/output` (server function about 29 MB, static files about 43 MB). Do not set `NITRO_PRESET` in Vercel.
+- The built server function answered the homepage and `/admin`, and `/api/cms/*` answers "not connected" until the settings above are added.
+- `cms/vercel-entry.mjs` answers and refuses requests without a session.
+
+Not checked: an actual Vercel deployment, the `framework` value in `vercel.json`, the service binding, and the database connection from Vercel. The own-server route in `INSTALL.md` is the rehearsed one.
