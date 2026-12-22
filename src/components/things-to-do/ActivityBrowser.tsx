@@ -94,7 +94,7 @@ function recordAction(record: Exclude<ActivityRecord, { kind: "site" }>) {
 function RecordCard({ record }: { record: ActivityRecord }) {
   const photo = activityRecordPhoto(record);
   if (record.kind === "site") {
-    const selectedPhoto = record.site.photos[record.photoIndex ?? 0];
+    const selectedPhoto = record.site.photos[record.photoIndex ?? 0] ?? record.site.photos[0];
     const displaySite = selectedPhoto ? { ...record.site, photos: [selectedPhoto, ...record.site.photos.filter(item => item !== selectedPhoto)] } : record.site;
     return <figure className="adr-place">
       <SiteCard site={displaySite} label={primaryType(record.site)} />

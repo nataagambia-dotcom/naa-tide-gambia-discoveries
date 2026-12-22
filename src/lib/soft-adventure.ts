@@ -170,7 +170,7 @@ function collectionPhoto(collection: TtdCollection): SoftAdventurePhoto {
 export function softAdventureGroupPhoto(id: SoftAdventureGroupId): SoftAdventurePhoto | undefined {
   const cover = softAdventureGroup(id).cover;
   if (!cover) return undefined;
-  if ("siteKey" in cover) return findSite(cover.siteKey)?.photos[cover.photoIndex ?? 0];
+  if ("siteKey" in cover) { const photos = findSite(cover.siteKey)?.photos; return photos?.[cover.photoIndex ?? 0] ?? photos?.[0]; }
   if ("collectionSlug" in cover) {
     const collection = findTtd(cover.collectionSlug);
     return collection ? collectionPhoto(collection) : undefined;
@@ -199,7 +199,7 @@ export function softAdventureRecords(id: SoftAdventureGroupId): SoftAdventureRec
 }
 
 export function softAdventureRecordPhoto(record: SoftAdventureRecord): SoftAdventurePhoto | undefined {
-  return record.kind === "site" ? record.site.photos[record.photoIndex ?? 0] : collectionPhoto(record.collection);
+  return record.kind === "site" ? record.site.photos[record.photoIndex ?? 0] ?? record.site.photos[0] : collectionPhoto(record.collection);
 }
 
 export function softAdventureTopics(id: SoftAdventureGroupId) {

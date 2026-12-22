@@ -103,7 +103,7 @@ function SoftAdventureOverview({ style }: { style: SoftAdventureStyleId | undefi
 function RecordCard({ record }: { record: SoftAdventureRecord }) {
   const photo = softAdventureRecordPhoto(record);
   if (record.kind === "site") {
-    const selectedPhoto = record.site.photos[record.photoIndex ?? 0];
+    const selectedPhoto = record.site.photos[record.photoIndex ?? 0] ?? record.site.photos[0];
     const displaySite = selectedPhoto ? { ...record.site, photos: [selectedPhoto, ...record.site.photos.filter(item => item !== selectedPhoto)] } : record.site;
     return <figure className="sad-place">
       <SiteCard site={displaySite} label={primaryType(record.site)} />

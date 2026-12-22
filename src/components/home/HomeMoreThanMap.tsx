@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Compass, BookOpen, MapPin, Landmark, Sparkles, Route, ArrowRight } from "lucide-react";
 
 const photo = {
-  url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg/1280px-Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg",
+  url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg/1920px-Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg",
   credit: "Photo: Kenneth Aitchison / Wikimedia Commons (CC BY-SA 4.0)",
   source: "https://commons.wikimedia.org/wiki/File:Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg",
 };

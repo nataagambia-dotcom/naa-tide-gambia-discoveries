@@ -11,3 +11,5 @@
 - Things to Do (tab 03) data lives in src/data/things-to-do.json (26 collections, 2 sections) with photos as real files in public/things-to-do; guide pages derive from collection guide names. Why: portability; user's Tab 03 design file.
 - Gambia Travel News articles live in src/data/travel-news.json (pages /travel-news), each with a `sources` list of published reports (empty for NaTAA guides); the home ticker sits above the home news cards. Why: one editable source until a backend exists.
 - News ticker items: src/data/tourism-news.json. Why: editable until a backend exists.
+
+- Place photos are verified one by one against their source page before use; stand-ins carry "Representative … not this place" or "Area photo" in the credit, and code that picks a photo by position falls back to the first photo. Why: blind search imports put unrelated images on dossiers and photo counts per place now vary.

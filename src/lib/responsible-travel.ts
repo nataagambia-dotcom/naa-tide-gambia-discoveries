@@ -1,17 +1,12 @@
-import ecoHero from "@/assets/responsible/ecotourism.webp.asset.json";
-import sustainableHero from "@/assets/responsible/sustainable.webp.asset.json";
-import regenHero from "@/assets/responsible/regenerative.webp.asset.json";
 import { homeVisuals } from "@/lib/home-visuals";
 import { tourismSites } from "@/lib/tourism";
 import experience from "@/data/experience.json";
 
 export type RtPhoto = { url: string; alt: string; credit: string; source?: string; licenseUrl?: string };
-const ai = "AI-generated editorial illustration; the scene is illustrative, not a documented event.";
-
 export const responsibleHeroes = {
-  eco: { url: ecoHero.url, alt: "A guide paddles a canoe through a misty Gambian mangrove creek at sunrise", credit: ai },
-  sustainable: { url: sustainableHero.url, alt: "A Gambian artisan weaving a basket at a village craft market", credit: ai },
-  regenerative: { url: regenHero.url, alt: "Villagers and travellers planting mangrove seedlings together at sunset", credit: ai },
+  eco: { url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Mandina_Lodges%2C_The_Gambia_%2816035682540%29.jpg/1920px-Mandina_Lodges%2C_The_Gambia_%2816035682540%29.jpg", alt: "A boat moored beside the mangroves at Mandina Lodges, Makasutu", credit: "Photo: Mark Hodson Photos / Wikimedia Commons (CC BY 2.0)", source: "https://commons.wikimedia.org/wiki/File:Mandina_Lodges,_The_Gambia_(16035682540).jpg", licenseUrl: "https://creativecommons.org/licenses/by/2.0" },
+  sustainable: { url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Man_die_aan_het_batikken_is_en_schildert_in_Banjul_Gambia.JPG/1920px-Man_die_aan_het_batikken_is_en_schildert_in_Banjul_Gambia.JPG", alt: "A batik artist at work in Banjul", credit: "Photo: Peter van der Sluijs / Wikimedia Commons (CC BY-SA 4.0)", source: "https://commons.wikimedia.org/wiki/File:Man_die_aan_het_batikken_is_en_schildert_in_Banjul_Gambia.JPG", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0" },
+  regenerative: { url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gambian_Rice_Fields.jpg/1920px-Gambian_Rice_Fields.jpg", alt: "Women transplanting rice in the Upper River Region", credit: "Photo: Sheena / Wikimedia Commons (Public domain)", source: "https://commons.wikimedia.org/wiki/File:Gambian_Rice_Fields.jpg" },
 } satisfies Record<string, RtPhoto>;
 
 /** The three ways in, shown on the homepage and linked between the pages. */

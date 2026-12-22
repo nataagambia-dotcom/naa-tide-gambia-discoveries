@@ -23,7 +23,8 @@ export function natureGroup(id: NatureGroupId) {
 export function natureGroupPhoto(id: NatureGroupId) {
   const group = natureGroup(id);
   const photoIndex = "coverIndex" in group ? group.coverIndex : 0;
-  return findSite(group.coverKey)?.photos[photoIndex];
+  const photos = findSite(group.coverKey)?.photos;
+  return photos?.[photoIndex] ?? photos?.[0];
 }
 
 function matchesNatureGroup(site: TourismSite, id: NatureGroupId) {

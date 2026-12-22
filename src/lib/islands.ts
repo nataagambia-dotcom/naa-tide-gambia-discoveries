@@ -1,10 +1,10 @@
 import records from "@/data/islands.json";
-import islandCover from "@/assets/wonders/islands.webp.asset.json";
-import mangroveCover from "@/assets/wonders/mangroves.webp.asset.json";
 import { findSite, matchesSiteQuery, registryReservations } from "@/lib/tourism";
 import type { Reading } from "@/lib/further-reading";
 
-export const islandHero = { url: islandCover.url, alt: "Illustrated forested river island inspired by The Gambia", credit: "AI-generated illustration · Representative River Gambia landscape, not a verified island photograph", source: "" };
+export const islandHero = { url: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Baobabs_on_James_Island_%284383600924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", alt: "Baobabs and fort ruins on Kunta Kinteh Island in the River Gambia", credit: "Photo: Leonora (Ellie) Enking from East Preston, United Kingdom / Wikimedia Commons (CC BY-SA 2.0)", source: "https://commons.wikimedia.org/wiki/File:Baobabs_on_James_Island_(4383600924).jpg", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0" };
+const riverView = { url: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Gambia_River_in_Gambia_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled", alt: "The River Gambia near Janjanbureh Island; representative view", credit: "Photo: Radosław Botev / Wikimedia Commons (CC BY 3.0 pl) · Representative River Gambia view, not this island", source: "https://commons.wikimedia.org/wiki/File:Gambia_River_in_Gambia_(2).jpg", licenseUrl: "https://creativecommons.org/licenses/by/3.0/pl/deed.en" };
+const mangroveView = { url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Oyster_Creek_from_Denton_Bridge.JPG/1920px-Oyster_Creek_from_Denton_Bridge.JPG", alt: "Mangrove creek in the Tanbi wetlands; representative view", credit: "Photo: Atamari / Wikimedia Commons (CC BY-SA 3.0) · Representative Tanbi mangrove view, not this island", source: "https://commons.wikimedia.org/wiki/File:Oyster_Creek_from_Denton_Bridge.JPG", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0" };
 export const islandInterests = ["All", "History", "Nature", "Family", "Education", "Adventure", "Relaxation"];
 export const islands = records.filter(island => !["lamin-island", "daranka-island"].includes(island.slug)).map(island => {
   const site = island.siteKey ? findSite(island.siteKey) : undefined;
@@ -45,8 +45,7 @@ export function filterIslands(q = "", interest = "All") {
 export function islandPhoto(island: Island) {
   const real = island.site?.photos[0];
   if (real) return real;
-  if ([4,5,6].includes(island.collectionOrder)) return { ...islandHero, url: mangroveCover.url, alt: "Illustrated tidal mangrove landscape", credit: "AI-generated illustration · Representative mangroves, not a photograph of this island" };
-  return { ...islandHero, credit: "AI-generated illustration · Representative river island, not a photograph of this island" };
+  return [4,5,6].includes(island.collectionOrder) ? mangroveView : riverView;
 }
 export const islandReadings: Reading[] = [
   { citation: "UNESCO World Heritage Centre (2003; ongoing). ‘Kunta Kinteh Island and Related Sites’. World Heritage List, property 761.", medium: "Institutional heritage record", year: 2003, url: "https://whc.unesco.org/en/list/761/" },

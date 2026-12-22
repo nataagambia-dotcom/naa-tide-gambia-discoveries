@@ -81,7 +81,8 @@ describe("Owner-approved new island registrations", () => {
     expect(island?.site?.key).toBe(`NATAA-ID-${id}`);
     expect(island?.site?.number).toBe(number);
     expect(island?.site?.classification).toBe("Gold");
-    expect(island?.site?.photos).toHaveLength(3);
+    expect(island?.site?.photos.length).toBeGreaterThan(0);
+    for (const photo of island?.site?.photos ?? []) { expect(photo.credit).not.toContain("AI-generated"); expect(photo.source).toMatch(/^https:\/\/commons\.wikimedia\.org\//); }
     expect(filterIslands(String(number)).map(item => item.name)).toEqual([name]);
   });
 });

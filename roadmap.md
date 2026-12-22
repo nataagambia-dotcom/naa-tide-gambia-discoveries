@@ -399,3 +399,10 @@
 ## Two cards per row on phones (22 Dec 2026)
 - [x] Shared phone rules: two photographic cards per row, compact text, labels and credits across listings.
 - [x] Swipe rows show two cards at once; verified at 360, 390 and 430 wide.
+
+## Site-wide image audit (22 Dec 2026)
+- [x] Places: wrong, illustrated and repeated images removed; verified photographs added to 81 places; 505 photo links raised to HD.
+- [x] Illustrated covers on the homepage, Off Season, Wonders, Hidden Islands and the three responsible-travel pages replaced with credited Gambian photographs.
+- [ ] Check the about 20 food, experience, top-pick and culture photos flagged as possibly taken outside The Gambia (see NaTAA-image-audit.xlsx).
+- [ ] Review the menu, planner, halal, vegan, chefs, wildlife, West Africa and Beyond image folders one by one.
+- [ ] Waits on the owner: authentic photographs for 97 places, 8 town covers and the festival cover.

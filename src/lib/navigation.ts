@@ -79,7 +79,7 @@ export const cultureMenuImages: Record<string, string> = {
   food: cCulinary.url,
   monuments: cHistoric.url,
   unesco: stoneCircles,
-  sacred: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kachikally-crocodile-pool-manify.jpg/1280px-Kachikally-crocodile-pool-manify.jpg",
+  sacred: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Kachikally-crocodile-pool-manify.jpg/1920px-Kachikally-crocodile-pool-manify.jpg",
   roots: rootsElder,
   symbols: cRoots.url,
 };

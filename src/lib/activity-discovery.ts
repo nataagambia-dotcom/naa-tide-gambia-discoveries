@@ -80,7 +80,8 @@ export function collectionPhoto(slug: string): ActivityPhoto | undefined {
 }
 
 export function sitePhoto(key: string, photoIndex = 0): ActivityPhoto | undefined {
-  return findSite(key)?.photos[photoIndex];
+  const photos = findSite(key)?.photos;
+  return photos?.[photoIndex] ?? photos?.[0];
 }
 
 export function themePhoto(slug: string): ThemePhoto | undefined {
@@ -166,7 +167,7 @@ export function foodRecords(sectionIds: string[]): ActivityRecord[] {
 }
 
 export function activityRecordPhoto(record: ActivityRecord): ActivityPhoto | undefined {
-  if (record.kind === "site") return record.site.photos[record.photoIndex ?? 0];
+  if (record.kind === "site") return record.site.photos[record.photoIndex ?? 0] ?? record.site.photos[0];
   if (record.kind === "guide") return collectionPhoto(record.collection.slug);
   if (record.kind === "listing") return listingPhoto(record.listing.id);
   if (record.kind === "experience") return experiencePhoto(record.experience.id);

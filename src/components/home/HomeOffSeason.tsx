@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useRef, useState } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight, Leaf, Sun } from "lucide-react";
-import { seasons, offSeasonCredit } from "@/lib/off-season";
+import { seasons, offSeasonCredits } from "@/lib/off-season";
 import { ImageCredits } from "@/components/ImageCredits";
 
 export function SeasonCarousel({ initial = "green" }: { initial?: "green" | "dry" }) {
@@ -43,6 +43,6 @@ export function HomeOffSeason() {
     </div>
     <SeasonCarousel />
     <div className="offs-cta"><Link to="/off-season">Discover the off season <ArrowRight aria-hidden /></Link></div>
-    <ImageCredits entries={[{ label: "Off-season imagery", credit: offSeasonCredit }]} />
+    <ImageCredits entries={offSeasonCredits} />
   </section>;
 }

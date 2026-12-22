@@ -1,14 +1,10 @@
-import canoe from "@/assets/home/marakissa-canoe.webp.asset.json";
-import birds from "@/assets/home/gambian-birdlife.webp.asset.json";
-import sanyang from "@/assets/home/sanyang-enhanced.webp.asset.json";
-import food from "@/assets/home/gambian-food.webp.asset.json";
-import crafts from "@/assets/home/gambian-crafts.webp.asset.json";
-import arch from "@/assets/home/arch22-enhanced.webp.asset.json";
-import festivals from "@/assets/home/gambian-festivals.webp.asset.json";
-import music from "@/assets/home/gambian-music.webp.asset.json";
-import wedding from "@/assets/home/traditional-wedding.webp.asset.json";
+import { homeVisuals } from "@/lib/home-visuals";
+import type { ImageCredit } from "@/components/ImageCredits";
 
-export const offSeasonCredit = "AI-generated / AI-enhanced illustration · representative scene";
+const { canoe, birdlife: birds, sanyang, food, crafts, arch22: arch, festivals, music, wedding } = homeVisuals;
+
+/** Credits for the season cards; AI-made scenes are filtered out by ImageCredits. */
+export const offSeasonCredits: ImageCredit[] = Object.values(homeVisuals).map(photo => ({ label: photo.alt, credit: photo.credit, ...("source" in photo ? { source: photo.source } : {}), ...("licenseUrl" in photo ? { licenseUrl: photo.licenseUrl } : {}) }));
 
 export type SeasonCard = { title: string; text: string; photo: string; label: string };
 export type Season = { id: "dry" | "green"; name: string; months: string; tag: string; summary: string; points: string[]; cards: SeasonCard[] };

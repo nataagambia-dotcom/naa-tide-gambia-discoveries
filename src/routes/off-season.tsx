@@ -4,8 +4,8 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { SeasonCarousel } from "@/components/home/HomeOffSeason";
 import { ImageCredits } from "@/components/ImageCredits";
-import { seasons, whyGreen, offSeasonFaq, offSeasonCredit } from "@/lib/off-season";
-import canoe from "@/assets/home/marakissa-canoe.webp.asset.json";
+import { seasons, whyGreen, offSeasonFaq, offSeasonCredits } from "@/lib/off-season";
+import { homeVisuals } from "@/lib/home-visuals";
 
 export const Route = createFileRoute("/off-season")({
   head: () => ({ meta: [
@@ -21,7 +21,7 @@ function OffSeasonPage() {
   return <div className="min-h-screen bg-card">
     <SiteHeader />
     <main className="offs-page">
-      <header className="offs-hero" style={{ backgroundImage: `url(${canoe.url})` }}>
+      <header className="offs-hero" style={{ backgroundImage: `url(${homeVisuals.canoe.url})` }}>
         <div>
           <p className="offs-eyebrow">NaTAA Gambia · All Year Round</p>
           <h1 className="font-display">The Seasons Change.<br /><em>The Magic Remains.</em></h1>
@@ -73,7 +73,7 @@ function OffSeasonPage() {
         </div>
         <p className="offs-sources">Climate reference: Government of The Gambia · Tourism season: Policy Framework Diagnostic Report 2024. Confirm seasonal access and operating arrangements before travelling.</p>
       </section>
-      <ImageCredits entries={[{ label: "Off-season imagery", credit: offSeasonCredit }]} />
+      <ImageCredits entries={offSeasonCredits} />
     </main>
     <HomeFooter />
   </div>;
