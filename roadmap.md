@@ -395,3 +395,7 @@
 ## Phone layout (22 Dec 2026)
 - [x] Full-bleed homepage cover with local fade, Explore box only when open, larger logo.
 - [x] Swipeable highlights, card rows and filter rows on phones; tighter spacing; verified at 360–1280 wide.
+
+## Two cards per row on phones (22 Dec 2026)
+- [x] Shared phone rules: two photographic cards per row, compact text, labels and credits across listings.
+- [x] Swipe rows show two cards at once; verified at 360, 390 and 430 wide.

@@ -7228,10 +7228,10 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
 /* Phones: short collections swipe sideways inside their own row; the page itself never scrolls sideways.
    Collections of more than 12 items (directories) stay as vertical lists. */
 @media (max-width: 767px) {
-  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .ht-plan-grid, .rt-dest-list, .rt-cols, .bird-featured-grid, .reading-grid, .offs-why, .dx-grid, .trip-perks, .ribbon-grid, .rg-highlights, .rg-services, .rt-places, .ch-pillars, .ch-trails, .hsc-home-grid, .rt-cat-grid, .roof-facts, .nature-values, .nature-entry-grid, .exp-pillars, .signature-card-grid):not(:has(> :nth-child(13))) {
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .ht-plan-grid, .rt-dest-list, .rt-cols, .bird-featured-grid, .reading-grid, .offs-why, .dx-grid, .trip-perks, .rg-highlights, .rg-services, .rt-places, .ch-pillars, .ch-trails, .hsc-home-grid, .rt-cat-grid, .roof-facts, .nature-values, .nature-entry-grid, .exp-pillars, .signature-card-grid):not(:has(> :nth-child(13))) {
     display: flex; flex-flow: row nowrap; align-items: stretch; gap: 12px; width: auto; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 6px; -webkit-overflow-scrolling: touch;
   }
-  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .ht-plan-grid, .rt-dest-list, .rt-cols, .bird-featured-grid, .reading-grid, .offs-why, .dx-grid, .trip-perks, .ribbon-grid, .rg-highlights, .rg-services, .rt-places, .ch-pillars, .ch-trails, .hsc-home-grid, .rt-cat-grid, .roof-facts, .nature-values, .nature-entry-grid, .exp-pillars, .signature-card-grid):not(:has(> :nth-child(13))) > * {
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .ht-plan-grid, .rt-dest-list, .rt-cols, .bird-featured-grid, .reading-grid, .offs-why, .dx-grid, .trip-perks, .rg-highlights, .rg-services, .rt-places, .ch-pillars, .ch-trails, .hsc-home-grid, .rt-cat-grid, .roof-facts, .nature-values, .nature-entry-grid, .exp-pillars, .signature-card-grid):not(:has(> :nth-child(13))) > * {
     flex: 0 0 min(78vw, 320px); width: auto; min-width: 0; max-width: none; margin: 0; scroll-snap-align: start;
   }
 }
@@ -7252,4 +7252,132 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   .home-page main > .nataa-standards { padding-top: 40px; padding-bottom: 40px; }
   .home-page main > .home-newsletter { padding-top: 36px; }
   .home-page main > .dg-section { padding-top: 28px; padding-bottom: 28px; }
+}
+
+/* Phones: photographic cards sit two per row, photo first, with compact text (shared across every listing). */
+@media (max-width: 767px) {
+  :root :is(.sa-grid, .ribbon-grid, .roof-grid.ribbon-grid, .theme-grid, .tp-grid, .exp-tiles, .sgb-places-grid, .wld-animal-grid, .bird-grid, .chl-moments, .rt-path-grid, .ttd-guides, .cie-tiles, .ch-entry-grid) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  :root :is(.sa-grid, .ribbon-grid, .theme-grid, .tp-grid, .exp-tiles, .sgb-places-grid, .wld-animal-grid, .bird-grid, .chl-moments) > * { min-width: 0; }
+  /* Place cards */
+  :root .sa-card.sa-card--ref { aspect-ratio: auto; border-radius: 14px; }
+  :root .sa-card--ref .sa-card-img { flex: 0 0 auto; aspect-ratio: 4 / 3; border-radius: 14px 14px 0 0; }
+  :root .sa-card.sa-card--ref .sa-card-img img.sa-mark { width: 44px; top: 8px; right: 8px; }
+  :root .sa-card--ref .sa-card-body { flex: 1 1 auto; align-content: start; gap: 3px; padding: 8px 10px 10px; }
+  :root .sa-card--ref .sa-meta { position: static; min-height: 0; }
+  :root .sa-card--ref .sa-card-body { position: static; }
+  :root .sa-card--ref .sa-type { position: absolute; top: 8px; left: 8px; z-index: 2; max-width: calc(100% - 64px); padding: 2px 8px; overflow: hidden; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+  :root .sa-card--ref .sa-id { font-size: 10.5px; font-weight: 600; }
+  :root .sa-card--ref .sa-main-row { gap: 6px; align-items: start; }
+  :root .sa-card--ref .sa-text { gap: 2px; }
+  :root .sa-card--ref .sa-card-body strong { font-size: 13.5px; line-height: 1.22; }
+  :root .sa-card--ref .sa-card-body small { display: flex; align-items: center; gap: 3px; font-size: 11px; }
+  :root .sa-card--ref .sa-card-body small svg { flex: none; width: 12px; height: 12px; }
+  :root .sa-card--ref .sa-card-body em { display: none; }
+  :root .sa-card--ref .sa-card-body .sa-tier { width: 26px; height: 26px; padding: 0; border: 0; }
+  :root .sa-card--ref .sa-card-body .sa-tier svg { width: 26px; height: 26px; }
+  /* Theme gateways */
+  :root .theme-card { border-radius: 14px; border-top-width: 4px; }
+  :root .theme-card figure { aspect-ratio: 4 / 3; }
+  :root .theme-card .theme-icon { top: -17px; right: 10px; width: 34px; height: 34px; border-width: 2px; border-radius: 10px; }
+  :root .theme-card .theme-icon svg { width: 17px; height: 17px; }
+  :root .theme-card-body { padding: 20px 10px 10px; }
+  :root .theme-card-heading { min-height: 0; }
+  :root .theme-card-body h2 { font-size: 14px; line-height: 1.2; }
+  :root .theme-card-body p { display: -webkit-box; margin: 4px 0 8px; overflow: hidden; font-size: 11.5px; line-height: 1.35; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+  :root .theme-card > .theme-credit { padding: 5px 10px; overflow: hidden; font-size: 8.5px; line-height: 1.3; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (max-width: 767px) {
+  :root .theme-num { top: 8px; left: 8px; padding: 3px 7px; font-size: 9px; }
+  :root .theme-count { padding-top: 8px; font-size: 11px; }
+  :root .theme-count > span { padding: 3px 8px; }
+  :root .theme-count svg { width: 24px; height: 24px; padding: 6px; }
+  /* Top picks, experiences, challenge moments, Senegambia places, birds */
+  :root .tp-grid .tp-card { border-radius: 14px; }
+  :root .tp-grid .tp-card-body { gap: 3px; padding: 8px 10px 10px; }
+  :root .tp-grid .tp-card h3 { font-size: 14px; }
+  :root .exp-tiles .exp-tile > div:not(.labelled-media) { gap: 2px; padding: 8px 10px 10px; }
+  :root .exp-tiles .exp-tile span { font-size: 9.5px; }
+  :root .exp-tiles .exp-tile strong { font-size: 13.5px; line-height: 1.22; }
+  :root .exp-tiles .exp-tile em, :root .tp-grid .tp-card-body p, :root .sgb-places-grid .sgb-place p:not(.sgb-time), :root .chl-moments .chl-moment small { display: -webkit-box; overflow: hidden; font-size: 11.5px; line-height: 1.35; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+  :root .chl-moments .chl-moment > div { gap: 4px; padding: 8px 10px 10px; }
+  :root .chl-moments .chl-moment strong { font-size: 13.5px; line-height: 1.22; }
+  :root .sgb-places-grid .sgb-place > .sgb-photo img { height: auto; aspect-ratio: 4 / 3; }
+  :root .sgb-places-grid .sgb-place > div { padding: 8px 10px 10px; }
+  :root .sgb-places-grid .sgb-place h3 { font-size: 14px; line-height: 1.22; }
+  :root .bird-grid .bird-card { padding: 12px; }
+  :root .bird-grid .bird-card-heading { gap: 6px; margin-top: 8px; }
+  :root .bird-grid .bird-card-heading > svg { width: 18px; height: 18px; }
+  :root .bird-grid .bird-card h3 { font-size: 14.5px; line-height: 1.2; }
+  /* Photo credits stay under every photograph, on one compact line. */
+  :root :is(.sa-grid, .ribbon-grid, .theme-grid, .tp-grid, .exp-tiles, .sgb-places-grid, .wld-animal-grid, .chl-moments) figcaption { overflow: hidden; font-size: 8.5px; line-height: 1.3; text-overflow: ellipsis; white-space: nowrap; }
+}
+@media (max-width: 767px) {
+  /* Category and registry labels on photographs shrink with the cards. */
+  :root .card-labels { inset: 6px 6px auto; column-gap: 6px; }
+  :root .card-labels .category-label { padding: 2px 7px; font-size: 9.5px; line-height: 1.25; }
+  :root .card-labels .registry-badge { padding: 2px 7px 2px 3px; gap: 3px; font-size: 9.5px; }
+  :root .card-labels .registry-badge svg { width: 15px; height: 15px; }
+  :root .tp-grid .tp-frame { aspect-ratio: 4 / 3; }
+  :root .tp-grid .tp-nav { width: 26px; height: 26px; }
+  :root .tp-grid .tp-nav svg { width: 16px; height: 16px; }
+  :root .tp-grid :is(.tp-count, .tp-area-tag) { bottom: 6px; padding: 2px 7px; font-size: 9.5px; }
+  :root .tp-grid .tp-count { right: 6px; }
+  :root .tp-grid .tp-area-tag { left: 6px; max-width: calc(100% - 52px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  :root .tp-grid .tp-gallery figcaption { padding: 3px 10px 0; }
+  :root .tp-grid .tp-badges { gap: 4px; }
+  :root .tp-grid :is(.tp-cat, .tp-hot, .tp-new, .tp-verified, .tp-partner-badge) { padding: 2px 7px; font-size: 10px; }
+  :root .tp-grid .tp-card-body .tp-meta { display: flex; font-size: 10.5px; -webkit-line-clamp: none; }
+  :root .tp-grid .tp-meta svg { width: 11px; height: 11px; }
+  :root .tp-grid .tp-go { margin-top: 2px; font-size: 11.5px; line-height: 1.25; }
+  :root .tp-grid .tp-go svg { flex: none; width: 13px; height: 13px; }
+}
+@media (max-width: 767px) {
+  :root .wld-animal-grid .wld-animal > div { padding: 10px; }
+  :root .wld-animal-grid .wld-animal h3 { margin: 4px 0; font-size: 16px; line-height: 1.2; overflow-wrap: anywhere; }
+  :root .wld-animal-grid .wld-animal p { font-size: 11.5px; line-height: 1.35; }
+  :root .wld-animal-grid .wld-animal .wld-mode { font-size: 10px; }
+  :root .wld-animal-grid .wld-animal details { margin-top: 8px; padding-top: 8px; }
+  :root .wld-animal-grid .wld-animal summary, :root .wld-animal-grid .wld-animal details a { font-size: 11.5px; }
+  :root .chl-moments .chl-moment button { max-width: 100%; height: auto; min-height: 32px; padding: 5px 8px; gap: 5px; font-size: 11px; line-height: 1.2; text-align: left; white-space: normal; }
+  :root .chl-moments .chl-moment button svg { flex: none; width: 14px; height: 14px; }
+  :root .chl-moments .chl-more { font-size: 11.5px; }
+  /* Swipe rows: photographic cards narrow so two show at once. */
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .bird-featured-grid, .dx-grid, .rt-places, .hsc-home-grid, .rt-cat-grid, .signature-card-grid, .rg-highlights):not(:has(> :nth-child(13))) > *:has(img, picture) { flex-basis: min(46vw, 210px); }
+}
+@media (max-width: 767px) {
+  /* Swipe-row cards: compact headings, copy and padding so the photograph leads. */
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .bird-featured-grid, .dx-grid, .rt-places, .hsc-home-grid, .rt-cat-grid, .signature-card-grid, .rg-highlights):not(:has(> :nth-child(13))) > *:has(img, picture) :is(h2, h3, h4) { font-size: 15px; line-height: 1.2; letter-spacing: 0; overflow-wrap: anywhere; }
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .bird-featured-grid, .dx-grid, .rt-places, .hsc-home-grid, .rt-cat-grid, .signature-card-grid, .rg-highlights):not(:has(> :nth-child(13))) > *:has(img, picture) :is(p, em, small, li, time) { font-size: 11.5px; line-height: 1.4; }
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .bird-featured-grid, .dx-grid, .rt-places, .hsc-home-grid, .rt-cat-grid, .signature-card-grid, .rg-highlights):not(:has(> :nth-child(13))) > *:has(img, picture) > div:not(:has(img, picture)), :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .bird-featured-grid, .dx-grid, .rt-places, .hsc-home-grid, .rt-cat-grid, .signature-card-grid, .rg-highlights):not(:has(> :nth-child(13))) > *:has(img, picture) > a > div:not(:has(img, picture)) { padding: 10px; }
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .bird-featured-grid, .dx-grid, .rt-places, .hsc-home-grid, .rt-cat-grid, .signature-card-grid, .rg-highlights):not(:has(> :nth-child(13))) > *:has(img, picture) figcaption { font-size: 8.5px; line-height: 1.3; }
+  :root .hw-essentials .hw-cards > .hw-card { flex-basis: min(74vw, 300px); }
+}
+@media (max-width: 550px) {
+  :root .sa-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  :root .sa-tools .sa-search { grid-column: 1 / -1; }
+}
+@media (max-width: 767px) {
+  :root .rt-path-grid .rt-path-card { min-height: 11rem; border-radius: 14px; }
+  :root .rt-path-grid .rt-path-card > span { min-width: 0; padding: 10px; }
+  :root .rt-path-grid .rt-path-card strong { font-size: 15px; line-height: 1.2; overflow-wrap: anywhere; }
+  :root .rt-path-grid .rt-path-card :is(span, em) { font-size: 11.5px; line-height: 1.35; }
+  :root .ttd-guides .ttd-guide div:not(.labelled-media):not(.card-labels) { padding: 8px 10px 10px; }
+  :root .ttd-guides .ttd-guide strong { font-size: 13.5px; line-height: 1.22; }
+  :root .ttd-guides .ttd-guide :is(span, em, p):not(.category-label) { font-size: 11.5px; line-height: 1.35; }
+  :root .cie-tiles .cie-tile > a { border-radius: 14px; }
+  :root .cie-tiles .cie-tile img { height: auto; aspect-ratio: 4 / 3; }
+  :root .cie-tiles .cie-tile-body { padding: 8px 10px 10px; }
+  :root .cie-tiles .cie-tile-body small { font-size: 9.5px; }
+  :root .cie-tiles .cie-tile-body strong { margin: 3px 0; font-size: 13.5px; line-height: 1.22; }
+  :root .cie-tiles .cie-tile-body em, :root .ch-entry-grid .ch-entry-body > span { display: -webkit-box; overflow: hidden; font-size: 11.5px; line-height: 1.35; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+  :root .cie-tiles .cie-tile figcaption { overflow: hidden; font-size: 8.5px; text-overflow: ellipsis; white-space: nowrap; }
+  :root .ch-entry-grid .ch-entry-card { border-radius: 14px; }
+  :root .ch-entry-grid .ch-entry-photo .site-photo img, :root .ch-entry-grid .ch-entry-photo .site-photo-awaiting { aspect-ratio: 4 / 3; }
+  :root .ch-entry-grid .ch-entry-photo .site-photo-awaiting { padding: 10px; }
+  :root .ch-entry-grid .ch-entry-photo .site-photo figcaption { min-height: 0; padding: 3px 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  :root .ch-entry-grid .ch-entry-body { gap: 4px; padding: 8px 10px 10px; }
+  :root .ch-entry-grid .ch-entry-body > p { font-size: 9.5px; }
+  :root .ch-entry-grid .ch-entry-body h3 { font-size: 14.5px; line-height: 1.2; overflow-wrap: anywhere; }
+  :root .ch-entry-grid .ch-entry-body :is(small, a) { font-size: 11px; }
+  :root .ch-entry-grid .ch-entry-body h3 a { font-size: inherit; }
 }
