@@ -1,34 +1,35 @@
-import { CardLabels } from "@/components/tourism/CardLabels";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
-import { ttdCollections, ttdCredit, ttdSections } from "@/lib/things-to-do";
+import { thingsToDoCategories, thingsToDoTagline } from "@/lib/navigation";
 
 export const Route = createFileRoute("/things-to-do/")({
   head: () => ({ meta: [
-    { title: "Things to Do & See | NaTAA Gambia" },
-    { name: "description", content: "Find your next experience in The Gambia: beaches, birdwatching, boat trips, markets, food, music and more." },
-    { property: "og:title", content: "Things to Do & See — NaTAA Gambia" },
+    { title: "Things to Do in The Gambia | NaTAA Gambia" },
+    { name: "description", content: "Choose how you want to spend your time in The Gambia: beach and coast, nature and wildlife, adventure, wellness, dining, sports, family activities and more." },
+    { property: "og:title", content: "Things to Do — NaTAA Gambia" },
     { property: "og:description", content: "From the Atlantic coast to the River Gambia and beyond. Come. Experience. Belong." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
-  component: TtdLanding,
+  component: ThingsToDo,
 });
 
-function TtdLanding() {
+/** The only Things to Do landing: the same categories, order and photos as the Things to Do menu. */
+function ThingsToDo() {
   return <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main">
     <Link to="/" className="editorial-back"><ArrowLeft />Home</Link>
-    <div className="directory-intro">
+    <header className="ttd-now-head">
       <p className="section-number">03 / Things to Do</p>
-      <div className="directory-title-row"><div><h1>Things to Do & See</h1><p className="directory-lede">Find your next experience, from the Atlantic coast to the River Gambia and beyond.</p></div><div className="collection-count"><strong>{ttdCollections.length}</strong><span>collections</span></div></div>
-    </div>
-    {ttdSections.map(s => <section key={s.slug} className="ttd-section">
-      <h2>{s.label}</h2><p>{s.sub}</p>
-      <div className="ttd-thumbs">{ttdCollections.filter(c => c.section === s.slug).map(c => <figure key={c.slug} className="ttd-thumb">
-        <Link to="/things-to-do/$collection" params={{ collection: c.slug }} aria-label={`Open ${c.title}`}><img src={c.image} alt={c.title} loading="lazy" width={600} height={600} /><CardLabels label={c.title} /><strong>{c.title}</strong></Link>
-        <figcaption>{ttdCredit(c)}</figcaption>
-      </figure>)}</div>
-    </section>)}
+      <h1>Things to Do</h1>
+      <p>{thingsToDoTagline}</p>
+    </header>
+    <nav className="ttd-now-grid" aria-label="Things to Do categories">
+      {thingsToDoCategories.map((category, index) => <Link key={category.title} to={category.to} className="ttd-now-card">
+        <img src={category.image} alt="" width={800} height={600} loading={index < 4 ? "eager" : "lazy"} />
+        <strong>{category.title}</strong>
+      </Link>)}
+    </nav>
+    <p className="ttd-now-credit">Photos are credited on each category page.</p>
     <p className="collection-signoff">Come. Experience. Belong.</p>
   </main></div>;
 }

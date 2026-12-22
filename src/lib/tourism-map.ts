@@ -8,7 +8,11 @@ export const mapThemes = allThemes.map(t => ({ slug: t.slug, name: t.name, keys:
 type Point = { type: string; lat: number | null; lng: number | null };
 const table = points as Record<string, Point>;
 
-export type MapPlace = { site: TourismSite; type: string; lat: number; lng: number };
+/** `themeSlugs` holds every theme a place belongs to; the first one gives its pin colour, icon and label. */
+export type MapPlace = { site: TourismSite; type: string; lat: number; lng: number; themeSlugs: string[]; themeName: string; themeNum: number; thumb: string | null };
+
+/** The country view never depends on which places are currently shown. */
+export const gambiaBounds: [[number, number], [number, number]] = [[13.05, -16.85], [13.85, -13.75]];
 
 function placeType(raw?: string) {
   return !raw || raw.includes("requires review") ? "Other places" : raw;
@@ -19,7 +23,10 @@ export const mapPlaces: MapPlace[] = tourismSites.flatMap(site => {
   const p = table[site.key];
   const lat = p?.lat ?? site.coords?.[0];
   const lng = p?.lng ?? site.coords?.[1];
-  return lat != null && lng != null ? [{ site, type: placeType(p?.type), lat, lng }] : [];
+  if (lat == null || lng == null) return [];
+  const themes = allThemes.filter(theme => theme.categories.some(category => category.siteKeys.includes(site.key)));
+  const first = themes[0];
+  return [{ site, type: placeType(p?.type), lat, lng, themeSlugs: themes.map(theme => theme.slug), themeName: first?.name ?? "Tourism site", themeNum: first?.num ?? 0, thumb: site.photos[0]?.url ?? null }];
 });
 
 export const mapTypes = [...new Set(mapPlaces.map(p => p.type))].sort((a, b) => a === "Other places" ? 1 : b === "Other places" ? -1 : a.localeCompare(b));
@@ -44,10 +51,17 @@ export function distanceKm(a: [number, number], b: [number, number]) {
 export type MapFilters = { q?: string | undefined; tier?: string | undefined; region?: string | undefined; type?: string | undefined; theme?: string | undefined };
 export function filterPlaces(f: MapFilters) {
   const q = f.q?.trim().toLowerCase();
-  return mapPlaces.filter(({ site, type }) =>
-    matchesSiteQuery(site, q ?? "", site.locality ?? "") &&
+  return mapPlaces.filter(({ site, type, themeName }) =>
+    matchesSiteQuery(site, q ?? "", `${site.locality ?? ""} ${site.region ?? ""} ${themeName}`) &&
     (!f.tier || site.classification === f.tier) &&
     (!f.region || site.region === f.region) &&
     (!f.type || type === f.type) &&
     (!f.theme || !!mapThemes.find(t => t.slug === f.theme)?.keys.has(site.key)));
+}
+
+/** Legend and category menu share the themes that have mapped places, in the supplied theme order. */
+export const mapLegend = allThemes.filter(theme => mapPlaces.some(place => place.themeSlugs.includes(theme.slug))).map(theme => ({ slug: theme.slug, name: theme.name, num: theme.num }));
+
+export function placeWhere(place: MapPlace) {
+  return [place.site.locality, place.site.region].filter(Boolean).join(", ");
 }

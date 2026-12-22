@@ -25,6 +25,21 @@ describe("tourism map", () => {
     expect(mapThemeOptions.every(theme => theme.count > 0)).toBe(true);
     for (const theme of mapThemeOptions) expect(filterPlaces({ theme: theme.slug })).toHaveLength(theme.count);
   });
+  it("combines search, region and category, and returns nothing when they disagree", () => {
+    const theme = mapThemeOptions[0]!;
+    const sample = filterPlaces({ theme: theme.slug })[0]!;
+    const region = sample.site.region;
+    const both = filterPlaces({ theme: theme.slug, region });
+    expect(both.length).toBeGreaterThan(0);
+    expect(both.every(place => place.site.region === region && place.themeSlugs.includes(theme.slug))).toBe(true);
+    expect(filterPlaces({ q: sample.site.title, theme: theme.slug, region }).some(place => place.site.key === sample.site.key)).toBe(true);
+    expect(filterPlaces({ q: "zzz-no-such-place", region })).toEqual([]);
+  });
+  it("lists a place under every category it belongs to", () => {
+    const multi = mapPlaces.find(place => place.themeSlugs.length > 1);
+    expect(multi).toBeDefined();
+    for (const slug of multi!.themeSlugs) expect(filterPlaces({ theme: slug }).some(place => place.site.key === multi!.site.key)).toBe(true);
+  });
   it("measures distance Banjul to Janjanbureh roughly", () => {
     const d = distanceKm([13.4549, -16.579], [13.5357, -14.7656]);
     expect(d).toBeGreaterThan(180);

@@ -2,17 +2,17 @@ import { fireEvent, render, screen, within, cleanup } from "@testing-library/rea
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { SiteHeader } from "@/components/SiteHeader";
 import { allTabs } from "@/lib/navigation";
-import { collections } from "@/lib/culture";
 
 vi.mock("@tanstack/react-router", () => ({ Link: ({ children, to, params, onClick, "aria-label": label }: { children: React.ReactNode; to?: string; params?: Record<string, string>; onClick?: React.MouseEventHandler<HTMLAnchorElement>; "aria-label"?: string }) => {
   let href = to ?? "/";
   for (const [key, value] of Object.entries(params ?? {})) href = href.replace(`$${key}`, value);
   return <a href={href} onClick={onClick} aria-label={label}>{children}</a>;
-}, useRouterState: () => "/" }));
+}, useRouterState: () => "/", useRouter: () => ({ navigate: () => Promise.resolve(), history: { back: () => undefined } }) }));
 afterEach(cleanup);
 
 describe("Photo dropdown interactions", () => {
-  for (const tab of allTabs) {
+  // Culture & Heritage opens its own page first (owner rule), so it has no dropdown to exercise.
+  for (const tab of allTabs.filter(item => item.slug !== "culture-heritage")) {
     it(`opens, selects or links the first category and closes ${tab.label}`, () => {
       render(<SiteHeader />);
       const trigger = screen.getAllByRole("button", { name: tab.label })[0];
@@ -29,14 +29,12 @@ describe("Photo dropdown interactions", () => {
       expect(trigger.getAttribute("aria-expanded")).toBe("false");
     });
   }
-  it("links all eleven Culture & Heritage cards to their own collections", () => {
+  it("opens the Culture & Heritage page instead of a dropdown", () => {
     render(<SiteHeader />);
-    fireEvent.click(screen.getAllByRole("button", { name: "Culture & Heritage" })[0] ?? (() => { throw new Error("Missing trigger"); })());
-    const panel = screen.getByRole("region", { name: "Culture & Heritage categories" });
-    expect(within(panel).getAllByRole("link")).toHaveLength(11);
-    for (const collection of collections) {
-      expect(within(panel).getByRole("link", { name: `Open ${collection.name}` }).getAttribute("href")).toBe(`/culture-heritage/${collection.slug}`);
-    }
+    const trigger = screen.getAllByRole("button", { name: "Culture & Heritage" })[0] ?? (() => { throw new Error("Missing trigger"); })();
+    fireEvent.click(trigger);
+    expect(trigger.getAttribute("aria-expanded")).toBe("false");
+    expect(screen.queryByRole("region", { name: "Culture & Heritage categories" })).toBeNull();
   });
   it("opens the dedicated Nature & Wildlife discovery page from Things to Do", () => {
     render(<SiteHeader />);
@@ -62,7 +60,7 @@ describe("Photo dropdown interactions", () => {
     render(<SiteHeader />);
     fireEvent.click(screen.getAllByRole("button", { name: "Experience The Gambia" })[0] ?? (() => { throw new Error("Missing trigger"); })());
     const panel = screen.getByRole("region", { name: "Experience The Gambia categories" });
-    for (const [name, href] of [["Cultural Immersive Experiences", "/experience/cultural-immersive"], ["Regenerative Experiences", "/experience"], ["The Smiling Coast Experience", "/experience/smiling-coast"]]) {
+    for (const [name, href] of [["Cultural Immersive Experiences", "/experience/cultural-immersive"], ["Regenerative Experiences", "/experience/regenerative"], ["The Smiling Coast Experience", "/experience/smiling-coast"]]) {
       expect(within(panel).getByRole("link", { name: `Open ${name}` }).getAttribute("href")).toBe(href);
     }
   });

@@ -192,6 +192,11 @@ export const visitTab: NavTab = {
 
 export const allTabs = [...leftTabs, ...rightTabs, visitTab];
 
+const thingsToDoTab = leftTabs.find(tab => tab.slug === "things-to-do");
+export const thingsToDoTagline = thingsToDoTab?.tagline ?? "";
+/** The Things to Do landing shows exactly the menu's categories, so the two can never drift apart. */
+export const thingsToDoCategories = (thingsToDoTab?.groups ?? []).flatMap(group => group.to ? [{ title: group.title, to: group.to, image: group.image }] : []);
+
 export const topThingsToDo = [
   { title: "Road Trips", image: tt0.url },
   { title: "Neighbourhood & Town Walk", image: tt1.url },
