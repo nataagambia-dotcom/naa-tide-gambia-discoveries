@@ -35,6 +35,7 @@ Existing visitors’ saved trips and achievements remain in browser storage; vis
 4. `cd cms && bun install`
 5. `bun run migrate` — creates only the dedicated `nataa_cms` schema.
 6. `bun run seed` — reads the existing 31 JSON sources; inserts only missing collections; never overwrites drafts or republishes removed content.
+   After the website's built-in files change (for example a photo audit), `node cli.mjs refresh` brings unedited, not-live collections up to date (the earlier copy is kept as a version; edited or live collections are reported and left alone; identities must be unchanged), then `node cli.mjs media-refresh` updates the photo records: same photo at a new size keeps its record, new photos are added, unused records are kept and marked. Take a snapshot first.
 7. `bun run verify` — validates source bytes/checksums and semantic equality. Its `ok` covers originals; `draftEqual`/`publishedEqual` report whether copies have subsequently changed.
 8. `node cli.mjs media-seed` — retains pointers and credited photo references.
 9. If you have the Phase 1 media archive, safely extract its `media/lovable-hosted/` subtree outside the repository. Supply that subtree root to `node cli.mjs media-attach /private/extracted/media/lovable-hosted`. It expects `src/assets/...` beneath that root. `node cli.mjs media-verify` checks actual files.

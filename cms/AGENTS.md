@@ -5,3 +5,4 @@
 - AI (`lib/ai.mjs`) only creates proposals; approval saves a draft, never publishes. Provider keys come from environment variables only, one driver per provider. Why: owner reviews every AI change and must not be locked to a provider.
 - Every privileged API authenticates, checks server-side permissions and validates CSRF/origin on writes. Never add public default credentials or expose private content to visitors.
 - Preserve source bytes, permanent identities, coordinates, credits and nested relationships. Restore standard backups only into empty isolated databases; uploaded originals are private, unmodified files.
+- When `src/data` files change, bring the CMS copies up to date with `cli.mjs refresh` then `media-refresh` after a snapshot; it must skip edited or live collections, keep the earlier copy as a version and never delete media rows. Why: stale copies would override corrected content once a collection goes live.

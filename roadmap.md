@@ -406,3 +406,4 @@
 - [ ] Check the about 20 food, experience, top-pick and culture photos flagged as possibly taken outside The Gambia (see NaTAA-image-audit.xlsx).
 - [ ] Review the menu, planner, halal, vegan, chefs, wildlife, West Africa and Beyond image folders one by one.
 - [ ] Waits on the owner: authentic photographs for 97 places, 8 town covers and the festival cover.
+- [x] CMS copies of the nine photo collections refreshed from the audited files (22 Dec 2026): 915 photo records, 54 unused ones kept and marked.
