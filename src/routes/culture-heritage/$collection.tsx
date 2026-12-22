@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, useLocation } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { HeritagePhoto } from "@/components/culture/HeritagePhoto";
@@ -37,34 +37,36 @@ export const Route = createFileRoute("/culture-heritage/$collection")({
   component: CollectionPage,
 });
 
-function EntryCard({ record }: { record: HeritageRecord }) {
+function EntryCard({ record, filters }: { record: HeritageRecord; filters: CollectionFilters }) {
+  const { state } = useLocation();
   return (
     <article className="ch-entry-card">
-      <Link to="/heritage/$entryId" params={{ entryId: record.entryId }} className="ch-entry-photo" aria-label={`Discover ${record.title}`}>
+      <Link to="/heritage/$entryId" params={{ entryId: record.entryId }} state={{ ...state, cultureCollectionReturn: filters }} className="ch-entry-photo" aria-label={`Discover ${record.title}`}>
         <HeritagePhoto photo={record.photos[0]} title={record.title} creditLinked={false} />
       </Link>
       <div className="ch-entry-body">
         <p>{record.reference || record.topic}</p>
-        <h3><Link to="/heritage/$entryId" params={{ entryId: record.entryId }}>{record.title}</Link></h3>
+        <h3><Link to="/heritage/$entryId" params={{ entryId: record.entryId }} state={{ ...state, cultureCollectionReturn: filters }}>{record.title}</Link></h3>
         <span>{record.description}</span>
         <small>{record.location || "Location awaiting confirmation"}</small>
-        <Link to="/heritage/$entryId" params={{ entryId: record.entryId }} className="ch-entry-link" aria-label={`Read about ${record.title}`}>Discover this story <ArrowRight aria-hidden="true" /></Link>
+        <Link to="/heritage/$entryId" params={{ entryId: record.entryId }} state={{ ...state, cultureCollectionReturn: filters }} className="ch-entry-link" aria-label={`Read about ${record.title}`}>Discover this story <ArrowRight aria-hidden="true" /></Link>
       </div>
     </article>
   );
 }
 
-function EntryGroup({ title, records }: { title: string; records: HeritageRecord[] }) {
+function EntryGroup({ title, records, filters }: { title: string; records: HeritageRecord[]; filters: CollectionFilters }) {
   if (records.length === 0) return null;
   return (
     <section className="ch-entry-group" aria-labelledby={`group-${title.toLowerCase().replaceAll(" ", "-")}`}>
       <h2 id={`group-${title.toLowerCase().replaceAll(" ", "-")}`}>{title}</h2>
-      <div className="ch-entry-grid">{records.map(record => <EntryCard key={record.entryId} record={record} />)}</div>
+      <div className="ch-entry-grid">{records.map(record => <EntryCard key={record.entryId} record={record} filters={filters} />)}</div>
     </section>
   );
 }
 
 function CollectionPage() {
+  const { state } = useLocation();
   const { collection: slug } = Route.useParams();
   const filters = Route.useSearch();
   const navigate = Route.useNavigate();
@@ -81,7 +83,7 @@ function CollectionPage() {
   const update = (key: "topic" | "q", value: string) => {
     const next: CollectionFilters = { ...filters };
     if (value) next[key] = value; else delete next[key];
-    void navigate({ search: next, replace: key === "q" });
+    void navigate({ search: next, state, replace: key === "q" });
   };
 
   return (
@@ -90,7 +92,7 @@ function CollectionPage() {
       <main className="ch-main ch-focus" style={{ "--ch-accent": collectionColour(collection.slug) } as CSSProperties}>
         <CultureAtmosphere />
         <div className="ch-focus-content">
-          <Link to="/culture-heritage" className="ch-back"><ArrowLeft aria-hidden="true" />All cultural collections</Link>
+          <Link to="/culture-heritage" search={state.cultureLandingReturn ?? {}} className="ch-back"><ArrowLeft aria-hidden="true" />All cultural collections</Link>
 
           <section className="ch-collection-banner" aria-labelledby="collection-title">
             <div className="ch-banner-copy">
@@ -126,18 +128,18 @@ function CollectionPage() {
           {shown.length > 0 ? (
             showPeoplesGroups ? (
               <div className="ch-peoples-groups">
-                <EntryGroup title="Peoples" records={peoplesGroups.peoples} />
-                <EntryGroup title="Languages" records={peoplesGroups.languages} />
-                <EntryGroup title="More heritage connections" records={peoplesGroups.ungrouped} />
+                <EntryGroup title="Peoples" records={peoplesGroups.peoples} filters={filters} />
+                <EntryGroup title="Languages" records={peoplesGroups.languages} filters={filters} />
+                <EntryGroup title="More heritage connections" records={peoplesGroups.ungrouped} filters={filters} />
               </div>
             ) : (
-              <div className="ch-entry-grid">{shown.map(record => <EntryCard key={record.entryId} record={record} />)}</div>
+              <div className="ch-entry-grid">{shown.map(record => <EntryCard key={record.entryId} record={record} filters={filters} />)}</div>
             )
           ) : (
             <div className="ch-empty">
               <h2>No records match this search</h2>
               <p>No verified entries are assigned to this topic yet. This is a research gap, not a cultural description.</p>
-              <button type="button" onClick={() => void navigate({ search: {} })}><X aria-hidden="true" />Clear this collection’s filters</button>
+              <button type="button" onClick={() => void navigate({ search: {}, state })}><X aria-hidden="true" />Clear this collection’s filters</button>
             </div>
           )}
 

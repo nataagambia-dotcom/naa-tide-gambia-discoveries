@@ -95,6 +95,7 @@ import { Route as TravelNewsSlugRouteImport } from './routes/travel-news/$slug'
 import { Route as WondersHiddenIslandsRouteImport } from './routes/wonders/hidden-islands'
 import { Route as WondersRoofsOfTheGambiaRouteImport } from './routes/wonders/roofs-of-the-gambia'
 import { Route as ApiCmsSplatRouteImport } from './routes/api/cms/$'
+import { Route as ExperienceRegenerativeIndexRouteImport } from './routes/experience/regenerative/index'
 import { Route as ExperienceRegenerativeCategoryRouteImport } from './routes/experience/regenerative/$category'
 import { Route as ExperienceTraditionalCollectionRouteImport } from './routes/experience/traditional/$collection'
 import { Route as ThingsToDoCollectionGuideRouteImport } from './routes/things-to-do/$collection_.$guide'
@@ -541,6 +542,12 @@ const ApiCmsSplatRoute = ApiCmsSplatRouteImport.update({
   path: '/api/cms/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ExperienceRegenerativeIndexRoute =
+  ExperienceRegenerativeIndexRouteImport.update({
+    id: '/experience/regenerative/',
+    path: '/experience/regenerative/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ExperienceRegenerativeCategoryRoute =
   ExperienceRegenerativeCategoryRouteImport.update({
     id: '/experience/regenerative/$category',
@@ -673,6 +680,7 @@ export interface FileRoutesByFullPath {
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
+  '/experience/regenerative/': typeof ExperienceRegenerativeIndexRoute
   '/api/public/content/$collection': typeof ApiPublicContentCollectionRoute
   '/api/public/live-content/$file': typeof ApiPublicLiveContentFileRoute
   '/api/public/media/$file': typeof ApiPublicMediaFileRoute
@@ -768,6 +776,7 @@ export interface FileRoutesByTo {
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
+  '/experience/regenerative': typeof ExperienceRegenerativeIndexRoute
   '/api/public/content/$collection': typeof ApiPublicContentCollectionRoute
   '/api/public/live-content/$file': typeof ApiPublicLiveContentFileRoute
   '/api/public/media/$file': typeof ApiPublicMediaFileRoute
@@ -864,6 +873,7 @@ export interface FileRoutesById {
   '/experience/traditional/$collection': typeof ExperienceTraditionalCollectionRoute
   '/things-to-do/$collection_/$guide': typeof ThingsToDoCollectionGuideRoute
   '/top-picks/area/$area': typeof TopPicksAreaAreaRoute
+  '/experience/regenerative/': typeof ExperienceRegenerativeIndexRoute
   '/api/public/content/$collection': typeof ApiPublicContentCollectionRoute
   '/api/public/live-content/$file': typeof ApiPublicLiveContentFileRoute
   '/api/public/media/$file': typeof ApiPublicMediaFileRoute
@@ -961,6 +971,7 @@ export interface FileRouteTypes {
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
+    | '/experience/regenerative/'
     | '/api/public/content/$collection'
     | '/api/public/live-content/$file'
     | '/api/public/media/$file'
@@ -1056,6 +1067,7 @@ export interface FileRouteTypes {
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection/$guide'
     | '/top-picks/area/$area'
+    | '/experience/regenerative'
     | '/api/public/content/$collection'
     | '/api/public/live-content/$file'
     | '/api/public/media/$file'
@@ -1151,6 +1163,7 @@ export interface FileRouteTypes {
     | '/experience/traditional/$collection'
     | '/things-to-do/$collection_/$guide'
     | '/top-picks/area/$area'
+    | '/experience/regenerative/'
     | '/api/public/content/$collection'
     | '/api/public/live-content/$file'
     | '/api/public/media/$file'
@@ -1247,6 +1260,7 @@ export interface RootRouteChildren {
   ExperienceTraditionalCollectionRoute: typeof ExperienceTraditionalCollectionRoute
   ThingsToDoCollectionGuideRoute: typeof ThingsToDoCollectionGuideRoute
   TopPicksAreaAreaRoute: typeof TopPicksAreaAreaRoute
+  ExperienceRegenerativeIndexRoute: typeof ExperienceRegenerativeIndexRoute
   ApiPublicContentCollectionRoute: typeof ApiPublicContentCollectionRoute
   ApiPublicLiveContentFileRoute: typeof ApiPublicLiveContentFileRoute
   ApiPublicMediaFileRoute: typeof ApiPublicMediaFileRoute
@@ -1856,6 +1870,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiCmsSplatRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/experience/regenerative/': {
+      id: '/experience/regenerative/'
+      path: '/experience/regenerative'
+      fullPath: '/experience/regenerative/'
+      preLoaderRoute: typeof ExperienceRegenerativeIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/experience/regenerative/$category': {
       id: '/experience/regenerative/$category'
       path: '/experience/regenerative/$category'
@@ -2000,6 +2021,7 @@ const rootRouteChildren: RootRouteChildren = {
   ExperienceTraditionalCollectionRoute: ExperienceTraditionalCollectionRoute,
   ThingsToDoCollectionGuideRoute: ThingsToDoCollectionGuideRoute,
   TopPicksAreaAreaRoute: TopPicksAreaAreaRoute,
+  ExperienceRegenerativeIndexRoute: ExperienceRegenerativeIndexRoute,
   ApiPublicContentCollectionRoute: ApiPublicContentCollectionRoute,
   ApiPublicLiveContentFileRoute: ApiPublicLiveContentFileRoute,
   ApiPublicMediaFileRoute: ApiPublicMediaFileRoute,

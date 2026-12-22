@@ -1,11 +1,11 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, useLocation } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, BookOpen, MapPin, Quote, ScrollText, Share2 } from "lucide-react";
 import { useState } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import { HeritagePhoto } from "@/components/culture/HeritagePhoto";
 import {
-  experienceHeading, findCollection, findRecord, recordNeighbours,
+  collectionColour, experienceHeading, findCollection, findRecord, recordNeighbours,
 } from "@/lib/culture";
 
 export const Route = createFileRoute("/heritage/$entryId")({
@@ -39,6 +39,7 @@ function Section({ eyebrow, title, children }: { eyebrow: string; title: string;
 }
 
 function HeritageDossier() {
+  const { state } = useLocation();
   const { entryId } = Route.useParams();
   const record = findRecord(entryId);
   const [shareStatus, setShareStatus] = useState("");
@@ -55,10 +56,10 @@ function HeritageDossier() {
   };
 
   return (
-    <div className="min-h-screen dossier-page">
+    <div className="min-h-screen dossier-page culture-dossier" style={{ borderTopColor: collectionColour(collection.slug) }}>
       <SiteHeader />
       <main className="tourism-main dossier-main">
-        <Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} className="editorial-back"><ArrowLeft />Back to {collection.name}</Link>
+        <Link to="/culture-heritage/$collection" params={{ collection: collection.slug }} search={state.cultureCollectionReturn ?? {}} state={state} className="editorial-back"><ArrowLeft />Back to {collection.name}</Link>
 
         <header className="dossier-heading">
           <p className="section-number">{collection.name}</p>
@@ -143,8 +144,8 @@ function HeritageDossier() {
         </div>
 
         <nav className="dossier-neighbours" aria-label="Explore more heritage records">
-          {previous ? <Button asChild variant="outline"><Link to="/heritage/$entryId" params={{ entryId: previous.entryId }}><ArrowLeft />{previous.title}</Link></Button> : <span />}
-          {next && <Button asChild variant="outline"><Link to="/heritage/$entryId" params={{ entryId: next.entryId }}>{next.title}<ArrowRight /></Link></Button>}
+          {previous ? <Button asChild variant="outline"><Link to="/heritage/$entryId" params={{ entryId: previous.entryId }} state={state}><ArrowLeft />{previous.title}</Link></Button> : <span />}
+          {next && <Button asChild variant="outline"><Link to="/heritage/$entryId" params={{ entryId: next.entryId }} state={state}>{next.title}<ArrowRight /></Link></Button>}
         </nav>
 
         <p className="collection-signoff">Come. Experience. Belong.</p>

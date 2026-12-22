@@ -3,15 +3,15 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { HeritagePhoto } from "@/components/culture/HeritagePhoto";
-import { HeritageOrb } from "@/components/culture/HeritageOrb";
+import { homeVisuals } from "@/lib/home-visuals";
 import { CultureAtmosphere } from "@/components/culture/CultureAtmosphere";
 import {
   collectionColour, collectionPhoto, collectionRecords, collections,
-  cultureFilterGroups, filterCollections, findCollection, heritageCount,
+  cultureFilterGroups, filterCollections, findCollection,
   type CultureLandingFilters,
 } from "@/lib/culture";
 
-const heroPhoto = collectionPhoto("intangible");
+const heroPhoto = { ...homeVisuals.music, source: homeVisuals.music.source, license: homeVisuals.music.licenseUrl };
 const tapestryPhotos = collections.flatMap(collection => {
   const photo = collectionPhoto(collection.slug);
   return photo ? [photo] : [];
@@ -22,14 +22,14 @@ export const Route = createFileRoute("/culture-heritage/")({
     const group = raw["group"];
     const query = raw["q"];
     return {
-      ...(typeof group === "string" && cultureFilterGroups.some(item => item.id === group) ? { group } : {}),
+      ...(typeof group === "string" && (collections.some(item => item.slug === group) || cultureFilterGroups.some(item => item.id === group)) ? { group } : {}),
       ...(typeof query === "string" && query ? { q: query } : {}),
     };
   },
   head: () => ({
     meta: [
-      { title: `Culture & Heritage — ${heritageCount} Cultural Treasures | NaTAA Gambia` },
-      { name: "description", content: `Eleven ways into Gambian heritage: ${heritageCount} documented cultural profiles covering peoples, languages, living traditions, music, crafts, food, monuments, sacred sites and national symbols.` },
+      { title: "11 Ways into Gambian Culture & Heritage | NaTAA Gambia" },
+      { name: "description", content: `Eleven ways into Gambian heritage: documented cultural profiles covering peoples, languages, living traditions, music, crafts, food, monuments, sacred sites and national symbols.` },
       { property: "og:title", content: "Culture & Heritage — NaTAA Gambia" },
       { property: "og:description", content: "Heritage carried by generations. Identity lived every day. Eleven ways into Gambian heritage." },
       { property: "og:type", content: "website" },
@@ -65,28 +65,25 @@ function CultureLanding() {
           <section className="ch-hero" aria-labelledby="culture-title">
             <div className="ch-hero-copy">
               <p className="ch-archive-badge"><span aria-hidden="true" />Living Heritage Archive</p>
-              <h1 id="culture-title">Culture &amp;<br /><em>Heritage</em></h1>
+              <h1 id="culture-title">11 Ways into<br /><em>Gambian Culture &amp; Heritage</em></h1>
               <p className="ch-hero-lead">Heritage carried by generations. Identity lived every day. Step into the stories, sounds, crafts and sacred places that shape The Gambia.</p>
-              <HeritageOrb treasures={heritageCount} collectionCount={collections.length} />
               <div className="ch-hero-actions">
                 <a href="#collections" className="ch-explore-button">Begin exploring <span aria-hidden="true">↓</span></a>
                 {featured && <a href="#featured" className="ch-featured-button">Featured collection</a>}
               </div>
             </div>
             <div className="ch-hero-photo">
-              <HeritagePhoto photo={heroPhoto} title="Intangible Cultural Heritage" priority />
+              <HeritagePhoto photo={heroPhoto} title="Kora players at Makasutu" priority />
             </div>
           </section>
 
           <section className="ch-filters" aria-label="Filter heritage collections">
-            {cultureFilterGroups.map(group => (
-              <button
-                key={group.id}
-                type="button"
-                className="ch-chip"
-                aria-pressed={(filters.group ?? "all") === group.id}
-                onClick={() => update("group", group.id === "all" ? "" : group.id)}
-              >{group.label}</button>
+            <button type="button" className="ch-chip" aria-pressed={!filters.group || filters.group === "all"} onClick={() => update("group", "")}>Show all</button>
+            {collections.map(collection => (
+              <button key={collection.slug} type="button" className="ch-chip"
+                style={{ "--ch-world": collectionColour(collection.slug) } as CSSProperties}
+                aria-pressed={filters.group === collection.slug}
+                onClick={() => update("group", collection.slug)}>{collection.name}</button>
             ))}
           </section>
 
@@ -94,7 +91,7 @@ function CultureLanding() {
             <div className="ch-collection-heading">
               <div>
                 <p className="ch-section-kicker">THE HERITAGE COLLECTIONS</p>
-                <h2 id="collections-title">11 Ways into<br /><em>Gambian Culture &amp; Heritage</em></h2>
+                <h2 id="collections-title">Choose your way in</h2>
                 <p>Discover the people, places, traditions and stories that connect generations.</p>
               </div>
               <span role="status">Showing {shown.length} {shown.length === 1 ? "collection" : "collections"}</span>
@@ -117,6 +114,7 @@ function CultureLanding() {
                       key={collection.slug}
                       to="/culture-heritage/$collection"
                       params={{ collection: collection.slug }}
+                      state={{ cultureLandingReturn: filters }}
                       className="ch-collection-card"
                       style={{ "--ch-world": collectionColour(collection.slug) } as CSSProperties}
                       aria-label={`Explore ${collection.name}`}

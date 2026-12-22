@@ -11,8 +11,8 @@ export const Route = createFileRoute("/experience/regenerative/$category")({
   head: ({ loaderData }) => ({ meta: loaderData
     ? [{ title: `${loaderData.title} — Regenerative Tourism | NaTAA Gambia` }, { name: "description", content: loaderData.tagline }, { property: "og:title", content: `${loaderData.title} — NaTAA Gambia` }, { property: "og:description", content: loaderData.tagline }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }]
     : [{ title: "Regenerative Tourism | NaTAA Gambia" }, { name: "robots", content: "noindex" }] }),
-  notFoundComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Category not found</h1><Link to="/experience">Experience The Gambia</Link></main></div>,
-  errorComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Something went wrong</h1><Link to="/experience">Experience The Gambia</Link></main></div>,
+  notFoundComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Category not found</h1><Link to="/experience/regenerative">Regenerative Experiences</Link></main></div>,
+  errorComponent: () => <div className="min-h-screen bg-background"><SiteHeader /><main className="tourism-main"><h1>Something went wrong</h1><Link to="/experience/regenerative">Regenerative Experiences</Link></main></div>,
   component: RegenPage,
 });
 
@@ -22,7 +22,7 @@ function RegenPage() {
     {r.photo && <header className="ttd-hero"><img src={r.photo.url} alt={r.title} width={1200} height={600} /><div className="ttd-hero-text"><p>Regenerative Tourism · {r.id}</p><h1>{r.title}</h1><span>{r.tagline}</span></div></header>}
     {r.photo && <p className="ttd-hero-credit exp-hero-credit"><a href={r.photo.page} target="_blank" rel="noreferrer">{photoCredit(r.photo)}</a></p>}
     <main className="tourism-main">
-      <Link to="/experience" hash="regenerative" className="editorial-back"><ArrowLeft />Experience The Gambia</Link>
+      <Link to="/experience/regenerative" className="editorial-back"><ArrowLeft />Regenerative Experiences</Link>
       <SocialShareButton label="Share this experience" card={{ title: r.title, when: r.id, place: "The Gambia", label: "Regenerative experience", photoUrl: r.photo?.url, credit: photoCredit(r.photo) }} />
       <section className="ttd-lead"><h2>Why it matters</h2><p>{r.intro}</p></section>
       <h2 className="ttd-h2">Ways to take part</h2>

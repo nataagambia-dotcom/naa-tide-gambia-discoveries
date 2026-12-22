@@ -76,6 +76,13 @@ export function collectionPhoto(slug: string) {
 
 export type CultureLandingFilters = { group?: string; q?: string };
 
+declare module "@tanstack/react-router" {
+  interface HistoryState {
+    cultureLandingReturn?: CultureLandingFilters;
+    cultureCollectionReturn?: CollectionFilters;
+  }
+}
+
 export const cultureFilterGroups = [
   { id: "all", label: "All collections", slugs: collectionSlugs },
   { id: "people", label: "People & Living Culture", slugs: ["peoples", "intangible", "practices"] },
@@ -97,7 +104,9 @@ export function collectionColour(slug: string) {
 export function filterCollections(filters: CultureLandingFilters) {
   const query = (filters.q ?? "").trim().toLocaleLowerCase();
   const group = cultureFilterGroups.find(item => item.id === filters.group);
+  const selected = findCollection(filters.group ?? "");
   return collections.filter(collection =>
+    (!selected || collection.slug === selected.slug) &&
     (!group || group.id === "all" || (group.slugs as readonly string[]).includes(collection.slug)) &&
     (!query || [collection.name, collection.subtitle, collection.intro].join(" ").toLocaleLowerCase().includes(query)));
 }

@@ -86,7 +86,7 @@ export const cultureMenuImages: Record<string, string> = {
 
 export type ExploreSection = "sites" | "themes" | "classification" | "regions" | "map" | "wonders";
 export type ExplorePath = "/tourism-sites" | "/themes" | "/classification" | "/regions" | "/map" | "/wonders-of-the-gambia";
-export type MenuDest = ExplorePath | "/things-to-do" | "/things-to-do/beach-and-coast" | "/things-to-do/nature-wildlife" | "/things-to-do/soft-adventure" | "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel" | "/halal-travel" | "/things-to-do/mice" | "/things-to-do/cruise-visitors" | "/experience" | "/experience/cultural-immersive" | "/experience/smiling-coast";
+export type MenuDest = ExplorePath | "/things-to-do" | "/things-to-do/beach-and-coast" | "/things-to-do/nature-wildlife" | "/things-to-do/soft-adventure" | "/things-to-do/relaxation" | "/things-to-do/dine" | "/things-to-do/sports" | "/things-to-do/family" | "/things-to-do/sustainable-travel" | "/halal-travel" | "/things-to-do/mice" | "/things-to-do/cruise-visitors" | "/experience" | "/experience/regenerative" | "/experience/cultural-immersive" | "/experience/smiling-coast";
 export type NavGroup = { title: string; items: string[]; image: string; section?: ExploreSection; to?: MenuDest };
 export type NavTab = { label: string; slug: string; tagline: string; intro: string; groups: NavGroup[]; hero?: string };
 
@@ -145,7 +145,7 @@ export const rightTabs: NavTab[] = [
     tagline: "Three distinct journeys into living traditions and the warmth of the Smiling Coast.",
     groups: [
       { title: "Cultural Immersive Experiences", to: "/experience/cultural-immersive", image: eCultural.url, items: ["Traditional Wedding Ceremonies & Bridal Attire", "Traditional Food & Culinary", "Music, Dance & Performing Arts", "Crafts & Artisan Experiences", "Community Life & Rural", "Religious & Cultural", "Festivals & Celebrations", "Traditional Skills & Knowledge", "Traditional Sports & Recreation"] },
-      { title: "Regenerative Experiences", to: "/experience", image: eRegen.url, items: ["Nature & Wildlife Conservation", "Support Women's Enterprises", "Hands-On Traditional Cooking", "Reviving Heritage", "Environmental Restoration", "Regenerative Agritourism", "Regenerative Volunteerism", "Circular Skillcation"] },
+      { title: "Regenerative Experiences", to: "/experience/regenerative", image: eRegen.url, items: ["Nature & Wildlife Conservation", "Support Women's Enterprises", "Hands-On Traditional Cooking", "Reviving Heritage", "Environmental Restoration", "Regenerative Agritourism", "Regenerative Volunteerism", "Circular Skillcation"] },
       { title: "The Smiling Coast Experience", to: "/experience/smiling-coast", image: eSmiling.url, items: ["Warm Welcome", "River Heritage", "Taste of West Africa", "A Year on the Smiling Coast"] },
     ],
   },

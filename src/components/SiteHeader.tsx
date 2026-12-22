@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { getLanguage, getLanguageStatus, getServerLanguage, getServerLanguageStatus, languageLabel, setLanguage, siteLanguages, startLanguage, subscribeLanguage } from "@/lib/site-language";
-import { useRouterState } from "@tanstack/react-router";
+import { useRouterState, useRouter } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
 import { Clock, Menu, User, X, ChevronDown, ChevronLeft } from "lucide-react";
 import logo from "@/assets/nataa-logo.png.asset.json";
@@ -74,6 +74,7 @@ export function BanjulClock() {
 }
 
 export function SiteHeader() {
+  const router = useRouter();
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string | null>(null);
   const headerRef = useRef<HTMLElement>(null);
@@ -84,6 +85,7 @@ export function SiteHeader() {
   const close = () => { setActive(null); triggerRef.current?.focus(); };
   const closeMobile = () => { setActive(null); setOpen(false); triggerRef.current?.focus(); };
   const toggle = (slug: string) => {
+    if (slug === "culture-heritage") { setOpen(false); setActive(null); void router.navigate({ to: "/culture-heritage" }); return; }
     if (document.activeElement instanceof HTMLElement) triggerRef.current = document.activeElement;
     setActive(current => current === slug ? null : slug);
   };

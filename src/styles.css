@@ -7381,3 +7381,56 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   :root .ch-entry-grid .ch-entry-body :is(small, a) { font-size: 11px; }
   :root .ch-entry-grid .ch-entry-body h3 a { font-size: inherit; }
 }
+
+/* Culture's bright presentation retains each collection's original accent. */
+.culture-portal {
+  --ch-ink: oklch(0.985 0.012 85);
+  --ch-panel: oklch(0.99 0.006 85);
+  --ch-panel-light: oklch(0.96 0.025 85);
+  --ch-text: oklch(0.28 0.065 255);
+  --ch-muted: oklch(0.43 0.04 255);
+  --ch-gold: oklch(0.45 0.105 65);
+  --ch-river: oklch(0.69 0.11 220);
+}
+.culture-portal .ch-tapestry { opacity: .14; }
+.culture-portal .ch-particles { display: none; }
+.culture-portal :is(.ch-hero-photo,.ch-collection-card) { box-shadow: 0 8px 25px color-mix(in oklch, var(--ch-text) 9%, transparent); }
+.culture-portal .ch-collection-card { background: linear-gradient(160deg,color-mix(in srgb,var(--ch-world) 22%,var(--ch-panel)),var(--ch-panel)); }
+.culture-portal :is(.ch-card-body h3,.ch-world-enter,.ch-continue-card > span) { color: var(--ch-text); }
+.culture-portal .ch-world-enter { border-bottom: 3px solid var(--ch-world); padding-bottom: 6px; }
+.culture-portal :is(.ch-card-media .site-photo figcaption,.ch-entry-photo .site-photo figcaption,.ch-photo-sources,.ch-collection-heading p:not(.ch-section-kicker)) { color: var(--ch-muted); background: var(--ch-panel); }
+.culture-portal :is(.ch-tag-pill,.ch-world-index) { color: var(--ch-text); background: var(--ch-world); }
+.culture-portal .ch-card-media::after { background: none; }
+.culture-portal :is(.ch-searchline input,.ch-entry-tools input) { background: var(--ch-panel); }
+.culture-portal .ch-filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; padding-bottom: 18px; }
+.culture-portal .ch-chip { flex: none; border-color: var(--ch-world,var(--ch-gold)); background: color-mix(in srgb,var(--ch-world,var(--ch-panel-light)) 20%,var(--ch-panel)); color: var(--ch-text); }
+.culture-portal .ch-chip[aria-pressed="true"] { background: var(--ch-world,var(--ch-panel-light)); color: var(--ch-text); box-shadow: inset 0 -3px var(--ch-text); }
+.culture-portal .ch-collection-banner { background: color-mix(in srgb,var(--ch-accent) 18%,var(--ch-panel)); }
+.culture-portal :is(.ch-banner-copy > p,.ch-banner-copy h1,.ch-banner-copy > strong,.ch-banner-copy > b,.ch-topics h2,.ch-continue > h2,.ch-entry-group > h2,.ch-entry-body > p,.ch-entry-body h3,.ch-entry-link,.ch-entry-tools > p strong) { color: var(--ch-text); }
+.culture-portal .ch-entry-card { background: var(--ch-panel); border-top: 4px solid var(--ch-accent); }
+.culture-portal .ch-topic { color: var(--ch-text); }
+.culture-portal .ch-topic[aria-pressed="true"] { color: var(--ch-text); background: var(--ch-accent); }
+.culture-portal .ch-explore-button { color: var(--ch-text); background: var(--ch-panel-light); border: 1px solid var(--ch-gold); }
+.culture-dossier { --culture-surface: oklch(0.975 0.028 85); --culture-ink: oklch(0.28 0.065 255); background: var(--culture-surface); color: var(--culture-ink); border-top: 5px solid; }
+.culture-dossier .plan-visit { background: var(--culture-surface); color: var(--culture-ink); border: 1px solid var(--border); }
+.culture-dossier .plan-visit .section-number { color: var(--culture-ink); }
+@media(min-width:960px) { .stories-board { align-items: start; } .mega-menu--stories .mega-hero-img { align-self: start; object-position: top; } }
+@media(max-width:767px) {
+  :root .culture-portal .ch-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; overflow:visible; }
+  :root .culture-portal .ch-grid > * { width:auto; min-width:0; padding:5px; border-radius:18px; }
+  .culture-portal .ch-card-media { height:150px; border-radius:12px; }
+  .culture-portal .ch-card-body { padding:12px 7px; }
+  .culture-portal .ch-card-body h3 { font-size:16px; min-height:0; }
+  .culture-portal .ch-card-body > p { font-size:11px; margin-bottom:10px; }
+  .culture-portal .ch-world-enter { font-size:10px; letter-spacing:0; }
+  .culture-portal .ch-tag-pill { top:6px;left:6px;padding:3px 6px;font-size:8px; }
+  .culture-portal .ch-world-index { left:6px;font-size:8px;letter-spacing:.04em; }
+  .culture-portal .ch-hero h1 { font-size:34px; }
+  .culture-portal .ch-hero-photo .site-photo img { min-height:0;height:auto;aspect-ratio:4/3; }
+  :root .stories-board-cards { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;overflow:visible; }
+}
+@media(max-width:767px) {
+  .culture-portal .ch-card-media .site-photo-awaiting { padding:28px 8px 25px; }
+  .culture-portal .ch-card-media .site-photo-awaiting > span { display:none; }
+  .culture-portal .ch-card-media .site-photo-awaiting > small { font-size:9px;line-height:1.35; }
+}

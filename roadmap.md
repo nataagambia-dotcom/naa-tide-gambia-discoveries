@@ -407,3 +407,9 @@
 - [ ] Review the menu, planner, halal, vegan, chefs, wildlife, West Africa and Beyond image folders one by one.
 - [ ] Waits on the owner: authentic photographs for 97 places, 8 town covers and the festival cover.
 - [x] CMS copies of the nine photo collections refreshed from the audited files (22 Dec 2026): 915 photo records, 54 unused ones kept and marked.
+
+## Approved Culture, Experience and Stories refinements
+- [x] Bright Culture landing, eleven filters, distinct cover and landing-first navigation.
+- [x] Homepage-only closing area and focused Regenerative Experience page.
+- [x] Two-column phone archive/folktale lists, Hall wording and selection section, Stories alignment.
+- [x] Return navigation, responsive browser checks and relevant tests.

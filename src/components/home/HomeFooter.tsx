@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import {
   ArrowRight,
   ArrowUp,
@@ -60,6 +60,8 @@ const socials = [
 ];
 
 export function HomeFooter() {
+  const { pathname } = useLocation();
+  if (pathname !== "/") return null;
   return (
     <footer className="hf">
       <div className="flag-band h-1.5" aria-hidden="true" />

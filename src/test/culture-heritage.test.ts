@@ -53,6 +53,15 @@ describe("Culture & Heritage collection", () => {
     expect(filterCollections({})).toHaveLength(11);
   });
 
+  it.each(collections.map(collection => [collection.slug]))("shows only the selected collection for %s", slug => {
+    expect(filterCollections({ group: slug }).map(collection => collection.slug)).toEqual([slug]);
+  });
+
+  it("combines the selected collection with search without broadening results", () => {
+    expect(filterCollections({ group: "peoples", q: "emblems" })).toEqual([]);
+    expect(filterCollections({ group: "symbols", q: "emblems" }).map(collection => collection.slug)).toEqual(["symbols"]);
+  });
+
   it("uses supplied topic metadata for Peoples and Languages without dropping ungrouped records", () => {
     const all = collectionRecords("peoples");
     const groups = groupPeoplesRecords(all);
@@ -60,6 +69,13 @@ describe("Culture & Heritage collection", () => {
     expect(new Set([...groups.peoples, ...groups.languages, ...groups.ungrouped]).size).toBe(all.length);
     expect(groups.languages.every(record => record.topicSlugs.includes("languages-local-expressions"))).toBe(true);
     expect(groups.ungrouped.map(record => record.entryId)).toContain("CH-0067");
+  });
+
+  it("opens the focused regenerative destination from the Experience menu", () => {
+    const experience = allTabs.find(tab => tab.slug === "experience");
+    expect(experience?.groups.find(group => group.title === "Regenerative Experiences")?.to).toBe("/experience/regenerative");
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    expect(router.matchRoutes("/experience/regenerative").at(-1)?.routeId).toBe("/experience/regenerative/");
   });
 
   it("keeps every Culture dropdown item pointed at a real collection", () => {
