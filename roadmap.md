@@ -391,3 +391,7 @@
 
 # Compact supplied header
 - [x] Apply the supplied header composition with 32px utility bar, 80px navigation and enclosed centred logo; compact assistant/Quick Tools stickers. Chromium checks passed at 960–1920px and 390/694/768px, all seven menus and assistant/time/map controls. Live Vercel and real Windows Chrome/Edge checks await redeployment and external browser access.
+
+## Phone layout (22 Dec 2026)
+- [x] Full-bleed homepage cover with local fade, Explore box only when open, larger logo.
+- [x] Swipeable highlights, card rows and filter rows on phones; tighter spacing; verified at 360–1280 wide.

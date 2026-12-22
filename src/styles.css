@@ -7184,22 +7184,23 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
 .site-header.site-header .header-language { height: 24px; min-height: 0; margin: 0; padding: 0 8px; border: 1px solid #ffffff50; border-radius: 22px; background: transparent; color: #fff; opacity: 1; font: 650 13px Arial, Helvetica, sans-serif; letter-spacing: 0; }
 .site-header.site-header .header-signin { gap: 5px; min-height: 0; padding: 0; border: 0; color: #fff; font: 650 13px Arial, Helvetica, sans-serif; }
 .site-header.site-header .header-signin svg { width: 15px; height: 15px; }
-.site-header.site-header .header-brand { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 112px; height: 71px; margin: 0; padding: 0; border: 1px solid #e1e6e9; border-radius: 8px; }
-.site-header.site-header .header-brand img { width: 102px; height: 65px; max-height: 100%; object-fit: contain; }
+.site-header.site-header .header-brand { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 112px; height: 74px; margin: 0; padding: 0; border: 1px solid #e1e6e9; border-radius: 8px; }
+/* The logo file is square with empty margins; cropping them shows the mark larger. */
+.site-header.site-header .header-brand img { width: 96px; height: 70px; max-height: 100%; object-fit: cover; object-position: 50% 40%; }
 .site-header.site-header .header-main { background: #fff; }
 .site-header.site-header .header-main > nav { justify-content: space-between; gap: clamp(10px, 1.7vw, 29px); }
 .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark), .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark):is(:hover, :focus-visible) { height: auto; gap: 7px; padding: 9px 0; border-radius: 0; background: transparent; box-shadow: none; color: #193e65; font: 650 clamp(12px, 1.07vw, 18px)/1.15 Arial, Helvetica, sans-serif; letter-spacing: 0; }
 .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark) svg { width: .9em; height: .9em; color: inherit; opacity: 1; }
-.site-header.site-header .header-main .header-explore-mark.header-explore-mark, .site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { padding: 11px 12px; border-bottom: 4px solid #dcbf66; border-radius: 10px; background: #153e69; color: #fff; }
-.site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { margin: 0 -12px; }
-.site-header.site-header .header-main .header-explore-mark.header-explore-mark strong { color: #f3ce6b; font-weight: 650; }
+.site-header.site-header .header-main :is(.nav-tab.nav-tab, .header-explore-mark.header-explore-mark)[aria-expanded="true"] { margin: 0 -12px; padding: 11px 12px; border-bottom: 4px solid #dcbf66; border-radius: 10px; background: #153e69; color: #fff; }
+.site-header.site-header .header-main .header-explore-mark.header-explore-mark strong { color: inherit; font-weight: 650; }
+.site-header.site-header .header-main .header-explore-mark.header-explore-mark[aria-expanded="true"] strong { color: #f3ce6b; }
 .site-header.site-header .header-main .header-explore-mark sup { position: static; align-self: center; margin: 0; font-size: .83em; line-height: 1; }
 .site-header.site-header .header-main .header-gambia-flag { width: 25px; height: 17px; margin: 0; border: 1px solid #fff9; border-radius: 2px; box-shadow: none; background: linear-gradient(#d42036 0 32%, white 32% 38%, #174b99 38% 62%, white 62% 68%, #08763f 68%); }
 .header-mobile-main { position: relative; display: flex; align-items: center; height: 78px; padding: 4px clamp(20px, 4vw, 76px); background: #fff; }
 .header-mobile-main .header-menu-button { gap: 6px; min-height: 44px; padding: 0; background: transparent; color: #193e65; font: 700 16px Arial, Helvetica, sans-serif; }
 .header-mobile-main .header-menu-button svg { width: 18px; height: 18px; }
-.site-header.site-header .header-mobile-main .header-brand { position: absolute; left: 50%; transform: translateX(-50%); width: 100px; height: 65px; }
-.site-header.site-header .header-mobile-main .header-brand img { width: 88px; height: 61px; }
+.site-header.site-header .header-mobile-main .header-brand { position: absolute; left: 50%; transform: translateX(-50%); width: 104px; height: 70px; }
+.site-header.site-header .header-mobile-main .header-brand img { width: 90px; height: 66px; }
 @media (min-width: 960px) {
   .site-header.site-header .header-utility { height: 32px; }
   .site-header.site-header .header-main { height: 80px; padding: 0 clamp(20px, 4vw, 76px); }
@@ -7208,11 +7209,10 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   .site-header.site-header .header-main { padding: 0 14px; }
   .site-header.site-header .header-main > nav { gap: 6px; }
   .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark), .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark):is(:hover, :focus-visible) { gap: 4px; font-size: 11px; }
-  .site-header.site-header .header-main .header-explore-mark.header-explore-mark, .site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { padding: 9px 7px; }
-  .site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { margin: 0 -7px; }
+  .site-header.site-header .header-main :is(.nav-tab.nav-tab, .header-explore-mark.header-explore-mark)[aria-expanded="true"] { margin: 0 -7px; padding: 9px 7px; }
   .site-header.site-header .header-main .header-gambia-flag { width: 19px; height: 13px; }
-  .site-header.site-header .header-main > .header-brand { width: 96px; }
-  .site-header.site-header .header-main > .header-brand img { width: 88px; }
+  .site-header.site-header .header-main > .header-brand { width: 100px; height: 70px; }
+  .site-header.site-header .header-main > .header-brand img { width: 88px; height: 64px; }
 }
 @media (max-width: 650px) {
   .site-header.site-header .header-utility { height: 42px; padding: 0 12px; gap: 6px; font-size: 11px; }
@@ -7221,5 +7221,35 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   .site-header.site-header .header-language { font-size: 10px; }
   .site-header.site-header .header-utility-mobile :is(.header-socials, .header-signin) { display: none; }
   .header-mobile-main { height: 68px; padding: 0 18px; }
-  .site-header.site-header .header-mobile-main .header-brand { height: 57px; }
+  .site-header.site-header .header-mobile-main .header-brand { width: 96px; height: 62px; }
+  .site-header.site-header .header-mobile-main .header-brand img { width: 80px; height: 58px; }
+}
+
+/* Phones: short collections swipe sideways inside their own row; the page itself never scrolls sideways.
+   Collections of more than 12 items (directories) stay as vertical lists. */
+@media (max-width: 767px) {
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .ht-plan-grid, .rt-dest-list, .rt-cols, .bird-featured-grid, .reading-grid, .offs-why, .dx-grid, .trip-perks, .ribbon-grid, .rg-highlights, .rg-services, .rt-places, .ch-pillars, .ch-trails, .hsc-home-grid, .rt-cat-grid, .roof-facts, .nature-values, .nature-entry-grid, .exp-pillars, .signature-card-grid):not(:has(> :nth-child(13))) {
+    display: flex; flex-flow: row nowrap; align-items: stretch; gap: 12px; width: auto; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 6px; -webkit-overflow-scrolling: touch;
+  }
+  :root :is(.wld-feature-grid, .hr-grid, .hrt2-grid, .hw-cards, .tn-grid, .rg-grid, .ch-grid, .stories-board-cards, .by-collections, .hap-grid, .nw-grid, .nw-river-grid, .cf-grid, .vg-cards, .ht-plan-grid, .rt-dest-list, .rt-cols, .bird-featured-grid, .reading-grid, .offs-why, .dx-grid, .trip-perks, .ribbon-grid, .rg-highlights, .rg-services, .rt-places, .ch-pillars, .ch-trails, .hsc-home-grid, .rt-cat-grid, .roof-facts, .nature-values, .nature-entry-grid, .exp-pillars, .signature-card-grid):not(:has(> :nth-child(13))) > * {
+    flex: 0 0 min(78vw, 320px); width: auto; min-width: 0; max-width: none; margin: 0; scroll-snap-align: start;
+  }
+}
+/* Phones: filters, categories and tabs sit in one swipeable row instead of wrapping onto several lines. */
+@media (max-width: 767px) {
+  :root :is(.twa-strip, .hr-tabs, .ch-filters, .hap-chips, .events-months, .tp-tabs, .tier-type-pills, .vg-nav, .wld-filters, .bird-tabs, .dx-filters, .sgb-filters, .twa-filters, .ch-denoms, .sad-styles) {
+    display: flex; flex-flow: row nowrap; justify-content: flex-start; align-items: center; gap: 8px; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding-bottom: 4px;
+  }
+  :root :is(.twa-strip, .hr-tabs, .ch-filters, .hap-chips, .events-months, .tp-tabs, .tier-type-pills, .vg-nav, .wld-filters, .bird-tabs, .dx-filters, .sgb-filters, .twa-filters, .ch-denoms, .sad-styles) > * { flex: 0 0 auto; width: auto; white-space: nowrap; }
+}
+@media (max-width: 767px) {
+  :root :is(.home-social-grid, .dg-region-row) { display: flex; flex-flow: row nowrap; gap: 10px; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 6px; }
+  :root :is(.home-social-grid, .dg-region-row) > * { flex: 0 0 min(46vw, 190px); min-width: 0; scroll-snap-align: start; }
+  /* Tighter rhythm between homepage sections on phones. */
+  .home-page main > :is(.hw, .experience-collage, .hap-home, .hs, .hr, .when-to-go, .tn-home, .home-social), .home-page .home-impact > .hrt2, .home-page main > .offs { padding-top: 32px; padding-bottom: 32px; }
+  .home-page main > :is(.dct-home, .wld-home, .sgb-home, .twa-home) { margin-bottom: 28px; }
+  .home-page main > :is(.dct-home, .sgb-home, .twa-home) { margin-top: 20px; }
+  .home-page main > .nataa-standards { padding-top: 40px; padding-bottom: 40px; }
+  .home-page main > .home-newsletter { padding-top: 36px; }
+  .home-page main > .dg-section { padding-top: 28px; padding-bottom: 28px; }
 }

@@ -25,18 +25,35 @@
 .twr-footnote a { color: #67716e; text-decoration: none; }
 .twr-footnote a:hover, .twr-footnote a:focus-visible { text-decoration: underline; }
 .twr-footnote button { display: grid; place-items: center; min-width: 24px; height: 20px; padding: 0; border: 0; background: transparent; color: #68746e; font-size: 9px; cursor: pointer; }
-@media (max-width: 850px) and (min-width: 651px) {
-  .twr-visual { inset: 0; mask-image: linear-gradient(90deg, transparent 0%, transparent 22%, rgba(0,0,0,.035) 32%, rgba(0,0,0,.16) 43%, rgba(0,0,0,.42) 54%, rgba(0,0,0,.78) 66%, #000 79%); }
+/* Seamless photograph across the whole cover: only a local soft light behind the text (supplied file 21). */
+@media (min-width: 651px) {
+  .twr-hero { background: #e8f0e9; }
+  .twr-visual { inset: 0; mask-image: radial-gradient(ellipse 665px 435px at 135px 105px, rgba(0,0,0,.045) 0%, rgba(0,0,0,.09) 24%, rgba(0,0,0,.22) 44%, rgba(0,0,0,.48) 64%, rgba(0,0,0,.80) 84%, #000 100%); }
+  .twr-copy { z-index: 1; }
+  .twr-kicker, .twr-highlights h2, .twr-stat strong, .twr-stat span { text-shadow: 0 1px 2px #eaf3ea, 0 0 5px #eaf3ea9c; }
+  .twr-highlights--row { display: none; }
 }
+@media (min-width: 651px) and (max-width: 850px) {
+  .twr-visual { mask-image: radial-gradient(ellipse 600px 420px at 115px 110px, rgba(0,0,0,.04) 0%, rgba(0,0,0,.10) 25%, rgba(0,0,0,.24) 45%, rgba(0,0,0,.51) 65%, rgba(0,0,0,.82) 85%, #000 100%); }
+}
+/* Phones: the photograph fills the cover with the heading and search on it; highlights swipe in one row below. */
 @media (max-width: 650px) {
-  .twr-hero { display: flex; flex-direction: column; }
-  .twr-copy { flex: none; padding: 16px 14px 8px; }
-  .twr-copy h1 { margin-bottom: 16px; font-size: clamp(28px, 8.4vw, 36px); }
-  .twr-copy .discovery-search-wrap { margin-bottom: 16px; }
-  .twr-highlights { max-width: 375px; }
-  .twr-highlights h2 { font-size: 18px; }
-  .twr-stats { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px 7px; max-width: 320px; }
-  .twr-stat { grid-column: span 2; }
-  .twr-visual { position: relative; inset: auto; z-index: 0; flex: 1; width: 100%; min-height: clamp(245px, 44svh, 440px); margin-top: -8px; mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,.08) 7%, rgba(0,0,0,.34) 15%, rgba(0,0,0,.72) 24%, #000 35%); }
-  .twr-visual-image { object-position: 60% center; }
+  .twr-hero { min-height: clamp(360px, 66svh, 540px); background: #e8f0e9; }
+  .twr-copy { z-index: 1; width: 100%; max-width: none; padding: 18px 16px 8px; }
+  .twr-copy h1 { margin-bottom: 14px; font-size: clamp(30px, 9vw, 38px); }
+  .twr-kicker, .twr-copy h1 { text-shadow: 0 1px 2px #eaf3ea, 0 0 6px #eaf3eacc; }
+  .twr-copy .discovery-search-wrap { max-width: none; margin-bottom: 0; }
+  .twr-search { min-height: 46px; }
+  .twr-search input { font-size: 16px; }
+  .twr-highlights--inline { display: none; }
+  .twr-visual { inset: 0; mask-image: linear-gradient(180deg, rgba(0,0,0,.10) 0%, rgba(0,0,0,.20) 16%, rgba(0,0,0,.55) 30%, #000 46%); }
+  .twr-visual-image { object-position: 62% center; }
+  .twr-highlights--row { max-width: none; padding: 14px 0 12px; background: #f1f6f1; }
+  .twr-highlights--row h2 { margin: 0 16px 10px; font-size: 17px; text-shadow: none; }
+  .twr-highlights--row .twr-stats { display: flex; gap: 10px; max-width: none; padding: 2px 16px 6px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+  .twr-highlights--row .twr-stat { flex: 0 0 auto; display: grid; grid-template-columns: 42px auto; grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 8px 14px 8px 8px; border: 1px solid #d5e2da; border-radius: 28px; background: #fff; text-align: left; scroll-snap-align: start; }
+  .twr-highlights--row .twr-thumb { grid-row: 1 / 3; margin: 0; }
+  .twr-highlights--row .twr-stat strong { align-self: end; font-size: 17px; text-shadow: none; }
+  .twr-highlights--row .twr-stat span { align-self: start; margin-top: 1px; font-size: 11px; line-height: 1.2; white-space: nowrap; text-shadow: none; }
+  .twr-highlights--row .twr-stat span br { display: none; }
 }

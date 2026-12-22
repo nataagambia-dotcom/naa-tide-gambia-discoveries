@@ -12,7 +12,20 @@ const stats = [
   { value: "3", lines: ["UNESCO", "Designations"], to: "/culture-heritage" },
 ] as const;
 
-/** Homepage cover, laid out as the owner-supplied Twilight River design: text zone on the left, Makasutu photograph fading in from the centre. */
+/** The five highlights: inside the cover on wider screens, a swipeable row below it on phones (CSS shows one). */
+function Highlights({ place }: { place: "inline" | "row" }) {
+  return <section className={`twr-highlights twr-highlights--${place}`} aria-label="NaTAA highlights">
+    <h2>One Nation. Endless Discoveries.</h2>
+    <div className="twr-stats">
+      {stats.map((s, i) => <Link key={s.lines[0]} to={s.to} className="twr-stat">
+        <i className="twr-thumb" style={{ backgroundPosition: `${-42 * i}px 0` }} />
+        <strong>{s.value}</strong><span>{s.lines[0]}<br />{" "}{s.lines[1]}</span>
+      </Link>)}
+    </div>
+  </section>;
+}
+
+/** Homepage cover, laid out as the owner-supplied Twilight River design: Makasutu photograph across the whole cover with a soft local light behind the text. */
 export function ExploreOpening({ children }: { children?: ReactNode }) {
   const [paused, setPaused] = useState(false);
   useEffect(() => { if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) setPaused(true); }, []);
@@ -23,15 +36,7 @@ export function ExploreOpening({ children }: { children?: ReactNode }) {
         <div className="twr-kicker">YOUR GATEWAY TO</div>
         <h1>Explore <em>The Gambia</em></h1>
         <DiscoverySearch twilight />
-        <section className="twr-highlights" aria-label="NaTAA highlights">
-          <h2>One Nation. Endless Discoveries.</h2>
-          <div className="twr-stats">
-            {stats.map((s, i) => <Link key={s.lines[0]} to={s.to} className="twr-stat">
-              <i className="twr-thumb" style={{ backgroundPosition: `${-42 * i}px 0` }} />
-              <strong>{s.value}</strong><span>{s.lines[0]}<br />{s.lines[1]}</span>
-            </Link>)}
-          </div>
-        </section>
+        <Highlights place="inline" />
       </div>
       <div className="twr-visual" aria-hidden="true"><img className="twr-visual-image" src="/home/makasutu.jpg" alt="" width={2400} height={1435} fetchPriority="high" /></div>
       {children}
@@ -40,5 +45,6 @@ export function ExploreOpening({ children }: { children?: ReactNode }) {
       <a href="https://www.pexels.com/photo/scenic-floating-lodges-in-the-gambia-river-32882856/" target="_blank" rel="noopener noreferrer">Makasutu · Photo: The Gambia / Pexels</a>
       <button type="button" aria-label={label} title={label} onClick={() => setPaused(p => !p)}>{paused ? "▶" : "Ⅱ"}</button>
     </div>
+    <Highlights place="row" />
   </>;
 }
