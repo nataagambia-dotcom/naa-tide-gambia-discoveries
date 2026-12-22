@@ -7114,6 +7114,21 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
 @media (min-width: 960px) {
   .header-desktop { display: block; }
   .header-mobile { display: none; }
+  .header-desktop .header-utility { height: 32px; padding: 0 clamp(16px, 2.4vw, 48px); gap: 12px; }
+  .header-desktop .header-utility-actions { gap: 17px; }
+  .header-desktop .header-reco { height: 26px; padding: 2px 12px; font-size: 11px; letter-spacing: 0; box-shadow: none; }
+  .header-desktop .header-utility .visit-cue { height: 26px; min-height: 0; padding: 2px 12px; font-size: 11px; box-shadow: none; }
+  .header-desktop .header-socials { gap: 12px; padding-left: 12px; }
+  .header-desktop .header-socials a { width: 22px; height: 28px; }
+  .header-desktop .header-socials svg { width: 15px; height: 15px; }
+  .header-desktop .header-language { height: 26px; min-height: 0; padding: 2px 8px; font-size: 11px; }
+  .header-desktop .header-signin { height: 28px; padding-left: 12px; font-size: 12px; gap: 5px; }
+  .header-desktop .header-signin svg { width: 16px; height: 16px; }
+  .site-header .header-main { height: 80px; padding: 0 clamp(20px, 4vw, 76px); }
+  .site-header .header-main > nav[aria-label="Primary left"] { padding-right: clamp(12px, 1.7vw, 32px); }
+  .site-header .header-main > nav[aria-label="Primary right"] { padding-left: clamp(12px, 1.7vw, 32px); }
+  .site-header .header-main > .header-brand { width: 112px; height: 71px; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: 8px; }
+  .site-header .header-main > .header-brand img { width: 102px; height: 65px; object-fit: contain; }
   .desktop-photo-dropdown { display: block; position: absolute; inset: 100% 0 auto; border: 0; border-radius: 0; box-shadow: none; min-height: 0; }
   .desktop-photo-dropdown .mega-menu { width: 100%; min-height: 100%; padding: 28px 3%; }
   .desktop-photo-dropdown :is(.mega-menu--explore, .mega-menu--experience, .mega-menu--beyond, .mega-menu--stories) {
@@ -7134,12 +7149,13 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   .desktop-photo-dropdown .culture-menu-hero { max-height: 520px; }
 }
 @media (min-width: 960px) and (max-width: 1279px) {
-  .site-header .header-main { padding: 8px 12px; }
+  .site-header .header-main { padding: 0 12px; }
   .site-header .header-main > nav { gap: 4px; }
   .site-header .header-main > nav[aria-label="Primary left"] { padding-right: 8px; }
   .site-header .header-main > nav[aria-label="Primary right"] { padding-left: 8px; }
-  .site-header .header-main > a img { width: 72px; }
-  .site-header .header-main :is(.nav-tab, .header-explore-mark) { font-size: 11px; padding-inline: 2px; gap: 3px; }
+  .site-header .header-main > .header-brand { width: 88px; }
+  .site-header .header-main > .header-brand img { width: 80px; }
+  .site-header .header-main :is(.nav-tab, .header-explore-mark) { font-size: 10.5px; padding-inline: 1px; gap: 3px; }
   .site-header .header-main .header-gambia-flag { width: 18px; height: 12px; margin-left: 2px; }
   .site-header .header-main .header-explore-mark sup { font-size: 7px; }
   .header-desktop .header-utility { padding-inline: 16px; gap: 12px; }
@@ -7148,4 +7164,9 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   .header-desktop .header-signin { padding-left: 12px; font-size: 13px; }
   .desktop-photo-dropdown .mega-card-title { font-size: 13px; }
   .desktop-photo-dropdown .mega-menu--visit .visit-plan-tabs { gap: 8px; flex-wrap: wrap; }
+}
+/* Smaller assistant sticker; preserve the full chat sheet and phone touch target. */
+@media (min-width: 641px) {
+  .nataa-assistant-launcher { height: 38px; padding: 5px 9px; gap: 6px; }
+  .nataa-assistant-launcher img { width: 24px; height: 24px; }
 }

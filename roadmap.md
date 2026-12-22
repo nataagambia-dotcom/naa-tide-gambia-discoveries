@@ -388,3 +388,6 @@
 
 # Desktop navigation correction
 - [x] Coordinate laptop navigation and menu breakpoints, bound images and cards, preserve special grids; all seven menus checked at 960–1920px, phone/tablet drawers, image loading, links and resize transitions passed. Real Windows Chrome/Edge and live Vercel verification require external browser access and redeployment.
+
+# Compact supplied header
+- [x] Apply the supplied header composition with 32px utility bar, 80px navigation and enclosed centred logo; compact assistant/Quick Tools stickers. Chromium checks passed at 960–1920px and 390/694/768px, all seven menus and assistant/time/map controls. Live Vercel and real Windows Chrome/Edge checks await redeployment and external browser access.

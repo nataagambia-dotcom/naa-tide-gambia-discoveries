@@ -133,12 +133,12 @@ export function SiteHeader() {
         </div>
 
         {/* Symmetric gutters keep the logo on the true viewport centre */}
-        <div className="header-main relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-8 pb-3">
+        <div className="header-main relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center">
           <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2">
             {leftTabs.map((t) => t.slug === "explore" ? <div key={t.slug}>{exploreMark()}</div> : <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
-          <Link to="/" aria-label="NaTAA Gambia home" className="-mt-8 px-6">
-            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[96px] mix-blend-multiply" />
+          <Link to="/" aria-label="NaTAA Gambia home" className="header-brand">
+            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block mix-blend-multiply" />
           </Link>
           <nav aria-label="Primary right" className="flex items-center justify-evenly gap-2">
             {rightTabs.map((t) => <DesktopTab key={t.slug} tab={t} side="right" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}

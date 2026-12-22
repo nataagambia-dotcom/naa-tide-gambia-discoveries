@@ -4,10 +4,10 @@
 .home-dock button:hover, .home-dock button[data-active="true"] { transform: scale(1.08); background: var(--brand-yellow); color: var(--brand-navy); }
 .home-dock button:focus-visible { outline: 2px solid var(--brand-yellow); outline-offset: 2px; }
 .home-dock svg { width: 18px; height: 18px; }
-.home-dock-menu { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; margin-top: 10px; }
+.home-dock-menu { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; margin-top: 6px; }
 .home-dock .home-dock-item { display: flex; align-items: center; gap: 8px; width: auto; height: auto; padding: 0; border: 0; background: transparent; box-shadow: none; }
 .home-dock .home-dock-item:hover { transform: none; background: transparent; }
-.home-dock-label { padding: 7px 10px; border-radius: 8px; background: var(--card); color: var(--brand-navy); box-shadow: 0 2px 12px rgb(0 0 0 / .1); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.home-dock-label { padding: 6px 8px; border-radius: 8px; background: var(--card); color: var(--brand-navy); box-shadow: 0 2px 12px rgb(0 0 0 / .1); font-size: 11px; font-weight: 700; white-space: nowrap; }
 .home-dock-symbol { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 12px; background: var(--brand-navy); color: var(--brand-yellow); border: 1px solid color-mix(in oklab, var(--brand-yellow) 35%, transparent); box-shadow: 0 6px 18px -6px rgb(0 0 0 / .5); }
 .home-dock-item:hover .home-dock-symbol, .home-dock-item[data-active="true"] .home-dock-symbol { background: var(--brand-yellow); color: var(--brand-navy); }
 .home-dock-panel { position: absolute; right: 64px; top: 0; z-index: 61; width: min(420px, calc(100vw - 90px)); max-height: calc(100svh - 140px); overflow-y: auto; padding: 26px 24px 22px; border-radius: 14px; background: var(--brand-navy); color: var(--primary-foreground); box-shadow: 0 24px 60px -20px rgb(0 0 0 / .6); border-top: 4px solid var(--brand-yellow); }
@@ -52,3 +52,6 @@
 .home-dock .near-me-overlay button { width: auto; height: auto; display: inline-flex; padding: 10px 14px; }
 .home-dock .near-me-head { background: var(--brand-navy); color: var(--primary-foreground); }
 .home-dock svg { width: 14px; height: 14px; } .home-dock { gap: 6px; }
+@media (min-width: 641px) {
+  .home-dock .home-dock-toggle, .home-dock-symbol { width: 28px; height: 28px; border-radius: 10px; }
+}
