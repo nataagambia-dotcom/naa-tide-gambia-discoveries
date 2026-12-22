@@ -101,18 +101,21 @@ export function SiteHeader() {
       if (event.key === "Escape") { setActive(null); setOpen(false); triggerRef.current?.focus(); }
     };
     const measure = () => document.documentElement.style.setProperty("--header-height", `${headerRef.current?.offsetHeight ?? 160}px`);
+    const desktopViewport = window.matchMedia("(min-width: 960px)");
+    const resetMenu = () => { setActive(null); setOpen(false); };
     measure();
+    desktopViewport.addEventListener("change", resetMenu);
     window.addEventListener("resize", measure);
     document.addEventListener("pointerdown", outside);
     document.addEventListener("keydown", escape);
-    return () => { window.removeEventListener("resize", measure); document.removeEventListener("pointerdown", outside); document.removeEventListener("keydown", escape); };
+    return () => { desktopViewport.removeEventListener("change", resetMenu); window.removeEventListener("resize", measure); document.removeEventListener("pointerdown", outside); document.removeEventListener("keydown", escape); };
   }, []);
 
   return (
     <header ref={headerRef} className="site-header relative z-40 border-b border-border bg-card shadow-sm">
       
       {/* Desktop */}
-      <div className="hidden xl:block">
+      <div className="header-desktop">
         <div className="header-utility text-xs font-semibold text-brand-navy">
           <Link to="/let-us-choose" className="header-reco"><Sparkles aria-hidden /><span className="header-reco-rule" aria-hidden />Get recommendations</Link>
           <div className="header-utility-actions">
@@ -144,7 +147,7 @@ export function SiteHeader() {
       </div>
 
       {/* Mobile & tablet */}
-      <div className="xl:hidden">
+      <div className="header-mobile">
         <div className="header-utility header-utility-mobile">
           <Link to="/let-us-choose" className="header-reco"><Sparkles aria-hidden /><span className="header-reco-rule" aria-hidden />Get recommendations</Link>
           <nav aria-label="Social media" className="header-socials">

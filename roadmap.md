@@ -385,3 +385,6 @@
 
 # Stories pages from supplied designs
 - [ ] Folktales, Hall of Legends and History & Archive Gallery replaced with the owner's exact supplied pages at their existing Stories addresses; check sections, filters and phone layout.
+
+# Desktop navigation correction
+- [x] Coordinate laptop navigation and menu breakpoints, bound images and cards, preserve special grids; all seven menus checked at 960–1920px, phone/tablet drawers, image loading, links and resize transitions passed. Real Windows Chrome/Edge and live Vercel verification require external browser access and redeployment.

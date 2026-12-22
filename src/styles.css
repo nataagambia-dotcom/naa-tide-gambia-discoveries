@@ -1989,7 +1989,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .header-utility .visit-cue:hover { background: oklch(0.9 0.15 90); }
 .header-language { min-height: 30px; padding: 4px 10px; background: rgb(255 255 255 / .08); color: rgb(255 255 255 / .6); border: 1px solid rgb(255 255 255 / .18); border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .06em; }
 .header-language:hover { color: rgb(255 255 255 / .9); }
-.xl\:hidden .header-language { color: var(--brand-navy); background: transparent; border-color: var(--border); opacity: .75; }
+.header-mobile .header-language { color: var(--brand-navy); background: transparent; border-color: var(--border); opacity: .75; }
 .header-socials { gap: 18px; }
 .header-socials a { width: 22px; }
 .header-socials a svg { width: 16px; height: 16px; }
@@ -1999,10 +1999,10 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 .header-utility-mobile .header-signin svg { width: 16px; height: 16px; }
 .header-utility-mobile .header-language { color: var(--primary-foreground); background: transparent; }
 @media (max-width: 480px) {
-  .site-header .xl\:hidden .header-explore-mark { font-size: 13px; gap: 4px; padding: 0 4px; }
-  .site-header .xl\:hidden .header-explore-mark svg { width: 12px; height: 12px; opacity: .7; }
-  .site-header .xl\:hidden .header-explore-mark sup { font-size: 9px; }
-  .site-header .xl\:hidden .header-gambia-flag { width: 22px; height: 15px; margin-left: 2px; }
+  .site-header .header-mobile .header-explore-mark { font-size: 13px; gap: 4px; padding: 0 4px; }
+  .site-header .header-mobile .header-explore-mark svg { width: 12px; height: 12px; opacity: .7; }
+  .site-header .header-mobile .header-explore-mark sup { font-size: 9px; }
+  .site-header .header-mobile .header-gambia-flag { width: 22px; height: 15px; margin-left: 2px; }
 }
 
 /* ---------- Hero: compact, left-aligned, one-line faded stats ---------- */
@@ -5051,7 +5051,7 @@ button.by-site-link { cursor: pointer; background: none; border: 0; padding: 0; 
 /* Side tools never sit over open menus */
 body:has(.mega-menu, #mobile-menu) :is(.home-dock, .nataa-assistant) { display: none; }
 /* Phone/tablet menus: no tall side panel, compact cards so tabs don't get pushed apart */
-@media (max-width: 1279px) {
+@media (max-width: 959px) {
   .mega-menu .mega-hero-img, .mega-menu .mega-hero { display: none; }
   .mega-menu .mega-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .mega-menu .mega-cards .mega-card { aspect-ratio: auto; height: auto; min-height: 0; margin: 0; display: flex; flex-direction: column; }
@@ -5143,7 +5143,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 .home-page .hero-v2 .nation-highlight-symbol .unesco-circle { width: 22px !important; height: 22px !important; padding: 0; stroke: #fff; }
 
 /* Phones and tablets: Explore and Culture keep their blue side picture on top, like the supplied designs. */
-@media (max-width: 1279px) {
+@media (max-width: 959px) {
   :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-layout { display: grid; grid-template-columns: 1fr; gap: 14px; }
   :is(.mega-menu--explore, .mega-menu--culture-heritage) .mega-hero-img { display: block; width: 100%; max-width: 460px; height: auto; margin: 0 auto; border-radius: 20px; object-fit: contain; }
   :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) .mega-cards .mega-card { border-radius: 18px; overflow: hidden; background: #f4f5f7; box-shadow: 0 6px 14px -8px rgb(11 42 74 / .45); }
@@ -5178,7 +5178,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 }
 
 /* Windows laptops and desktops: cards keep a real photo and a full title bar; nothing is squashed or cut. */
-@media (min-width: 1280px) {
+@media (min-width: 960px) {
   :is(.mega-menu--explore, .mega-menu--culture-heritage, .mega-menu--things-to-do) { overflow-y: auto; align-items: flex-start; }
   :is(.mega-menu--explore, .mega-menu--culture-heritage) {
     --menu-h: calc(100dvh - var(--header-height, 186px) - 56px);
@@ -5225,7 +5225,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
 }
 
 /* Windows laptops and desktops: Experience, Beyond and Stories match Explore — blue picture beside full-photo cards, centred, nothing cut. */
-@media (min-width: 1280px) {
+@media (min-width: 960px) {
   :is(.mega-menu--experience, .mega-menu--beyond, .mega-menu--stories) { overflow-y: auto; align-items: flex-start; --menu-h: calc(100dvh - var(--header-height, 186px) - 56px); --hero-w: clamp(240px, 21vw, 340px); }
   .mega-menu--experience { --card-w: clamp(220px, min(calc((var(--menu-h) - 64px) * 16 / 9 * .62), calc((94vw - var(--hero-w) - 2 * 24px - 28px) / 3)), 400px); }
   .mega-menu--beyond { --card-w: clamp(200px, min(calc((var(--menu-h) - 24px - 128px) / 2 * 16 / 9), calc((94vw - var(--hero-w) - 2 * 24px - 28px) / 3)), 360px); }
@@ -5250,7 +5250,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
   .mega-menu--visit .visit-plan-grid .mega-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
   .mega-menu--visit .visit-plan-grid .mega-card-title { flex: none; min-height: 70px; padding: 14px 16px; font-size: 18px; line-height: 1.3; white-space: normal; }
 }
-@media (max-width: 1279px) {
+@media (max-width: 959px) {
   .mega-menu--stories .mega-cards .mega-card img { object-fit: cover; background: none; }
 }
 @media (max-width: 520px) {
@@ -5706,7 +5706,7 @@ html:has(.desktop-photo-dropdown, #mobile-menu), body:has(.desktop-photo-dropdow
   .mega-menu--culture-heritage .culture-menu-grid .mega-card:nth-child(11) { grid-column:4 / span 2; }
   .mega-menu--culture-heritage .culture-menu-grid .mega-card .mega-card-title { font-size:clamp(8px,2.2vw,11px); }
 }
-@media (min-width:1280px) {
+@media (min-width:960px) {
   .mega-menu--culture-heritage { display:flex; align-items:center; padding:clamp(10px,2vh,22px) 2.5%; }
   .culture-menu-layout { grid-template-columns:clamp(230px,22vw,360px) minmax(0,1fr); align-items:start; height:100%; max-height:720px; gap:clamp(14px,1.8vw,28px); }
   .culture-menu-hero { display:block; align-self:start; justify-self:center; width:100%; height:auto; max-height:100%; aspect-ratio:435 / 505; object-fit:contain; border-radius:22px; }
@@ -7064,7 +7064,7 @@ html.translated-ltr body, html.translated-rtl body { top: 0 !important; }
 @media (hover: none) { .sa-desc { opacity: 1; transform: none; } }
 
 /* Mobile header GM alignment, clean full-drawer mobile menu drill-down, and non-overlapping Ask NaTAA sheet. */
-.site-header .xl\:hidden .header-explore-mark sup { position: relative; top: -0.45em; align-self: center; margin: 0 0 0 -2px; line-height: 1; font-size: 8px; }
+.site-header .header-mobile .header-explore-mark sup { position: relative; top: -0.45em; align-self: center; margin: 0 0 0 -2px; line-height: 1; font-size: 8px; }
 #mobile-menu:has(.mega-menu) > div:not(:has(.mega-menu)) { display: none; }
 #mobile-menu:has(.mega-menu) > div:has(.mega-menu) { display: flex; flex-direction: column; min-height: 100%; border: 0; }
 #mobile-menu > div > .mobile-menu-trigger:has(~ .mega-menu),
@@ -7107,3 +7107,45 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
 }
 .hc-body dd { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 719px) { .hs-panel.is-active .hs-word { bottom: 6.75rem; } }
+
+/* Navigation uses one CSS-viewport cutoff, independent of OS and display scaling. */
+.header-desktop { display: none; }
+.header-mobile { display: block; }
+@media (min-width: 960px) {
+  .header-desktop { display: block; }
+  .header-mobile { display: none; }
+  .desktop-photo-dropdown { display: block; position: absolute; inset: 100% 0 auto; border: 0; border-radius: 0; box-shadow: none; min-height: 0; }
+  .desktop-photo-dropdown .mega-menu { width: 100%; min-height: 100%; padding: 28px 3%; }
+  .desktop-photo-dropdown :is(.mega-menu--explore, .mega-menu--experience, .mega-menu--beyond, .mega-menu--stories) {
+    --hero-w: clamp(180px, 21vw, 320px);
+    --card-w: min(320px, calc((94vw - var(--hero-w) - 76px) / 3));
+  }
+  .desktop-photo-dropdown :is(.mega-menu--explore, .mega-menu--experience, .mega-menu--beyond, .mega-menu--stories) .mega-layout { width: 100%; max-width: 1400px; grid-template-columns: var(--hero-w) minmax(0, 1fr); gap: 28px; }
+  .desktop-photo-dropdown :is(.mega-menu--explore, .mega-menu--experience, .mega-menu--beyond) .mega-cards { width: 100%; grid-template-columns: repeat(3, minmax(0, var(--card-w))); justify-content: center; gap: 24px; }
+  .desktop-photo-dropdown .mega-menu--stories .mega-cards { width: 100%; grid-template-columns: repeat(2, minmax(0, 320px)); justify-content: center; gap: 24px; }
+  .desktop-photo-dropdown :is(.mega-menu--explore, .mega-menu--experience, .mega-menu--beyond, .mega-menu--stories) .mega-hero-img { max-width: 320px; max-height: min(520px, calc(100dvh - var(--header-height) - 56px)); object-fit: contain; }
+  .desktop-photo-dropdown .mega-cards, .desktop-photo-dropdown .mega-card { min-width: 0; }
+  .desktop-photo-dropdown .mega-card-title { white-space: normal; overflow-wrap: anywhere; }
+  .desktop-photo-dropdown .mega-menu--things-to-do { --ttd-w: clamp(140px, min(calc((100dvh - var(--header-height) - 350px) / 2.06), 20vw), 280px); }
+  .desktop-photo-dropdown .mega-menu--things-to-do .ttd-top { max-width: 100%; }
+  .desktop-photo-dropdown .mega-menu--things-to-do .ttd-top-cards { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .desktop-photo-dropdown .mega-menu--culture-heritage { height: max(490px, calc(100dvh - var(--header-height))); min-height: 490px; overflow: visible; }
+  .desktop-photo-dropdown .culture-menu-layout { grid-template-columns: clamp(180px, 21vw, 320px) minmax(0, 1fr); min-height: 0; }
+  .desktop-photo-dropdown .culture-menu-hero { max-height: 520px; }
+}
+@media (min-width: 960px) and (max-width: 1279px) {
+  .site-header .header-main { padding: 8px 12px; }
+  .site-header .header-main > nav { gap: 4px; }
+  .site-header .header-main > nav[aria-label="Primary left"] { padding-right: 8px; }
+  .site-header .header-main > nav[aria-label="Primary right"] { padding-left: 8px; }
+  .site-header .header-main > a img { width: 72px; }
+  .site-header .header-main :is(.nav-tab, .header-explore-mark) { font-size: 11px; padding-inline: 2px; gap: 3px; }
+  .site-header .header-main .header-gambia-flag { width: 18px; height: 12px; margin-left: 2px; }
+  .site-header .header-main .header-explore-mark sup { font-size: 7px; }
+  .header-desktop .header-utility { padding-inline: 16px; gap: 12px; }
+  .header-desktop .header-utility-actions { gap: 12px; }
+  .header-desktop .header-socials { gap: 10px; padding-left: 12px; }
+  .header-desktop .header-signin { padding-left: 12px; font-size: 13px; }
+  .desktop-photo-dropdown .mega-card-title { font-size: 13px; }
+  .desktop-photo-dropdown .mega-menu--visit .visit-plan-tabs { gap: 8px; flex-wrap: wrap; }
+}
