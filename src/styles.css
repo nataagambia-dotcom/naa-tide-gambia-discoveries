@@ -7170,3 +7170,56 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   .nataa-assistant-launcher { height: 38px; padding: 5px 9px; gap: 6px; }
   .nataa-assistant-launcher img { width: 24px; height: 24px; }
 }
+
+/* Owner-supplied Twilight River header: supplied colours, type and shapes on the real menus (doubled class outranks earlier header rules). */
+.site-header.site-header { border-bottom: 0; box-shadow: none; font-family: Arial, Helvetica, sans-serif; }
+.site-header.site-header .header-utility { flex-wrap: nowrap; justify-content: space-between; gap: 12px; height: 40px; padding: 0 clamp(16px, 2.4vw, 48px); background: #143967; color: #fff; font-size: 13px; font-weight: 650; }
+.site-header.site-header .header-utility-actions { display: flex; align-items: center; gap: 17px; }
+.site-header.site-header .header-reco, .site-header.site-header .header-reco:hover, .site-header.site-header .header-reco:focus-visible { flex-shrink: 0; gap: 7px; height: 26px; margin: 0; padding: 0 15px; border: 1.5px solid #fff; border-radius: 24px; background: linear-gradient(180deg, #1d65a4, #153b68 79%, #527348); box-shadow: 0 2px 6px #b5c959a0; color: #fff; font: 700 13px Arial, Helvetica, sans-serif; letter-spacing: 0; white-space: nowrap; filter: none; }
+.site-header.site-header .header-reco-rule { width: 1px; height: 14px; background: #fff; }
+.site-header.site-header .header-utility .visit-cue, .site-header.site-header .header-utility .visit-cue:hover { height: 26px; min-height: 0; padding: 0 15px; border: 1.5px solid #e8c35e; border-radius: 7px; background: linear-gradient(#168a49, #086331); box-shadow: none; color: #fff; font: 700 13px Arial, Helvetica, sans-serif; white-space: nowrap; }
+.site-header.site-header .header-socials { order: 0; flex: none; gap: 12px; margin: 0; padding: 0; border: 0; }
+.site-header.site-header .header-socials a { width: 18px; height: 28px; color: #fff; }
+.site-header.site-header .header-socials a svg { width: 15px; height: 15px; }
+.site-header.site-header .header-language { height: 24px; min-height: 0; margin: 0; padding: 0 8px; border: 1px solid #ffffff50; border-radius: 22px; background: transparent; color: #fff; opacity: 1; font: 650 13px Arial, Helvetica, sans-serif; letter-spacing: 0; }
+.site-header.site-header .header-signin { gap: 5px; min-height: 0; padding: 0; border: 0; color: #fff; font: 650 13px Arial, Helvetica, sans-serif; }
+.site-header.site-header .header-signin svg { width: 15px; height: 15px; }
+.site-header.site-header .header-brand { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 112px; height: 71px; margin: 0; padding: 0; border: 1px solid #e1e6e9; border-radius: 8px; }
+.site-header.site-header .header-brand img { width: 102px; height: 65px; max-height: 100%; object-fit: contain; }
+.site-header.site-header .header-main { background: #fff; }
+.site-header.site-header .header-main > nav { justify-content: space-between; gap: clamp(10px, 1.7vw, 29px); }
+.site-header.site-header .header-main :is(.nav-tab, .header-explore-mark), .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark):is(:hover, :focus-visible) { height: auto; gap: 7px; padding: 9px 0; border-radius: 0; background: transparent; box-shadow: none; color: #193e65; font: 650 clamp(12px, 1.07vw, 18px)/1.15 Arial, Helvetica, sans-serif; letter-spacing: 0; }
+.site-header.site-header .header-main :is(.nav-tab, .header-explore-mark) svg { width: .9em; height: .9em; color: inherit; opacity: 1; }
+.site-header.site-header .header-main .header-explore-mark.header-explore-mark, .site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { padding: 11px 12px; border-bottom: 4px solid #dcbf66; border-radius: 10px; background: #153e69; color: #fff; }
+.site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { margin: 0 -12px; }
+.site-header.site-header .header-main .header-explore-mark.header-explore-mark strong { color: #f3ce6b; font-weight: 650; }
+.site-header.site-header .header-main .header-explore-mark sup { position: static; align-self: center; margin: 0; font-size: .83em; line-height: 1; }
+.site-header.site-header .header-main .header-gambia-flag { width: 25px; height: 17px; margin: 0; border: 1px solid #fff9; border-radius: 2px; box-shadow: none; background: linear-gradient(#d42036 0 32%, white 32% 38%, #174b99 38% 62%, white 62% 68%, #08763f 68%); }
+.header-mobile-main { position: relative; display: flex; align-items: center; height: 78px; padding: 4px clamp(20px, 4vw, 76px); background: #fff; }
+.header-mobile-main .header-menu-button { gap: 6px; min-height: 44px; padding: 0; background: transparent; color: #193e65; font: 700 16px Arial, Helvetica, sans-serif; }
+.header-mobile-main .header-menu-button svg { width: 18px; height: 18px; }
+.site-header.site-header .header-mobile-main .header-brand { position: absolute; left: 50%; transform: translateX(-50%); width: 100px; height: 65px; }
+.site-header.site-header .header-mobile-main .header-brand img { width: 88px; height: 61px; }
+@media (min-width: 960px) {
+  .site-header.site-header .header-utility { height: 32px; }
+  .site-header.site-header .header-main { height: 80px; padding: 0 clamp(20px, 4vw, 76px); }
+}
+@media (min-width: 960px) and (max-width: 1179px) {
+  .site-header.site-header .header-main { padding: 0 14px; }
+  .site-header.site-header .header-main > nav { gap: 6px; }
+  .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark), .site-header.site-header .header-main :is(.nav-tab, .header-explore-mark):is(:hover, :focus-visible) { gap: 4px; font-size: 11px; }
+  .site-header.site-header .header-main .header-explore-mark.header-explore-mark, .site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { padding: 9px 7px; }
+  .site-header.site-header .header-main .nav-tab.nav-tab[aria-expanded="true"] { margin: 0 -7px; }
+  .site-header.site-header .header-main .header-gambia-flag { width: 19px; height: 13px; }
+  .site-header.site-header .header-main > .header-brand { width: 96px; }
+  .site-header.site-header .header-main > .header-brand img { width: 88px; }
+}
+@media (max-width: 650px) {
+  .site-header.site-header .header-utility { height: 42px; padding: 0 12px; gap: 6px; font-size: 11px; }
+  .site-header.site-header .header-utility-actions { gap: 7px; }
+  .site-header.site-header .header-reco, .site-header.site-header .header-utility .visit-cue { padding: 0 9px; font-size: 11px; }
+  .site-header.site-header .header-language { font-size: 10px; }
+  .site-header.site-header .header-utility-mobile :is(.header-socials, .header-signin) { display: none; }
+  .header-mobile-main { height: 68px; padding: 0 18px; }
+  .site-header.site-header .header-mobile-main .header-brand { height: 57px; }
+}

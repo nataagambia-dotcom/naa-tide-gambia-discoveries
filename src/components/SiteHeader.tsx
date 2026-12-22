@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { getLanguage, getLanguageStatus, getServerLanguage, getServerLanguageStatus, languageLabel, setLanguage, siteLanguages, startLanguage, subscribeLanguage } from "@/lib/site-language";
 import { useRouterState } from "@tanstack/react-router";
 import { Link } from "@tanstack/react-router";
-import { Sparkles, Clock, Globe, Menu, Search, User, X, ChevronDown, ChevronLeft } from "lucide-react";
+import { Clock, Menu, User, X, ChevronDown, ChevronLeft } from "lucide-react";
 import logo from "@/assets/nataa-logo.png.asset.json";
 import { leftTabs, rightTabs, allTabs, type NavTab } from "@/lib/navigation";
 import { Button } from "@/components/ui/button";
@@ -92,7 +92,7 @@ export function SiteHeader() {
     if (open && active === slug) { setActive(null); setOpen(false); }
     else { setOpen(true); setActive(slug); }
   };
-  const exploreMark = (mobile = false) => <Button variant="ghost" className="header-explore-mark" aria-label="Explore The Gambia" aria-expanded={active === "explore"} aria-controls={mobile ? "menu-mobile-explore" : "menu-explore"} onClick={() => mobile ? toggleMobile("explore") : toggle("explore")}><span>Explore <strong>The Gambia</strong></span><sup translate="no" className="notranslate">GM</sup><span className="header-gambia-flag" role="img" aria-label="Gambian flag" /><ChevronDown aria-hidden /></Button>;
+  const exploreMark = <Button variant="ghost" className="header-explore-mark" aria-label="Explore The Gambia" aria-expanded={active === "explore"} aria-controls="menu-explore" onClick={() => toggle("explore")}><span>Explore <strong>The Gambia</strong></span><sup translate="no" className="notranslate">GM</sup><span className="header-gambia-flag" role="img" aria-label="Gambian flag" /><ChevronDown aria-hidden /></Button>;
   useEffect(() => {
     const outside = (event: PointerEvent) => {
       if (event.target instanceof Node && !headerRef.current?.contains(event.target)) { setActive(null); setOpen(false); }
@@ -117,7 +117,7 @@ export function SiteHeader() {
       {/* Desktop */}
       <div className="header-desktop">
         <div className="header-utility text-xs font-semibold text-brand-navy">
-          <Link to="/let-us-choose" className="header-reco"><Sparkles aria-hidden /><span className="header-reco-rule" aria-hidden />Get recommendations</Link>
+          <Link to="/let-us-choose" className="header-reco"><span aria-hidden>✧</span><span className="header-reco-rule" aria-hidden />Get recommendations</Link>
           <div className="header-utility-actions">
           <VisitButton expanded={active === "visit"} onClick={() => toggle("visit")} className="px-5 py-2.5 text-xs" />
           <nav aria-label="Social media" className="header-socials">
@@ -135,7 +135,7 @@ export function SiteHeader() {
         {/* Symmetric gutters keep the logo on the true viewport centre */}
         <div className="header-main relative grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center">
           <nav aria-label="Primary left" className="flex items-center justify-evenly gap-2">
-            {leftTabs.map((t) => t.slug === "explore" ? <div key={t.slug}>{exploreMark()}</div> : <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
+            {leftTabs.map((t) => t.slug === "explore" ? <div key={t.slug}>{exploreMark}</div> : <DesktopTab key={t.slug} tab={t} side="left" expanded={active === t.slug} onClick={() => toggle(t.slug)} />)}
           </nav>
           <Link to="/" aria-label="NaTAA Gambia home" className="header-brand">
             <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block mix-blend-multiply" />
@@ -149,26 +149,23 @@ export function SiteHeader() {
       {/* Mobile & tablet */}
       <div className="header-mobile">
         <div className="header-utility header-utility-mobile">
-          <Link to="/let-us-choose" className="header-reco"><Sparkles aria-hidden /><span className="header-reco-rule" aria-hidden />Get recommendations</Link>
-          <nav aria-label="Social media" className="header-socials">
-            {socials.map(s => <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}><svg viewBox="0 0 24 24" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2} strokeLinecap="round"><path d={s.d} /></svg></a>)}
-          </nav>
-          <LanguageSelect compact />
-          <a href="#sign-in" className="header-signin"><User aria-hidden />Sign in</a>
+          <Link to="/let-us-choose" className="header-reco"><span aria-hidden>✧</span><span className="header-reco-rule" aria-hidden />Get recommendations</Link>
+          <div className="header-utility-actions">
+            <VisitButton expanded={open && active === "visit"} onClick={() => toggleMobile("visit")} />
+            <nav aria-label="Social media" className="header-socials">
+              {socials.map(s => <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}><svg viewBox="0 0 24 24" fill={s.stroke ? "none" : "currentColor"} stroke={s.stroke ? "currentColor" : "none"} strokeWidth={2} strokeLinecap="round"><path d={s.d} /></svg></a>)}
+            </nav>
+            <LanguageSelect compact />
+            <a href="#sign-in" className="header-signin"><User aria-hidden />Sign in</a>
+          </div>
         </div>
-        <div className="grid grid-cols-[1fr_auto_1fr] items-start gap-2 px-3 pt-2">
-          <div />
-          <Link to="/" aria-label="NaTAA Gambia home">
-            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block aspect-square w-[clamp(88px,22vw,120px)] mix-blend-multiply" />
-          </Link>
-          <div className="justify-self-end pt-1"><VisitButton expanded={open && active === "visit"} onClick={() => toggleMobile("visit")} className="px-2.5 py-2 text-[11px] sm:px-4 sm:text-sm" /></div>
-        </div>
-        <div className="flex items-center justify-between border-t border-border px-3 py-1.5">
-          <Button variant="ghost" onClick={() => { setOpen(o => !o); setActive(null); }} aria-expanded={open} aria-controls="mobile-menu" className="flex items-center gap-2 rounded-md px-2 py-2 text-sm font-bold text-brand-navy">
-            {open ? <X className="size-5" /> : <Menu className="size-5" />} Menu
+        <div className="header-mobile-main">
+          <Button variant="ghost" onClick={() => { setOpen(o => !o); setActive(null); }} aria-expanded={open} aria-controls="mobile-menu" className="header-menu-button">
+            {open ? <X aria-hidden /> : <Menu aria-hidden />} Menu
           </Button>
-          {exploreMark(true)}
-          <Link to="/tourism-sites" onClick={() => { setActive(null); setOpen(false); }} aria-label="Search tourism sites" className="inline-flex size-10 items-center justify-center rounded-md text-brand-navy hover:bg-accent"><Search className="size-5" /></Link>
+          <Link to="/" aria-label="NaTAA Gambia home" className="header-brand">
+            <img src={logo.url} alt="NaTAA — Let's Go2 Gambia" width={1254} height={1254} className="block mix-blend-multiply" />
+          </Link>
         </div>
         {open && (
           <nav id="mobile-menu" aria-label="Mobile" className="mobile-photo-navigation">
