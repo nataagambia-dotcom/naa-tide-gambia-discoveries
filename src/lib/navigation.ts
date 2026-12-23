@@ -106,7 +106,7 @@ export const leftTabs: NavTab[] = [
       { section: "classification", to: "/classification", title: "Explore by NaTAA Classification", image: classificationCard.url, items: ["Gold Assets", "Platinum Assets", "Diamond Assets"] },
       { section: "regions", to: "/regions", title: "Explore by Region", image: exploreRegionCard.url, items: ["Banjul", "Kanifing", "West Coast", "North Bank", "Lower River", "Central River", "Upper River"] },
       { section: "map", to: "/map", title: "Tourism Map", image: tourismMapCard.url, items: ["Interactive Map", "Nearby Places", "Filter by Theme"] },
-      { section: "wonders", to: "/wonders-of-the-gambia", title: "4 Wonders of The Gambia", image: wondersGambiaCard.url, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs", "Where Nature Knows No Borders", "The Roofs of The Gambia", "A Nation of Hidden Islands"] },
+      { section: "wonders", to: "/wonders-of-the-gambia", title: "Experience the Wonders of The Gambia", image: wondersGambiaCard.url, items: ["The Land of Ancient Stone Circles", "Guardians of Time — Majestic Baobabs", "Where Nature Knows No Borders", "The Roofs of The Gambia", "A Nation of Hidden Islands"] },
     ],
   },
   {

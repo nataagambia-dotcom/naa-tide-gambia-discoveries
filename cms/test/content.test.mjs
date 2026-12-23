@@ -26,3 +26,9 @@ test('original baseline prevents accepting previously damaged nested identities'
 test('object export covers all fields with no overlapping paths',async()=>{const doc={intro:'NaTAA settings',regions:[{slug:'banjul',name:'Banjul'}],pending:[],national:['river']};const rows=exportRecords(doc);assert.ok(rows.every(r=>r.path.length>0));const decoded=await decodeImport(Buffer.from(exportCsv(rows)),'csv');let next=structuredClone(doc);for(const r of decoded)next=patchPath(next,r.path,r.value);assert.deepEqual(next,doc);});
 import {commonsFile} from '../lib/media-seed.mjs';
 test('a photo requested at another size is recognised as the same Commons file',()=>{const a='https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/960px-Gambia_banjul_arch22.JPG?utm_source=x',b='https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Gambia_banjul_arch22.JPG/1920px-Gambia_banjul_arch22.JPG',c='https://upload.wikimedia.org/wikipedia/commons/8/83/Gambia_banjul_arch22.JPG';assert.equal(commonsFile(a),'Gambia_banjul_arch22.JPG');assert.equal(commonsFile(a),commonsFile(b));assert.equal(commonsFile(b),commonsFile(c));assert.notEqual(commonsFile(a),commonsFile('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Banjul_Arch_22.jpg/1920px-Banjul_Arch_22.jpg'));assert.equal(commonsFile('/__l5e/assets-v1/abc/photo.jpg'),null);});
+
+test('the Vercel entry names missing settings without values', async () => {
+  const {missingSettings} = await import('../vercel-entry.mjs');
+  assert.deepEqual(missingSettings({}), ['CMS_DATABASE_URL', 'SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY']);
+  assert.deepEqual(missingSettings({CMS_DATABASE_URL: 'x', CMS_OBJECT_STORE_URL: 'y', CMS_OBJECT_STORE_KEY: 'z'}), []);
+});

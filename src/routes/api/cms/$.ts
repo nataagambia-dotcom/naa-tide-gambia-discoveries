@@ -7,7 +7,7 @@ import { framedCookieHeader, framedSessionCookie, framedSessionToken, publicOrig
 async function forward({ request }: { request: Request }): Promise<Response> {
   const service = process.env['CMS_SERVICE_URL'] ?? '';
   const embedded = !service && !!process.env['CMS_DATABASE_URL'];
-  if (!service && !embedded) return Response.json({ message: 'The CMS is not connected on this host. See cms/README.md.' }, { status: 503 });
+  if (!service && !embedded) return Response.json({ message: 'The CMS is not connected on this host. Missing setting: CMS_DATABASE_URL (or the private CMS service address). Add it in the hosting settings, then redeploy.' }, { status: 503 });
   // Verified in Stage 1: this kind of serverless host only trusts publicly issued certificates for raw database
   // connections, so it cannot open a verified encrypted connection to a database behind a private certificate authority.
   // Never fall back to an unencrypted connection. Opt in only for a database that presents a publicly trusted certificate.

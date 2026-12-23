@@ -7358,3 +7358,16 @@ body:has(.nataa-assistant-panel:not([hidden])) .home-dock-shell { display: none;
   .culture-portal .ch-card-media .site-photo-awaiting > span { display:none; }
   .culture-portal .ch-card-media .site-photo-awaiting > small { font-size:9px;line-height:1.35; }
 }
+
+/* Planning essentials on phones: all four visible, two per row, phone-sized icons. */
+@media (max-width: 767px) {
+  :root:root .hw-essentials .hw-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; overflow: visible; margin-inline: 0; padding-inline: 0; scroll-snap-type: none; }
+  :root:root .hw-essentials .hw-cards > .hw-card { flex: none; width: auto; min-width: 0; align-items: flex-start; padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+  :root:root .hw-essentials .hw-card-body { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 0; }
+  :root:root .hw-essentials .hw-icon { grid-row: auto; width: 40px; height: 40px; border-radius: 10px; }
+  :root:root .hw-essentials .hw-icon svg { width: 20px; height: 20px; }
+  :root:root .hw-essentials .hw-card-body > :not(.hw-icon) { grid-column: 1; }
+  :root:root .hw-essentials .hw-card h3 { font-size: 14px; line-height: 1.25; }
+  :root:root .hw-essentials .hw-card p { font-size: 11.5px; line-height: 1.4; }
+  :root:root .hw-essentials .hw-more { font-size: 12px; }
+}

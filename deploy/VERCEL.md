@@ -12,13 +12,22 @@ The browser only ever calls `/api/cms/*` on the website, which checks origin, si
 
 ## Environment variables to add in Vercel (Project → Settings → Environment Variables)
 
-- `CMS_DATABASE_URL` – PostgreSQL connection string (verified TLS is enforced).
-- `CMS_STORAGE=object`, plus `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` (or `CMS_OBJECT_STORE_URL`, `CMS_OBJECT_STORE_KEY`), and `CMS_MEDIA_BUCKET` – Vercel has no persistent disk, so media and snapshots must use the private bucket.
-- `CMS_PUBLIC_ORIGIN` and `CMS_ALLOWED_ORIGINS` – your public address, e.g. `https://www.nataagambia.com`.
-- `CMS_LIVE_CONTENT=on` – website reads collections switched "Live on website".
-- Optional, only when you switch AI on: `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`.
+Add each for Production, available to the whole project (both `app` and `cms`), then redeploy.
+Until they exist, the sign-in screen names the missing ones (names only, never values).
 
-Never use a `VITE_` prefix for any of these.
+| Name | Value |
+| --- | --- |
+| `CMS_DATABASE_URL` | Supabase → Connect → "Session pooler" connection string, with the database password filled in. Verified TLS is enforced; Supabase's root certificate ships in `cms/certs`. |
+| `SUPABASE_URL` | `https://<project-ref>.supabase.co` (or `CMS_OBJECT_STORE_URL` for another S3-style store) |
+| `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API keys → secret / service role key (or `CMS_OBJECT_STORE_KEY`) |
+| `CMS_STORAGE` | `object` – Vercel has no persistent disk, so media and snapshots use the private bucket |
+| `CMS_MEDIA_BUCKET` | `nataa-cms-media` |
+| `CMS_PUBLIC_ORIGIN` | your public address, e.g. `https://www.nataagambia.com` |
+| `CMS_ALLOWED_ORIGINS` | every address the dashboard is opened from, comma-separated |
+| `CMS_LIVE_CONTENT` | `on` – website reads collections switched "Live on website" |
+| `OPENAI_API_KEY` | optional, only for the AI assistants (also `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`) |
+
+Never use a `VITE_` prefix for any of these. The dashboard is then at `<your address>/admin`.
 
 ## Known limits on Vercel
 
