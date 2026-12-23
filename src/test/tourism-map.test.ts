@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { distanceKm, filterPlaces, mapDiscoveryThemes, mapPlaces, mapThemeOptions } from "@/lib/tourism-map";
+import { distanceKm, filterPlaces, mapDiscoveryThemes, mapPlaces, mapThemeOptions, nearbyPlaces } from "@/lib/tourism-map";
 import reassignments from "@/data/registry-reassignments.json";
 import { tourismSites } from "@/lib/tourism";
 
@@ -55,5 +55,22 @@ describe("tourism map", () => {
     expect(beach?.lat).toBeCloseTo(13.0913053, 5);
     expect(beach?.lng).toBeCloseTo(-16.7596892, 5);
     expect(beach?.site.coords).toEqual([13.0913053, -16.7596892]);
+  });
+
+  it("suggests the three closest other places, nearest first, at 1.3 times the straight line", () => {
+    const here = mapPlaces.find(place => place.site.key === "NATAA-ID-P001")!;
+    const near = nearbyPlaces("NATAA-ID-P001");
+    expect(near).toHaveLength(3);
+    expect(near.some(item => item.site.key === "NATAA-ID-P001")).toBe(false);
+    const kms = near.map(item => item.km ?? -1);
+    expect(kms).toEqual([...kms].sort((a, b) => a - b));
+    const first = mapPlaces.find(place => place.site.key === near[0]!.site.key)!;
+    expect(near[0]!.km).toBeCloseTo(distanceKm([here.lat, here.lng], [first.lat, first.lng]) * 1.3, 6);
+  });
+
+  it("falls back to the same region, without a distance, for a place that has no map point", () => {
+    const unmapped = tourismSites.find(site => !mapPlaces.some(place => place.site.key === site.key));
+    if (!unmapped) return;
+    for (const item of nearbyPlaces(unmapped.key)) { expect(item.km).toBeNull(); expect(item.site.region).toBe(unmapped.region); }
   });
 });

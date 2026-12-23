@@ -65,3 +65,15 @@ export const mapLegend = allThemes.filter(theme => mapPlaces.some(place => place
 export function placeWhere(place: MapPlace) {
   return [place.site.locality, place.site.region].filter(Boolean).join(", ");
 }
+
+/** Closest registered places for a place page: research-first points, road km ≈ straight line × 1.3. Places without a point fall back to their own region (km null). */
+export function nearbyPlaces(key: string, count = 3): { site: TourismSite; km: number | null }[] {
+  const here = mapPlaces.find(place => place.site.key === key);
+  if (here) return mapPlaces.filter(place => place.site.key !== key)
+    .map(place => ({ site: place.site, km: distanceKm([here.lat, here.lng], [place.lat, place.lng]) * 1.3 }))
+    .sort((a, b) => a.km - b.km).slice(0, count);
+  const site = tourismSites.find(item => item.key === key);
+  if (!site) return [];
+  return tourismSites.filter(item => item.key !== key && item.region === site.region)
+    .sort((a, b) => Math.abs(a.number - site.number) - Math.abs(b.number - site.number)).slice(0, count).map(item => ({ site: item, km: null }));
+}
