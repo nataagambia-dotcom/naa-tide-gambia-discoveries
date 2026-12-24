@@ -3,7 +3,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { EventsCalendar } from "@/components/happening/EventsCalendar";
 import { calendarSearch } from "@/lib/events-calendar";
 
-export const Route = createFileRoute("/events")({
+export const Route = createFileRoute("/events")({ staticData: { sitemap: true },
   validateSearch: calendarSearch,
   head: () => ({ meta: [
     { title: "Events Calendar | NaTAA Gambia" },

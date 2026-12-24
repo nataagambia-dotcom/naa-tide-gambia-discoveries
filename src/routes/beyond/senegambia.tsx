@@ -11,7 +11,7 @@ const title = "Nearby Escapes: Senegambia — Start in The Gambia, Continue to S
 const description = "Explore two countries in one trip. Begin your journey in The Gambia, then continue to Dakar, Gorée, the Saloum Delta, Casamance and the Lompoul Desert by sea, air or road.";
 const BATCH = 8;
 
-export const Route = createFileRoute("/beyond/senegambia")({
+export const Route = createFileRoute("/beyond/senegambia")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): { corridor?: string; page?: number } => {
     const page = Number(raw["page"]);
     return { ...(typeof raw["corridor"] === "string" ? { corridor: raw["corridor"] } : {}), ...(Number.isInteger(page) && page > 1 ? { page } : {}) };

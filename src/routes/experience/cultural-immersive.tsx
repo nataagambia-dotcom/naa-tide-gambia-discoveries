@@ -12,7 +12,7 @@ const interestIcons: Record<string, LucideIcon> = { "taste-food": Utensils, "lea
 const pageSize = 12;
 const path = "/experience/cultural-immersive";
 
-export const Route = createFileRoute("/experience/cultural-immersive")({
+export const Route = createFileRoute("/experience/cultural-immersive")({ staticData: { sitemap: true },
   validateSearch: validateImmersiveSearch,
   head: () => ({ meta: [
     { title: "Cultural Immersive Experiences | NaTAA Gambia" }, { name: "description", content: description },

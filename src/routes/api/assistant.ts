@@ -19,7 +19,7 @@ async function ownProvider(): Promise<OwnProvider | null> {
   return value;
 }
 
-export const Route = createFileRoute("/api/assistant")({
+export const Route = createFileRoute("/api/assistant")({ staticData: { sitemap: false },
   server: {
     handlers: {
       POST: async ({ request }) => {

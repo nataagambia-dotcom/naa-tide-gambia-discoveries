@@ -10,7 +10,7 @@ import { findSite } from "@/lib/tourism";
 import { findTtd } from "@/lib/things-to-do";
 import { CardLabels } from "@/components/tourism/CardLabels";
 
-export const Route = createFileRoute("/trip-planner")({
+export const Route = createFileRoute("/trip-planner")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "My Trip Planner | NaTAA Gambia" },
     { name: "description", content: "Mark the sites and experiences you want to explore on the Smiling Coast, travel with a verified guide and follow your route on the map." },

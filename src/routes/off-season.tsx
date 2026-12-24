@@ -7,7 +7,7 @@ import { ImageCredits } from "@/components/ImageCredits";
 import { seasons, whyGreen, offSeasonFaq, offSeasonCredits } from "@/lib/off-season";
 import { homeVisuals } from "@/lib/home-visuals";
 
-export const Route = createFileRoute("/off-season")({
+export const Route = createFileRoute("/off-season")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Off Season in The Gambia — The Green Season | NaTAA Gambia" },
     { name: "description", content: "Two seasons, one extraordinary destination. Discover The Gambia's Green Season (June–October): lush landscapes, fewer visitors and better value." },

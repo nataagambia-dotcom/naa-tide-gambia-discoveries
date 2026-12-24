@@ -18,7 +18,7 @@ const tabs: { id: Tab; label: string }[] = [
   { id: "rewards", label: "Rewards" },
 ];
 
-export const Route = createFileRoute("/challenge")({
+export const Route = createFileRoute("/challenge")({ staticData: { sitemap: true },
   validateSearch: challengeSearch,
   head: () => ({ meta: [
     { title: "NaTAA Gambia Challenge — Your Explorer Passport | NaTAA Gambia" },

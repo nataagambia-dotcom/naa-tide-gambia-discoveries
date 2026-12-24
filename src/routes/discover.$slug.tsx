@@ -10,7 +10,7 @@ const regionIntro = (slug: string) => { const region = discoverRegions.find(item
 const regionHero = (slug: string) => discoverRegions.find(item => item.slug === slug)?.towns.map(town => townHero(town.slug)).find(Boolean);
 const find = (slug: string) => discoverTowns.find(town => town.slug === slug) ?? discoverRegions.find(region => region.slug === slug)?.panel;
 
-export const Route = createFileRoute("/discover/$slug")({
+export const Route = createFileRoute("/discover/$slug")({ staticData: { sitemap: true },
   loader: ({ params }) => { if (!find(params.slug)) throw notFound(); return { slug: params.slug }; },
   head: ({ loaderData }) => {
     const town = loaderData ? find(loaderData.slug) : undefined;

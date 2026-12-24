@@ -11,7 +11,7 @@ const groupIcons = { backpacking: Backpack, hiking: Footprints, cycling: Bike, "
 const pageSize = 12;
 const sharePhoto = softAdventureGroupPhoto("hiking")?.url;
 
-export const Route = createFileRoute("/things-to-do/soft-adventure")({
+export const Route = createFileRoute("/things-to-do/soft-adventure")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { group?: SoftAdventureGroupId; style?: SoftAdventureStyleId; topic?: string; q?: string; page?: number } => {
     const group = search["group"];
     const topic = search["topic"];

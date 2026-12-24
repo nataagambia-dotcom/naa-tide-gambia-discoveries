@@ -5,7 +5,7 @@ import { relaxationPage } from "@/lib/relaxation";
 
 const sharePhoto = relaxationPage.groups[0]?.cover?.url;
 
-export const Route = createFileRoute("/things-to-do/relaxation")({
+export const Route = createFileRoute("/things-to-do/relaxation")({ staticData: { sitemap: true },
   validateSearch: validateActivitySearch,
   head: () => ({ meta: [
     { title: "Relaxation — Things to Do | NaTAA Gambia" },

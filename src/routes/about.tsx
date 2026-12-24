@@ -5,7 +5,7 @@ import { HomeFooter } from "@/components/home/HomeFooter";
 const title = "About NaTAA Gambia | Come. Experience. Belong.";
 const description = "An independent digital tourism registry connecting The Gambia’s places, stories and experiences, with a vision for responsible travel and heritage preservation.";
 
-export const Route = createFileRoute("/about")({
+export const Route = createFileRoute("/about")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title }, { name: "description", content: description },
     { property: "og:title", content: title }, { property: "og:description", content: description },

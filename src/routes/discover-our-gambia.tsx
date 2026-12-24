@@ -10,7 +10,7 @@ import { immersiveTotals } from "@/lib/cultural-immersive";
 
 const title = "Discover Your Gambia — Domestic & Community Tourism | NaTAA Gambia";
 const description = "An invitation to every Gambian: holiday at home, rediscover our sites and attractions, support local communities and plan your next journey with NaTAA Gambia.";
-export const Route = createFileRoute("/discover-our-gambia")({
+export const Route = createFileRoute("/discover-our-gambia")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): { filter?: string } => typeof raw["filter"] === "string" ? { filter: raw["filter"] } : {},
   head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
     ...(domesticCover.url.startsWith("https://") ? [{ property: "og:image", content: domesticCover.url }, { name: "twitter:image", content: domesticCover.url }] : [])] }),

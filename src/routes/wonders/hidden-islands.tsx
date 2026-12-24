@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { FurtherReadingSection } from "@/components/tourism/FurtherReading";
 import { filterIslands, islands, islandHero, islandPhoto, islandInterests, islandsAwaitingIds, islandReadings } from "@/lib/islands";
 
-export const Route = createFileRoute("/wonders/hidden-islands")({
+export const Route = createFileRoute("/wonders/hidden-islands")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>) => ({ q: typeof search["q"] === "string" ? search["q"] : "", interest: typeof search["interest"] === "string" ? search["interest"] : "All", page: Number(search["page"]) || 1, videoQ: typeof search["videoQ"] === "string" ? search["videoQ"] : "", ...(typeof search["videoChapter"] === "string" ? { videoChapter: search["videoChapter"] } : {}) }),
   head: () => ({ meta: [{ title: "A Nation of Hidden Islands | NaTAA Gambia" }, { name: "description", content: "Follow the waters. Discover 25 island stories, from Banjul and Bijol to the protected waterways of the River Gambia." }, { property: "og:title", content: "A Nation of Hidden Islands | NaTAA Gambia" }, { property: "og:description", content: "Explore island stories with approved NaTAA identities, classifications and visitor information." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }, { property: "og:image", content: islandHero.url }, { name: "twitter:image", content: islandHero.url }] }),
   component: IslandsPage,

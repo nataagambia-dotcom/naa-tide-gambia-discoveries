@@ -3,7 +3,7 @@ import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { matchesSiteQuery, registryReservations, tourismSites } from "@/lib/tourism";
 
-export const Route = createFileRoute("/classification/list")({
+export const Route = createFileRoute("/classification/list")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): { q?: string } => (raw["q"] !== undefined && raw["q"] !== "" ? { q: String(raw["q"]) } : {}),
   head: () => ({ meta: [
     { title: "Full Numbered List of Tourism Sites | NaTAA Gambia" },

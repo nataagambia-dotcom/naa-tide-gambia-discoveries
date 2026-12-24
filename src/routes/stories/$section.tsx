@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { HistoricalChairArchive } from "@/components/stories/HistoricalChairArchive";
 import { findStorySection, storyAnchor, storySections, storyTopicCollections, type StorySub, type TabGroup } from "@/lib/stories";
 
-export const Route = createFileRoute("/stories/$section")({
+export const Route = createFileRoute("/stories/$section")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): { tab?: string } => typeof raw["tab"] === "string" && raw["tab"] ? { tab: raw["tab"] } : {},
   loader: ({ params }) => { const s = findStorySection(params.section); if (!s) throw notFound(); return s; },
   head: ({ loaderData }) => {

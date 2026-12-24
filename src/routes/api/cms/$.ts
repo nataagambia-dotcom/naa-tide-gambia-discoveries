@@ -62,6 +62,6 @@ async function forward({ request }: { request: Request }): Promise<Response> {
   }
 }
 
-export const Route = createFileRoute('/api/cms/$')({ server: { handlers: {
+export const Route = createFileRoute('/api/cms/$')({ staticData: { sitemap: false }, server: { handlers: {
   GET: forward, POST: forward, PUT: forward, DELETE: forward,
 } } });

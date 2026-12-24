@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { animals, filterAnimals, wildlifeGroups, wildlifeSearch, wildlifeCover, wildlifeSafety, reptileCover } from "@/lib/wild-encounters";
 
-export const Route = createFileRoute("/wild-encounters")({
+export const Route = createFileRoute("/wild-encounters")({ staticData: { sitemap: true },
  validateSearch: wildlifeSearch,
  head:()=>({meta:[{title:"Wild Encounters — Animals to Discover | NaTAA Gambia"},{name:"description",content:"Discover fourteen remarkable animal encounters in The Gambia, from sacred crocodile pools to river hippos and forest primates, with responsible viewing guidance."},{property:"og:title",content:"Wild Encounters | NaTAA Gambia"},{property:"og:description",content:"Which animal would you love to see? Explore The Gambia’s wildlife responsibly."},{property:"og:type",content:"website"},{name:"twitter:card",content:"summary_large_image"}]}),
  component:WildEncounters,

@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { classificationNote, tiers, tierSites } from "@/lib/classification";
 import { classificationCovers, classificationLayers } from "@/lib/classification-design";
 
-export const Route = createFileRoute("/classification/")({
+export const Route = createFileRoute("/classification/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Explore by Classification — Diamond, Platinum & Gold | NaTAA Gambia" },
     { name: "description", content: "Three distinctive NaTAA collections celebrating The Gambia’s identity, heritage and visitor experiences." },

@@ -5,7 +5,7 @@ import { signatureCollection, signaturePhoto } from "@/lib/signature-heritage";
 const collection = signatureCollection("guardians");
 const hero = signaturePhoto(collection.heroPhoto);
 
-export const Route = createFileRoute("/guardians-of-time")({
+export const Route = createFileRoute("/guardians-of-time")({ staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "Guardians of Time — Majestic Baobabs | NaTAA Gambia" },

@@ -6,7 +6,7 @@ import { RtHero, RtPrinciples, RtOtherPaths } from "@/components/responsible/Res
 import { responsibleHeroes, travelWellPrinciples, creditOf } from "@/lib/responsible-travel";
 import experience from "@/data/experience.json";
 
-export const Route = createFileRoute("/regenerative-travel")({
+export const Route = createFileRoute("/regenerative-travel")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Regenerative Travel in The Gambia | NaTAA Gambia" },
     { name: "description", content: "Travel that gives back: plant mangroves, support women's enterprises, cook with villagers and help keep Gambian culture alive." },

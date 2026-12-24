@@ -5,7 +5,7 @@ import { HomeFooter } from "@/components/home/HomeFooter";
 const title = "Digital Heritage & Local Knowledge | NaTAA Gambia";
 const description = "How NaTAA Gambia documents, digitises and interprets The Gambia’s heritage and local knowledge with consent, attribution and respect for its knowledge holders.";
 
-export const Route = createFileRoute("/digital-heritage")({
+export const Route = createFileRoute("/digital-heritage")({ staticData: { sitemap: true },
   head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title },
     { property: "og:description", content: description }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary" }] }),
   component: DigitalHeritage,

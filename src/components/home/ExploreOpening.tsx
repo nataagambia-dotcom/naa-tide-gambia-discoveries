@@ -6,10 +6,10 @@ import "./ExploreOpening.css";
 
 const stats = [
   { value: `${Math.floor(tourismSites.length / 10) * 10}+`, lines: ["Verified Sites", "& Attractions"], to: "/tourism-sites" },
-  { value: "130+", lines: ["Immersive", "Experiences"], to: "/experience" },
+  { value: "130+", lines: ["Immersive", "Experiences"], to: "/experience/cultural-immersive" },
   { value: "30+", lines: ["Living", "Cultures"], to: "/culture-heritage" },
-  { value: "600+", lines: ["Bird", "Species"], to: "/things-to-do" },
-  { value: "3", lines: ["UNESCO", "Designations"], to: "/culture-heritage" },
+  { value: "600+", lines: ["Bird", "Species"], to: "/birds" },
+  { value: "3", lines: ["UNESCO", "Designations"], to: "/unesco" },
 ] as const;
 
 /** The five highlights: inside the cover on wider screens, a swipeable row below it on phones (CSS shows one). */

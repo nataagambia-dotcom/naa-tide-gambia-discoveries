@@ -5,7 +5,7 @@ import { dinePage } from "@/lib/dine";
 
 const sharePhoto = dinePage.groups[0]?.cover?.url;
 
-export const Route = createFileRoute("/things-to-do/dine")({
+export const Route = createFileRoute("/things-to-do/dine")({ staticData: { sitemap: true },
   validateSearch: validateActivitySearch,
   head: () => ({ meta: [
     { title: "Dine — Things to Do | NaTAA Gambia" },

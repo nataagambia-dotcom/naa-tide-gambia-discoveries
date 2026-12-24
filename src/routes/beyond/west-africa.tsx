@@ -10,7 +10,7 @@ const title = "The Gambia: West Africa’s Launchpad — Overland to Cameroon | 
 const description = "Begin your West Africa adventure in The Gambia. Follow two overland routes country by country from Banjul to Cameroon, with borders, transport, currencies and the 2027 ECOWAS ID card.";
 
 type Search = { route?: string; group?: string; country?: string };
-export const Route = createFileRoute("/beyond/west-africa")({
+export const Route = createFileRoute("/beyond/west-africa")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): Search => {
     const out: Search = {};
     for (const key of ["route", "group", "country"] as const) { const value = raw[key]; if (typeof value === "string" && value) out[key] = value; }

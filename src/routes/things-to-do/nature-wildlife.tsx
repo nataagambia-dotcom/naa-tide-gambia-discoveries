@@ -10,7 +10,7 @@ const groupIcons = { birding: Bird, wildlife: PawPrint, nature: Leaf, parks: Tre
 const pageSize = 12;
 const sharePhoto = natureGroupPhoto("nature")?.url;
 
-export const Route = createFileRoute("/things-to-do/nature-wildlife")({
+export const Route = createFileRoute("/things-to-do/nature-wildlife")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { group?: NatureGroupId; topic?: string; q?: string; page?: number } => {
     const group = search["group"];
     const topic = search["topic"];

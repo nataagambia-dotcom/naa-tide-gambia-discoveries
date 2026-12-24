@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import framework from "@/lib/classification-framework.json";
-export const Route = createFileRoute("/classification/framework")({
+export const Route = createFileRoute("/classification/framework")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Tourism Asset Classification Framework | NaTAA Gambia" },
     { name: "description", content: "NaTAA’s independent classification methodology and responsible visitation principles." },

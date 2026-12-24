@@ -5,7 +5,7 @@ import { signatureCollection, signaturePhoto } from "@/lib/signature-heritage";
 const collection = signatureCollection("stone-circles");
 const hero = signaturePhoto(collection.heroPhoto);
 
-export const Route = createFileRoute("/ancient-stone-circles")({
+export const Route = createFileRoute("/ancient-stone-circles")({ staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "The Land of Ancient Stone Circles | NaTAA Gambia" },

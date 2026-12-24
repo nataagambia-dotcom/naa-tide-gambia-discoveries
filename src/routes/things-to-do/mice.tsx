@@ -5,7 +5,7 @@ import { micePage } from "@/lib/mice";
 
 const sharePhoto = micePage.groups[0]?.cover?.url;
 
-export const Route = createFileRoute("/things-to-do/mice")({
+export const Route = createFileRoute("/things-to-do/mice")({ staticData: { sitemap: true },
   validateSearch: validateActivitySearch,
   head: () => ({ meta: [
     { title: "MICE — Things to Do | NaTAA Gambia" },

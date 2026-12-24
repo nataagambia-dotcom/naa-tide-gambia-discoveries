@@ -12,7 +12,7 @@ const BATCH = 24;
 type Search = { section?: SectionSlug; cat?: string; q?: string; page?: number };
 const icons = { neighbourhoods: Compass, featured: Star, new: Sparkles, essentials: Building2, partners: BadgeCheck };
 
-export const Route = createFileRoute("/top-picks/")({
+export const Route = createFileRoute("/top-picks/")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): Search => ({
     ...(sections.some(s => s.slug === raw["section"]) ? { section: raw["section"] as SectionSlug } : {}),
     ...(typeof raw["cat"] === "string" && raw["cat"] ? { cat: raw["cat"] } : {}),

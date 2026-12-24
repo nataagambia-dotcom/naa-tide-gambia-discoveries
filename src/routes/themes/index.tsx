@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { allThemes, foodCount, themeLook, themeSiteCount } from "@/lib/themes";
 
-export const Route = createFileRoute("/themes/")({
+export const Route = createFileRoute("/themes/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Explore by Theme — 27 Ways to Travel | NaTAA Gambia" },
     { name: "description", content: "27 travel themes across The Gambia: heritage, beaches, birding, rivers, food, crafts, adventure, wellness and more." },

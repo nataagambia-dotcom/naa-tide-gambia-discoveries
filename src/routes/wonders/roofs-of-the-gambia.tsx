@@ -12,7 +12,7 @@ export const roofSites = roofKeys.map(key => findSite(key)).filter((site): site 
 const heroSite = findSite("NATAA-ID-D016");
 const heroPhoto = heroSite?.photos[0];
 
-export const Route = createFileRoute("/wonders/roofs-of-the-gambia")({
+export const Route = createFileRoute("/wonders/roofs-of-the-gambia")({ staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title: "The Roofs of The Gambia — Hills & National Highpoint | NaTAA Gambia" },

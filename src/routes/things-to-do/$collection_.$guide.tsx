@@ -4,7 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { findTtd, guideSlug, ttdCredit, ttdLead } from "@/lib/things-to-do";
 
-export const Route = createFileRoute("/things-to-do/$collection_/$guide")({
+export const Route = createFileRoute("/things-to-do/$collection_/$guide")({ staticData: { sitemap: false },
   loader: ({ params }) => {
     const c = findTtd(params.collection); const name = c?.guides.find(g => guideSlug(g) === params.guide);
     if (!c || !name) throw notFound();

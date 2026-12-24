@@ -1,0 +1,47 @@
+# NaTAA Gambia
+
+> NaTAA Gambia is an independent digital guide and registry of tourism sites, culture, experiences and travel stories in The Gambia, West Africa. Slogan: Come. Experience. Belong.
+
+Notes for readers:
+- Gold, Platinum and Diamond are NaTAA's own editorial classifications. They are not government or UNESCO ratings.
+- UNESCO designations are listed separately: two World Heritage properties and one Biosphere Reserve are different kinds of recognition.
+- The Bird Directory is a regional reference list. An entry does not by itself confirm that a species occurs in The Gambia.
+- Opening hours and fees not yet verified are shown as "Not confirmed yet".
+
+## Places
+- [Tourism Sites & Places](https://www.nataagambia.com/tourism-sites): every registered place, with NaTAA ID, classification, region and visitor information
+- [Tourism Map](https://www.nataagambia.com/map): registered places on an interactive map, searchable by name, region and category
+- [Full numbered list](https://www.nataagambia.com/classification/list): the continuous register of places and NaTAA IDs
+- [Classification](https://www.nataagambia.com/classification): how Gold, Platinum and Diamond places are grouped
+- [Explore by Region](https://www.nataagambia.com/regions): places in each of the seven regions
+- [Travel themes](https://www.nataagambia.com/themes): 27 themes such as heritage, nature, birding and beaches
+- [UNESCO designations in The Gambia](https://www.nataagambia.com/unesco): Stone Circles of Senegambia (Wassu and Kerbatch), Kunta Kinteh Island and Related Sites, Niumi Biosphere Reserve
+- [Wonders of The Gambia](https://www.nataagambia.com/wonders-of-the-gambia)
+
+## Culture and experiences
+- [Culture & Heritage](https://www.nataagambia.com/culture-heritage): eleven collections on peoples, languages, music, crafts, food, monuments and sacred sites
+- [Cultural Immersive Experiences](https://www.nataagambia.com/experience/cultural-immersive): traditional and cultural experiences to take part in
+- [Experience The Gambia](https://www.nataagambia.com/experience)
+- [Things to Do](https://www.nataagambia.com/things-to-do)
+- [What's Happening](https://www.nataagambia.com/whats-happening): events through the year
+- [Stories of The Gambia](https://www.nataagambia.com/stories)
+
+## Nature
+- [Bird Directory](https://www.nataagambia.com/birds): regional bird reference entries with identification groups
+- [Birding & Photography Hotspots](https://www.nataagambia.com/birding-hotspots)
+- [Wild Encounters](https://www.nataagambia.com/wild-encounters)
+- [Eco Travel](https://www.nataagambia.com/ecotourism)
+
+## Planning
+- [Visit The Gambia](https://www.nataagambia.com/visit)
+- [Smart trip suggestions](https://www.nataagambia.com/let-us-choose)
+- [Gambia Beyond and Nearby Escapes](https://www.nataagambia.com/beyond)
+
+## News and feeds
+- [Gambia Travel News](https://www.nataagambia.com/travel-news)
+- [RSS feed](https://www.nataagambia.com/rss)
+- [Sitemap](https://www.nataagambia.com/sitemap.xml)
+
+## About
+- [About NaTAA Gambia](https://www.nataagambia.com/about)
+- [Contact](https://www.nataagambia.com/contact)

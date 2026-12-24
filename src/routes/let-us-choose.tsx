@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SmartPlanner } from "@/components/planner/SmartPlanner";
-export const Route = createFileRoute("/let-us-choose")({
+export const Route = createFileRoute("/let-us-choose")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { visitor?: "cruise" } => (search["visitor"] === "cruise" ? { visitor: "cruise" } : {}),
   head: () => ({
     meta: [

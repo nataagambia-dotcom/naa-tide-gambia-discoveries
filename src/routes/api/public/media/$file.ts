@@ -3,7 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 // Media the owner marked "Show on website" in the CMS. Only those copies exist under public-media/; originals stay private.
 const types: Record<string, string> = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", gif: "image/gif", pdf: "application/pdf", mp4: "video/mp4" };
 
-export const Route = createFileRoute("/api/public/media/$file")({
+export const Route = createFileRoute("/api/public/media/$file")({ staticData: { sitemap: false },
   server: {
     handlers: {
       GET: async ({ params }) => {

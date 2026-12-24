@@ -6,7 +6,7 @@ import { HomeSustainableChefs } from "@/components/home/HomeSustainableChefs";
 import { RtHero, RtPrinciples, RtOtherPaths } from "@/components/responsible/ResponsibleShared";
 import { responsibleHeroes, sustainableActions, travelWellPrinciples, ecoDestinations , creditOf } from "@/lib/responsible-travel";
 
-export const Route = createFileRoute("/sustainable-tourism")({
+export const Route = createFileRoute("/sustainable-tourism")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Sustainable Travel in The Gambia | NaTAA Gambia" },
     { name: "description", content: "Travel lightly on the Smiling Coast: embrace culture, celebrate community, preserve place, respect wildlife and take care." },

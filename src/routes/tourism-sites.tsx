@@ -9,7 +9,7 @@ import { SeeMore } from "@/components/SeeMore";
 import { SiteCard } from "@/components/tourism/SiteCard";
 import { filterSites, regions, themes, tourismSites, type SiteFilters } from "@/lib/tourism";
 
-export const Route = createFileRoute("/tourism-sites")({
+export const Route = createFileRoute("/tourism-sites")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): SiteFilters & { type?: string } => ({
     ...(typeof raw["type"] === "string" && raw["type"] ? { type: raw["type"] } : {}),
     ...(raw["q"] !== undefined && raw["q"] !== "" ? { q: String(raw["q"]) } : {}),

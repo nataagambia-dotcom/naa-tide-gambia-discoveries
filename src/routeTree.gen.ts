@@ -35,9 +35,12 @@ import { Route as OwnerRegistryRouteImport } from './routes/owner-registry'
 import { Route as PlantBasedGastronomyRouteImport } from './routes/plant-based-gastronomy'
 import { Route as RegenerativeTravelRouteImport } from './routes/regenerative-travel'
 import { Route as RetireInTheGambiaRouteImport } from './routes/retire-in-the-gambia'
+import { Route as RssRouteImport } from './routes/rss'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SustainableTourismRouteImport } from './routes/sustainable-tourism'
 import { Route as TourismSitesRouteImport } from './routes/tourism-sites'
 import { Route as TripPlannerRouteImport } from './routes/trip-planner'
+import { Route as UnescoRouteImport } from './routes/unesco'
 import { Route as VisitRouteImport } from './routes/visit'
 import { Route as WhatsHappeningRouteImport } from './routes/whats-happening'
 import { Route as WhereNatureBreathesRouteImport } from './routes/where-nature-breathes'
@@ -235,6 +238,16 @@ const RetireInTheGambiaRoute = RetireInTheGambiaRouteImport.update({
   path: '/retire-in-the-gambia',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RssRoute = RssRouteImport.update({
+  id: '/rss',
+  path: '/rss',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SustainableTourismRoute = SustainableTourismRouteImport.update({
   id: '/sustainable-tourism',
   path: '/sustainable-tourism',
@@ -248,6 +261,11 @@ const TourismSitesRoute = TourismSitesRouteImport.update({
 const TripPlannerRoute = TripPlannerRouteImport.update({
   id: '/trip-planner',
   path: '/trip-planner',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UnescoRoute = UnescoRouteImport.update({
+  id: '/unesco',
+  path: '/unesco',
   getParentRoute: () => rootRouteImport,
 } as any)
 const VisitRoute = VisitRouteImport.update({
@@ -616,9 +634,12 @@ export interface FileRoutesByFullPath {
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
+  '/rss': typeof RssRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sustainable-tourism': typeof SustainableTourismRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/unesco': typeof UnescoRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
@@ -712,9 +733,12 @@ export interface FileRoutesByTo {
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
+  '/rss': typeof RssRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sustainable-tourism': typeof SustainableTourismRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/unesco': typeof UnescoRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
@@ -809,9 +833,12 @@ export interface FileRoutesById {
   '/plant-based-gastronomy': typeof PlantBasedGastronomyRoute
   '/regenerative-travel': typeof RegenerativeTravelRoute
   '/retire-in-the-gambia': typeof RetireInTheGambiaRoute
+  '/rss': typeof RssRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sustainable-tourism': typeof SustainableTourismRoute
   '/tourism-sites': typeof TourismSitesRoute
   '/trip-planner': typeof TripPlannerRoute
+  '/unesco': typeof UnescoRoute
   '/visit': typeof VisitRoute
   '/whats-happening': typeof WhatsHappeningRoute
   '/where-nature-breathes': typeof WhereNatureBreathesRoute
@@ -907,9 +934,12 @@ export interface FileRouteTypes {
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
+    | '/rss'
+    | '/sitemap.xml'
     | '/sustainable-tourism'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/unesco'
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
@@ -1003,9 +1033,12 @@ export interface FileRouteTypes {
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
+    | '/rss'
+    | '/sitemap.xml'
     | '/sustainable-tourism'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/unesco'
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
@@ -1099,9 +1132,12 @@ export interface FileRouteTypes {
     | '/plant-based-gastronomy'
     | '/regenerative-travel'
     | '/retire-in-the-gambia'
+    | '/rss'
+    | '/sitemap.xml'
     | '/sustainable-tourism'
     | '/tourism-sites'
     | '/trip-planner'
+    | '/unesco'
     | '/visit'
     | '/whats-happening'
     | '/where-nature-breathes'
@@ -1196,9 +1232,12 @@ export interface RootRouteChildren {
   PlantBasedGastronomyRoute: typeof PlantBasedGastronomyRoute
   RegenerativeTravelRoute: typeof RegenerativeTravelRoute
   RetireInTheGambiaRoute: typeof RetireInTheGambiaRoute
+  RssRoute: typeof RssRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SustainableTourismRoute: typeof SustainableTourismRoute
   TourismSitesRoute: typeof TourismSitesRoute
   TripPlannerRoute: typeof TripPlannerRoute
+  UnescoRoute: typeof UnescoRoute
   VisitRoute: typeof VisitRoute
   WhatsHappeningRoute: typeof WhatsHappeningRoute
   WhereNatureBreathesRoute: typeof WhereNatureBreathesRoute
@@ -1450,6 +1489,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RetireInTheGambiaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/rss': {
+      id: '/rss'
+      path: '/rss'
+      fullPath: '/rss'
+      preLoaderRoute: typeof RssRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sustainable-tourism': {
       id: '/sustainable-tourism'
       path: '/sustainable-tourism'
@@ -1469,6 +1522,13 @@ declare module '@tanstack/react-router' {
       path: '/trip-planner'
       fullPath: '/trip-planner'
       preLoaderRoute: typeof TripPlannerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/unesco': {
+      id: '/unesco'
+      path: '/unesco'
+      fullPath: '/unesco'
+      preLoaderRoute: typeof UnescoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/visit': {
@@ -1956,9 +2016,12 @@ const rootRouteChildren: RootRouteChildren = {
   PlantBasedGastronomyRoute: PlantBasedGastronomyRoute,
   RegenerativeTravelRoute: RegenerativeTravelRoute,
   RetireInTheGambiaRoute: RetireInTheGambiaRoute,
+  RssRoute: RssRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   SustainableTourismRoute: SustainableTourismRoute,
   TourismSitesRoute: TourismSitesRoute,
   TripPlannerRoute: TripPlannerRoute,
+  UnescoRoute: UnescoRoute,
   VisitRoute: VisitRoute,
   WhatsHappeningRoute: WhatsHappeningRoute,
   WhereNatureBreathesRoute: WhereNatureBreathesRoute,

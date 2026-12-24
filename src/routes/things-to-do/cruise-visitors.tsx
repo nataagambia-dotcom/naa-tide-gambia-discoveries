@@ -5,7 +5,7 @@ import { validateActivitySearch } from "@/lib/activity-discovery";
 import { cruiseShoppingTips, cruiseVisitorsPage } from "@/lib/cruise-visitors";
 
 const sharePhoto = cruiseVisitorsPage.groups[0]?.cover?.url;
-export const Route = createFileRoute("/things-to-do/cruise-visitors")({
+export const Route = createFileRoute("/things-to-do/cruise-visitors")({ staticData: { sitemap: true },
   validateSearch: validateActivitySearch,
   head: () => ({ meta: [
     { title: "Cruise Visitors — Things to Do | NaTAA Gambia" },

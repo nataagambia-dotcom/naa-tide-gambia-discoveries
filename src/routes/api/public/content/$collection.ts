@@ -6,7 +6,7 @@ const files = import.meta.glob<{ default: unknown }>("/src/data/*.json");
 const names = Object.keys(files).map((path) => path.slice(path.lastIndexOf("/") + 1, -5)).sort();
 const headers = { "cache-control": "public, max-age=60", "access-control-allow-origin": "*", "x-content-type-options": "nosniff" };
 
-export const Route = createFileRoute("/api/public/content/$collection")({
+export const Route = createFileRoute("/api/public/content/$collection")({ staticData: { sitemap: false },
   server: {
     handlers: {
       GET: async ({ params }) => {

@@ -6,7 +6,7 @@ import { RibbonCard } from "@/components/tourism/RibbonCard";
 import { siteType } from "@/lib/classification";
 import { findArea, listings, siteForHighlight } from "@/lib/top-picks";
 
-export const Route = createFileRoute("/top-picks/area/$area")({
+export const Route = createFileRoute("/top-picks/area/$area")({ staticData: { sitemap: false },
   head: ({ params }) => {
     const a = findArea(params.area);
     const title = a ? `${a.name} — ${a.tag} | NaTAA Gambia` : "Neighbourhoods & Towns | NaTAA Gambia";

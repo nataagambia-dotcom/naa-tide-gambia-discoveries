@@ -3,7 +3,7 @@ import { ArrowLeft } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { thingsToDoCategories, thingsToDoTagline } from "@/lib/navigation";
 
-export const Route = createFileRoute("/things-to-do/")({
+export const Route = createFileRoute("/things-to-do/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Things to Do in The Gambia | NaTAA Gambia" },
     { name: "description", content: "Choose how you want to spend your time in The Gambia: beach and coast, nature and wildlife, adventure, wellness, dining, sports, family activities and more." },
