@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 
 // The published content version a page was rendered with, as a script the page loads before its own code.
 // Public by design: it holds only content the owner published to the website. Versions never change, so they cache forever.
-export const Route = createFileRoute("/api/public/live-content/$file")({
+export const Route = createFileRoute("/api/public/live-content/$file")({ staticData: { sitemap: false },
   server: {
     handlers: {
       GET: async ({ params }) => {

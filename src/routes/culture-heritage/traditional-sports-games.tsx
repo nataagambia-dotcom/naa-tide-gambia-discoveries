@@ -6,7 +6,7 @@ import { HomeFooter } from "@/components/home/HomeFooter";
 const title = "Traditional Sports & Indigenous Games | NaTAA Gambia";
 const description = "Research leads on the traditional sports, indigenous games and community competitions of The Gambia, from wrestling to river-based competitions.";
 
-export const Route = createFileRoute("/culture-heritage/traditional-sports-games")({
+export const Route = createFileRoute("/culture-heritage/traditional-sports-games")({ staticData: { sitemap: true },
   head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title },
     { property: "og:description", content: description }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary" }] }),
   component: TraditionalSportsGames,

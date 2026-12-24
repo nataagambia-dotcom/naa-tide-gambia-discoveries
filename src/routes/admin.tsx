@@ -13,7 +13,7 @@ type Snapshot = { id: string; location: string; files: number; bytes: string; tr
 type Released = { release?: { version: string; updatedAt: string; live: string[]; changed: string[] }; releaseError?: string };
 type Media = { public: boolean; id: string; source_url: string; original_name: string; local_name: string | null; credit: string; license: string; attribution_source: string; bytes: string; metadata: { alt?: string } };
 
-export const Route = createFileRoute('/admin')({
+export const Route = createFileRoute('/admin')({ staticData: { sitemap: false },
   head: () => ({ meta: [
     { title: 'Administration | NaTAA Gambia' }, { name: 'description', content: 'Secure independent content administration for NaTAA Gambia.' },
     { name: 'robots', content: 'noindex,nofollow' }, { property: 'og:title', content: 'NaTAA Gambia Administration' },

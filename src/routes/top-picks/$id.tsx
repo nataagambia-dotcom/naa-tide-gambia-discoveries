@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { TpGallery } from "@/components/top-picks/TpGallery";
 import { findListing, findPartner, listings } from "@/lib/top-picks";
 
-export const Route = createFileRoute("/top-picks/$id")({
+export const Route = createFileRoute("/top-picks/$id")({ staticData: { sitemap: false },
   head: ({ params }) => {
     const x = findListing(params.id) ?? findPartner(params.id);
     const title = x ? `${x.name} — Top Picks & Hotspots | NaTAA Gambia` : "Top Picks & Hotspots | NaTAA Gambia";

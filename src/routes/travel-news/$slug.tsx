@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, CalendarDays } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { findArticle, newsDate } from "@/lib/travel-news";
 
-export const Route = createFileRoute("/travel-news/$slug")({
+export const Route = createFileRoute("/travel-news/$slug")({ staticData: { sitemap: true },
   loader: ({ params }) => { const a = findArticle(params.slug); if (!a) throw notFound(); return a; },
   head: ({ loaderData }) => ({ meta: loaderData ? [{ title: `${loaderData.title} | Gambia Travel News` }, { name: "description", content: loaderData.summary }] : [{ title: "Article | Gambia Travel News" }, { name: "robots", content: "noindex" }] }),
   errorComponent: () => <p className="tn-inner tn-page">This article could not be loaded.</p>,

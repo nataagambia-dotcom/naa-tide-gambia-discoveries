@@ -413,3 +413,9 @@
 - [x] Homepage-only closing area and focused Regenerative Experience page.
 - [x] Two-column phone archive/folktale lists, Hall wording and selection section, Stories alignment.
 - [x] Return navigation, responsive browser checks and relevant tests.
+
+# Highlight links, world map and discovery files
+- [x] Five homepage highlights open their own pages (sites, immersive experiences, cultures, birds, UNESCO).
+- [x] Tourism Map zooms out to the real world map, with a World button.
+- [x] Sitemap, RSS and llms.txt on www.nataagambia.com.
+- [ ] Check the three addresses on the live domain after Vercel redeploys.

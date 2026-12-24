@@ -10,7 +10,7 @@ import cooking from "@/assets/halal/home_cooking.jpg.asset.json";
 
 const credit = "AI-generated illustration for NaTAA Gambia; not a documentary photograph.";
 
-export const Route = createFileRoute("/halal-gastronomy")({
+export const Route = createFileRoute("/halal-gastronomy")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Eat Halal, Eat Gambian | Halal Gastronomy | NaTAA Gambia" },
     { name: "description", content: "Let your taste buds discover a new destination without leaving your dietary values behind — benachin, domoda, yassa, grilled Atlantic fish, wonjo and baobab." },

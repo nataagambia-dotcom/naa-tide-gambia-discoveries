@@ -12,7 +12,7 @@ import { happeningDate, happeningShareCard, datedHappenings, filterHappenings, h
 
 const BATCH = 9;
 
-export const Route = createFileRoute("/whats-happening")({
+export const Route = createFileRoute("/whats-happening")({ staticData: { sitemap: true },
   validateSearch: (s: Record<string, unknown>) => ({
     theme: typeof s["theme"] === "string" ? (s["theme"] as string) : undefined,
     month: Number(s["month"]) >= 1 && Number(s["month"]) <= 12 ? Number(s["month"]) : undefined,

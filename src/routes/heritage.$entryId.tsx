@@ -8,7 +8,7 @@ import {
   collectionColour, experienceHeading, findCollection, findRecord, recordNeighbours,
 } from "@/lib/culture";
 
-export const Route = createFileRoute("/heritage/$entryId")({
+export const Route = createFileRoute("/heritage/$entryId")({ staticData: { sitemap: true },
   head: ({ params }) => {
     const record = findRecord(params.entryId);
     const collection = record ? findCollection(record.collection) : undefined;

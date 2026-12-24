@@ -5,7 +5,7 @@ import { useState } from "react";
 import { ArrowLeft, LockKeyhole, ShieldCheck, LogOut, Archive, BookmarkCheck } from "lucide-react";
 import { getOwnerRegister, unlockOwnerRegister, lockOwnerRegister } from "@/lib/registry-owner.functions";
 
-export const Route = createFileRoute("/owner-registry")({
+export const Route = createFileRoute("/owner-registry")({ staticData: { sitemap: false },
   head: () => ({ meta: [
     { title: "Private Registry — NaTAA Gambia" },
     { name: "description", content: "Password-protected NaTAA owner registry." },

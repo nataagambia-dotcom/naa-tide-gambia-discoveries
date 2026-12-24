@@ -6,7 +6,7 @@ import heroes from "@/data/town-heroes.json";
 type Hero = { src: string; credit: string; source?: string; alt: string };
 const h = heroes as Record<string, Hero>;
 
-export const Route = createFileRoute("/retire-in-the-gambia")({
+export const Route = createFileRoute("/retire-in-the-gambia")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Retire in The Gambia | NaTAA Gambia" },
     { name: "description", content: "A New Chapter Begins in the Smiling Coast. Sunshine, English-speaking surroundings, welcoming communities and a relaxed pace of life." },

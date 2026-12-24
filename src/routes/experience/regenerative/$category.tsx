@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { findRegen, photoCredit, regenerative } from "@/lib/experience";
 
-export const Route = createFileRoute("/experience/regenerative/$category")({
+export const Route = createFileRoute("/experience/regenerative/$category")({ staticData: { sitemap: true },
   loader: ({ params }) => { const r = findRegen(params.category); if (!r) throw notFound(); return r; },
   head: ({ loaderData }) => ({ meta: loaderData
     ? [{ title: `${loaderData.title} — Regenerative Tourism | NaTAA Gambia` }, { name: "description", content: loaderData.tagline }, { property: "og:title", content: `${loaderData.title} — NaTAA Gambia` }, { property: "og:description", content: loaderData.tagline }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }]

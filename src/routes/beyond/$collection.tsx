@@ -15,7 +15,7 @@ import { escapeChapters, escapeDestinations, escapeGroups, escapeMapLink } from 
 
 const NearbyEscapesMap = lazy(() => import("@/components/beyond/NearbyEscapesMap"));
 
-export const Route = createFileRoute("/beyond/$collection")({
+export const Route = createFileRoute("/beyond/$collection")({ staticData: { sitemap: true },
   validateSearch: z.object({ group: z.enum(["little-ghana", "cross-border", "southern-senegal", "dakar", "extended"]).optional().catch(undefined) }),
   loader: ({ params }) => { const c = findBeyond(params.collection); if (!c) throw notFound(); return c; },
   head: ({ loaderData }) => {

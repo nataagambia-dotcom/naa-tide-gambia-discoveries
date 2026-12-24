@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { beyondCollections, beyondCover, beyondItemCount } from "@/lib/beyond";
 
-export const Route = createFileRoute("/beyond/")({
+export const Route = createFileRoute("/beyond/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Gambia Beyond — Hidden Gems, Uncharted Routes & Nearby Escapes | NaTAA Gambia" },
     { name: "description", content: "Go further. Discover the places, seasons and stories that lie past the usual routes." },

@@ -5,7 +5,7 @@ import { ImageCredits } from "@/components/ImageCredits";
 import { RtHero, RtPrinciples, RtOtherPaths } from "@/components/responsible/ResponsibleShared";
 import { ecoDestinations, responsibleHeroes, travelWellPrinciples , creditOf } from "@/lib/responsible-travel";
 
-export const Route = createFileRoute("/ecotourism")({
+export const Route = createFileRoute("/ecotourism")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Eco Travel in The Gambia — Top 10 Eco Destinations | NaTAA Gambia" },
     { name: "description", content: "Mangrove creeks, chimpanzee islands, gallery forests and 600+ bird species: the top ten places to experience ecotourism in The Gambia." },

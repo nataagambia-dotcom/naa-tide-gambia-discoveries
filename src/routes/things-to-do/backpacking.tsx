@@ -9,7 +9,7 @@ const title = "Backpacking The Gambia: Beyond the Smiling Coast | NaTAA Gambia";
 const description = "Soft adventure, river travel and community stays: four overland backpacking trails across The Gambia with stops, transport, packing tips and field notes.";
 const sharePhoto = backpackingRoutes[1]?.photo?.url;
 
-export const Route = createFileRoute("/things-to-do/backpacking")({
+export const Route = createFileRoute("/things-to-do/backpacking")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { trail?: BackpackingTrailFilter; style?: BackpackingStyle; route?: string } => {
     const trail = search["trail"];
     const style = search["style"];

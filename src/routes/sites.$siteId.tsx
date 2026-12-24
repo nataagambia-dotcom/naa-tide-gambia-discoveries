@@ -14,7 +14,7 @@ import { readingAge, readingsForSite, sourceUrl, type Reading } from "@/lib/furt
 import { nearbyPlaces } from "@/lib/tourism-map";
 import { canonicalSiteKey, findSite, tourismSites, hubs, kuntaVisit, mapsUrl, type TourismSite } from "@/lib/tourism";
 
-export const Route = createFileRoute("/sites/$siteId")({
+export const Route = createFileRoute("/sites/$siteId")({ staticData: { sitemap: true },
   beforeLoad: ({ params }) => {
     const siteId = canonicalSiteKey(params.siteId);
     if (siteId !== params.siteId) throw redirect({ to: "/sites/$siteId", params: { siteId }, statusCode: 301 });

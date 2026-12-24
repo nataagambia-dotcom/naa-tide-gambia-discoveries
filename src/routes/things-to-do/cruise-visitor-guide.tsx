@@ -5,7 +5,7 @@ import { HomeFooter } from "@/components/home/HomeFooter";
 import { cruiseGuideTopics } from "@/lib/cruise-visitors";
 
 const description = "Everything you need to know for a smooth and enjoyable visit to The Gambia.";
-export const Route = createFileRoute("/things-to-do/cruise-visitor-guide")({
+export const Route = createFileRoute("/things-to-do/cruise-visitor-guide")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Cruise Visitor Guide | NaTAA Gambia" }, { name: "description", content: description },
     { property: "og:title", content: "Cruise Visitor Guide — NaTAA Gambia" },

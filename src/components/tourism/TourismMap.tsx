@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { Map as LeafletMap, Marker, MarkerClusterGroup } from "leaflet";
-import { Globe2, Maximize2, Minus, Plus } from "lucide-react";
+import { Earth, Globe2, Maximize2, Minus, Plus } from "lucide-react";
 import "leaflet/dist/leaflet.css";
 import "leaflet.markercluster/dist/MarkerCluster.css";
 import { gambiaBounds, placeWhere, type MapPlace } from "@/lib/tourism-map";
@@ -65,6 +65,12 @@ export function TourismMap({ places, selected, me, status, focus, onSelect, onOp
   pick.current = onSelect;
   open.current = onOpen;
   const [state, setState] = useState<"loading" | "ready" | "failed">("loading");
+  const [tilesDown, setTilesDown] = useState(false);
+
+  function showWorld() {
+    map.current?.closePopup();
+    map.current?.setView([18, 0], 2, { animate: !calm() });
+  }
 
   function showCountry() {
     map.current?.closePopup();
@@ -128,9 +134,10 @@ export function TourismMap({ places, selected, me, status, focus, onSelect, onOp
           icons.current[theme.num] = renderToStaticMarkup(<Icon aria-hidden="true" />);
         }
         L.current = lf;
-        map.current = lf.map(box.current, { scrollWheelZoom: false, zoomControl: false, minZoom: 6, maxZoom: 18, zoomSnap: 0.5, wheelPxPerZoomLevel: 100 }).fitBounds(gambiaBounds);
+        map.current = lf.map(box.current, { scrollWheelZoom: false, zoomControl: false, minZoom: 2, maxZoom: 18, worldCopyJump: true, maxBounds: [[-85, -540], [85, 540]], maxBoundsViscosity: 1, zoomSnap: 0.5, wheelPxPerZoomLevel: 100 }).fitBounds(gambiaBounds);
         gestures.current = gentleMapGestures(map.current);
-        lf.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap contributors" }).addTo(map.current);
+        lf.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors' })
+          .on("tileerror", () => setTilesDown(true)).on("tileload", () => setTilesDown(false)).addTo(map.current);
         layer.current = lf.markerClusterGroup({
           showCoverageOnHover: false,
           spiderfyOnMaxZoom: true,
@@ -167,6 +174,7 @@ export function TourismMap({ places, selected, me, status, focus, onSelect, onOp
     <div ref={box} className="tmap-canvas" role="region" aria-label="Map of tourism sites in The Gambia" />
     {state === "loading" && <p className="tmap-overlay">Loading interactive map…</p>}
     {state === "failed" && <p className="tmap-overlay" role="alert">Map unavailable. Browse registered places using the list.</p>}
+    {state === "ready" && tilesDown && <p className="tmap-tiles-note" role="status">The background map is not loading right now. Pins and the place list still work.</p>}
     <p className="tmap-status" role="status" aria-live="polite">{status}</p>
     <div className="tmap-zoom-controls" aria-label="Map zoom controls">
       <button type="button" aria-label="Zoom in" onClick={() => map.current?.zoomIn()}><Plus /></button>
@@ -175,6 +183,7 @@ export function TourismMap({ places, selected, me, status, focus, onSelect, onOp
     <div className="tmap-view-controls">
       <button type="button" onClick={fitPlaces}><Maximize2 aria-hidden="true" />Fit Map</button>
       <button type="button" onClick={showCountry}><Globe2 aria-hidden="true" />The Gambia</button>
+      <button type="button" onClick={showWorld}><Earth aria-hidden="true" />World</button>
     </div>
   </div>;
 }

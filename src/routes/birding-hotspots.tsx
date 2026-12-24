@@ -7,7 +7,7 @@ import { EcoLabel } from '@/components/EcoLabel';
 import { FurtherReadingSection } from '@/components/tourism/FurtherReading';
 import cover from '@/assets/birding/photography-cover.webp.asset.json';
 import { hotspotSearch, filterHotspots, hotspotRegions, hotspotHabitats, hotspotSite, hotspotMapLink, hotspotSeasons, hotspotReadings, type BirdHotspot, type HotspotFilters } from '@/lib/bird-hotspots';
-export const Route = createFileRoute('/birding-hotspots')({
+export const Route = createFileRoute('/birding-hotspots')({ staticData: { sitemap: true },
   validateSearch: hotspotSearch,
   head: () => ({ meta: [{ title: 'Best Birding & Photography Hotspots | NaTAA Gambia' }, { name: 'description', content: 'Explore 51 Gambian birdwatching and photography locations by region, habitat and bird interest, with location searches and Google Maps directions.' }, { property: 'og:title', content: 'Best Birding & Photography Hotspots | NaTAA Gambia' }, { property: 'og:description', content: 'Find your next frame: riverbanks, forests, wetlands and coastal birding landscapes.' }, { property: 'og:type', content: 'article' }, { name: 'twitter:card', content: 'summary_large_image' }] }),
   component: HotspotsPage,

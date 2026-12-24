@@ -6,7 +6,7 @@ import { classificationCovers, classificationLayers } from "@/lib/classification
 import { filterTier, findTier, siteType, tierSites, tierTypes, type TierFilters } from "@/lib/classification";
 
 const BATCH = 24;
-export const Route = createFileRoute("/classification/$tier")({
+export const Route = createFileRoute("/classification/$tier")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): TierFilters => ({
     ...(raw["q"] !== undefined && raw["q"] !== "" ? { q: String(raw["q"]) } : {}),
     ...(typeof raw["region"] === "string" && raw["region"] ? { region: raw["region"] } : {}),

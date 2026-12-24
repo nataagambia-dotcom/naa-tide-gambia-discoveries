@@ -5,7 +5,7 @@ import { findExperiences, immersiveTotals } from "@/lib/cultural-immersive";
 import { expSlug } from "@/lib/experience";
 
 const description = "Discover our growing collection of Gambian cultural experiences.";
-export const Route = createFileRoute("/experience/directory")({
+export const Route = createFileRoute("/experience/directory")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { q?: string } => { const q = search["q"]; return typeof q === "string" && q ? { q } : {}; },
   head: () => ({ meta: [
     { title: "Cultural Experience Directory | NaTAA Gambia" }, { name: "description", content: description },

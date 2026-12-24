@@ -5,7 +5,7 @@ import { ExpFigure } from "@/components/experience/ExpFigure";
 import { CardLabels } from "@/components/tourism/CardLabels";
 import { regenerative } from "@/lib/experience";
 
-export const Route = createFileRoute("/experience/regenerative/")({
+export const Route = createFileRoute("/experience/regenerative/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Regenerative Experiences | NaTAA Gambia" },
     { name: "description", content: "Restore nature, support local livelihoods and help keep living heritage alive through regenerative experiences in The Gambia." },

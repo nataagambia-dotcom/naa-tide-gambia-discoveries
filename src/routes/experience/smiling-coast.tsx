@@ -8,7 +8,7 @@ import { CardLabels } from "@/components/tourism/CardLabels";
 import { EventsCalendar } from "@/components/happening/EventsCalendar";
 import { calendarSearch, type CalendarSelection } from "@/lib/events-calendar";
 
-export const Route = createFileRoute("/experience/smiling-coast")({
+export const Route = createFileRoute("/experience/smiling-coast")({ staticData: { sitemap: true },
   validateSearch: (s: Record<string, unknown>): CalendarSelection & { view?: string | undefined } => ({ ...calendarSearch(s), view: typeof s["view"] === "string" ? s["view"] : undefined }),
   head: () => ({ meta: [
     { title: "Smiling Coast Experience | NaTAA Gambia" },

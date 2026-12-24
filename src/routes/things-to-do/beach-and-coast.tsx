@@ -12,7 +12,7 @@ const groups = [
   { id: "cruise", name: "Cruise & Boat Trips", slug: "cruises-and-boat-trips", Icon: Anchor },
 ] as const;
 
-export const Route = createFileRoute("/things-to-do/beach-and-coast")({
+export const Route = createFileRoute("/things-to-do/beach-and-coast")({ staticData: { sitemap: true },
   validateSearch: (s: Record<string, unknown>): { group?: string } => {
     const g = s["group"];
     return typeof g === "string" && groups.some(x => x.id === g) && g !== "beach" ? { group: g } : {};

@@ -9,7 +9,7 @@ import { homeVisuals } from "@/lib/home-visuals";
 import { responsibleHeroes } from "@/lib/responsible-travel";
 import vegTable from "@/assets/vegan/vegan_table.jpg.asset.json";
 
-export const Route = createFileRoute("/gambian-chefs-cooking-sustainably")({
+export const Route = createFileRoute("/gambian-chefs-cooking-sustainably")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Gambian Chefs Cooking Sustainably | NaTAA Gambia" },
     { name: "description", content: "Meet Ida Cham Njai, Bakary Manneh, Baboucar Saho, Fandema's clean-cooking cooks and Team Gambia. Read their stories and find the official Gambia eCookbook." },

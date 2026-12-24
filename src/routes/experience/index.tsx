@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { ExpFigure } from "@/components/experience/ExpFigure";
 import { collectionCover, expCollections, months, regenerative, traditional } from "@/lib/experience";
 
-export const Route = createFileRoute("/experience/")({
+export const Route = createFileRoute("/experience/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Experience The Gambia | NaTAA Gambia" },
     { name: "description", content: "Three journeys into The Gambia: traditional and cultural experiences, regenerative tourism and the Smiling Coast." },

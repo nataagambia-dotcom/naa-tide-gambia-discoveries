@@ -5,7 +5,7 @@ import { familyPage } from "@/lib/family";
 
 const sharePhoto = familyPage.groups[0]?.cover?.url;
 
-export const Route = createFileRoute("/things-to-do/family")({
+export const Route = createFileRoute("/things-to-do/family")({ staticData: { sitemap: true },
   validateSearch: validateActivitySearch,
   head: () => ({ meta: [
     { title: "Family Activities — Things to Do | NaTAA Gambia" },

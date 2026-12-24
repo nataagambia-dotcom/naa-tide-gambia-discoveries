@@ -7,7 +7,7 @@ import { EcoLabel } from '@/components/EcoLabel';
 import { FurtherReadingSection } from '@/components/tourism/FurtherReading';
 import { birds, birdGroups, birdHero, birdStatuses, birdReadings, birdSearch, filterBirds, type BirdRecord, type BirdFilters } from '@/lib/birds';
 
-export const Route = createFileRoute('/birds')({
+export const Route = createFileRoute('/birds')({ staticData: { sitemap: true },
   validateSearch: birdSearch,
   head: () => ({ meta: [
     { title: 'A Birder’s Paradise — Bird Directory | NaTAA Gambia' },

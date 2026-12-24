@@ -7,7 +7,7 @@ import { StoryCollectionPage } from "@/components/experience/StoryCollectionPage
 import { storyCollectionFor, validateStorySearch } from "@/lib/story-registry";
 import { collectionCover, expCollections, findCollection, subsections } from "@/lib/experience";
 
-export const Route = createFileRoute("/experience/traditional/$collection")({
+export const Route = createFileRoute("/experience/traditional/$collection")({ staticData: { sitemap: true },
   validateSearch: validateStorySearch,
   loader: ({ params }) => { const c = findCollection(params.collection); if (!c) throw notFound(); return c; },
   head: ({ loaderData }) => { const cover = loaderData ? collectionCover(loaderData.code) : null; return { meta: loaderData

@@ -5,7 +5,7 @@ import { sustainableTravelPage } from "@/lib/sustainable-travel";
 
 const sharePhoto = sustainableTravelPage.groups[0]?.cover?.url;
 
-export const Route = createFileRoute("/things-to-do/sustainable-travel")({
+export const Route = createFileRoute("/things-to-do/sustainable-travel")({ staticData: { sitemap: true },
   validateSearch: validateActivitySearch,
   head: () => ({ meta: [
     { title: "Sustainable Travel — Things to Do | NaTAA Gambia" },

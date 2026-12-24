@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { regions, regionCover, regionSites, regionsLede } from "@/lib/regions";
 
-export const Route = createFileRoute("/regions/")({
+export const Route = createFileRoute("/regions/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Explore by Region | NaTAA Gambia" },
     { name: "description", content: regionsLede },

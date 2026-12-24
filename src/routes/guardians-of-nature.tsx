@@ -2,7 +2,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { NatureCollectionPage } from '@/components/nature/NatureCollectionPage';
 import { natureSearch, natureCollections } from '@/lib/nature-collections';
 
-export const Route = createFileRoute('/guardians-of-nature')({
+export const Route = createFileRoute('/guardians-of-nature')({ staticData: { sitemap: true },
   validateSearch: natureSearch,
   head: () => {
     const c = natureCollections.communities;

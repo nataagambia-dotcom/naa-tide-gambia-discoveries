@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { TripPlannerButton } from "@/components/tourism/TripPlannerButton";
 import { findTtd, guideSlug, guidesForTopic, ttdCollections, ttdCredit, ttdLead } from "@/lib/things-to-do";
 
-export const Route = createFileRoute("/things-to-do/$collection")({
+export const Route = createFileRoute("/things-to-do/$collection")({ staticData: { sitemap: true },
   validateSearch: (s: Record<string, unknown>): { topic?: string | undefined } => ({ topic: typeof s["topic"] === "string" && s["topic"] ? s["topic"] : undefined }),
   loader: ({ params }) => { const c = findTtd(params.collection); if (!c) throw notFound(); return c; },
   head: ({ loaderData }) => ({ meta: loaderData

@@ -9,7 +9,7 @@ import { wonderPlaces, wonderProgress, wonderQuestions, wonderQuizScore } from "
 import { canonicalSiteKey, matchesSiteQuery } from "@/lib/tourism";
 import { levelFor, toggleChallenge, useChallenge } from "@/lib/challenge";
 
-export const Route = createFileRoute("/wonders-of-the-gambia")({
+export const Route = createFileRoute("/wonders-of-the-gambia")({ staticData: { sitemap: true },
   validateSearch: (search: Record<string, unknown>): { collection?: string; q?: string } => ({
     ...(typeof search["collection"] === "string" ? { collection: search["collection"] } : {}),
     ...(typeof search["q"] === "string" ? { q: search["q"] } : {}),

@@ -14,7 +14,7 @@ import wellness from "@/assets/halal/halal_wellness.jpg.asset.json";
 const intro = "What if your next holiday could bring you closer to your faith while taking you somewhere extraordinary? Discover a country where the call to prayer is part of the landscape, halal dining is rooted in everyday culture, modest dressing feels natural and hospitality comes from the heart. With its predominantly Muslim population, golden Atlantic beaches, rich Islamic traditions and welcoming communities, The Gambia offers a beautiful setting for a Muslim-friendly escape in West Africa.";
 const credit = "AI-generated editorial illustration supplied by NaTAA Gambia; not a documentary photograph.";
 
-export const Route = createFileRoute("/halal-travel")({
+export const Route = createFileRoute("/halal-travel")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Your Gateway for Halal Travel | NaTAA Gambia" },
     { name: "description", content: "Travel with faith. Discover with confidence. Feel at home in The Gambia — halal dining, prayer, Friday culture, Ramadan and Eid." },

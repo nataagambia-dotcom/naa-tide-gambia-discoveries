@@ -9,7 +9,7 @@ import { NatureCollectionLinks } from "@/components/nature/NatureCollectionLinks
 import { EcoLabel } from "@/components/EcoLabel";
 import { allThemes, categorySites, findTheme, foodGuide, themeLook, type ThemeCategory, type ThemePhoto } from "@/lib/themes";
 
-export const Route = createFileRoute("/themes/$theme")({
+export const Route = createFileRoute("/themes/$theme")({ staticData: { sitemap: true },
   head: ({ params }) => {
     const theme = findTheme(params.theme);
     const title = theme ? `${theme.name} | NaTAA Gambia` : "Theme | NaTAA Gambia";

@@ -17,7 +17,7 @@ const tapestryPhotos = collections.flatMap(collection => {
   return photo ? [photo] : [];
 }).slice(0, 5);
 
-export const Route = createFileRoute("/culture-heritage/")({
+export const Route = createFileRoute("/culture-heritage/")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): CultureLandingFilters => {
     const group = raw["group"];
     const query = raw["q"];

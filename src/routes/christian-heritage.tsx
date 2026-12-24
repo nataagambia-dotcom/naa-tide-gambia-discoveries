@@ -70,7 +70,7 @@ const trails = [
   { t: "River Mission & Reconciliation Trail", d: "Multi-day", r: "Albreda/Juffureh → Farafenni → Janjanbureh Methodist Church → Bansang → Basse." },
 ];
 
-export const Route = createFileRoute("/christian-heritage")({
+export const Route = createFileRoute("/christian-heritage")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Christian Heritage & Faith Tourism | NaTAA Gambia" },
     { name: "description", content: "Historic cathedrals, living congregations and peaceful coexistence. Discover The Gambia's Christian heritage and churches of every denomination." },

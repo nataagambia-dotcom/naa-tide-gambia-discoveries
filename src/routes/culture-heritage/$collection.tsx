@@ -10,7 +10,7 @@ import {
   type CollectionFilters, type HeritageRecord,
 } from "@/lib/culture";
 
-export const Route = createFileRoute("/culture-heritage/$collection")({
+export const Route = createFileRoute("/culture-heritage/$collection")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): CollectionFilters => {
     const topic = raw["topic"];
     const query = raw["q"];

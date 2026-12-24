@@ -13,7 +13,7 @@ import { filterRegion, findRegion, regionCover, regions, regionSites, regionThem
 
 const BATCH = 24;
 const TIERS = ["diamond", "platinum", "gold"] as const;
-export const Route = createFileRoute("/regions/$region")({
+export const Route = createFileRoute("/regions/$region")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): RegionFilters => ({
     ...(typeof raw["q"] === "string" && raw["q"] ? { q: raw["q"] } : {}),
     ...(typeof raw["tier"] === "string" && raw["tier"] ? { tier: raw["tier"] } : {}),

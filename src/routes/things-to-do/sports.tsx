@@ -5,7 +5,7 @@ import { sportsPage } from "@/lib/sports";
 
 const sharePhoto = sportsPage.groups[0]?.cover?.url;
 
-export const Route = createFileRoute("/things-to-do/sports")({
+export const Route = createFileRoute("/things-to-do/sports")({ staticData: { sitemap: true },
   validateSearch: validateActivitySearch,
   head: () => ({ meta: [
     { title: "Sports & Active Recreation — Things to Do | NaTAA Gambia" },

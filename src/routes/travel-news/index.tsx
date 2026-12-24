@@ -5,7 +5,7 @@ import { HomeNewsTicker } from "@/components/home/HomeNewsTicker";
 import { NewsCard } from "@/components/news/NewsCard";
 import { travelNews } from "@/lib/travel-news";
 
-export const Route = createFileRoute("/travel-news/")({
+export const Route = createFileRoute("/travel-news/")({ staticData: { sitemap: true },
   head: () => ({ meta: [{ title: "Gambia Travel News | NaTAA Gambia" }, { name: "description", content: "Travel updates, destination guides and stories about The Gambia from NaTAA Gambia." }] }),
   component: NewsIndex,
 });

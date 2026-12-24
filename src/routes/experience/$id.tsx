@@ -13,7 +13,7 @@ import { storyCollectionFor } from "@/lib/story-registry";
 import { collectionMeta } from "@/lib/cultural-immersive";
 import { expSlug, findCollection, findExp, photoCredit, traditional } from "@/lib/experience";
 
-export const Route = createFileRoute("/experience/$id")({
+export const Route = createFileRoute("/experience/$id")({ staticData: { sitemap: true },
   loader: ({ params }) => { const e = findExp(params.id); if (!e) throw notFound(); return e; },
   head: ({ loaderData }) => ({ meta: loaderData
     ? [{ title: `${loaderData.title} — Experience The Gambia | NaTAA Gambia` }, { name: "description", content: loaderData.intro }, { property: "og:title", content: loaderData.title }, { property: "og:description", content: loaderData.intro }, { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" }, ...(loaderData.photo?.url.startsWith("https://") ? [{ property: "og:image", content: loaderData.photo.url }, { name: "twitter:image", content: loaderData.photo.url }] : [])]

@@ -20,7 +20,7 @@ import { HomeSenegambia } from "@/components/home/HomeSenegambia";
 import { HomeWestAfrica } from "@/components/home/HomeWestAfrica";
 import { HomeDock } from "@/components/home/HomeDock";
 
-export const Route = createFileRoute("/")({
+export const Route = createFileRoute("/")({ staticData: { sitemap: true },
   validateSearch: (raw: Record<string, unknown>): { month?: number } => {
     const month = Number(raw["month"]);
     return Number.isInteger(month) && month >= 1 && month <= 12 ? { month } : {};

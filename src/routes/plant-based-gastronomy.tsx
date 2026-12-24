@@ -10,7 +10,7 @@ import lagoon from "@/assets/vegan/lagoon_veg.jpg.asset.json";
 
 const credit = "AI-generated illustration for NaTAA Gambia; not a documentary photograph.";
 
-export const Route = createFileRoute("/plant-based-gastronomy")({
+export const Route = createFileRoute("/plant-based-gastronomy")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Vegetarian, Vegan & Plant-Based Gastronomy | NaTAA Gambia" },
     { name: "description", content: "Ancestral supergrains, vibrant tropical produce and dedicated plant-based kitchens — a paradise for vegetarian and vegan travellers in The Gambia." },

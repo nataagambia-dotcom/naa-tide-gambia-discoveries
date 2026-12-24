@@ -10,7 +10,7 @@ const str = (v: unknown) => (typeof v === "string" && v ? v : undefined);
 type MapSearch = { q?: string; region?: string; theme?: string; site?: string };
 const pin = (place: MapPlace) => ({ "--pin": place.themeNum ? `var(--travel-theme-${place.themeNum})` : "var(--brand-green)" }) as React.CSSProperties;
 
-export const Route = createFileRoute("/map")({
+export const Route = createFileRoute("/map")({ staticData: { sitemap: true },
   validateSearch: (s: Record<string, unknown>): MapSearch => {
     const out: MapSearch = {};
     const q = str(s["q"]), region = str(s["region"]), theme = str(s["theme"]), site = str(s["site"]);

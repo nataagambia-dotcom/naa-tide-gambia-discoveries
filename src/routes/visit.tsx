@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { visit, visitPhoto } from "@/lib/visit";
 
-export const Route = createFileRoute("/visit")({
+export const Route = createFileRoute("/visit")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Visit The Gambia | NaTAA Gambia" },
     { name: "description", content: visit.intro },

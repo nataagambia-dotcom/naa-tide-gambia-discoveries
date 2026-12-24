@@ -5,7 +5,7 @@ import { rightTabs } from "@/lib/navigation";
 
 const storiesTab = rightTabs.find(t => t.slug === "stories");
 
-export const Route = createFileRoute("/stories/")({
+export const Route = createFileRoute("/stories/")({ staticData: { sitemap: true },
   head: () => ({ meta: [
     { title: "Stories of The Gambia | NaTAA Gambia" },
     { name: "description", content: "Discover the people, memories, traditions and stories that have shaped The Gambia — and the stories shaping it today." },
