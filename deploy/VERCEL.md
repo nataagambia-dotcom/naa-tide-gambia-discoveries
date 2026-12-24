@@ -12,22 +12,29 @@ The browser only ever calls `/api/cms/*` on the website, which checks origin, si
 
 ## Environment variables to add in Vercel (Project → Settings → Environment Variables)
 
-Add each for Production, available to the whole project (both `app` and `cms`), then redeploy.
-Until they exist, the sign-in screen names the missing ones (names only, never values).
+Add the CMS settings for Production and make them available to both `app` and `cms`, then
+redeploy. The sign-in screen reports missing setting names only; it never displays their values.
+Do not commit secret values to the repository.
 
-| Name | Value |
-| --- | --- |
-| `CMS_DATABASE_URL` | Supabase → Connect → "Session pooler" connection string, with the database password filled in. Verified TLS is enforced; Supabase's root certificate ships in `cms/certs`. |
-| `SUPABASE_URL` | `https://<project-ref>.supabase.co` (or `CMS_OBJECT_STORE_URL` for another S3-style store) |
-| `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API keys → secret / service role key (or `CMS_OBJECT_STORE_KEY`) |
-| `CMS_STORAGE` | `object` – Vercel has no persistent disk, so media and snapshots use the private bucket |
-| `CMS_MEDIA_BUCKET` | `nataa-cms-media` |
-| `CMS_PUBLIC_ORIGIN` | your public address, e.g. `https://www.nataagambia.com` |
-| `CMS_ALLOWED_ORIGINS` | every address the dashboard is opened from, comma-separated |
-| `CMS_LIVE_CONTENT` | `on` – website reads collections switched "Live on website" |
-| `OPENAI_API_KEY` | optional, only for the AI assistants (also `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`) |
+| Name | Required? | Where/how to get the value |
+| --- | --- | --- |
+| `CMS_DATABASE_URL` | Yes | Get a PostgreSQL connection URI from the administrator or control panel for your owner-managed database. It has the form `postgresql://USER:PASSWORD@HOST:PORT/DATABASE`. Vercel must be able to reach the database, and remote connections must use verified TLS. |
+| `CMS_OBJECT_STORE_URL` | Yes for object storage | Get the private storage service's endpoint from its administrator. The current CMS adapter requires the Supabase Storage REST API format; an arbitrary S3-compatible endpoint is not interchangeable. |
+| `CMS_OBJECT_STORE_KEY` | Yes for object storage | Get a private server-side credential from the storage administrator, with access to the private bucket. Treat it as a secret. |
+| `CMS_STORAGE` | Yes on Vercel | Enter `object`. Vercel has no persistent disk, so CMS media and snapshots must use object storage. |
+| `CMS_MEDIA_BUCKET` | Optional (defaults to `nataa-cms-media`) | If using a different name, create a private bucket in the storage service and enter its exact name. |
+| `CMS_PUBLIC_ORIGIN` | Yes | Use the canonical public website origin from Vercel → Project → Settings → Domains, such as `https://www.nataagambia.com` (origin only, no path). |
+| `CMS_ALLOWED_ORIGINS` | Recommended | Enter the exact origin(s) where admins open the dashboard, from the Vercel Domains page. For multiple origins, separate them with commas and no paths. |
+| `CMS_LIVE_CONTENT` | Optional | Enter `on` only when the website should read CMS collections switched to “Live on website”. |
+| `OPENAI_API_KEY` | Optional | Create or copy a server-side API key from the OpenAI developer platform. Only needed if the OpenAI assistant is enabled. |
+| `ANTHROPIC_API_KEY` | Optional | Create or copy a server-side API key from the Anthropic Console. Only needed if the Anthropic assistant is enabled. |
+| `GEMINI_API_KEY` | Optional | Create or copy a server-side API key from Google AI Studio. Only needed if the Gemini assistant is enabled. |
+| `CMS_DATABASE_CA` | Optional | If your PostgreSQL provider requires a private certificate authority, get its CA certificate from the database administrator and provide the PEM contents. |
+| `SITE_MEDIA_ORIGIN` | Optional, `app` only | Leave unset to use the published Lovable site. If photos are served from another site, use that site's origin (no trailing slash); it must serve the same `/__l5e/assets-v1/…` paths. |
 
-Never use a `VITE_` prefix for any of these. The dashboard is then at `<your address>/admin`.
+Set secrets as server-side environment variables (never with a `VITE_` prefix). Vercel supplies
+the `CMS_SERVICE_URL` service binding itself; do not add it by hand. The dashboard is at
+`<your address>/admin`.
 
 ## Known limits on Vercel
 
