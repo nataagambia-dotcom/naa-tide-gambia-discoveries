@@ -12,11 +12,8 @@ describe("public discovery files", () => {
     expect(new Set(keys).size).toBe(tourismSites.length);
     for (const site of retiredSites) expect(keys).not.toContain(site.key);
   });
-  it("dates only news pages, with their own publication date", () => {
-    for (const item of sitemapItems()) {
-      if (item.routeId !== "/travel-news/$slug") expect(item.lastmod).toBeUndefined();
-      else expect(item.lastmod).toBe(travelNews.find(article => article.slug === item.params["slug"])?.date);
-    }
+  it("never turns publication dates into invented content-update dates", () => {
+    for (const item of sitemapItems()) expect(item).not.toHaveProperty("lastmod");
   });
   it("writes the news feed on the owner's address, newest first, escaping text", () => {
     const xml = newsFeed();
