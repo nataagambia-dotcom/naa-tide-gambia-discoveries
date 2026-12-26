@@ -101,6 +101,7 @@ export function HomeFooter() {
           </p>
           <nav className="hf-about-links" aria-label="About NaTAA">
             <Link to="/about" className="hf-about-link">About NaTAA Gambia</Link>
+            <Link to="/about" hash="nataa-meaning" className="hf-about-link">What Does NaTAA GAMBIA Mean?</Link>
             <Link to="/why-the-gambia" className="hf-about-link">Why The Gambia Is Uniquely Positioned in Africa</Link>
             <Link to="/digital-tourism" className="hf-about-link">Digital Tourism in The Gambia</Link>
             <Link to="/digital-heritage" className="hf-about-link">Digital Heritage &amp; Local Knowledge</Link>
@@ -169,32 +170,6 @@ export function HomeFooter() {
         <Link to="/beyond/senegambia">Nearby Escapes: Senegambia</Link>
         <Link to="/beyond/west-africa">West Africa Overland: Start in The Gambia</Link>
       </nav>
-
-      <div className="hf-collab">
-        <p className="hf-collab-label">In collaboration with</p>
-        <div className="hf-collab-logos">
-          <figure className="hf-logo">
-            <img
-              src="/partners/gambia-tourism-board.png"
-              alt="Gambia Tourism Board"
-              width={150}
-              height={96}
-              loading="lazy"
-            />
-            <figcaption>Gambia Tourism Board</figcaption>
-          </figure>
-          <figure className="hf-logo">
-            <img
-              src="/partners/ncac.png"
-              alt="National Centre for Arts and Culture"
-              width={120}
-              height={118}
-              loading="lazy"
-            />
-            <figcaption>National Centre for Arts &amp; Culture</figcaption>
-          </figure>
-        </div>
-      </div>
 
       <div className="hf-bottom">
         <p>

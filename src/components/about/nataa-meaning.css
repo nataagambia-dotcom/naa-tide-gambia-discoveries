@@ -1,0 +1,41 @@
+/* Self-contained section. Styles are scoped for straightforward integration. */
+    #nataa-meaning {
+      --navy:#12385c; --green:#176c48; --red:#b52235;
+      --ink:#233d4d; --muted:#52646f; --paper:#f8f6f0;
+      box-sizing:border-box; width:100%; background:var(--paper);
+      color:var(--ink); padding:clamp(35px,5vw,76px) clamp(18px,5vw,72px);
+      font-family:Arial, Helvetica, sans-serif; line-height:1.75;
+    }
+    #nataa-meaning * { box-sizing:border-box; }
+    #nataa-meaning .nm-inner { max-width:1100px; margin:auto; }
+    #nataa-meaning .nm-header { max-width:850px; margin:0 auto 34px; text-align:center; }
+    #nataa-meaning .nm-rule { display:flex; height:5px; width:94px; margin:0 auto 24px; border-radius:2px; overflow:hidden; }
+    #nataa-meaning .nm-rule span { flex:1; }
+    #nataa-meaning .nm-rule span:nth-child(1){background:#ce1126}
+    #nataa-meaning .nm-rule span:nth-child(2){background:#fff;flex:.15}
+    #nataa-meaning .nm-rule span:nth-child(3){background:#0c1c8c}
+    #nataa-meaning .nm-rule span:nth-child(4){background:#fff;flex:.15}
+    #nataa-meaning .nm-rule span:nth-child(5){background:#3a7728}
+    #nataa-meaning h2{color:var(--navy);font-size:clamp(1.95rem,3.8vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 21px;}
+    #nataa-meaning p{font-size:clamp(1rem,1.2vw,1.12rem);margin:0 0 17px;}
+    #nataa-meaning .nm-intro { font-size:clamp(1.03rem,1.5vw,1.2rem); color:var(--navy); font-weight:600; }
+    #nataa-meaning .nm-wordplay { max-width:850px; margin:0 auto 25px; padding:24px 30px; text-align:center; border-top:1px solid #e1e3df; }
+    #nataa-meaning .nm-wordplay .nm-motto{font-size:clamp(1.2rem,2.4vw,1.65rem);color:var(--navy);font-weight:700;line-height:1.4;margin-bottom:12px;}
+    #nataa-meaning .nm-wordplay p:last-child { margin-bottom:0; }
+    #nataa-meaning .nm-pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:0 0 29px;}
+    #nataa-meaning .nm-card{background:white;border:1px solid #e0e5e3;border-top:5px solid var(--green);border-radius:13px;padding:clamp(22px,3vw,34px);box-shadow:0 6px 21px #1a3b4d08;}
+    #nataa-meaning .nm-card + .nm-card {border-top-color:var(--red);}
+    #nataa-meaning .nm-card h3{margin:0 0 9px;color:var(--green);font-size:clamp(1.25rem,2.15vw,1.65rem);line-height:1.35;}
+    #nataa-meaning .nm-card + .nm-card h3{color:var(--red);}
+    #nataa-meaning .nm-card p {margin:0;color:var(--muted);}
+    #nataa-meaning .nm-copy{max-width:870px;margin:0 auto;text-align:center;}
+    #nataa-meaning .nm-copy em{color:var(--navy);font-weight:600;}
+    #nataa-meaning .nm-closing{background:var(--navy);color:white;margin:30px auto 0;border-radius:12px;text-align:center;padding:clamp(24px,3.5vw,40px);max-width:980px;}
+    #nataa-meaning .nm-closing p{margin:0 0 10px;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.5;font-weight:bold;}
+    #nataa-meaning .nm-closing .nm-tagline{font-size:1rem;font-weight:400;font-style:italic;letter-spacing:.04em;margin:0;color:#ffeab3;}
+    @media(max-width:680px){
+      #nataa-meaning .nm-pair{grid-template-columns:1fr;gap:15px;}
+      #nataa-meaning .nm-wordplay{padding:20px 2px;}
+      #nataa-meaning .nm-copy{text-align:left;}
+    }
+    @media print{#nataa-meaning{background:white;padding:10px;}#nataa-meaning .nm-card{box-shadow:none;}#nataa-meaning .nm-closing{background:white;color:var(--navy);border-top:1px solid #cdd1d3;}}
