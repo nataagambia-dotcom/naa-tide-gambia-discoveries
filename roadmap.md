@@ -418,4 +418,4 @@
 - [x] Five homepage highlights open their own pages (sites, immersive experiences, cultures, birds, UNESCO).
 - [x] Tourism Map zooms out to the real world map, with a World button.
 - [x] Sitemap, RSS and llms.txt on www.nataagambia.com.
-- [ ] Check the three addresses on the live domain after Vercel redeploys.
+- [x] Check the three addresses on the live domain after Vercel redeploys.

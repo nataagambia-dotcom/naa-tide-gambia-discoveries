@@ -147,6 +147,7 @@ export function TourismMap({ places, selected, me, status, focus, onSelect, onOp
         }).addTo(map.current);
         draw();
         if (selected && markers.current.has(selected)) showSelected();
+        else if (places.length === 0 || !selected) showCountry();
         else fitPlaces();
         setState("ready");
       } catch {
