@@ -1,71 +1,50 @@
-# Fix Ask NaTAA "could not answer right now"
+# Add Future-Ready Tourism and update the homepage search presentation
 
-## What I found
+## Current state
 
-I asked the assistant the same test question on each address:
+- The About page renders its introduction and then the supplied “What Does NaTAA GAMBIA Mean?” section.
+- The homepage footer has a separate row containing exactly these three links: Discover Your Gambia, Nearby Escapes: Senegambia, and West Africa Overland: Start in The Gambia.
+- The homepage currently uses a different search title and description. The CMS Site SEO source is empty, so no CMS entry currently overrides the homepage metadata.
+- The uploaded Future-Ready Tourism file is a self-contained section with scoped styles, responsive layouts and further-reading links; it contains no images.
 
-| Address | Result |
-| --- | --- |
-| www.nataagambia.com and nataa-gambia.vercel.app | Fails in a quarter of a second with "The assistant could not answer right now…" |
-| Lovable preview | Fails with "…its AI credits need replenishing." |
-| naa-tide-gambia-discoveries.lovable.app | Answers normally |
+## 1. Add the Future-Ready Tourism section
 
-Two separate causes, both confirmed:
+- Add “Building a Future-Ready Tourism System” to the bottom of the existing About page, directly below “What Does NaTAA GAMBIA Mean?”.
+- Preserve the supplied section’s wording, order, colours, cards, typography, responsive two-column layouts, mobile single-column layout, sign-off and expandable further-reading list.
+- Keep the supplied external reference links and their accessibility and focus behaviour. Do not add images, invent progress figures or turn the progress list into live metrics.
+- Add a footer About link labelled “Building a Future-Ready Tourism System” immediately below “What Does NaTAA GAMBIA Mean?”, opening the About page at the new section.
+- Keep the existing homepage-only footer behaviour and do not restore the removed collaboration line or logos.
 
-1. **Your OpenAI account has no credits.** Calling OpenAI with your saved key returns: "You have no credits remaining. Add credits to continue using the API." The assistant is switched on with OpenAI (gpt-6.1-sol), so every host that uses your key fails until credits are added.
-2. **Your domain is missing its settings in Vercel.** The CMS on www.nataagambia.com still reports `CMS_DATABASE_URL`, `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` as missing. Without the storage settings the assistant cannot read your "switched on with OpenAI" choice, so it falls back to Lovable's built-in AI service, which only exists on Lovable hosting. That fallback fails instantly and produces the message you saw. The exact failure code on Vercel is not visible from here; step 1 below records it.
+## 2. Remove the three named footer links
 
-The message is therefore honest but unhelpful: nothing is wrong with the chat window itself.
+- Remove the footer’s “Travel further” row containing Discover Your Gambia, Nearby Escapes: Senegambia, and West Africa Overland: Start in The Gambia.
+- Remove only that row and its now-unused footer styles.
+- Leave the three destination pages, their existing homepage features, menu links and all other content unchanged.
 
-## Using it without AI credits
+## 3. Set the Google/search title and description
 
-Answers written by AI always cost something, whichever route is used:
+Update the homepage’s search and sharing metadata to:
 
-| Route | Cost | Works on www.nataagambia.com |
-| --- | --- | --- |
-| Your own OpenAI key (current choice) | OpenAI credits, currently empty | Yes, once credits and settings are added |
-| Lovable's built-in AI | Lovable workspace credits, with a monthly allowance included in every plan | No, Lovable-hosted addresses only |
-| **Guide mode, no AI (proposed)** | **Free** | **Yes** |
+- **Title:** Your Digital Gateway to Explore The Smiling Coast of Africa
+- **Description:** NaTAA Gambia is a comprehensive tourism platform dedicated to documenting and showcasing The Gambia’s diverse attractions, rich cultural heritage, iconic landmarks and authentic experiences to the world like never before.
 
-Guide mode: Ask NaTAA searches your own records (places, experiences, things to do, news, visitor information) and replies with the matching pages, a short line from each and a link. It does not write free-form answers or hold a conversation, but it never runs out of credits and needs no key or account.
+Use the same wording for the homepage’s ordinary search description and its social title/description equivalents. Leave the visible About introduction, homepage text and every other page’s own metadata unchanged.
 
-I propose building guide mode as the automatic stand-in: whenever AI is unavailable (no credits, no key, monthly cap reached), Ask NaTAA answers from your records instead of showing an error. When AI is available it behaves as now. A switch in the CMS AI settings lets you choose "Guide mode only" so no credits are ever spent.
+This sets what the website supplies to Google and social services. Google controls when it recrawls the page and may sometimes choose a different displayed snippet.
 
-Your CMS can also use a Google Gemini key instead of OpenAI. I have not checked Google's current free allowance, so see Google AI Studio's pricing page before relying on it.
+## 4. Verification
 
-## What I will change in the site
-
-1. **Record the real reason.** When the assistant fails, write the cause (no key on this host, provider refused, out of credits, monthly cap reached) to the server log, never to the visitor.
-2. **Stop calling a service that is not there.** On a host without Lovable's built-in AI (Vercel), skip it instead of failing, and tell the visitor plainly: "Ask NaTAA is not switched on for this website yet. Please use the search and menus meanwhile."
-3. **Fall back where a fallback exists.** On Lovable-hosted addresses, when your own OpenAI key is refused (for example, no credits), answer through the built-in service instead of showing an error. On your own domain there is no such fallback, by design, because that site is independent of Lovable.
-4. **Owner-only status line.** In the CMS AI settings, show whether the visitor assistant is actually able to answer on this host and, if not, the one reason why (key missing, storage unreachable, out of credits, cap reached).
-5. **Guide mode** as described above: answers from your own records with links, used automatically when AI cannot answer, plus a "Guide mode only" switch in the CMS AI settings.
-6. **Tests** for each case: guide mode finds the right places and never invents one, own key works, own key refused with and without a fallback, no service on the host, monthly cap reached.
-
-No change to the chat design, the assistant's instructions, your content, the CMS records or the database.
-
-## What only you can do
-
-Needed only if you want AI-written answers on your own domain; guide mode works without any of it.
-
-These cannot be done from here because there is no connection to your Vercel or OpenAI accounts:
-
-1. Add credits in your OpenAI account (Billing).
-2. In Vercel → Project → Settings → Environment Variables, save `OPENAI_API_KEY` together with the CMS database and storage settings listed in the deployment guide from last time, for both the website and the CMS service.
-3. Redeploy.
-
-After you redeploy I will test the assistant on www.nataagambia.com and confirm it answers.
-
-## Checks
-
-- Unit tests for the five cases above, plus the existing suite.
-- Ask a real question in the preview on phone and desktop sizes and confirm an answer appears.
-- Ask on the live domain after your redeploy; before that, confirm the clearer message shows there.
+- Check the About page on phone, tablet and desktop widths: the new section appears below the NaTAA meaning section, its layout does not overflow, and the footer link jumps to it.
+- Check the homepage footer and confirm all three named links are gone without removing their pages or other homepage sections.
+- Inspect the rendered homepage head and confirm the exact title, description, social title and social description.
+- Run the existing test suite and the project checks.
+- After deployment, check the public homepage’s served metadata. Confirming Google’s actual search display requires Google to recrawl the page and cannot be guaranteed by the website.
 
 ## Technical details
 
-- `src/routes/api/assistant.ts`: extract the provider choice into a small pure function (`own` → `gateway` → `none`) keyed on `ownProvider()`, `process.env.LOVABLE_API_KEY` and the error class; `console.error` the `GatewayError.code`/`httpStatus` or CMS error message; on own-provider failure with a gateway key present, continue to `streamResponse`; keep the 402 and monthly-cap messages.
-- `cms/lib/ai.mjs` / `routes3.mjs`: add a `publicStatus` field to `settingsView()` (key present, `ai-public.json` readable, usage vs cap); a cheap provider probe only on an explicit owner click, so opening settings spends nothing.
-- `deploy/VERCEL.md`: reconcile the storage variable names with what `missingSettings()` reports (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`) and state that Ask NaTAA on Vercel needs `OPENAI_API_KEY` plus storage access.
-- Guide mode: a pure `guideAnswer(question)` in `src/lib/assistant-guide.ts` built on `src/lib/discovery-search.ts` and `matchesSiteQuery`, returning up to five records by permanent key with their real titles and links; the route emits it in the same event-stream frames the panel already reads, so `AssistantPanel` needs no change. `publicMode: "ai" | "guide"` is added to `published/ai-public.json`.
-- Tests beside `src/lib/assistant.test.ts`.
+- New files: `src/components/about/future-ready.ts` and `src/components/about/future-ready.css`, following the existing supplied-HTML component pattern and scoped to `#nataa-future-ready`.
+- Edit `src/routes/about.tsx` to import and render the new section after `meaningContent`.
+- Edit `src/components/home/HomeFooter.tsx` to add the new About hash link and remove the `hf-travel-row` navigation.
+- Edit `src/styles.css` only to remove the unused `hf-travel-row` rules.
+- Edit `src/routes/index.tsx` to replace its `head()` title, description, `og:title` and `og:description` values.
+- No database, CMS records, sitemap entries, registry data or routes are changed.
