@@ -95,9 +95,9 @@ export function HomeFooter() {
           />
           <p>Your Digital Gateway to Explore The Smiling Coast of Africa</p>
           <p className="hf-about">
-            NaTAA Gambia is an independent digital tourism registry dedicated to documenting,
-            classifying, and showcasing The Gambia’s rich tapestry of heritage sites, landmarks,
-            and authentic experiences to a global audience.
+            NaTAA Gambia is a comprehensive tourism platform dedicated to documenting and
+            showcasing The Gambia’s diverse attractions, rich cultural heritage, natural
+            landscapes and authentic experiences to the world like never before.
           </p>
           <nav className="hf-about-links" aria-label="About NaTAA">
             <Link to="/about" className="hf-about-link">About NaTAA Gambia</Link>
