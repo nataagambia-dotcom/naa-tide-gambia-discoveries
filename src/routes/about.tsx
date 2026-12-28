@@ -2,7 +2,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { HomeFooter } from "@/components/home/HomeFooter";
 import { content as meaningContent } from "@/components/about/nataa-meaning";
+import { content as futureReadyContent } from "@/components/about/future-ready";
 import "@/components/about/nataa-meaning.css";
+import "@/components/about/future-ready.css";
 
 const title = "About NaTAA Gambia | Come. Experience. Belong.";
 const description = "Discover the meaning of NaTAA Gambia and the independent digital tourism registry connecting The Gambia’s places, stories and experiences.";
@@ -43,6 +45,7 @@ function AboutNaTAA() {
         </div>
       </div>
       <div dangerouslySetInnerHTML={{ __html: meaningContent }} />
+      <div dangerouslySetInnerHTML={{ __html: futureReadyContent }} />
     </main>
     <HomeFooter />
   </div>;

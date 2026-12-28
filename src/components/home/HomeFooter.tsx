@@ -102,6 +102,7 @@ export function HomeFooter() {
           <nav className="hf-about-links" aria-label="About NaTAA">
             <Link to="/about" className="hf-about-link">About NaTAA Gambia</Link>
             <Link to="/about" hash="nataa-meaning" className="hf-about-link">What Does NaTAA GAMBIA Mean?</Link>
+            <Link to="/about" hash="nataa-future-ready" className="hf-about-link">Building a Future-Ready Tourism System</Link>
             <Link to="/why-the-gambia" className="hf-about-link">Why The Gambia Is Uniquely Positioned in Africa</Link>
             <Link to="/digital-tourism" className="hf-about-link">Digital Tourism in The Gambia</Link>
             <Link to="/digital-heritage" className="hf-about-link">Digital Heritage &amp; Local Knowledge</Link>
@@ -164,12 +165,6 @@ export function HomeFooter() {
           </button>
         </div>
       </div>
-
-      <nav className="hf-travel-row" aria-label="Travel further">
-        <Link to="/discover-our-gambia">Discover Your Gambia</Link>
-        <Link to="/beyond/senegambia">Nearby Escapes: Senegambia</Link>
-        <Link to="/beyond/west-africa">West Africa Overland: Start in The Gambia</Link>
-      </nav>
 
       <div className="hf-bottom">
         <p>
