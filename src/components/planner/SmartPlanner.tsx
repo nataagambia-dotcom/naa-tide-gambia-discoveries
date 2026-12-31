@@ -33,18 +33,11 @@ const base: PlannerPreferences = { status: "", company: "", duration: "Full day"
 const cruiseTile = (groups[0] ?? []).indexOf("Cruise Visitor");
 const cruisePhoto = findSite("NATAA-ID-G002")?.photos[0];
 
-function newRecommendationSeed() {
-  const values = new Uint32Array(1);
-  crypto.getRandomValues(values);
-  return values[0] ?? 1;
-}
-
 export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<number[][]>(() => [cruise ? [cruiseTile] : [], [], [], []]);
   const [faith, setFaith] = useState<FaithPreference>("");
   const [faithInterests, setFaithInterests] = useState<string[]>([]);
-  const [recommendationSeed, setRecommendationSeed] = useState(0);
   const [town, setTown] = useState("");
   const [custom, setCustom] = useState("");
   const [overrides, setOverrides] = useState<Record<string, number>>({});
@@ -81,7 +74,9 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
       ...(t ? { origin: [t.lat, t.lng] as [number, number], startPlace: t.name } : {}),
     };
   }, [answers, town, custom, faith, faithInterests]);
-  const stops = useMemo(() => (step === 4 ? buildItinerary(prefs, recommendationSeed, [], overrides).flatMap((d) => d.stops) : []), [step, prefs, recommendationSeed, overrides]);
+  const recognisedTown = towns.some((t) => t.name.toLowerCase() === town.trim().toLowerCase());
+  const startingLabel = !recognisedTown && isCruiseVisitor(prefs) ? "the Port of Banjul" : prefs.startPlace;
+  const stops = useMemo(() => (step === 4 ? buildItinerary(prefs, 0, [], overrides).flatMap((d) => d.stops) : []), [step, prefs, overrides]);
   const pending = stops.filter((s) => !visited.includes(s.site.key));
   const done = stops.filter((s) => visited.includes(s.site.key));
   const remaining = pending.reduce((a, s) => a + s.minutes, 0);
@@ -104,7 +99,6 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
   };
   const next = () => {
     if (step === 3 && faithRequired && !faith) return;
-    if (step === 3) setRecommendationSeed(newRecommendationSeed());
     setStep((s) => s + 1);
     if (step === 3) requestAnimationFrame(() => document.getElementById("smart-travel-planner")?.scrollIntoView({ behavior: "smooth" }));
   };
@@ -117,7 +111,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
     }
     setStep((s) => s + 1);
   };
-  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setFaithInterests([]); setRecommendationSeed(0); setTown(""); setCustom(""); setOverrides({}); setVisited([]); setExperienceChoices([]); setExperienceQuery(""); };
+  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setFaithInterests([]); setTown(""); setCustom(""); setOverrides({}); setVisited([]); setExperienceChoices([]); setExperienceQuery(""); };
 
   return (
     <div className="np-page">
@@ -225,7 +219,9 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
               <p>Congratulations! You’re ready to discover The Gambia.</p>
               <p>Your time. Your interests. Your Gambia.</p>
             </div>
-            <p>{answers.map((a, i) => a.map((j) => groups[i]?.[j]).join(", ")).filter(Boolean).join(" · ")}{prefs.faith && ` · ${prefs.faith} faith travel`}{prefs.faith && prefs.faithInterests.length > 0 && ` · ${faithInterestOptions[prefs.faith].filter((option) => prefs.faithInterests.includes(option.id)).map((option) => option.label).join(", ")}`}{town && ` · Starting near ${prefs.startPlace}`}</p>
+            <p>{answers.map((a, i) => a.map((j) => groups[i]?.[j]).join(", ")).filter(Boolean).join(" · ")}{prefs.faith && ` · ${prefs.faith} faith travel`}{prefs.faith && prefs.faithInterests.length > 0 && ` · ${faithInterestOptions[prefs.faith].filter((option) => prefs.faithInterests.includes(option.id)).map((option) => option.label).join(", ")}`}</p>
+            <p><b>Starting from {startingLabel}</b> · Your journey can include places across The Gambia. Visit in the numbered order: closest suitable place first, then the closest suitable next stop.</p>
+            {!recognisedTown && <p className="note">{town.trim() ? `We couldn’t match “${town.trim()}” to a listed town. ` : "No starting town selected. "}{cruiseTrip ? "Using the Port of Banjul as your starting point." : "Using Kololi as your starting point; go back to Location to choose your town."}</p>}
             <p><b>{done.length} of {stops.length} places explored</b></p>
             <progress className="np-bar" max={stops.length || 1} value={done.length} />
             {prefs.faith && (
@@ -258,13 +254,15 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
             {stops.length > 0 && pending.length === 0 && <><h2>Adventure complete!</h2><p>You have explored every place on this itinerary.</p></>}
             {pending.map((s, j) => {
               const inTrip = saved.includes(s.site.key);
+              const sequence = stops.indexOf(s);
+              const previous = stops[sequence - 1];
               return (
                 <article key={s.site.key} className={`np-result ${j === 0 ? "next-stop" : ""}`}>
                   {j === 0 && <div className="status">YOUR NEXT STOP</div>}
                   <div className="np-result-body">
                     <div className="np-result-card"><SiteCard site={s.site} label={primaryType(s.site, tourismSites)} /></div>
                     <div>
-                      <p className="note">≈ {s.travel} min transfer · {s.km.toFixed(1)} km</p>
+                      <p className="note"><b>Stop {sequence + 1}</b> · From {previous ? previous.site.title : startingLabel}: ≈ {s.travel} min transfer · {s.km.toFixed(1)} km</p>
                       <label>Time to spend at this place: <b>{s.minutes} min</b><input type="range" min={15} max={180} step={15} value={s.minutes} onChange={(e) => setOverrides((o) => ({ ...o, [s.site.key]: Number(e.target.value) }))} /></label>
                       <div className="visit-actions">
                         <button className="np-btn primary" onClick={() => setVisited((v) => [...v, s.site.key])}>✓ Already Visited</button>
@@ -278,9 +276,9 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
               );
             })}
             <h2>Remaining visit time: {Math.floor(remaining / 60)}h {remaining % 60}m</h2>
-            <p className="note">Travel times are estimates. Confirm opening hours and transport before you go.</p>
+            <p className="note">Distances and travel times are estimates, not live road navigation. Roads, ferries and access can affect your journey. Confirm opening hours and transport before you go.</p>
             {done.length > 0 && <h2>Places you’ve explored</h2>}
-            {done.map((s) => <article key={s.site.key} className="np-result completed"><div className="status">✓ Already visited</div><h3>{s.site.title}</h3><p>{s.site.location}</p></article>)}
+            {done.map((s) => <article key={s.site.key} className="np-result completed"><div className="status">✓ Already visited</div><h3>Stop {stops.indexOf(s) + 1} · {s.site.title}</h3><p>{s.site.location}</p></article>)}
             {experiences.length > 0 && (
               <section aria-label="Your selected experiences">
                 <h2>Your selected cultural immersive experiences ({experiences.length})</h2>
@@ -297,7 +295,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
                 })}
               </section>
             )}
-            <div className="np-nav"><button className="np-btn" onClick={() => setStep(3)}>Back</button><button className="np-btn" onClick={() => { setRecommendationSeed(newRecommendationSeed()); setVisited([]); }}>Shuffle recommendations</button><Link className="np-btn primary" to="/trip-planner">Open my trip planner</Link></div>
+            <div className="np-nav"><button className="np-btn" onClick={() => setStep(3)}>Back</button><button className="np-btn" onClick={() => setStep(1)}>Change starting location</button><Link className="np-btn primary" to="/trip-planner">Open my trip planner</Link></div>
           </section>
         )}
         <footer className="np-foot">Come. Experience. Belong.</footer>

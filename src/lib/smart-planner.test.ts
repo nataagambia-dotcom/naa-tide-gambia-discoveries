@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { distanceKm, mapPlaces } from "./tourism-map";
 import {
   buildItinerary,
   faithForSite,
@@ -86,6 +87,28 @@ describe("personal travel planning", () => {
     expect(updated?.minutes).toBe(120);
     expect(updated?.leave).toBe((updated?.arrive ?? 0) + 120);
   });
+  it("orders a long list of at least thirty places from each preceding stop without restricting the candidate regions", () => {
+    const preferences = { ...p, duration: "10 days" };
+    const days = buildItinerary(preferences);
+    const stops = days.flatMap((day) => day.stops);
+    expect(stops.length).toBeGreaterThanOrEqual(30);
+    const used = new Set<string>();
+    let position = p.origin;
+    for (const day of days) {
+      let cursor = 540;
+      for (const [index, stop] of day.stops.entries()) {
+        const candidates = mapPlaces.filter((place) => !used.has(place.site.key))
+          .map((place) => ({ place, km: distanceKm(position, [place.lat, place.lng]) }))
+          .filter(({ place, km }) => cursor + transferMinutes(km, p.transport) + (/beach|forest|national park|reserve/i.test(place.site.title) ? 90 : 60) + (index === 2 ? 45 : 0) <= 1020)
+          .sort((a, b) => a.km - b.km || a.place.site.key.localeCompare(b.place.site.key));
+        expect(stop.site.key).toBe(candidates[0]?.place.site.key);
+        const point = candidates[0]!.place;
+        position = [point.lat, point.lng];
+        cursor = stop.leave;
+        used.add(stop.site.key);
+      }
+    }
+  });
   it("offers more than three places on a full-day balanced plan", () => {
     const stops = buildItinerary(p).flatMap((day) => day.stops);
     expect(stops.length).toBeGreaterThan(3);
@@ -164,7 +187,7 @@ describe("personal travel planning", () => {
     expect(stops.length).toBeGreaterThan(0);
     for (const stop of stops) expect(stop.site.themes).toContain("Arts & Craft");
   });
-  it("varies the order of faith recommendations for different visitors", () => {
+  it("keeps faith journeys geographically ordered regardless of the old random seed", () => {
     const preferences: PlannerPreferences = {
       ...p,
       mood: "Spiritual Discovery",
@@ -175,7 +198,8 @@ describe("personal travel planning", () => {
     const keysFor = (seed: number) => buildItinerary(preferences, seed)
       .flatMap((day) => day.stops)
       .map((stop) => stop.site.key);
-    expect(keysFor(11)).not.toEqual(keysFor(97));
+    expect(keysFor(11).length).toBeGreaterThan(0);
+    expect(keysFor(11)).toEqual(keysFor(97));
   });
   it("uses explicit border connections for cross-border recommendations", () => {
     const stops = buildItinerary({

@@ -419,3 +419,9 @@
 - [x] Tourism Map zooms out to the real world map, with a World button.
 - [x] Sitemap, RSS and llms.txt on www.nataagambia.com.
 - [x] Check the three addresses on the live domain after Vercel redeploys.
+
+# Orderly nearby and recommendation journeys
+- [x] Prioritise nearest suitable stops and disclose the starting point and numbered visiting order.
+- [x] Verify nearest-next sequencing, eligibility and nearby ordering with tests and phone/desktop browser checks.
+- [x] Keep nationwide recommendations eligible; only visiting order changes, not geographic coverage.
+- [x] Clarify that long nationwide lists are arranged from one place to the next, not confined to one area.

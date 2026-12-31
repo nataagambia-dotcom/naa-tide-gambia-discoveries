@@ -6,6 +6,11 @@ describe("What's near me", () => {
     const r = nearestPlaces([13.4549, -16.579], 10);
     for (let i = 1; i < r.length; i++) expect(r[i]!.km).toBeGreaterThanOrEqual(r[i - 1]!.km);
   });
+  it.each([[13.48, -16.67], [13.31, -14.22], [13.49, -14.88]] as [number, number][])("orders nearby results from each selected location (%s, %s)", (lat, lng) => {
+    const rows = nearestPlaces([lat, lng], 12);
+    expect(rows).toHaveLength(12);
+    for (let i = 1; i < rows.length; i++) expect(rows[i]!.km).toBeGreaterThanOrEqual(rows[i - 1]!.km);
+  });
   it("estimates driving at 40 km/h and walking at 5 km/h", () => {
     const [p] = nearestPlaces([13.4549, -16.579], 1);
     expect(p!.drive).toBeCloseTo(p!.km / 40);

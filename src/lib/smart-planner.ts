@@ -199,7 +199,7 @@ export function matchesPlannerMood(
 }
 export function buildItinerary(
   p: PlannerPreferences,
-  seed = 0,
+  _seed = 0,
   removed: string[] = [],
   overrides: Record<string, number> = {},
 ): PlannedDay[] {
@@ -237,26 +237,16 @@ export function buildItinerary(
             Math.min(240, overrides[x.site.key] ?? visitMinutes(x.site)),
           );
           const breakBefore = stops.length === 2 ? 45 : 0;
-          const text = `${x.site.title} ${x.site.themes.join(" ")}`.toLowerCase();
-          const interestScore = selectedMoods.filter((mood) =>
-            matchesPlannerMood(x.site, mood, p.faith, p.faithInterests),
-          ).length * 35;
-          const familyScore =
-            /kids|family|school|parents/i.test(p.company) && /educational|nature|beach/.test(text)
-              ? 15
-              : 0;
-          const variety = ((x.site.number * 17 + seed * 31) % 47) * (seed ? 1 : 0.05);
           return {
             ...x,
             km,
             travel,
             minutes,
             breakBefore,
-            score: km - interestScore - familyScore - variety,
           };
         })
         .filter((x) => cursor + x.travel + x.minutes + x.breakBefore <= end)
-        .sort((a, b) => a.score - b.score);
+        .sort((a, b) => a.km - b.km || a.site.key.localeCompare(b.site.key));
       const next = candidates[0];
       if (!next) break;
       const arrive = cursor + next.travel + next.breakBefore;

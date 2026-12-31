@@ -71,7 +71,7 @@ export function NearMe({ dock = false, trigger = true, open: controlledOpen, onO
         </div>
         {status && <p className="near-me-status" role="status">{status}</p>}
         {origin && <>
-          <p className="near-me-from">Closest to <strong>{origin.label}</strong> · distances and times are estimates</p>
+          <p className="near-me-from">Closest to <strong>{origin.label}</strong> · nearest first · distances and times are estimates</p>
           <ol className="near-me-list">
             {results.map(r => <li key={r.site.key}>
               <div className="near-me-card" onClick={() => setOpen(false)}><SiteCard site={r.site} label={r.site.categoryLabel ?? primaryType(r.site, tourismSites)} /></div>
