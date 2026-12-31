@@ -15,6 +15,8 @@ Let visitors continue after one useful choice, without making them answer every 
 ### 1. Make choices alternatives
 Keep Continue visible, and enable it after any meaningful travel-status, exploration-area, nationwide, resolved-location or random-journey choice. Do not count an untouched default as a deliberate selection.
 
+Add another Continue button at the top right of the planner's question area, retaining the bottom button. Both buttons use the same readiness rule and advance exactly one step, without resetting selections. Keep the top button visible and neatly positioned on phone, tablet and desktop screens without covering the question heading.
+
 - **Specific area:** choosing the area is enough. A city/town/village is optional. Without one, select a suitable starting place inside that area and label it Suggested starting place, not Your current location.
 - **Across The Gambia:** continue without a town, with an interest-matched nationwide journey and a labelled suggested start. An optional supplied location determines the first stop.
 - In the screenshot's selected nationwide state, mark the city/town/village box Optional and remove the blocking instruction. Do not require an additional click on Randomize my journey to make the nationwide choice valid.
@@ -52,6 +54,7 @@ Update SmartPlanner location readiness and navigation using a small testable cho
 - Tests proving area-only results stay inside the selected area, GPS/manual journeys begin nearest the actual origin, and nationwide journeys remain interest-matched and coherently ordered.
 - Tests for Tallinding, verified remote localities, Badibu/Baddibu aliases, ambiguous names and unmatched input.
 - Browser checks on phone, tablet and desktop for Continue, searchable locations and all GPS outcomes using simulated permissions and coordinates.
+- Check that top-right and bottom Continue both advance the same step with identical enabled states, including the screenshot's nationwide-only selection, and that neither overlaps headings on small screens.
 - Read the latest build check and run relevant tests. Real device GPS accuracy and permission prompts require a device check; deploy to Vercel for the live site to receive changes.
 
 ## Scope
