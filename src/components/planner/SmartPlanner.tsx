@@ -11,6 +11,7 @@ import { expSlug, photoCredit, traditional } from "@/lib/experience";
 import { companionPhotos, quickPhotos } from "./planner-photos";
 import { LocationSearch } from "./LocationSearch";
 import { locationStepState, requestCurrentLocation } from "@/lib/planner-location";
+import { plannerStepReady } from "@/lib/planner-step";
 
 const groups = [
   ["Just Me", "My Partner", "My Kids", "My Friends", "My Parents", "Girls’ Trip", "Guys’ Trip", "School Trip", "Corporate / Work Colleagues", "Group Trip", "Family Trip", "Domestic Traveller", "Faith Group", "Cross-country Traveller", "Surprise Me", "Cruise Visitor"],
@@ -105,7 +106,8 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
   const done = stops.filter((s) => visited.includes(s.site.key));
   const remaining = pending.reduce((a, s) => a + s.minutes, 0);
   const faithRequired = answers[3]?.includes(8) ?? false;
-  const nextDisabled = !hydrated || (step === 1 && !locationReady) || (step === 3 && faithRequired && !faith);
+  const nextReady = plannerStepReady({ step, selectedAnswers: answers[step]?.length ?? 0, locationReady, selectedExperiences: experienceChoices.length, faithRequired, hasFaith: !!faith });
+  const nextDisabled = !hydrated || !nextReady;
 
   const choose = (i: number) => {
     if (step === 3 && i === 8 && (answers[3]?.includes(i) ?? false)) {
@@ -165,7 +167,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
           <section>
             <div className="np-question-top">
               <div><small>STEP {step + 1} OF 4</small><h1 className="np-title">{locationPrompt ? "Choose your nearby starting point" : titles[step]}</h1></div>
-              <button className="np-btn primary" onClick={next} disabled={nextDisabled}>{step === 3 ? "Discover my adventure" : "Continue"}</button>
+              {nextReady && <button className="np-btn primary" onClick={next} disabled={nextDisabled}>{step === 3 ? "Discover my adventure" : "Continue"}</button>}
             </div>
             <p>{locationPrompt ? "Use GPS or enter your location so we can show places nearest to you. No other selection is needed." : subtitles[step]}</p>
             {!locationPrompt && <div className="np-grid">
@@ -261,7 +263,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
             <div className="np-nav">
               {step > 0 && <button className="np-btn" onClick={() => locationPrompt ? setLocationPrompt(false) : setStep((s) => s - 1)}>Back</button>}
               <button className="np-btn" onClick={skip}>Skip this question</button>
-              <button className="np-btn primary" onClick={next} disabled={nextDisabled}>{step === 3 ? "Discover my adventure" : "Continue"}</button>
+              {nextReady && <button className="np-btn primary" onClick={next} disabled={nextDisabled}>{step === 3 ? "Discover my adventure" : "Continue"}</button>}
             </div>
           </section>
         ) : (
