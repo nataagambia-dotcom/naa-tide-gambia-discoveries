@@ -429,3 +429,8 @@
 # Planner exploration scope and starting location
 - [x] Add nearby, nationwide and specific-area choices, entered location resolution and explicit randomized nationwide journeys.
 - [x] Verify interest eligibility, geographical order, area membership, random retry and location validation: 487 tests pass; browser journeys at 390, 768 and 1280px pass, including cruise start, skipped Location and reset.
+
+# Easier planner location choices and GPS
+- [x] Alternative location choices and matching top-right/bottom Continue controls.
+- [x] Permission-based GPS and shared verified locality search in planner and nearby discovery (GeoNames settlements/districts, Tallinding aliases, Baddibu disambiguation; catalogue does not guarantee every village).
+- [x] Preserve area boundaries, interest matching and ordered routes; 512 tests pass; browser checks at 390/695/768/1280px and simulated GPS success/denied/unavailable/timeout/manual recovery pass. Real device GPS requires device permission; Vercel receives changes at deployment.

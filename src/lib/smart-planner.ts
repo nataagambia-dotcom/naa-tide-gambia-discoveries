@@ -4,6 +4,8 @@ import { mapPlaces, distanceKm } from "@/lib/tourism-map";
 import { allThemes } from "@/lib/themes";
 import type { TourismSite } from "@/lib/tourism";
 import { expCollections, expsInCollection, traditional } from "@/lib/experience";
+export { plannerLocations, resolvePlannerLocation } from "./planner-location";
+export type { PlannerLocation } from "./planner-location";
 
 /** Trip-list key for a cultural immersive experience; the NaTAA experience ID stays its identity. */
 export const plannerExperienceKey = (id: string) => `exp:${id}`;
@@ -53,7 +55,7 @@ export const faithInterestOptions: Record<Exclude<FaithPreference, "">, FaithInt
 export type PlannerPreferences = {
   exploration?: "nearby" | "nationwide" | "area";
   area?: string;
-  locationMode?: "location" | "random";
+  locationMode?: "location" | "random" | "suggested";
   status: string;
   company: string;
   duration: string;
@@ -216,25 +218,6 @@ export function matchesPlannerArea(site: TourismSite, area: string) {
   if (area === "coastal") return towns.some(t => coastalTowns.has(t.slug) && t.sites.some(s => s.key === site.key));
   return regions.find(r => r.slug === area)?.sites.includes(site.key) ?? false;
 }
-export type PlannerLocation = { id: string; label: string; origin: [number, number] };
-const normaliseLocation = (value: string) => value.trim().toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-export const plannerLocations: PlannerLocation[] = [
-  ...towns.map(t => ({ id: `town:${t.slug}`, label: t.name, origin: [t.lat, t.lng] as [number, number] })),
-  ...mapPlaces.flatMap(place => {
-    const locality = place.site.locality?.trim();
-    if (!locality || towns.some(t => [t.name, ...t.match].some(n => normaliseLocation(n) === normaliseLocation(locality)))) return [];
-    return [{ id: `site:${place.site.key}`, label: `${locality} — ${place.site.region} (${place.site.title})`, origin: [place.lat, place.lng] as [number, number] }];
-  }),
-];
-export function resolvePlannerLocation(value: string, choices: PlannerLocation[] = plannerLocations): PlannerLocation[] {
-  const term = normaliseLocation(value);
-  if (!term) return [];
-  const town = towns.find(t => [t.name, ...t.match].some(n => normaliseLocation(n) === term));
-  if (town) return choices.filter(l => l.id === `town:${town.slug}`);
-  const exact = choices.filter(l => normaliseLocation(l.label) === term);
-  if (exact.length) return exact;
-  return choices.filter(l => l.id.startsWith("site:") && normaliseLocation(l.label.split(" — ")[0] ?? "") === term);
-}
 function seededRank(key: string, seed: number) {
   let hash = (seed + 1) | 0;
   for (const char of key) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619);
@@ -279,11 +262,11 @@ export function buildItinerary(
       : !p.themes.length || selectedKeys.has(site.key);
   const eligible = mapPlaces.filter(
     ({ site }) => !removed.includes(site.key) && matchesInterests(site) &&
-      (p.locationMode === "random" || p.exploration !== "area" || matchesPlannerArea(site, p.area ?? "")),
+      (p.exploration !== "area" || matchesPlannerArea(site, p.area ?? "")),
   );
   const pool = selectPlannerPlaces(eligible, p, seed);
   const used = new Set<string>();
-  const suggestedStart = p.locationMode === "random" ? [...pool].sort((a, b) => a.lng - b.lng || a.site.key.localeCompare(b.site.key))[0] : undefined;
+  const suggestedStart = p.locationMode === "random" || p.locationMode === "suggested" ? [...pool].sort((a, b) => a.lng - b.lng || a.site.key.localeCompare(b.site.key))[0] : undefined;
   let position: [number, number] = suggestedStart ? [suggestedStart.lat, suggestedStart.lng] : p.origin;
   const maxStops = p.pace === "Easy-going" ? 4 : p.pace === "Packed with discoveries" ? 8 : 6;
   return Array.from({ length: length.days }, (_, d) => {

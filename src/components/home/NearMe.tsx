@@ -6,6 +6,8 @@ import { Link } from "@tanstack/react-router";
 import { Car, Footprints, LocateFixed, MapPin, Navigation, Route as RouteIcon, X } from "lucide-react";
 import { mapPlaces, distanceKm } from "@/lib/tourism-map";
 import { towns } from "@/lib/discover";
+import { LocationSearch } from "@/components/planner/LocationSearch";
+import { resolvePlannerLocation, requestCurrentLocation } from "@/lib/planner-location";
 
 type Origin = { label: string; at: [number, number] };
 const ROAD_FACTOR = 1.3; // straight line to approximate road distance
@@ -42,15 +44,11 @@ export function NearMe({ dock = false, trigger = true, open: controlledOpen, onO
   };
   const [origin, setOrigin] = useState<Origin | null>({ label: "Banjul · choose your location for accurate nearby results", at: [13.45535, -16.575646] });
   const [status, setStatus] = useState<string | null>(null);
+  const [locality, setLocality] = useState("");
   const results = useMemo(() => origin ? nearestPlaces(origin.at) : [], [origin]);
   const nearbyActivities = useMemo(() => origin ? nearestExperiences(origin.at) : [], [origin]);
   const locate = () => {
-    if (!("geolocation" in navigator)) { setStatus("Location is not available on this device. Choose where you are instead."); return; }
-    setStatus("Finding your location…");
-    navigator.geolocation.getCurrentPosition(
-      pos => { setOrigin({ label: "Your current location", at: [pos.coords.latitude, pos.coords.longitude] }); setStatus(null); },
-      () => setStatus("We couldn't get your location. Allow location access or choose where you are."),
-      { enableHighAccuracy: true, timeout: 10000 });
+    requestCurrentLocation(at => { setOrigin({ label: "Your current location", at }); setLocality(""); }, setStatus);
   };
   return <>
     {trigger && <button type="button" aria-label="What's near me" className={dock ? "near-me-dock-btn" : "near-me-btn"} onClick={() => setOpen(true)}><LocateFixed aria-hidden />{!dock && "What's near me"}</button>}
@@ -62,12 +60,11 @@ export function NearMe({ dock = false, trigger = true, open: controlledOpen, onO
         </header>
         <div className="near-me-controls">
           <button type="button" className="near-me-gps" onClick={locate}><Navigation aria-hidden />Use my current location</button>
-          <label className="near-me-pick"><MapPin aria-hidden /><span className="sr-only">Or choose where you are</span>
-            <select value="" onChange={e => { const t = towns.find(x => x.slug === e.target.value); if (t) { setOrigin({ label: t.name, at: [t.lat, t.lng] }); setStatus(null); } }}>
-              <option value="">Or choose where you are…</option>
-              {towns.map(t => <option key={t.slug} value={t.slug}>{t.name}</option>)}
-            </select>
-          </label>
+          <LocationSearch value={locality} onChange={value => {
+            setLocality(value);
+            const matches = resolvePlannerLocation(value);
+            if (matches.length === 1 && matches[0]) { setOrigin({ label: matches[0].label, at: matches[0].origin }); setStatus(null); }
+          }} />
         </div>
         {status && <p className="near-me-status" role="status">{status}</p>}
         {origin && <>
