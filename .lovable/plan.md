@@ -8,6 +8,7 @@ Let visitors continue after one useful choice, without making them answer every 
 - The planner has no GPS button. The separate What's near me panel already has Use my current location, but its manual selector lists only the existing discovery towns.
 - Planner suggestions come from discovery towns and mapped registry localities, not a comprehensive settlement directory. Tallinding and Baddibu did not appear in the checked location sources.
 - Random mode currently bypasses selected-area filtering, so it cannot safely stand in for an area-only journey.
+- The supplied screenshot shows Places across The Gambia already selected while the second box still says to enter a recognised location or choose Randomize to continue. This is the exact duplicate requirement to remove.
 
 ## Changes
 
@@ -16,6 +17,7 @@ Keep Continue visible, and enable it after any meaningful travel-status, explora
 
 - **Specific area:** choosing the area is enough. A city/town/village is optional. Without one, select a suitable starting place inside that area and label it Suggested starting place, not Your current location.
 - **Across The Gambia:** continue without a town, with an interest-matched nationwide journey and a labelled suggested start. An optional supplied location determines the first stop.
+- In the screenshot's selected nationwide state, mark the city/town/village box Optional and remove the blocking instruction. Do not require an additional click on Randomize my journey to make the nationwide choice valid.
 - **Travel status only:** continue without forcing another answer; use a labelled suggested nationwide journey if there is no starting location. Preserve the Port of Banjul cruise default.
 - **Entered town or GPS only:** continue without requiring another exploration selection; use nearby-first discovery unless the visitor deliberately chose another scope.
 - **Randomize:** remains an explicit nationwide alternative, with a coherent visiting sequence.
@@ -46,6 +48,7 @@ Update SmartPlanner location readiness and navigation using a small testable cho
 
 ## Verification
 - Tests for status-only, area-only, nationwide-only, manual-only, GPS-only and random choices; untouched defaults; no repeated questions; retained selections on Back.
+- Reproduce the screenshot: select Places across The Gambia, leave the town empty and Randomize unselected, then verify Continue advances. Repeat with a specific area selected and no town.
 - Tests proving area-only results stay inside the selected area, GPS/manual journeys begin nearest the actual origin, and nationwide journeys remain interest-matched and coherently ordered.
 - Tests for Tallinding, verified remote localities, Badibu/Baddibu aliases, ambiguous names and unmatched input.
 - Browser checks on phone, tablet and desktop for Continue, searchable locations and all GPS outcomes using simulated permissions and coordinates.
