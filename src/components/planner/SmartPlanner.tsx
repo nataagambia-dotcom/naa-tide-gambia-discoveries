@@ -3,11 +3,10 @@ import { Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteCard } from "@/components/tourism/SiteCard";
 import { NearMe } from "@/components/home/NearMe";
-import { towns } from "@/lib/discover";
 import { findSite, mapsUrl, tourismSites } from "@/lib/tourism";
 import { primaryType } from "@/lib/site-types";
 import { toggleTrip, useTripPlanner } from "@/lib/trip-planner";
-import { buildItinerary, cruiseStart, faithInterestOptions, isCruiseVisitor, moodThemeSlugs, plannerExperienceGroups, plannerExperienceKey, selectedPlannerExperiences, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
+import { buildItinerary, plannerAreas, plannerLocations, resolvePlannerLocation, cruiseStart, faithInterestOptions, isCruiseVisitor, moodThemeSlugs, plannerExperienceGroups, plannerExperienceKey, selectedPlannerExperiences, type FaithPreference, type PlannerPreferences } from "@/lib/smart-planner";
 import { expSlug, photoCredit, traditional } from "@/lib/experience";
 import { companionPhotos, quickPhotos } from "./planner-photos";
 
@@ -39,6 +38,13 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
   const [faith, setFaith] = useState<FaithPreference>("");
   const [faithInterests, setFaithInterests] = useState<string[]>([]);
   const [town, setTown] = useState("");
+  const [exploration, setExploration] = useState<"nearby" | "nationwide" | "area">("nearby");
+  const [area, setArea] = useState("coastal");
+  const [locationMode, setLocationMode] = useState<"location" | "random">("location");
+  const [seed, setSeed] = useState(0);
+  const locations = resolvePlannerLocation(town);
+  const resolvedLocation = locations.length === 1 ? locations[0] : undefined;
+  const randomize = () => { setLocationMode("random"); setExploration("nationwide"); setVisited([]); };
   const [custom, setCustom] = useState("");
   const [overrides, setOverrides] = useState<Record<string, number>>({});
   const [visited, setVisited] = useState<string[]>([]);
@@ -50,7 +56,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
   const experiences = selectedPlannerExperiences(experienceChoices);
 
   const prefs = useMemo<PlannerPreferences>(() => {
-    const t = towns.find((x) => x.name.toLowerCase() === town.trim().toLowerCase());
+    const location = resolvedLocation;
     const time = answers[2]?.[0];
     const moods = answers[3] ?? [];
     const selectedMoods = moods
@@ -63,6 +69,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
     const status = groups[1]?.[answers[1]?.[0] ?? -1] ?? "";
     return {
       ...base,
+      exploration, area, locationMode,
       ...(isCruiseVisitor({ company, status }) ? cruiseStart : {}),
       company,
       status,
@@ -71,17 +78,18 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
       faith,
       faithInterests,
       themes: [...new Set(selectedMoods.flatMap((mood) => moodThemeSlugs[mood] ?? []))],
-      ...(t ? { origin: [t.lat, t.lng] as [number, number], startPlace: t.name } : {}),
+      ...(location ? { origin: location.origin, startPlace: location.label } : {}),
     };
-  }, [answers, town, custom, faith, faithInterests]);
-  const recognisedTown = towns.some((t) => t.name.toLowerCase() === town.trim().toLowerCase());
-  const startingLabel = !recognisedTown && isCruiseVisitor(prefs) ? "the Port of Banjul" : prefs.startPlace;
-  const stops = useMemo(() => (step === 4 ? buildItinerary(prefs, 0, [], overrides).flatMap((d) => d.stops) : []), [step, prefs, overrides]);
+  }, [answers, resolvedLocation, custom, faith, faithInterests, exploration, area, locationMode]);
+  const cruiseTrip = isCruiseVisitor(prefs);
+  const locationReady = locationMode === "random" || !!resolvedLocation || (cruiseTrip && !town.trim());
+  const stops = useMemo(() => (step === 4 ? buildItinerary(prefs, seed, [], overrides).flatMap((d) => d.stops) : []), [step, prefs, seed, overrides]);
+  const startingLabel = locationMode === "random" ? stops[0]?.site.title ?? "a suggested place" : resolvedLocation?.label ?? "the Port of Banjul";
+  const explorationLabel = locationMode === "random" ? "Randomized nationwide journey" : exploration === "area" ? plannerAreas.find(a => a.id === area)?.label ?? "Selected area" : exploration === "nationwide" ? "Places across The Gambia" : "Places near me";
   const pending = stops.filter((s) => !visited.includes(s.site.key));
   const done = stops.filter((s) => visited.includes(s.site.key));
   const remaining = pending.reduce((a, s) => a + s.minutes, 0);
   const faithRequired = answers[3]?.includes(8) ?? false;
-  const cruiseTrip = isCruiseVisitor(prefs);
 
   const choose = (i: number) => {
     if (step === 3 && i === 8 && (answers[3]?.includes(i) ?? false)) {
@@ -98,11 +106,12 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
     setFaithInterests((selected) => selected.includes(id) ? selected.filter((item) => item !== id) : [...selected, id]);
   };
   const next = () => {
-    if (step === 3 && faithRequired && !faith) return;
+    if ((step === 1 && !locationReady) || (step === 3 && faithRequired && !faith)) return;
     setStep((s) => s + 1);
     if (step === 3) requestAnimationFrame(() => document.getElementById("smart-travel-planner")?.scrollIntoView({ behavior: "smooth" }));
   };
   const skip = () => {
+    if (step === 1) randomize();
     setAnswers((old) => old.map((a, n) => (n === step ? [] : a)));
     if (step === 3) {
       setFaith("");
@@ -111,7 +120,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
     }
     setStep((s) => s + 1);
   };
-  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setFaithInterests([]); setTown(""); setCustom(""); setOverrides({}); setVisited([]); setExperienceChoices([]); setExperienceQuery(""); };
+  const reset = () => { setStep(0); setAnswers([[], [], [], []]); setFaith(""); setFaithInterests([]); setTown(""); setExploration("nearby"); setArea("coastal"); setLocationMode("location"); setSeed(0); setCustom(""); setOverrides({}); setVisited([]); setExperienceChoices([]); setExperienceQuery(""); };
 
   return (
     <div className="np-page">
@@ -202,12 +211,33 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
                 )}
               </>
             )}
-            {step === 1 && <label className="np-field">Current town or region (optional)<input type="text" list="np-towns" placeholder="e.g. Banjul" value={town} onChange={(e) => setTown(e.target.value)} /><datalist id="np-towns">{towns.map((t) => <option key={t.slug} value={t.name} />)}</datalist></label>}
+            {step === 1 && <div className="np-location-choices">
+              <fieldset className="np-faith">
+                <legend>Where would you like to explore?</legend>
+                <div className="np-scope-options">
+                  {([ ["nearby", "Places near me"], ["nationwide", "Places across The Gambia"], ["area", "A specific area"] ] as const).map(([id, label]) => <button key={id} type="button" className={`np-faith-option ${exploration === id ? "selected" : ""}`} aria-pressed={exploration === id} onClick={() => { setExploration(id); if (id !== "nationwide") setLocationMode("location"); setVisited([]); }}>{label}</button>)}
+                </div>
+                <p>{exploration === "nearby" ? "Start with suitable places near your starting location, then explore farther as time allows." : exploration === "nationwide" ? "Discover interest-matched places in different parts of The Gambia, arranged in visiting order." : "Choose an area to explore. Your starting location can be somewhere else."}</p>
+                {exploration === "area" && <label className="np-field">Choose your exploration area<select value={area} onChange={e => setArea(e.target.value)}>{plannerAreas.map(a => <option key={a.id} value={a.id}>{a.label}</option>)}</select></label>}
+              </fieldset>
+              <fieldset className="np-faith">
+                <legend>Which city, town or village are you starting from?</legend>
+                <label className="np-field">Current city, town or village<input type="text" list="np-towns" placeholder="e.g. Banjul, Brikama or Basse" value={town} onChange={e => { setTown(e.target.value); setLocationMode("location"); setVisited([]); }} /><datalist id="np-towns">{plannerLocations.map(l => <option key={l.id} value={l.label} />)}</datalist></label>
+                {locationMode === "location" && resolvedLocation && <p role="status">Starting from {resolvedLocation.label}</p>}
+                {locationMode === "location" && town.trim() && !resolvedLocation && <div role="status"><p>{locations.length ? "More than one place matches. Choose your starting locality below." : "We couldn’t match that location. Choose a listed nearby town or randomize your journey; we won’t substitute another location."}</p>{locations.map(l => <button key={l.id} className="np-btn" onClick={() => setTown(l.label)}>{l.label}</button>)}</div>}
+                {cruiseTrip && !town.trim() && locationMode === "location" && <p role="status">Starting from the Port of Banjul for your cruise visit.</p>}
+                <button type="button" className={`np-faith-option np-random-choice ${locationMode === "random" ? "selected" : ""}`} aria-pressed={locationMode === "random"} onClick={randomize}>Randomize my journey</button>
+                <p>I’m outside The Gambia or prefer a suggested start. This chooses interest-matched places nationwide, then arranges them into a coherent journey.</p>
+                {locationMode === "random" && <p role="status">Nationwide journey selected. No current location is required; we’ll show a suggested starting place.</p>}
+                {!locationReady && <p role="status">Enter a recognised starting location or choose Randomize my journey to continue.</p>}
+              </fieldset>
+            </div>}
+
             {step === 2 && answers[2]?.includes(8) && <label className="np-field">Your available time<input type="text" placeholder="e.g. 5 hours" value={custom} onChange={(e) => setCustom(e.target.value)} /></label>}
             <div className="np-nav">
               {step > 0 && <button className="np-btn" onClick={() => setStep((s) => s - 1)}>Back</button>}
               <button className="np-btn" onClick={skip}>Skip this question</button>
-              <button className="np-btn primary" onClick={next} disabled={step === 3 && faithRequired && !faith}>{step === 3 ? "Discover my adventure" : "Continue"}</button>
+              <button className="np-btn primary" onClick={next} disabled={(step === 1 && !locationReady) || (step === 3 && faithRequired && !faith)}>{step === 3 ? "Discover my adventure" : "Continue"}</button>
             </div>
           </section>
         ) : (
@@ -220,8 +250,8 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
               <p>Your time. Your interests. Your Gambia.</p>
             </div>
             <p>{answers.map((a, i) => a.map((j) => groups[i]?.[j]).join(", ")).filter(Boolean).join(" · ")}{prefs.faith && ` · ${prefs.faith} faith travel`}{prefs.faith && prefs.faithInterests.length > 0 && ` · ${faithInterestOptions[prefs.faith].filter((option) => prefs.faithInterests.includes(option.id)).map((option) => option.label).join(", ")}`}</p>
-            <p><b>Starting from {startingLabel}</b> · Your journey can include places across The Gambia. Visit in the numbered order: closest suitable place first, then the closest suitable next stop.</p>
-            {!recognisedTown && <p className="note">{town.trim() ? `We couldn’t match “${town.trim()}” to a listed town. ` : "No starting town selected. "}{cruiseTrip ? "Using the Port of Banjul as your starting point." : "Using Kololi as your starting point; go back to Location to choose your town."}</p>}
+            <p className="np-journey-summary"><b>{explorationLabel}</b> · {locationMode === "random" ? "Suggested starting place" : "Starting from"}: <b>{startingLabel}</b>. Follow the numbered stops from one place to the next.</p>
+            {(exploration === "nationwide" || locationMode === "random") && <p className="note">Nationwide selection depends on your interests and available time. Short trips may cover fewer areas; travel between distant places takes time.</p>}
             <p><b>{done.length} of {stops.length} places explored</b></p>
             <progress className="np-bar" max={stops.length || 1} value={done.length} />
             {prefs.faith && (
@@ -238,7 +268,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
                 </div>
               </aside>
             )}
-            {cruiseTrip && (
+            {cruiseTrip && locationMode !== "random" && !resolvedLocation && (
               <aside className="np-faith-guides" aria-label="Cruise visitor guides">
                 <div>
                   <h2>Your time ashore starts in Banjul</h2>
@@ -250,7 +280,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
                 </div>
               </aside>
             )}
-            {stops.length === 0 && <p>No NaTAA places fit these choices. Try more time or another mood.</p>}
+            {stops.length === 0 && <p>No NaTAA places fit these choices and travel times. Try another starting location, exploration area, interest or more time.</p>}
             {stops.length > 0 && pending.length === 0 && <><h2>Adventure complete!</h2><p>You have explored every place on this itinerary.</p></>}
             {pending.map((s, j) => {
               const inTrip = saved.includes(s.site.key);
@@ -295,7 +325,7 @@ export function SmartPlanner({ cruise = false }: { cruise?: boolean }) {
                 })}
               </section>
             )}
-            <div className="np-nav"><button className="np-btn" onClick={() => setStep(3)}>Back</button><button className="np-btn" onClick={() => setStep(1)}>Change starting location</button><Link className="np-btn primary" to="/trip-planner">Open my trip planner</Link></div>
+            <div className="np-nav"><button className="np-btn" onClick={() => setStep(3)}>Back</button><button className="np-btn" onClick={() => setStep(1)}>Change location or exploration area</button>{locationMode === "random" && <button className="np-btn" onClick={() => { setSeed(s => s + 1); setVisited([]); }}>Try another journey</button>}<Link className="np-btn primary" to="/trip-planner">Open my trip planner</Link></div>
           </section>
         )}
         <footer className="np-foot">Come. Experience. Belong.</footer>

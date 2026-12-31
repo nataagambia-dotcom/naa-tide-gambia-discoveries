@@ -425,3 +425,7 @@
 - [x] Verify nearest-next sequencing, eligibility and nearby ordering with tests and phone/desktop browser checks.
 - [x] Keep nationwide recommendations eligible; only visiting order changes, not geographic coverage.
 - [x] Clarify that long nationwide lists are arranged from one place to the next, not confined to one area.
+
+# Planner exploration scope and starting location
+- [x] Add nearby, nationwide and specific-area choices, entered location resolution and explicit randomized nationwide journeys.
+- [x] Verify interest eligibility, geographical order, area membership, random retry and location validation: 487 tests pass; browser journeys at 390, 768 and 1280px pass, including cruise start, skipped Location and reset.
